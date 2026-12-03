@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="403 は forbidden の印を持つ Error になる" time="0.001876" classname="test"/>
+	<testcase name="400 は理由を持つ Error になる" time="0.000284" classname="test"/>
+	<testcase name="200 は本体の JSON を返す" time="0.001263" classname="test"/>
+	<testcase name="ペアリングを拒否されたら、上の帯に理由を出す" time="0.011212" classname="test"/>
+	<testcase name="ほかのハーネスのビューをタブに追加する" time="0.014648" classname="test"/>
+	<testcase name="2 秒ごとに状態を読み、ビューの更新の失敗を知らせる" time="0.000351" classname="test"/>
+	<testcase name="今のハッシュのビューを開き直す" time="0.054578" classname="test"/>
+	<testcase name="ペアリングの印を読み、ハッシュを消して POST する" time="0.001386" classname="test"/>
+	<testcase name="サーバープッシュの状態で、全てのビューを描く" time="0.169205" classname="test"/>
+	<testcase name="タブを切り替えると、そのビューだけを出す" time="0.225189" classname="test"/>
+	<testcase name="同じ起動で書き込みの回数が増えていない状態は捨てる" time="0.013403" classname="test"/>
+	<testcase name="接続が切れたことを上の帯に出す" time="0.015777" classname="test"/>
+	<testcase name="終了の許可を切り替え、失敗したら戻す" time="0.004574" classname="test"/>
+	<testcase name="拒否の帯は、次の POST の成功で消える" time="0.009527" classname="test"/>
+	<testcase name="確認待ちのボタンからメッセージのビューへ移る" time="0.041399" classname="test"/>
+	<testcase name="エージェントを選び、操作のボタンと起動前のコンテクストを出す" time="0.196574" classname="test"/>
+	<testcase name="状態機械の状態を選び、対象の履歴を開く" time="0.161500" classname="test"/>
+	<testcase name="テキストのダイアログを開いて閉じる" time="0.009839" classname="test"/>
+	<testcase name="状態を読めないときは、接続の失敗を出す" time="0.027796" classname="test"/>
+	<testcase name="エージェントの見出しと、保存済みの部分の図を出す" time="0.113149" classname="test"/>
+	<testcase name="要点を編集すると、編集中の図と変更の注意を出す" time="0.325541" classname="test"/>
+	<testcase name="ファイルの段階、順序、追加、削除を変える" time="0.072575" classname="test"/>
+	<testcase name="図の帯をキーとドラッグで操作する" time="0.375163" classname="test"/>
+	<testcase name="部分を開くと、保存済みの本文から切り出す" time="0.048917" classname="test"/>
+	<testcase name="図を大きく表示し、連結した後の本文を開く" time="0.064079" classname="test"/>
+	<testcase name="保存の失敗と成功、変更の破棄" time="0.059419" classname="test"/>
+	<testcase name="版の内容を読み込み、前の版に取り消す" time="0.050978" classname="test"/>
+	<testcase name="送信済みのコンテクストは読むだけにし、部分を読めないときは理由を出す" time="0.049799" classname="test"/>
+	<testcase name="状態から図を描き、選んだエージェントに印を付ける" time="0.050836" classname="test"/>
+	<testcase name="ノードを押して選び、ダブルクリックで畳み、キーで移る" time="0.114911" classname="test"/>
+	<testcase name="表示の設定を変えると、描き直して設定を残す" time="0.047127" classname="test"/>
+	<testcase name="倍率のボタン、スライダー、全体、100 %、選択へ、定義" time="0.305672" classname="test"/>
+	<testcase name="背景のキー、ホイール、ドラッグ、ピンチで動かす" time="0.326771" classname="test"/>
+	<testcase name="全体図を押すと、その点を中央に置く" time="0.006227" classname="test"/>
+	<testcase name="mermaid が描けない定義では、理由を出す" time="0.023167" classname="test"/>
+	<testcase name="保存した設定が壊れていても、既定の値で動く" time="0.032559" classname="test"/>
+	<testcase name="全ての辺の両端は、状態の列か ⊥ である" time="0.001353" classname="test"/>
+	<testcase name="state-machine.md の全ての状態が、状態の列にある" time="0.000236" classname="test"/>
+	<testcase name="版の遷移は draft → draft にまとめ、定義の外の辺と状態を見付ける" time="0.001593" classname="test"/>
+	<testcase name="欠けた項目は、空の列か 0 になる" time="0.002942" classname="test"/>
+	<testcase name="ans(m_q) は、回答済み、未回答、回答待ちを返す" time="0.000309" classname="test"/>
+	<testcase name="試験を始める前は、課題を出さない" time="0.009543" classname="test"/>
+	<testcase name="課題 1 を始め、質問に答える" time="0.078257" classname="test"/>
+	<testcase name="区間を測り、課題の終わりに送る" time="0.100766" classname="test"/>
+	<testcase name="質問紙に答えると、結果の表を出す" time="0.024391" classname="test"/>
+	<testcase name="結果の表の合否と比較" time="0.035985" classname="test"/>
+	<testcase name="メッセージを選び、確認待ちを承認と差戻しで決める" time="0.076528" classname="test"/>
+	<testcase name="メッセージを状態で絞り込み、根拠の説明の要求と回答を出す" time="0.047960" classname="test"/>
+	<testcase name="タスクを追加し、状態を変える" time="0.051420" classname="test"/>
+	<testcase name="指示を送る" time="0.015211" classname="test"/>
+	<testcase name="レビューの指摘と詳細を開き、確認待ちを決める" time="0.047061" classname="test"/>
+	<testcase name="停止の確認のダイアログに、変わる対象を出してから停止する" time="0.005418" classname="test"/>
+	<testcase name="停止の失敗を知らせる" time="0.003907" classname="test"/>
+	<testcase name="根拠の説明を求める" time="0.021837" classname="test"/>
+	<!-- tests 54 -->
+	<!-- suites 0 -->
+	<!-- pass 54 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 12488.9364 -->
+</testsuites>

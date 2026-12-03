@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.9 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.9 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 42 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 254–258 -->
+
+**6.2.2.9**
+
+ECSS-Q-ST-80_0720091
+
+a. 供給者は、ハードウェアとソフトウェアの相互作用解析から生じたソフトウェア要件の検証と妥当性確認の間に、次の 2 点を検証しなければならない。ソフトウェアがハードウェアの故障に正しく反応することと、システムの故障につながる望ましくないソフトウェアの振る舞いが起きないことである。

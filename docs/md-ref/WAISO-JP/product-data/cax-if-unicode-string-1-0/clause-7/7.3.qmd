@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7.3 記号の修飾子"
+---
+
+<!-- id: 7.3 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 27 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 532–533 -->
+
+### 7.3 記号の修飾子
+
+修飾子は、特定の表面に適用するパラメーターを示す。このパラメーターは、図面か参照する仕様のシートで指定したものと異なる。

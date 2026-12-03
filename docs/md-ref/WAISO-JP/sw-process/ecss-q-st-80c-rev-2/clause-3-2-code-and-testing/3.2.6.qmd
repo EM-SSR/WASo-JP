@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.6 構成可能なコード"
+---
+
+<!-- id: 3.2.6 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 48 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 217–223 -->
+
+**3.2.6**
+
+**構成可能なコード**
+
+ソフトウェア製品の特定の構成だけで実行することを意図したコード。
+
+注記 これは、コンパイルとリンクの指示によって実現が可能である。パラメーターの構成（例えば、構成ファイルかデータベースでの構成）や、ターゲットのコンピューターの環境（例えば、ハードウェアのピンの選択）によっても実現が可能である。

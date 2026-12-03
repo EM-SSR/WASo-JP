@@ -1,0 +1,167 @@
+[
+ {
+  "en": "test methods",
+  "ja": "試験方法",
+  "unit": "toc"
+ },
+ {
+  "en": "unpowered",
+  "ja": "電源のない",
+  "unit": "toc"
+ },
+ {
+  "en": "powered",
+  "ja": "電源のある",
+  "unit": "toc"
+ },
+ {
+  "en": "emission colour",
+  "ja": "発光色",
+  "unit": "toc"
+ },
+ {
+  "en": "spectrophotometric colorimeter",
+  "ja": "分光測色計",
+  "unit": "toc"
+ },
+ {
+  "en": "tristimulus colorimeter",
+  "ja": "三刺激値形色彩計",
+  "unit": "toc"
+ },
+ {
+  "en": "spectral colorimeter",
+  "ja": "分光色彩計",
+  "unit": "toc"
+ },
+ {
+  "en": "illuminance",
+  "ja": "照度",
+  "unit": "toc"
+ },
+ {
+  "en": "defective colour vision",
+  "ja": "色覚異常",
+  "unit": "toc"
+ },
+ {
+  "en": "object",
+  "ja": "物体色",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の object colour に当たった。用語集の object colour の行のとおり「物体色」と訳した"
+ },
+ {
+  "en": "colorimetric",
+  "ja": "測色の",
+  "unit": "1"
+ },
+ {
+  "en": "photometric",
+  "ja": "測光の",
+  "unit": "1"
+ },
+ {
+  "en": "retroreflective",
+  "ja": "再帰反射式の",
+  "unit": "1"
+ },
+ {
+  "en": "fluorescent",
+  "ja": "蛍光",
+  "unit": "1"
+ },
+ {
+  "en": "source",
+  "ja": "線源",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の光源（external source、internal source）か放射性の線源（radioactive source）に当たった。用語の項目の SOURCE（出典）ではないので「光源」「線源」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "CIE 2° standard colorimetric observer",
+  "ja": "CIE 2° 測色用標準観測者",
+  "unit": "3.1"
+ },
+ {
+  "en": "luminance",
+  "ja": "輝度",
+  "unit": "3.1"
+ },
+ {
+  "en": "source",
+  "ja": "光源",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "原文の光源（external source、internal source）か放射性の線源（radioactive source）に当たった。用語の項目の SOURCE（出典）ではないので「光源」「線源」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "光源",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "原文の光源（external source、internal source）か放射性の線源（radioactive source）に当たった。用語の項目の SOURCE（出典）ではないので「光源」「線源」と訳した"
+ },
+ {
+  "en": "perfect reflecting or transmitting diffuser",
+  "ja": "完全拡散反射面又は完全拡散透過面",
+  "unit": "3.7"
+ },
+ {
+  "en": "integral lamps",
+  "ja": "内蔵のランプ",
+  "unit": "3.8"
+ },
+ {
+  "en": "operation",
+  "ja": "動作モード",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "原文の mode of operation（標識の動作のモード）に当たった。NAFEMS の運用の概念でも、ユーザーの操作でもないので「動作モード」と訳した"
+ },
+ {
+  "en": "operation",
+  "ja": "点灯する",
+  "unit": "3.9",
+  "exception": true,
+  "reason": "原文の in operation（ランプが動作している）に当たった。運用の概念でも、ユーザーの操作でもないので「点灯する」と訳した"
+ },
+ {
+  "en": "object",
+  "ja": "物体色",
+  "unit": "3.10",
+  "exception": true,
+  "reason": "原文の object colour に当たった。用語集の object colour の行のとおり「物体色」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "線源",
+  "unit": "3.11",
+  "exception": true,
+  "reason": "原文の光源（external source、internal source）か放射性の線源（radioactive source）に当たった。用語の項目の SOURCE（出典）ではないので「光源」「線源」と訳した"
+ },
+ {
+  "en": "phosphors",
+  "ja": "りん光体",
+  "unit": "3.12"
+ },
+ {
+  "en": "UV radiation",
+  "ja": "紫外放射",
+  "unit": "3.12"
+ }
+]

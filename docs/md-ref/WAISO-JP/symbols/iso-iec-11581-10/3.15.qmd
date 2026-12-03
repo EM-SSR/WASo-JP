@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.15 状態の表し分け"
+---
+
+<!-- id: 3.15 | standard: ISO/IEC 11581-10 | kind: terms | words: 15 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 276–280 -->
+
+**3.15**
+
+**状態の表し分け**
+
+状態の情報を示すために使う、アイコンのテキスト形式でない表現の、許された変更。

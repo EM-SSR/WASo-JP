@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-6012 1.3.1 分類"
+---
+
+<!-- id: 1.3.1 | standard: IPC-6012 | kind: scope | words: 36 | source: docs/sources/standards/electronics/pcb/ipc-2023-ipc-6012f-toc.txt 行 710–712 -->
+
+### 1.3.1 分類
+
+この仕様書は、顧客の要件と最終用途の要件の一方又は両方に基づいて、リジッドプリント配線板の性能の分類に対する受入れ基準を定める。プリント配線板は、IPC-6011 が定義する三つの一般的な性能クラスのどれか一つに分類する。

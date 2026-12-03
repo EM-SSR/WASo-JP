@@ -1,0 +1,13 @@
+---
+pagetitle: "NASA-STD-7009B 4.1.2 M&S のプログラム管理の一般的な推奨事項"
+---
+
+<!-- id: 4.1.2 | standard: NASA-STD-7009B | kind: body | words: 57 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 270–273 -->
+
+### 4.1.2 M&S のプログラム管理の一般的な推奨事項
+
+M&S の一般的な慣行について、責任者は、次のことを行うことが望ましい。
+
+a. M&S の免除のプロセスを記録すること。
+
+b. M&S の取組が、構成管理（CM）と M&S の支援と保守を含め、作業成果物の管理、プロセスの定義、プロセスの測定、プロセス管理、プロセスの変更及び継続的な改善の特性を示す程度を記録すること。

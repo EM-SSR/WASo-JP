@@ -1,0 +1,24 @@
+[
+ {
+  "en": "harmonized terminology",
+  "ja": "統一した用語",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "subcommittee",
+  "ja": "分科委員会",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "themes",
+  "ja": "テーマ",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "計算モデルの使用の文脈を指す。用語集の context of use（計算モデルの使用の文脈）の行の「使用の文脈」で訳した。「利用状況」の行は、29148 のユーザーと装置の環境を指す"
+ }
+]

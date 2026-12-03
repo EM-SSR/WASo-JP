@@ -1,0 +1,89 @@
+---
+pagetitle: "CAx-IF PMI 4.1 5.3 寸法の修飾子"
+---
+
+<!-- id: 5.3 | standard: CAx-IF PMI 4.1 | kind: body | words: 449 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 972–1055 -->
+
+### 5.3 寸法の修飾子
+
+修飾子を持つ寸法の例を、次に示す。
+
+**図 24：寸法の修飾子の例**<br>これらの寸法の修飾子を記述するには、図 25 に示すとおり、descriptive_representation_item のエンティティーを使うことが可能である。
+
+**図 25：寸法の修飾子のインスタンス化**
+
+なお、図の dimensional_location は、dimensional_size のエンティティーである場合もある。
+
+なお、図の length_measure_with_unit は、plane_angle_measure_with_unit のエンティティーである場合もある。
+
+なお、representation_item.name の値は ‘dimensional note’ とすることが望ましい。また、compound_representation_item.name は ‘modifiers’ でなければならない。その list_element は、list_representation_item の型でなければならない。
+
+見て分かるとおり、寸法に使う修飾子には二つの型がある。第 1 の型が扱うのは、その寸法の種類だけである。一つの寸法に関連付けることが可能な descriptive_representation_item（型 1）のエンティティーは、一つだけである。型 1 の修飾子の種類と、description の属性の有効な値を、表 7 に示す。
+
+**寸法の修飾子（型 1）**
+**descriptive_representation_ item.description**
+
+**基本（ASME）／理論的（ISO）**
+
+‘theoretical’
+
+**参考（ASME）／補助（ISO）**
+
+‘auxiliary’
+
+**表 7：寸法の修飾子（型 1）**
+
+一つの寸法に、型 2 の修飾子を複数関連付けることが可能である。そのため、compound_representation_item のエンティティーを使って、それらをまとめる。型 2 の修飾子の種類と、description の属性の有効な値を、
+表 8 に示す。
+
+**寸法の修飾子（型 2）**
+
+**制御半径^1^、正方形^2^、統計的公差、連続形体、2 点間サイズ、球で定める局部サイズ、最小二乗の当てはめ基準、最大内接の当てはめ基準、最小外接の当てはめ基準、周長直径（計算サイズ）、面積直径（計算サイズ）、体積直径（計算サイズ）、最大サイズ、最小サイズ、平均サイズ、中央サイズ、中間サイズ、サイズの範囲、形体の任意の限られた部分、任意の横断面、特定の固定横断面**
+
+**記号 CR**
+**descriptive_representation_ item.description**
+
+‘controlled radius’ ‘square’
+
+‘statistical’ ‘continuous feature’
+
+‘two point size’ ‘local size defined by a sphere’ ‘least squares association criteria’
+
+‘maximum inscribed association criteria’ ‘minimum circumscribed association criteria’ ‘circumference diameter
+calculated size’ ‘area diameter calculated size’ ‘volume diameter calculated size’
+
+‘maximum rank order size’ ‘minimum rank order size’ ‘average rank order size’ ‘median rank order size’ ‘mid range rank order size’
+
+‘range rank order size’ ‘any part of the feature’
+
+‘any cross section’ ‘specific fixed cross section’
+
+**寸法の修飾子（型 2）**
+
+**記号 descriptive_representation_ item.description**
+
+**共通公差**
+
+‘common tolerance’
+
+**自由状態**
+
+‘free state condition’
+
+**結合サイズ形体**
+
+**UF**
+
+‘united feature of size’
+
+**間（between）**
+
+**修飾子ではない。箇条 6.4.3 を参照する。**
+
+**表 8：寸法の修飾子（型 2）**
+
+注記は、次のとおりである。
+
+\1. ‘Controlled Radius’ は、重要な要件を表す。ただし、表 8 に挙げた修飾子のほとんどは表示の接尾辞であるが、CR は接頭辞である。
+
+\2. ‘Square’ は、同じ寸法を直角に 2 回適用しなければならないことを述べるための、表示の構成にすぎない。‘Square’ を意味を持つ表現で表すと、互いに 90° の角度をなす二つの寸法になる。

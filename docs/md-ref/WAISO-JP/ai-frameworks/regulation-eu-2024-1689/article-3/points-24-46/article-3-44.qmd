@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (44) 公にアクセスできる空間"
+---
+
+<!-- id: article-3-44 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 36 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 22–22 -->
+
+- (44) 「公にアクセスできる空間」とは、公有か私有かを問わず、特定されない数の自然人がアクセスできる物理的な場所をいう。アクセスに付く特定の条件の有無と、収容人数の制限の可能性は問わない。

@@ -1,0 +1,170 @@
+[
+ {
+  "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+  "rule": "基-2-(1)-ウ",
+  "quote": "GAIA（ファイルや画像を添えた 465 問の質問応答）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/フックのイベントと出力",
+  "rule": "基-2-(1)-ア",
+  "quote": "| MessageDisplay | 効かない | 表示の文だけ（`displayContent`） | なし | なし |、| PermissionRequest | `decision.behavior` で拒む | `updatedInput` | なし | `allow`、`deny` |、| TaskCreated、TaskCompleted | 終了コード 2 | なし | なし | なし |、| ConfigChange | 設定の変更を止める（`policy_settings` を除く） | なし | なし | なし |（「コンテクストの追加」の列の「なし」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/通信と設定の保護",
+  "rule": "基-2-(2)-カ",
+  "quote": "| ConfigChange | 設定とスキルのファイルの変更を、動いているセッションに反映させない |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/状態の記録",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "リクエストの本文（`OTEL_LOG_RAW_API_BODIES` を設定したとき。システムプロンプトとメッセージを含む）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+  "rule": "Ⅰ-1",
+  "quote": "agent フックは発火するたびに新しいサブエージェントを起動するので",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "AgentSpec の規則 $r$ は、トリガー $\\eta_r$、述語の集合 $P_r$、強制 $E_r$ の組である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+  "rule": "Ⅱ-5-ア",
+  "quote": "違反のときの動作は拒否と人の確認を基本とする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/この節のまとめ",
+  "rule": "Ⅱ-5-ア",
+  "quote": "まとめると、PreToolUse は、許可、拒否、人の確認の三つの結果を全て返せる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/この節のまとめ",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "### この節のまとめ\n\nまとめると、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/この節のまとめ",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "### この節のまとめ\n\nまとめると、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/四つの仕組みに入れられるもの",
+  "rule": "Ⅱ-5-ア",
+  "quote": "フックは、スキルを呼んだ後、セッションの終わりまで動く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+  "rule": "Ⅱ-4-イ",
+  "quote": "`omitClaudeMd` を付けると、CLAUDE.md は managed policy のファイルだけになる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/これから確かめる問い",
+  "rule": "Ⅱ-5-ア",
+  "quote": "続けての差戻しの上限（既定で 8 回） | 回の数は管理システムで数える",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/これから確かめる問い",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "今分かっている範囲",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+  "rule": "Ⅲ-3-オ",
+  "quote": "攻撃の成功率を AgentDojo（プロンプトインジェクションのベンチマーク）で 39.9 → 1.0 %、ASB（Agent Security Bench）で 70.3 → 3.9 %。人手の承認では 0 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/四つの仕組みに入れられるもの",
+  "rule": "Ⅲ-3-シ",
+  "quote": "設定ファイル、managed settings、プラグインのフックは、サブエージェントの中でも動く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/この節のまとめ",
+  "rule": "Ⅲ-2-イ",
+  "quote": "### この節のまとめ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+  "rule": "Ⅲ-3-オ",
+  "quote": "続けての差戻しは既定で 8 回が上限で、`CLAUDE_CODE_STOP_HOOK_BLOCK_CAP` で変えられる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+  "rule": "Ⅲ-3-シ",
+  "quote": "MessageDisplay は文を流す全てのアシスタントのメッセージで動く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+  "rule": "Ⅲ-3-キ",
+  "quote": "設定の `Agent(名前)` の deny のルール",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+  "rule": "Ⅲ-3-シ",
+  "quote": "$C_{\\mathrm{rev}}$ は、ルール、用語集、見出しと原文と訳文の組である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/管理 GUI からの指示と停止",
+  "rule": "Ⅲ-3-ス",
+  "quote": "管理 GUI から動いているエージェントへ送る方法は、次の四つである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/要件との対応",
+  "rule": "Ⅲ-3-シ",
+  "quote": "通信と管理システムへの記載は MCP のツールにし",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/これから確かめる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "受信のソケットの認証のトークン",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,509 @@
+{
+ "review": 57,
+ "owner": "語彙-2",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/glossary.md",
+  "docs/md-ref/WAISO-JP/glossary/documents.md",
+  "docs/md-ref/WAISO-JP/glossary/lifecycle.md",
+  "docs/md-ref/WAISO-JP/glossary/pcb.md",
+  "docs/md-ref/WAISO-JP/glossary/assembly.md",
+  "docs/md-ref/WAISO-JP/glossary/fixes-v2.md",
+  "docs/md-ref/WAISO-JP/forms.md",
+  "docs/md-ref/WAISO-JP/README.md",
+  "docs/waiso/README.md"
+ ],
+ "state": "対応中",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "版 2 の案（docs/waiso/glossary-v2.md。承認の後に消した）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0171:2020 の序文「情報項目（情報製品）」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。（列の意味は「JIS から引いた題名、見出し、訳語は『』で引く」とし、同じファイルの『組織』『…要求エンジニアリング アクティビティ』と引き方が分かれている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「アーキテクチャ」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。（根拠の列で JIS の訳語を引く括弧が『』と「」に分かれている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「関心事」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0166:2021 の序文の「属性」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「制約」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「要件（要求事項）」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0166:2021 の適用範囲の「（サービスを含む。）」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「製品開発」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「ライフサイクルステージ（ライフサイクル段階）」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ANSI/AIAA G-043B の注記 1 の最後の 2 文を除き",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルには、対象の語、訳語の選び方、列の意味と、版を書いた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "対象の語、訳語の選び方、列の意味、版は、glossary.md に書いた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "版 2 から、glossary.md は対象の語、訳語の選び方、列の意味と版を書き、用語の表は glossary/ に置く",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# ライフサイクルプロセスとドキュメントの語",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。documents.md の「ドキュメントと規格の構成の語」と lifecycle.md の「…ドキュメントの語」は、どちらもドキュメントの語を主題にしていて、分け方が重なる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| graphical symbol | 図記号 | 優先 |",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。ライフサイクルプロセスとドキュメントの語のファイルに、回路図の図記号や参照指定など、IEC の線図の語が入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| engineering documentation | 技術ドキュメンテーション |",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。assembly.md は IPC J-STD-001 か IPC-A-610 に出た IPC の語を入れると決めていて、lifecycle.md の節は「ISO、ISO/IEC/IEEE と IEC の規格の語」とする。それなのに、この 2 本にだけ出る語が lifecycle.md にあり、決めた分け方から外れている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [glossary/fixes-v2.md](glossary/fixes-v2.md) | 版 2 の訳語と違う、版 1 の時点の訳文の箇所 | |",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。「用語の表を主題ごとに次のファイルに分けた」とする glossary/ に、用語の表ではなく、訳文を直す作業の一覧が入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 注記の may の箇所",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。用語集の版 2 で直す箇所のファイルに、対応表（forms.md）の版 2 で直す箇所が入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 版 2 で直す訳文",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題からは用語集の版 2 か forms.md の版 2 かが分からず、forms.md による「注記の may の箇所」の見出しと呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 版 2 で訳語を選んだ理由",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。各語の訳語を選んだ理由が「訳語の選び方」の節ではなく「版」の節の下にあり、見出しをたどっても見付けにくい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## ISO/IEC/IEEE 15289、15288、29148",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。対になる節の見出しは「定義を読んでいない語」なのに、この見出しは規格の名前だけである。定義を読んだ語の節であることが見出しから分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## IPC-2152",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。対になる節の見出し「定義を読んでいない語」に対して、この見出しは規格の名前だけで、定義を読んだ語の節であることが分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "用語集の表を主題ごとに分けたファイルと、版 2 の訳語と違う訳文の箇所の一覧（fixes-v2.md）",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。glossary/ を足したので、docs/md-ref/WAISO-JP/glossary/ の 4 階層になる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "次の表は、このディレクトリーにあるファイルとディレクトリーの中身である。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され（る）べきである。ディレクトリーにある process.md と rules/ が表になく、中身の一覧として過不足がある。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JIS の「インタフェース」は「インターフェース」と書く。",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170 と JIS X 0166 の「要件（要求事項）」は、括弧の部分を除いて「要件」と書く。",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ドキュメントを書く作業の意味ではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文。何であるかを肯定の文で書く",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "箇条書きの意味ではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文。何であるかを肯定の文で書く",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "隣り合う端の間の距離で、中心の間の距離ではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文。何であるかを肯定の文で書く",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "箇条書きの意味ではない。",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名の付け方は、「送り仮名の付け方」（昭和48年内閣告示第２号）に基づくものとする。また、その具体的な運用については、「公用文における漢字使用等について」（平成22年内閣訓令第１号）の「２ 送り仮名の付け方について」及び「３ その他」に基づくものとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "和訳のライターは、この箇所を docs/waiso/log/terms/ の terms-{規格}.json に例外として書き、検査は外れをこのログと照らす。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。この文には「ライターは…書き」と「検査は…照らす」の二つの主語述語がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "システムの境界の意味の interface（IPC-7351 の 1.2 の graphical user interface）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「の」が続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS Z 8301 は、無料のプレビュー（目次と適用範囲）だけを読み、箇条 7 の本文は読んでいない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。「JIS Z 8301 は」が「読み」「読んでいない」の主語になっているが、読んだのは規格ではなくライターである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "事実を述べる文（規定の種類が「情報」の文）には、この表の文末を使わず、原文の内容を常体で訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。冒頭では「規定の種類は、次の 5 種類である」とし、「情報」はその中にない。この文は「情報」を規定の種類として扱っていて、冒頭の文と食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "英語の形の根拠は、need not の行を除き、本文である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。「it is not required that」と「no … is required」の行も、根拠に「2021 年版で削除」と書いている。この 2 行も、2021 年版の本文が根拠ではないので、need not の行だけを除く書き方は正確でない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要求の文の検査の規則に水準を付けるときは、この 2 個の水準を考える。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。「考える」とだけ書いていて、水準をどう扱うのかが示されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "[WAISO-JP の用語集](../../md-ref/WAISO-JP/glossary.md)と、規定の種類の[対応表](../../md-ref/WAISO-JP/forms.md)",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。このファイルは docs/md-ref/WAISO-JP/glossary/ にあり、このリンクは docs/md-ref/md-ref/WAISO-JP/ を指していて、たどれない。また、glossary.md と forms.md は、このファイルを docs/waiso/log/fixes-v2.md として参照していて、置き場所と食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 用語集と対応表の版 2 で直す訳文",
+     "rule": "D-6",
+     "basis": "D-6 は「ディレクトリーは、中身を主題で分類して分ける」とする。glossary/ は README.md で「用語集の表を主題ごとに分けたファイル」とされ、glossary.md も「用語の表のファイルは、次の 4 本である」とする。それなのに、訳文を直す作業の記録である fixes-v2.md が glossary/ に置かれている。docs/waiso/README.md では、この一覧は log/ にあることになっている。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "[WAISO-JP の用語集](../../md-ref/WAISO-JP/glossary.md)",
+     "rule": "基-2-(1)-エ",
+     "basis": "基-2-(1)-エ は「関係法令等を適宜参照できるようにする」とし、リンク先へ案内するよう求める。このリンクは docs/md-ref/WAISO-JP/glossary/ から辿ると docs/md-ref/md-ref/WAISO-JP/glossary.md になり、存在しない。同じファイルにある対応表へのリンク（../../md-ref/WAISO-JP/forms.md）も同様である。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "[docs/waiso/log/fixes-v2.md](../../waiso/log/fixes-v2.md)",
+     "rule": "基-2-(1)-エ",
+     "basis": "基-2-(1)-エ は、別のページやリンク先へ案内し、読み手が参照できるようにすることを求める。forms.md と glossary.md はこのパスへリンクしているが、ディレクトリーツリーでは fixes-v2.md は docs/md-ref/WAISO-JP/glossary/ にあり、リンクと実際の場所が食い違っている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 146,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「層間剝離」は、delamination の訳語の候補で、人間が版 2 で「デラミネーション」と比べて決めた語である。用語集は、この候補の語の名前を挙げ、JIS C 5603 の本文で確かめたら訳語を変えると書く。語を替えると、何を確かめるかが読み手に分からない。読み手はプリント配線板の技術者で、積層板の層が離れる不具合を指すこの語を知っている。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の 146 行と assembly.md の delamination の注記には、「層間剝離」が、JIS C 5603 の本文で確かめて JIS の訳語が同じなら訳語を変える候補の語として書かれているので、ほかの語に替えると確かめる語が消える。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 146,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-2"
+   },
+   "reason": "「層間剝離」は、delamination の訳語の候補で、人間が版 2 で「デラミネーション」と比べて決めた語である。用語集は、この候補の語の名前を挙げ、JIS C 5603 の本文で確かめたら訳語を変えると書く。語を替えると、何を確かめるかが読み手に分からない。読み手はプリント配線板の技術者で、積層板の層が離れる不具合を指すこの語を知っている。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の「版 2 で訳語を選んだ理由」と assembly.md の delamination の行の注記は、「層間剝離」を JIS C 5603 の本文で確かめる訳語の候補として名前で挙げているので、語を替えると確かめる対象が分からなくなり、この語はプリント配線板の技術者に向けた用語集の中で残す必要がある。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 28,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary/assembly.md",
+    "censor": "S",
+    "fid": "S1-3"
+   },
+   "reason": "「層間剝離」は、delamination の訳語の候補で、人間が版 2 で「デラミネーション」と比べて決めた語である。用語集は、この候補の語の名前を挙げ、JIS C 5603 の本文で確かめたら訳語を変えると書く。語を替えると、何を確かめるかが読み手に分からない。読み手はプリント配線板の技術者で、積層板の層が離れる不具合を指すこの語を知っている。",
+   "decision": "認める",
+   "judge_reason": "assembly.md の delamination の行と、参照先の glossary.md の「版 2 で訳語を選んだ理由」は、「層間剝離」を JIS C 5603 の本文で確かめる訳語の候補として名前で挙げ、JIS の訳語がこの語なら訳語を変えると書いているので、語を替えると確かめる対象が分からなくなり、反論はこの 2 本のファイルに根拠がある。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 28,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary/assembly.md",
+    "censor": "S",
+    "fid": "S1-4"
+   },
+   "reason": "「層間剝離」は、delamination の訳語の候補で、人間が版 2 で「デラミネーション」と比べて決めた語である。用語集は、この候補の語の名前を挙げ、JIS C 5603 の本文で確かめたら訳語を変えると書く。語を替えると、何を確かめるかが読み手に分からない。読み手はプリント配線板の技術者で、積層板の層が離れる不具合を指すこの語を知っている。",
+   "decision": "認める",
+   "judge_reason": "assembly.md の delamination の行の注記と glossary.md の「版 2 で訳語を選んだ理由」には、「層間剝離」が JIS C 5603 の本文で確かめる訳語の候補として名前で書かれており、この語を替えると何を確かめるかが失われるので、反論の根拠は対象のファイルにある。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "ANSI/AIAA G-043B の注記 1 の最後の 2 文を除き",
+    "rule": "Ⅰ-6-ク",
+    "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "1-11"
+   },
+   "reason": "ANSI/AIAA G-043B は、規格の番号（文書の名前）で、用語として使う略語ではない。同じ行や用語集の全体で、ISO/IEC/IEEE 15288、JIS X 0170、IPC-T-50 などの規格の番号を、元の機関の名前を書かずに使っている。読み手は規格を引く技術者で、規格の番号は、そのまま引ける形が要る。機関の名前を足すと、規格の番号だけ展開が付き、ほかの規格の番号と書き方がそろわなくなる。",
+   "decision": "認める",
+   "judge_reason": "ANSI/AIAA G-043B は規格の番号で、解説の Ⅰ-6-ク が対象にする言葉の一部を省いた略語（知財、ＳＮＳ）には当たらず、用語集の全体で ISO/IEC/IEEE 15288、JIS X 0170、IPC-T-50 などの規格の番号を機関の名前を展開せずに使っているので、この箇所だけ展開を求める根拠は対象のファイルにない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "用語集の表を主題ごとに分けたファイルと、版 2 の訳語と違う訳文の箇所の一覧（fixes-v2.md）",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。glossary/ を足したので、docs/md-ref/WAISO-JP/glossary/ の 4 階層になる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-24"
+   },
+   "reason": "docs/md-ref/WAISO-JP/ の下には、既に {規格}/ のディレクトリーが 18 個あり、glossary/ はそれと同じ深さである。この深さは、docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」で決めた構成である。glossary/ は、用語集が 14,000 字を超えたら表を主題ごとのファイルに分けるという、このタスクの指示で作った。glossary.md の直下に表のファイルを並べると、WAISO-JP/ の直下に訳文の規格のディレクトリーと用語集の表のファイルが混ざり、主題で分けられなくなる。",
+   "decision": "認める",
+   "judge_reason": "対象の docs/md-ref/WAISO-JP/README.md の「中身」の表には、規格ごとの {規格}/ が 18 個並んでいて、glossary/ はそれと同じ深さなので、glossary/ を足しても今の構成より深くはならず、基準として 2 階層を求める G-3 に違反するとは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "# 用語集と対応表の版 2 で直す訳文",
+    "rule": "D-6",
+    "basis": "D-6 は「ディレクトリーは、中身を主題で分類して分ける」とする。glossary/ は README.md で「用語集の表を主題ごとに分けたファイル」とされ、glossary.md も「用語の表のファイルは、次の 4 本である」とする。それなのに、訳文を直す作業の記録である fixes-v2.md が glossary/ に置かれている。docs/waiso/README.md では、この一覧は log/ にあることになっている。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "2-14"
+   },
+   "reason": "fixes-v2.md の正本は docs/waiso/log/fixes-v2.md である。glossary.md、forms.md、docs/waiso/README.md、docs/waiso/log/README.md は、どれもこのパスを指す。1 回目の指摘 1-18 を受けて、正本を log/ に移した。glossary/fixes-v2.md は、レビュー 57 の対象のパスが 1 回目から変えられず、ファイルがないと管理システムが止まるので、レビューの間だけ置いた写しである。中身は正本と同じで、リンクは log/ から見たパスで書いてある。レビューを終えたら、この写しを消す。",
+   "decision": "却下",
+   "judge_reason": "正本が log/ にあることは glossary.md、forms.md、docs/waiso/README.md のリンクで確かめられるが、glossary/fixes-v2.md がレビューの間だけ置く写しで後で消すことは対象のどのファイルにも書かれていないため、用語の表を主題で分けた glossary/ に作業記録が置かれているという D-6 の指摘は、対象の今の状態に照らして正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "[docs/waiso/log/fixes-v2.md](../../waiso/log/fixes-v2.md)",
+    "rule": "基-2-(1)-エ",
+    "basis": "基-2-(1)-エ は、別のページやリンク先へ案内し、読み手が参照できるようにすることを求める。forms.md と glossary.md はこのパスへリンクしているが、ディレクトリーツリーでは fixes-v2.md は docs/md-ref/WAISO-JP/glossary/ にあり、リンクと実際の場所が食い違っている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-16"
+   },
+   "reason": "fixes-v2.md の正本は docs/waiso/log/fixes-v2.md で、forms.md と glossary.md のリンクはこの正本を正しく指している。1 回目の指摘 1-18 を受けて、正本を log/ に移した。glossary/fixes-v2.md は、レビュー 57 の対象のパスが 1 回目から変えられず、ファイルがないと管理システムが止まるので、レビューの間だけ置いた写しである。レビューを終えたら、この写しを消す。",
+   "decision": "認める",
+   "judge_reason": "docs/waiso/README.md は log/ に「版 2 で直す訳文の一覧」があると書いており、glossary/fixes-v2.md の中のリンク（../../md-ref/WAISO-JP/glossary.md など）も docs/waiso/log/ に置いたときだけ正しく解決するので、正本は docs/waiso/log/fixes-v2.md と対象から読み取れ、forms.md と glossary.md のリンクは参照先へ正しく案内していて基-2-(1)-エ に反しない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "[WAISO-JP の用語集](../../md-ref/WAISO-JP/glossary.md)と、規定の種類の[対応表](../../md-ref/WAISO-JP/forms.md)",
+    "rule": "基-2-(1)-ア",
+    "basis": "誤りのない正確な文書を作成する。このファイルは docs/md-ref/WAISO-JP/glossary/ にあり、このリンクは docs/md-ref/md-ref/WAISO-JP/ を指していて、たどれない。また、glossary.md と forms.md は、このファイルを docs/waiso/log/fixes-v2.md として参照していて、置き場所と食い違う。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-13"
+   },
+   "reason": "このリンクは、正本の docs/waiso/log/fixes-v2.md から見たパスで、正本からは docs/md-ref/WAISO-JP/glossary.md と forms.md を正しく指す。1 回目の指摘 1-18 を受けて、正本を log/ に移した。glossary/fixes-v2.md は、レビュー 57 の対象のパスが 1 回目から変えられず、ファイルがないと管理システムが止まるので、レビューの間だけ置いた写しである。リンクを写しに合わせると、正本のリンクが切れる。レビューを終えたら、この写しを消す。",
+   "decision": "認める",
+   "judge_reason": "glossary.md、forms.md、docs/waiso/README.md が、このファイルの正本を docs/waiso/log/fixes-v2.md と書いていて、そこから見たリンクは docs/md-ref/WAISO-JP/glossary.md と forms.md を正しく指すので、写しに合わせてリンクを直すと正本のリンクが切れるという反論は、対象のファイルを根拠に成り立つ。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "[WAISO-JP の用語集](../../md-ref/WAISO-JP/glossary.md)",
+    "rule": "基-2-(1)-エ",
+    "basis": "基-2-(1)-エ は「関係法令等を適宜参照できるようにする」とし、リンク先へ案内するよう求める。このリンクは docs/md-ref/WAISO-JP/glossary/ から辿ると docs/md-ref/md-ref/WAISO-JP/glossary.md になり、存在しない。同じファイルにある対応表へのリンク（../../md-ref/WAISO-JP/forms.md）も同様である。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "2-15"
+   },
+   "reason": "このリンクは、正本の docs/waiso/log/fixes-v2.md から見たパスで、正本からは docs/md-ref/WAISO-JP/glossary.md と forms.md を正しく指す。1 回目の指摘 1-18 を受けて、正本を log/ に移した。glossary/fixes-v2.md は、レビュー 57 の対象のパスが 1 回目から変えられず、ファイルがないと管理システムが止まるので、レビューの間だけ置いた写しである。リンクを写しに合わせると、正本のリンクが切れる。レビューを終えたら、この写しを消す。",
+   "decision": "認める",
+   "judge_reason": "glossary.md と forms.md は一覧の置き場所を docs/waiso/log/fixes-v2.md とし（docs/waiso/README.md も log/ に「版 2 で直す訳文の一覧」を置くと書く）、glossary.md の表のファイルは 4 本で glossary/fixes-v2.md はどこからも案内されていないので、読み手が辿る正本からは指摘のリンクが glossary.md と forms.md を正しく指し、基-2-(1)-エ の参照の案内は保たれている。"
+  }
+ ]
+}

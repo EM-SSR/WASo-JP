@@ -1,0 +1,34 @@
+{
+ "review": 29,
+ "owner": "和訳-1",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/iec-61082-1/catalog-abstract.qmd"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

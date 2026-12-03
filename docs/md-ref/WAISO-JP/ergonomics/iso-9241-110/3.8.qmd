@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-110 3.8 ユーザー"
+---
+
+<!-- id: 3.8 | standard: ISO 9241-110 | kind: terms | words: 53 | source: docs/sources/standards/design/ergonomics/iso-2020-9241-110-interaction-principles-preview.md 行 186–194 -->
+
+**3.8**
+
+**ユーザー**
+
+そのシステム、製品又はサービスと対話する人。
+
+注記 1：システム、製品又はサービスのユーザーは、システムを操作する人、システムの出力を利用する人、及びシステムを支援する人（保守と教育訓練の提供を含む。）を含む。
+
+（出典：ISO 9241-11:2018 の 3.1.7）

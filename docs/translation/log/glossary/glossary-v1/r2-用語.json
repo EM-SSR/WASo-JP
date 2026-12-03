@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "glossary/learning-disability",
+      "quote": "| learning disability | 学習障害 | WAIC の訳を使う（…）。 | Cognitive and Learning Disabilities の注記と同じ地域差がある。 |",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/cognitive-disability",
+      "quote": "| cognitive disability | 認知障害 | WAIC の訳を使う（…）。 | 医学の「認知障害」は、認知症などで認知機能が下がった状態を指すことが多い。COGA の定義は、この語の意味が地域によって違うとしている。 |",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/adaptation-adapt",
+      "quote": "| adaptation、adapt | 適応 | WAIC の訳を使う（…）。 | ユーザーが自分の必要に合わせて、コンテンツや表示を変えることを指す。 |",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/control",
+      "quote": "制御や主導権の意味の control は、名詞も動詞も「制御」と訳す（WAIC の 1.4.2 音声の制御）。stay in control のような箇所がこれに当たる。",
+      "rule": "Ⅱ-3-エ",
+      "basis": "後者の意味で使われる「リスク」を言い換える場合は、この語を含む句全体を対象とし「あえて困難な道を行く」「覚悟を決めて進む」「賭ける」など、文脈に応じて表現を工夫することが考えられる。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.34 到達不能コード"
+---
+
+<!-- id: 3.2.34 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 14 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 43–47 -->
+
+**3.2.34**
+
+**到達不能コード**
+
+設計かコーディングの誤りのため、実行できないコード。

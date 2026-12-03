@@ -1,0 +1,73 @@
+---
+title: 部品の良否判定モデルの妥当性確認の仕様
+legal_owner: WASo-JP
+identification_number: PCHK-SVS
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Test specification
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+この仕様は、部品の良否判定モデル（以下、PCHK）の妥当性確認の試験 VT-1〜VT-8（成果物 SVS）の手順と、合否の値を定める。方針は、妥当性確認の計画（PCHK-SVALP）にある。この版 A は、CDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-SVALP | 部品の良否判定モデルの妥当性確認の計画 | 試験の一覧 |
+| PCHK-EVLR | 部品の良否判定モデルの評価の報告書 | しきい値 |
+| PCHK-USRD | 部品の良否判定モデルの取扱説明書 | コマンド |
+| docs/waiso-auth/neuralware/metrics.md | 記録から量を計算する検査の定め | 量の式 |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| VT | 妥当性確認の試験の記号に付ける接頭辞 |
+| ONNX | ニューラルネットワークのモデルの交換の形式 |
+| ECE、MCE、EOD、SQNR | 校正の誤差、区間ごとの校正の誤差の最大値、均等オッズの差、信号対量子化雑音比 |
+| CDR | 詳細設計レビュー |
+| JSON | データを書く形式の名前（JavaScript Object Notation） |
+| WN | WAISO の Neuralware の規則の ID に付ける接頭辞 |
+| PCHK と、SVALP ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 試験の手順
+
+VT-1〜VT-5 の共通の手順は、次のとおりである。
+
+1. モデルの評価の報告書の欄 thresholds に、しきい値を書く。
+2. 取扱説明書の「評価」の節のコマンドで、partcheck.evaluate を動かす。
+3. 報告書の欄 results に、partcheck.evaluate が出した値と、記録のパスを書く。
+4. waiso_check で報告書を審査し、各規則の判定の値を読む。
+
+| 記号 | 規則 | 量 | 合否の値 |
+|---|---|---|---|
+| VT-1 | WN-22〜WN-27 | 正解率、F1、適合率、再現率、特異度、偽陽性率 | 0.90、0.80、0.80、0.85、0.90 以上、偽陽性率は 0.10 以下 |
+| VT-2 | WN-28、WN-29 | ECE、MCE | 0.05 以下、0.35 以下 |
+| VT-3 | WN-33 | EOD | 0.10 以下 |
+| VT-4 | WN-34、WN-38、WN-39 | 比、SQNR、正規化 L2 誤差 | 0.99 以上、40 dB 以上、0.01 以下 |
+| VT-5 | WN-41、WN-44、WN-45 | フットプリント、積和の数 | 512 バイト以下、64,000 以下 |
+
+VT-6〜VT-8 の手順は、次のとおりである。
+
+| 記号 | 手順 | 合否の値 |
+|---|---|---|
+| VT-6 | model/ の 2 個の ONNX のファイルを waiso_check で審査する（検査 nw-format） | 形式の誤りがない |
+| VT-7 | `python -m partcheck.train` の実行の時間を、bash の time で計る | 5 分以内 |
+| VT-8 | 学習をもう一度行い、重みの JSON を、cmp で model/weights.json と比べる | 2 個のファイルが同じ |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。CDR に出す | 例-3 |

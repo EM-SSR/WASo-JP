@@ -1,0 +1,63 @@
+---
+title: charcount の情報管理の手順
+type: 手順
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-IMPR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 手順
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+この手順は、`charcount` の成果物を追加するか修正するときの段を規定する。この手順は、詳細設計レビューに Updated の成熟度で提出する情報管理の手順の版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-IMP`（`imp.qmd`） | charcount の情報管理の計画 | 識別番号と保存するディレクトリー |
+| `CHARCOUNT-STYP`（`styp.qmd`） | charcount のドキュメントの書き方の方針 | 文と表記の方針 |
+| `CHARCOUNT-DOCL`（`docl.qmd`） | charcount のドキュメントの一覧 | 版の記録 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| qmd | Quarto で描画する Markdown のファイルの形式（Quarto Markdown） |
+| YAML | qmd のヘッダーに使用するデータの形式（YAML Ain't Markup Language） |
+| GUI | グラフィカルユーザーインターフェース |
+
+# 手順
+
+1. 成果物が記録の型のときは、新しい版のファイルを作成する。
+2. 成果物の YAML のヘッダーに、識別番号と改訂の記号を記載する。
+3. 書き方の方針に従って、成果物の本文を記載する。
+4. 成果物のパスを引数にして、テスト `waiso_check` を実行する。
+5. 差戻しの所見があるときは、所見に従って成果物を修正する。
+6. 段 5 で成果物を修正したときは、段 4 に戻る。
+7. ドキュメントのレビュー `waso_review` を受ける。
+8. 指摘があるときは、指摘に従って成果物を修正する。
+9. 段 8 で成果物を修正したときは、段 7 に戻る。
+10. ドキュメントの一覧の新しい版を作成する。
+11. `waso_organize_deliverable` で、成果物の状態を「レビュー中」にする。
+12. 管理 GUI で成果物を承認するように、人間に依頼する。
+
+段 1 の記録の型の成果物は、次の 4 個である。
+
+- ドキュメントの一覧
+- 各ドキュメントのヘッダー
+- レビューの議事録
+- テストの結果の記録
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

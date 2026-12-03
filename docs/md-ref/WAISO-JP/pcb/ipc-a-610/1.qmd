@@ -1,0 +1,7 @@
+---
+pagetitle: "IPC-A-610 1.0 一般"
+---
+
+<!-- id: 1 | standard: IPC-A-610 | kind: scope | words: 2 | source: docs/sources/standards/electronics/pcb/ipc-2024-ipc-a-610j-toc.txt 行 1115–1115 -->
+
+### 1.0 一般

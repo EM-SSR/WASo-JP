@@ -1,0 +1,40 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "prompts/topics/context-order/担当する要件",
+      "quote": "必要ならフックを(作らせるのでは消してなく！)利用させる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/順序による差の測り方",
+      "quote": "連結の順序で結果が変わることは、$\\Delta > 0$ に当たる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/抽象から具体への順序",
+      "quote": "既存の調査には、2万トークンを超える資料を前に、質問を最後に置くと、応答の質が最大30%上がったという記述がある。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/書式と分量",
+      "quote": "書式（markdown、XML など）の違いと、項目ごとの分量の配分で、出力はどれだけ変わるか。どちらも、内容に強弱を付ける方法として調べる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/担当する要件",
+      "quote": "調べることは次の三つである。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    }
+  ]
+}

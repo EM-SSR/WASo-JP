@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.1 目的"
+---
+
+<!-- id: 1.1 | standard: IPC-2152 | kind: scope | words: 36 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 507–509 -->
+
+### 1.1 目的
+
+この規格の目的は、完成したプリント配線板の適切な導体サイズを決めるための指針を示すことである。導体サイズは、必要な許容電流と、許容できる導体の温度上昇に応じて決める。

@@ -1,0 +1,37 @@
+[
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/近いルール",
+    "rule": "基-2-(1)-ウ",
+    "quote": "近いルールは、関係する内容を近くに集めるルールである。ユーザーは、これを万有引力に例えている。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "これは通信と管理システムへの記載。およびユーザーのメインのチャットUIへのメッセージの前に「検閲・校正」が入る形にする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/ルールの種類と分担",
+    "rule": "Ⅲ-3-シ",
+    "quote": "神ファイルを指標としきい値の規則（detection strategy）で検出できるなら",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/ルールの種類と分担",
+    "rule": "Ⅲ-3-シ",
+    "quote": "弱いルールと近いルールが重なる範囲を、先行研究の概念（結束性と一貫性、語の単位と文の単位）で区別できるか",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/遠いルール",
+    "rule": "Ⅲ-1-ウ",
+    "quote": "構造化とは要素を分類して仕分けることだと捉えている",
+    "action": "修正",
+    "decision": null
+  }
+]

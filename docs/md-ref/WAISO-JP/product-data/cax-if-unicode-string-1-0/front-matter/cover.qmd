@@ -1,0 +1,29 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 表紙"
+---
+
+<!-- id: cover | standard: CAx-IF Unicode String 1.0 | kind: cover | words: 38 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 1–16 -->
+
+このドキュメントは、CAx-IF の推奨手順である。
+
+対象は、PMI の Unicode 文字列の仕様である。
+
+バージョンは 1.0 である。
+
+発行日は 2023 年 4 月 25 日である。
+
+連絡先は、次のとおりである。
+
+Jochen Boy PROSTEP AG jochen.boy@prostep.com
+
+Jacques Heinisch AFNeT Services jacques.heinisch@afnet-services.fr
+
+Rosemary Astheimer rastheimer@gmail.com
+
+CAx-IF
+
+Phil Rosché ACCR, LLC. phil.rosche@accr-llc.com
+
+次の人は、技術の担当者である。
+
+Robert Lipman NIST robert.lipman@nist.gov

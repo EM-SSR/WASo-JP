@@ -1,0 +1,311 @@
+{
+ "review": 24,
+ "owner": "メインエージェント",
+ "kind": "document",
+ "paths": [
+  "docs/waiso/bootstrap.md",
+  "docs/waiso/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "COGA と同じ 6 項目の検査",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "小さな回路（電源と LED など）を SRR から CDR まで通す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS の表で organize の結果が変わらない",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "無料の範囲のユニットの訳文",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "organize の工程のモデルの一般化",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "強いルールの族ごとに 1 件以上ある",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "COGA と同じ 6 項目の検査",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# waiso",
+     "rule": "Ⅲ-2-ア",
+     "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "MCP のツール",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "W3C の COGA（認知と学習に障害がある人のためのガイド）の和訳と同じ 6 項目の検査",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS（欧州宇宙標準化協力機構）の表で、WASo-organize-harness の結果が変わらない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO は、前のフェーズの成果物で次のフェーズを確かめながら作る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "waiso：電子回路の設計のハーネス WAISO の設計",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO の動作の式。規格、用語集、規則、工程、成果物、和訳、コンテクスト、承認",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "COGA（W3C のガイド）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "管理 GUI のビューと承認の一覧",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "無料の範囲から作ったユニットを訳した qmd",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "W3C の Making Content Usable for People with Cognitive and Learning Disabilities（COGA）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "管理 GUI に足すビュー",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ビューの数が API の値と一致する",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| フェーズ | 作るもの | 確かめ方 |",
+     "rule": "Ⅰ-6-ケ",
+     "basis": "図表を効果的に用いる。図表には、分かりやすい位置に標題を付ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| パス | 中身 |",
+     "rule": "Ⅰ-6-ケ",
+     "basis": "図表を効果的に用いる。図表には、分かりやすい位置に標題を付ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "和訳：$T$ と $V$ の版 1 と、無料の範囲（目次、適用範囲、用語と定義）を箇条ごとのユニットに分けて訳した qmd のファイル",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WASo-organize-harness が返す工程と成果物の状態が、変更の前と同じになる",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS（欧州宇宙標準化協力機構）の表を渡したとき",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理 GUI に足すビュー（規格、規則、工程）と、承認を待つ操作の一覧",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "スキルの SKILL.md と、work とグローバルへの登録",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "src/WAISO-harness の骨組み、$\\Sigma$ の表、MCP（Model Context Protocol）のツール、plugins.py への登録",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# WAISO のブートストラップ",
+     "rule": "Ⅲ-2-ア",
+     "basis": "また、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

@@ -1,0 +1,68 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "側面情報を持つ模擬ユーザーで、GAIA のタスク完了率が 30.3 % から 51.9 % に上がった",
+      "rule": "Ⅱ-2-ア",
+      "basis": "また、専門家同士で使っている用語で、その用語でなくても意味が表せるものは、一般的な言葉に言い換えることが求められる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "出力関数 $\\omega$ は LLM、ツール、プロンプターのどれかである。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "W3C の PROV-DM は、entity、activity、agent の三つで来歴を記録する。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "トレースは一つのケースのイベントをまとめる",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "支援エージェントの透明性を3段階で比べた",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "オーケストレーターの判断は ledger として明示できる",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Endsley の SAGAT、Mercado らの透明性の実験",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "抽象化階層で作業対象を表す",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "二つを比べた研究は見つかった範囲の外にある",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

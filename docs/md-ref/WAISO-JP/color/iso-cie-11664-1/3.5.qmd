@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.5 加法混色"
+---
+
+<!-- id: 3.5 | standard: ISO/CIE 11664-1 | kind: terms | words: 33 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 112–118 -->
+
+**3.5**
+
+**加法混色**
+
+〈色刺激〉 複数の色刺激の作用を、網膜の上で、それぞれを個別に知覚できない形で合わせる刺激。
+
+（出典：CIE S 017:— の項目 17-23-030）

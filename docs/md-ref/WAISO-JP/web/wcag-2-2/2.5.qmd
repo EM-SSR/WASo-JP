@@ -1,0 +1,9 @@
+---
+pagetitle: "WCAG 2.2 2.5 入力モダリティー"
+---
+
+<!-- id: 2.5 | standard: WCAG 2.2 | kind: body | words: 17 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-1.md 行 232–234 -->
+
+## ガイドライン 2.5 入力モダリティー
+
+キーボード以外の様々な入力で、ユーザーが機能を操作しやすくする。

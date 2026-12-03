@@ -1,0 +1,79 @@
+---
+title: charcount の検証の報告
+type: 報告
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-VERR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 報告
+document_status: Preliminary
+maturity: Preliminary
+---
+
+# 範囲
+
+この報告は、検証の計画が規定する検証の結果を記載する。この報告は、詳細設計レビューに Preliminary の成熟度で提出する検証の報告の版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-VERP`（`verp.qmd`） | charcount の検証の計画 | 検証の活動と合格の基準 |
+| `CHARCOUNT-SYRS`（`syrs.qmd`） | charcount の要求仕様 | 要求 R-1〜R-7 |
+| `CHARCOUNT-USRD`（`usrd.qmd`） | charcount の取扱説明書 | 検証した説明書の版 A |
+| `CHARCOUNT-CHK`（`records/chk-cdr.qmd`） | charcount のテストの結果の記録 | R-7 のテストの結果 |
+| `CHARCOUNT-REVM`（`records/revm-cdr.qmd`） | charcount のレビューの議事録 | R-7 のレビューの結果 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| R | 要求の識別子の接頭辞 |
+| OK | `unittest` が、全ての試験の合格を表すために出力する文字列 |
+
+# 対象
+
+検証の対象は、次の 2 個である。
+
+- `charcount/charcount.py` の版 A
+- 取扱説明書 `CHARCOUNT-USRD` の版 A
+
+検証は、2026-11-30 に、Python 3.12.10 で行った。
+
+# 結果
+
+試験 `charcount/test_charcount.py` の 6 個の試験は、全て合格した。`unittest` の出力の最後の 2 行は、次のとおりである。
+
+```
+Ran 6 tests in 0.726s
+
+OK
+```
+
+要求ごとの結果は、次の表のとおりである。
+
+| 要求 | 結果 | 根拠 |
+|---|---|---|
+| R-1 | 合格 | 試験 `test_lines_and_chars_r1` が合格した |
+| R-2 | 合格 | 試験 `test_lines_only_r2` と `test_chars_only_r2` が合格した |
+| R-3 | 合格 | 試験 `test_unreadable_files_r3` が合格した |
+| R-4 | 合格 | 試験 `test_usage_error_r4` と `test_no_file_r4` が合格した |
+| R-5 | 合格 | R-1 の動作は、「使い方」の節にある。R-2 の動作は、「オプション」の節にある。R-3 と R-4 の動作は、「誤りと終了の状態」の節にある。Python の版の条件は、「実行する環境」の節にある |
+| R-6 | 合格 | 説明書の例の 2 個の出力は、試験 `test_lines_and_chars_r1` と `test_lines_only_r2` が比較する出力と同じである |
+| R-7 | 合格 | テストの結果の記録 `CHARCOUNT-CHK` で、説明書の差戻しの所見は 0 件である。ドキュメントのレビュー 357 で、ライターはエディターの全ての指摘を修正した。指摘と修正の記録は、レビューの議事録 `CHARCOUNT-REVM` にある |
+
+R-6 の比較は、ファイルがないときの例を含まない。この例の理由の文字列は、Python の版で変わる場合がある。試験 `test_unreadable_files_r3` は、誤りの行が `charcount: missing.txt:` で開始することを確認する。
+
+# 結論
+
+`charcount` と取扱説明書は、要求 R-1〜R-7 を全て満たす。書き方の方針は、和文の読みやすさの値を規定しない。そのため、R-7 の判定は、読みやすさの値を含まない。説明書の版 A は、詳細設計レビューに提出できる。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

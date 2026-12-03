@@ -1,0 +1,494 @@
+{
+ "review": 99,
+ "owner": "工程の表-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/cad/process.md",
+  "docs/waiso-auth/cad/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "V&V 40 の本文のうち、FDA 2023 の表 1 が手順に対応付ける箇条（2.4、3〜7）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "29845 は部品表（箇条 4.7.1）と BOM（箇条 4.7.3）を分けるので",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "3D モデル（STEP AP242）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "解析の報告書（qmd）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PCB の表の ERC と同じ決め方である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAx-IF の推奨手順は、PMI の版 4.1 と GVP の版 4.6 を使う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "286-2 の箇条 4 と 5 は、穴と軸の許容差の表で、$\\psi_{\\text{286}}$ が使う",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械の設計でも、要求、計画、検証、運用、ドキュメントの管理の成果物は、電子回路と同じレビューで固定する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "（決定 14）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "解析の報告書の手順は、決定 22 による。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（決定 24）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（決定 27、29）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/cad/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "表の形は、PCB の表（[pcb/process.md](../pcb/process.md)）と同じである。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PMI（製品と製造の情報）と GVP（検証用のプロパティー）のプロパティー、AP242 の書き出し、メッシュと結果の読み込み",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "解析の報告書が FDA 2023 の手順を終えるレビュー",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "29845 は部品表（箇条 4.7.1）と BOM（箇条 4.7.3）を分けるので、両方を根拠にした。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の表 A-1 は、設計のドキュメントを PDR と CDR に出す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そして、$\\psi_{\\text{2D=3D}}$ で 3D モデルと注記を比べる",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "QR と AR の値は知識で決めた。10303-242 で、PMI と保存したビューを表す実体",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "節の名前は、FDA 2023 の付録 2 の「信頼性の評価の報告書」の構成から取った。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "報告書の YAML のヘッダーの steps の欄は、手順の番号から、その手順の記録の節の名前への対応である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB の表の IPC-2611 の箇条 4.2 は、基板の設計データのヘッダーを扱う。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロファイル CAD の式。規格、成果物の形式と FreeCAD での作り方、検査、解析の報告書の検査、工程と成果物",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "waiso-for-cad は、機械の設計（CAD）を規格に沿って審査するプロファイルである",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "このディレクトリーには、機械設計（CAD）を審査するプロファイル waiso-for-cad の設計を置く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "解析の報告書（ANA）には、成熟度のほかに、FDA 2023 の手順の条件がある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "この表は、CAx-IF の推奨手順のうち、PMI の推奨手順の版 4.1 と、GVP の推奨手順の版 4.6 を根拠に使う。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SRR から ORR までの列は、そのレビューで求める成熟度である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2D 図面（PDF、DXF、AP242 の表示の PMI と保存したビュー）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO の製図の規格の目次は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP | 検証用のプロパティー（Geometric Validation Properties）",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "解析の報告書（ANA）には、成熟度のほかに、FDA 2023 の手順の条件がある。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAx-IF は、STEP（製品データの交換の規格 ISO 10303）の実装を相互に試験する団体である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "メッシュと解析の結果（CalculiX の inp と frd、VTK のファイル）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "行は、PCB の表と共通の 11 行と、CAD だけの 7 行からなる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "SRR から ORR までのレビューと、ISO、IEC、IEEE、ECSS、NASA の元の用語は、PCB の表の「略語」にある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要求仕様を固定する。開発の計画と、レビューの計画と、作るドキュメントの一覧を決める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "システムの構造、主な部品、検証の方法を決める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB の表の ERC の行は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "理由と、本文を買った後に確かめる点は、PCB の表の同じ記号の行にある。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB の表の ARCH の行と同じ",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "信頼性の評価の報告書の構成から取った",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "事前の十分さの評価の項目がない",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "付録 2 の Q-submission（FDA に意見を求める申請）の構成の 7.f から取った",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP（検証用のプロパティー）のプロパティー",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/waiso-auth/cad/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### steps の欄の書き方",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "米国食品医薬品局（FDA）の 2023 年のガイダンスは、解析のモデルの信頼性を評価する手順を、9 段に分ける。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "FDA の 2016 年のガイダンス（FDA 2016）",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## レビューの列",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/waiso-auth/cad/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-13"
+   },
+   "reason": "docs/waiso-auth/cad/ の置き場は、ユーザーの決定 24（docs/waiso-auth/decisions.md）が「ドキュメントは docs/waiso-auth の下に pcb/ と cad/ を置く」と定めた。対になる docs/waiso-auth/pcb/process.md も同じ深さにある。管理システムのコード（src/WAISO-harness/waiso_for_cad/__init__.py の PROCESS_MD）も、このパス docs/waiso-auth/cad/process.md を読む。organize の D-1 の基準は「検査する範囲のルートから 2 段」で、検査する範囲を docs/waiso-auth にとれば、cad/ は 1 段目である。このパスを変えると、決定 24 と管理システムの読み込みの両方に反する。",
+   "decision": "認める",
+   "judge_reason": "G-3 の深さ 2 階層は「基準」にすぎず、対象は置き場の根拠として参照先の decisions.md の決定 24 と同じ深さの ../pcb/process.md を示し、管理システムがこの表を読むとも書いているので、docs/waiso-auth を範囲のルートとして cad/ を置くことには、対象と参照資料に根拠がある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/waiso-auth/cad/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-14"
+   },
+   "reason": "1 回目の同じ指摘 1-13 への反論 864 は、ジャッジが認めた。ディレクトリー docs/waiso-auth/cad/ は、ユーザーの決定 24（docs/waiso-auth/decisions.md）が「ドキュメントは docs/waiso-auth の下に pcb/ と cad/ を置く」と定めた置き場である。対になる docs/waiso-auth/pcb/process.md も同じ深さにあり、管理システム（src/WAISO-harness/waiso_for_cad/__init__.py の PROCESS_MD）はこのパスを読む。検査する範囲を docs/waiso-auth にとれば、cad/ は 1 段目で、D-1 の基準の 2 段に入る。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけであり、対象の README.md と process.md が参照する decisions.md の決定 24 と ../pcb/process.md から、cad/ は docs/waiso-auth の下に pcb/ と対で置くと定めた置き場だと読めるので、同じ指摘 1-13 への反論 864 と同じく反論を認める。"
+  }
+ ]
+}

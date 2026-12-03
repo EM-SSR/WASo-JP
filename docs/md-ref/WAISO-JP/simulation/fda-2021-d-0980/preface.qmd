@@ -1,0 +1,15 @@
+---
+pagetitle: "FDA-2021-D-0980 まえがき"
+---
+
+<!-- id: preface | standard: FDA-2021-D-0980 | kind: foreword | words: 104 | source: docs/sources/standards/mechanical/simulation/fda-2023-fda-2021-d-0980-credibility-cms.txt 行 11–15 -->
+
+### まえがき
+
+**パブリックコメント**
+
+電子的な意見と提案は、当局が検討するよう、いつでも https://www.regulations.gov に提出してもよい。書面の意見は、食品医薬品局のドケット管理スタッフ（5630 Fishers Lane, Room 1061, (HFA-305), Rockville, MD 208521740）に提出する。全ての意見に、ドケット番号 FDA-2021-D-0980 を記す。当局は、このガイダンスを次に改訂か更新するまで、意見に対応しないことがある。
+
+**追加の写し**
+
+追加の写しは、インターネットから入手が可能である。このガイダンスの写しを受け取るために、CDRHGuidance@fda.hhs.gov に電子メールで請求を送ってもよい。請求には、ドキュメント番号 GUI01500056 と、このガイダンスの完全な題名を書く。

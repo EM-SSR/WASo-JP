@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "waso": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-m",
+        "society",
+        "mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "src/WASo-JP-harness",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "freecad": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "D:/Programs/freecad-mcp",
+        "freecad-mcp",
+        "--only-text-feedback"
+      ]
+    }
+  }
+}

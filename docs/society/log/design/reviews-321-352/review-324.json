@@ -1,0 +1,767 @@
+{
+ "review": 324,
+ "owner": "フェーズ 4 の設計-1-1",
+ "kind": "document",
+ "paths": [
+  "docs/society/design.md",
+  "docs/society/design-operations.md",
+  "docs/society/design-guard.md",
+  "docs/society/design-gui.md",
+  "docs/society/design-trial.md",
+  "docs/society/design-tests.md",
+  "docs/society/README.md",
+  ".work/waiso-auth/code-design/criticality-society.qmd"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "timing.js は、測定値をメモリーに貯め、課題の終わりと試験の終わりに",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表にない漢字（表外漢字）や漢字が表にあっても採用されていない音訓は、原則として用いない。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "タスクの owner の変更は、状態の遷移ではないので、$\\eta$ を書かない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではない：否定で説明する文。何であるかを肯定の文で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "フェーズ 4 のコードは、waiso-for-software の手順で作る SW のプロジェクトである。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SA は、課題 1 の正答の数を 3 で割った値である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "`sus` は、gui-usability.md「SUS の得点」の式で計算する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。SUS と TLX の元になった用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "MC/DC の網羅率は、Python のアダプターが測れる網羅の種類の集合",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "`ComposeError`（理由：送信済みのコンテクストは取り消せない。エージェントは既に $C_a$ を受け取った）を送る。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "入れ替わった対の数と Kendall の τ を出す。",
+     "rule": "Ⅰ-5-(2)-イ",
+     "basis": "他の符号を用いる場合には、文書内で用法を統一し、濫用を避ける。同じファイルで τ をペアリングのセッショントークンにも使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "偽のときは、次の理由で `ValueError` を送る。",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "日常では別の意味で使われる語は、混同を避けるようにする。例外を起こす意味の「送る」が、メッセージや HTTP の要求を送る意味の「送る」と同じ文書で混在する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| `RUN_EXT` | $X_{\\mathrm{run}}$ の 11 個の拡張子 |",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "`make_test_state(src, dst, previous=None)` は、次の順に $\\Sigma_{\\mathrm{test}}$ を作る。",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| POST /api/context/{id}/revert | `compose.revert(cid, version)` | `{\"version\": n+1}` |",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "理由は、hooks.py（374 行）と server.py（233 行）に別の主題を入れないためである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "mermaid は、$h$ を根の横に並べる指定を持たない（仮説）。その場合、$h$ は根と同じ段に描かれる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{status}(c) \\ne \\text{draft}$ なら、`ComposeError`（理由：送信済みのコンテクストは取り消せない。エージェントは既に $C_a$ を受け取った）を送る。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "society のモジュールと試験の .py のファイルを Edit か Write で書く呼出し。全てのモジュールが `from society` を含む",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`launch.spawn` が起動したコンソールのないプロセスでも、`webbrowser.open` は既定のブラウザーを開く（仮説）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "エージェントが、この引数を読み、POST /api/pair を実行のときに組み立てるスクリプトで送ると、$\\kappa_h$ を受け取れる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 試験の設計（フェーズ 4）",
+     "rule": "Ⅲ-2-ア",
+     "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "prompts/topics/claude-code.md",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "`cause(e, actor)` は、この値を設定するコンテキストマネージャーである。",
+     "rule": "Ⅰ-3",
+     "basis": "必要があって第２表に基づく場合には、一つの文書内で異同が生じないようにする。（文書内の他の箇所は「コンテクスト」と書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| SYRS | 既にある | docs/waiso-auth/requirements.md |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（SYRS、SDP、REVP、VERP、ARCH、IRD、SRS、ICD、SVALP、SVS、TSTP、TSTR、COV、TRC、SAN、CRIT、OPS、VERR、ACCP、USRD、MNTP、DOCL、HDR の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SSE の受信と、ペアリング",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（design-gui.md は SSE の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "## SSE と遷移の記録",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（design-tests.md は SUS を展開したが SSE の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "error で、「接続が切断された。ブラウザーが再接続する」と表示する",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。（括弧内の前の文に句点を打ち、最後の文に打っていない。design-operations.md の理由の文は最後にも句点を打つ）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "上の帯に「ほかのクライアントが、先にセッショントークンを受け取った。管理システムを再起動する」と表示する",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "`frame(n, s)` は、`id: n`、`event: state`、`data: {JSON}` の 3 行と空行を、UTF-8 のバイト列にする。",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ループの添え字のように使う範囲の短い変数は、短い名前にしてよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "`sus(x)`、`tlx(r, w)`",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ループの添え字のように使う範囲の短い変数は、短い名前にしてよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "フェーズ 4 の設計は、guard.md「変える関数」の表と、次の 2 点で違う。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表 2.4 の 5 行の区間の測定",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "フェーズ 4 の合格基準の 6 個の条件ごとに",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "start では t_start と、$g_\\tau$ の始めの値を書く",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異なる漢字でありながら同じ訓を持つもの（答える／応える、作る／造る／創る 等）の使い分けに迷うときは、「「異字同訓」の漢字の使い分け例」を参考にして、書き分けるとよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "手順 3 の draft のコンテクスト $c$。始めの値 $n_0 = n(c)$",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異なる漢字でありながら同じ訓を持つもの（答える／応える、作る／造る／創る 等）の使い分けに迷うときは、「「異字同訓」の漢字の使い分け例」を参考にして、書き分けるとよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "次の区間を `performance.now()` と `Date.now()` で測る",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異なる漢字でありながら同じ訓を持つもの（答える／応える、作る／造る／創る 等）の使い分けに迷うときは、「「異字同訓」の漢字の使い分け例」を参考にして、書き分けるとよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "既にあるモジュールの診断の数は、まだ測っていない",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異なる漢字でありながら同じ訓を持つもの（答える／応える、作る／造る／創る 等）の使い分けに迷うときは、「「異字同訓」の漢字の使い分け例」を参考にして、書き分けるとよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "フェーズ 4 の SDD の最初のファイル",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SSE の受信、ペアリング、可視化の 5 個の表示、3 個の操作の画面",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "記号は、[state-machine.md](state-machine.md)、guard.md と、WAISO-Auth の gui-operations.md、gui-usability.md、gui-visualization.md による。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、WAISO-Auth の決定 63 の管理 GUI の試験を実装する関数、記録、API、画面と、人間の手順を定める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、WAISO-Auth の決定 63 の管理 GUI の試験を実装する関数、記録、API、画面と、人間の手順を定める。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C の 6.2.2.10 の注記は、分離の手段として、別のハードウェア、プロセスの隔離、共有メモリーの禁止を挙げる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "フェーズ 4 の SDD の最初のファイル。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "フェーズ 4 のコードの重要度の分類の記録",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理システムと管理 GUI の合格基準の試験の設計（フェーズ 4）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "society の 16 個のモジュールのうち、\\_\\_init\\_\\_.py と rarity.py を除く 14 個は、行頭に `from society` を含む",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`ensure_server` は、GET /api/state で動いているかを確認し、`launch.spawn` でサーバーを起動する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "スクリプトが宛先の文字列を動く間に組み立てると、形 A はこの呼出しを拒否できない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`human_api.start()` の $\\tau$ を返し、$O$ を、このサーバーのポートの値に置き換える。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "画面に出ることは、メインエージェントが、組み込みのブラウザーで「試験」のタブの結果の表を読んで確認する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ポートの選択が誤ると、フックのイベントが、セッションを登録していないサーバーに送られ、形 A が働かない。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "その結果は、成果物の差戻しとやり直しの工数になり、人命や任務の喪失に至らない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "サーバーが全ての操作の事前条件を検査するので、誤った要求は 400 で拒否される（仮説）。",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| このファイル | モジュールの構成、記録の表と遷移の記録、サーバープッシュ、SW の工程の表の成果物、重要度の分類の記録、承認する点 |",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "（真か偽, 偽になった項）",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。ただし、一つの文書内でどちらかに統一する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "None（$\\mathrm{str}(u)$ が $\\lambda$ を含まない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "`ValueError`（`compose.ComposeError` を含む）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "society の .py のファイル（`from society` を含む）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "フェーズ 4 は、管理システムと管理 GUI に、次の五つを追加する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "server.py の主題は HTTP サーバーである",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "レビューの手順と回は、Software の工程の表と waso_review の手順で決まる",
+     "rule": "Ⅰ-6-ク",
+     "basis": "文書中に繰り返し出てくる場合は、初出箇所で、「知的財産（以下「知財」という。）」などと示し、以降は省略した語をそのまま用いることができる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "TLX | NASA Task Load Index。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C の 6.2.2.10 の注記は、分離の手段として、次の 3 個を挙げる。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "`tools.t_compose` は、`name_of(session, agent)` を author にする",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "`human_api.needs_human(\"POST\", path)` が真なら、`human_api.human_ok(self.headers)` を呼ぶ。偽なら、403 を返し、events に `human_api_refused` を追加する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "$a = o$ のエージェントの ID は `o:{session}` で、名前はメインエージェントである。偽なら、偽になった項を理由にして、例外 `ValueError` を発生させる。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "係り受けの関係がある語は、近くに置くと関係が分かりやすい。同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理 GUI は、どちらの応答でも理由を表示する。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "エージェント、メッセージ、タスク、レビューの詳細に、このボタンを置く。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "描画中でなければ、`latest` が空になるまで、次を繰り返す。描画中に受けた状態は、最新の 1 個だけが `latest` に残る。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値は、snd が h、rcv が $\\mathrm{name}(b)$、act が stop、state が送信済み、delivered が 0 である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値は、snd が h、rcv が $\\mathrm{name}(a)$、act が ask、content が $x$、state が送信済み、findings が空の列である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表の行には、ID、名前か題名、状態、作った時刻と、遷移の履歴を開くボタンを置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表は、SUS、TLX、SA、行ごとの最大値と $\\theta_r$、$\\mathrm{pass}(G_v)$、$\\mathrm{worse}(G_v)$ を出す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "event と actor が、それぞれ e1 と a1、system と管理システム",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "試験のファイルに、表と、その表を出すビューと操作の数の対応 `REACH` を書く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、gui の試験と網羅率と診断の規則の $z_q$ は、アダプターを追加するまで情報不足である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$m_r$ は、今の `censor.open_message` の検閲を通る。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物とエージェントの作業には及ばない（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "起動の途中のノードは、作業中のノードと同じく、数えて、減らす順に従う。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、…表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "停止の確認のダイアログの Eff",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\Sigma$ の 7 個の状態機械の全ての対象",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次に、`sigma.serve()` は、`human_api.start()` を呼んで $\\tau$ を得て、human_api の $O$ を、このサーバーのポートの値に置き換える。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "フェーズ 4 の設計は、guard.md「変える関数」の表と、次の 2 点で違う。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、内容の中心となるところを端的に言い表すものとする。見出し「方針」の下に、モジュールの置き場所を guard.md から変える 2 点とその理由が書かれていて、見出しがこの内容を示さない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルは、その試験について、次の五つを定める。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。design-trial.md の範囲には「記録」が挙がっているが、記録の節はない。同じ範囲の節で、記録の表の列は design-records.md にあると書いている。また、節「G0 の試験」は範囲に挙がっていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## サーバープッシュと遷移の記録",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「合格基準を確認する試験の設計」であるが、この節の試験（test_push.py の合格基準の条件は「—」）は合格基準の条件に対応せず、見出しも、この節が試験の設計であることを示さない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "1 の判定は、formalization.md「フックと強制」の表のとおり、ほかの行の判定より先に行う。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。design-guard.md は formalization.md を参照の表に載せず、リンクも付けていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "unittest は JavaScript を実行しないので、管理 GUI の表示は、メインエージェントが組み込みのブラウザーで確認する（guard.md の $\\Xi_{\\mathrm{pane}}$）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。design-tests.md は guard.md を参照の表に載せず、リンクも付けていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "state-machine.md の「人間」が「はい」の全ての POST と、/api/waiso-auth/ で始まるパスに、クッキーなしで POST",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。試験の入力が state-machine.md の表で決まるのに、design-tests.md は state-machine.md を参照の表に載せず、リンクも付けていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "D-2 の 32 個以下である。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。design.md と design-gui.md は、規則 D-2 の出典（docs/organize/rules.md）を示さず、参照の表にも載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "sources の society と hooks の下の全ての py のファイルは、ちょうど 1 個のコンポーネントに属する。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、内容の中心となるところを端的に言い表すものとする。見出し「記録を置くディレクトリー」の下に、sources と units でのモジュールの分け方が書かれていて、見出しがこの内容を示さない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "今の agents.js は、選んだエージェントの context_id のコンテクストを表示する。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。節「起動前のコンテクストの一覧」は、今の表示と gui-visualization.md の欠けた点から書き始め、設計（o を選んだときに一覧を出すこと）を最後に示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| prompts/surveyor.md | 先行研究の調査エージェントの指示書 | 1 | 指示 |",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。一覧の survey/ と design のファイルの行にはリンクがあるのに、prompts/ のドキュメントの 8 行にはリンクがない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "prompts/topics/claude-code.md",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-20"
+   },
+   "reason": "指摘の行 prompts/topics/claude-code.md は、この作業の前から docs/society/README.md にある行で、ディレクトリー prompts/topics/ も前からある。この作業は、README.md に design*.md の 6 行と変更の履歴の 1 行を追加したもので、prompts/ の構成を変えていない。ディレクトリーの深さを変えるには、prompts/topics/ の 7 本のファイルを移し、参照を全て修正する必要があり、フェーズ 4 の設計の範囲の外である。",
+   "decision": "認める",
+   "judge_reason": "README.md の変更の履歴によると、prompts/topics/ の行は前の改訂で載せたもので、今回の改訂は design*.md の 6 本の追加だけであり、prompts/topics/claude-code.md も docs/society から 2 階層の深さで G-3 の基準の中にあるため、指摘は当たらない。"
+  }
+ ]
+}

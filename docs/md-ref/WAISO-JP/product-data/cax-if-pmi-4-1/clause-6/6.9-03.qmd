@@ -1,0 +1,43 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.9 公差記入枠（3）"
+---
+
+<!-- id: 6.9#03 | standard: CAx-IF PMI 4.1 | kind: body | words: 327 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1979–2006 -->
+
+#### 6.9.9 複合幾何公差
+
+公差には、複数の枠を持つ公差記入枠で表す、複数の要件を持つものがある。その見た目の表現を、図 69 に示す。
+
+**図 69：複合幾何公差**<br>これは、枠ごとに適切な geometric_tolerance のエンティティーを作って実装する。その後、geometric_tolerance のエンティティー同士を、geometric_tolerance_relationship のエンティティーで関係付ける。図 69 に示した公差の構造については、図 70 を参照する。
+
+**図 70：複合公差の構造**
+
+geometric_tolerance_relationship のエンティティーでは、上の枠が “relating” の参照で、下の枠が “related” の参照である。枠が三つ以上の公差では、複数の geometric_tolerance_relationship のエンティティーを使って、枠同士を関係付ける。例えば、三つの枠を持つ公差には、二つの geometric_tolerance_relationship のエンティティーが必要である。一つは、上の枠（“relating”）と中の枠（“related”）を関係付ける。もう一つは、中の枠（“relating”）と下の枠（“related”）を関係付ける。これらの関係によって、受け手は、意味の関係と見た目の表現を組み立て直すことが可能になる。
+
+geometric_tolerance_relationship.name の属性は、値 “composite” を持たなければならない。この属性の有効な値は、ほかに “simultaneity” と “precedence” を含む。これらの値の意味は、次のとおりである。
+
+- composite：隣り合う二つのセグメントでは、relating の geometric_tolerance が上のもので、related のものが下のものである。geometric_tolerance_relationship の連鎖を使って、三つ以上の要素からなる geometric_tolerance の複合を構成してもよい。この機能は、ASME Y14.5-2009 が定める複合位置度の公差設定を表すのに使わなければならない。
+
+- precedence：relating の geometric_tolerance は、related のものより優先度が高い。使わないことが望ましい。
+
+- simultaneity：relating と related の geometric_tolerance は、同じデータム系を参照するときに、同時に満たされなければならない。使わないことが望ましい。
+
+ただし、これらは ASME の PMI だけに当てはまる。ISO の規格では「独立の原則」を適用するからである。つまり、全ての PMI は、互いに独立して同じように当てはまる。
+
+**Part 21 の例**
+
+`#307=SHAPE_ASPECT('',$,#223,.T.); #310=GEOMETRIC_ITEM_SPECIFIC_USAGE('','tolerance feature',#307,#199,#185); #311=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(0.2),#4);`
+
+`#313=(GEOMETRIC_TOLERANCE('',$,#311,#307) GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE((#1751))`
+
+`SURFACE_PROFILE_TOLERANCE()); #314=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(0.1),#4);`
+
+`#315=SURFACE_PROFILE_TOLERANCE('',$,#314,#307); #316=GEOMETRIC_TOLERANCE_RELATIONSHIP('composite', '', #313, 315);`
+
+`#1635=DATUM('D1',$,#41,.F.,'A'); #1672=DATUM_REFERENCE_ELEMENT('',$,#41,.F.,#1635,(SIMPLE_DATUM_REF ERENCE_MODIFIER(.MAXIMUM_MATERIAL_REQUIREMENT.))); #1673=DATUM('D2',$,#41,.F.,'B');`
+
+`#1709=DATUM_REFERENCE_ELEMENT('',$,#41,.F.,#1673,$); #1710=DATUM('D3',$,#41,.F.,'C');`
+
+`#1736=DATUM_REFERENCE_COMPARTMENT(#1710,$); #1746=DATUM_REFERENCE_COMPARTMENT(COMMON_DATUM_LIST(#1672,#1709),`
+
+`$); #1751=DATUM_SYSTEM('DS1',$,#41,.F.,(#1746,#1736));`

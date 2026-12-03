@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 16792 3.2.1 分類コード"
+---
+
+<!-- id: 3.2.1 | standard: ISO 16792 | kind: terms | words: 36 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 54–60 -->
+
+### 3.2.1
+
+**分類コード**
+
+製品定義データに割り当てる指定で、図面、データセット又はその両方にどのデータを含めるかを定めるもの。
+
+注記 1：図面は、物理的な形式のことも、電子的な形式のこともある。

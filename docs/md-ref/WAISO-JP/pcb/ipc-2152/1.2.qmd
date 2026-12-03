@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.2 表記"
+---
+
+<!-- id: 1.2 | standard: IPC-2152 | kind: scope | words: 32 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 510–512 -->
+
+### 1.2 表記
+
+この規格の全ての寸法と公差は、SI（メートル法）単位のハード値で表し、括弧の中にヤード・ポンド法（インチ）単位のソフト値を添える。この規格は、ユーザーがメートル法の寸法を使うことを想定している。

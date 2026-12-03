@@ -1,0 +1,15 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 5.2 全体の製図モデル"
+---
+
+<!-- id: 5.2 | standard: CAx-IF Polyline 2.3 | kind: body | words: 126 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 300–304 -->
+
+### 5.2 全体の製図モデル
+
+全てのアノテーションは、一つの draughting_model に集める。こうして、アノテーションを STEP のファイルの構造に正しく入れ、後で簡単に見付けて構成することが可能になる。この draughting_model は、ファイルの全てのアノテーションに関係するので、「全体の」draughting_model と呼ぶ。
+
+この draughting_model は、ファイルの全ての annotation_plane を参照する。annotation_plane は、その要素の集合に、annotation_occurrence の下位の型の全てを含む。
+
+**図 10：アノテーション同士のリンク**
+
+この全体の draughting_model は、モデルを見るときに表示しなければならない全ての形状への参照も含む。スタイルの適用と解釈の詳細は、「モデルのスタイル設定と構成についての推奨手順」の箇条 4.1（「全体のスタイル設定のコンテナー」）と、この推奨手順の箇条 5.3.2（「保存ビュー」）が記述する。

@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 3 ドキュメントの識別"
+---
+
+<!-- id: 3 | standard: CAx-IF Polyline 2.3 | kind: body | words: 130 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 93–98 -->
+
+### 3 ドキュメントの識別
+
+検証の目的で、STEP のプロセッサーは、STEP のファイルを作るときに使った推奨手順のドキュメントとそのバージョンを示さなければならない。これによって、データの受け手は、ファイルの中にどの情報があると見込めるかが分かる。さらに重要な点として、その情報がファイルの中のどこにあるかも分かる。これは、STEP のファイルのヘッダーで、file_description のエンティティーが持つ description の属性に、事前に定めた ID の文字列を加えて行わなければならない。この属性は、文字列のリストである。ID の文字列は、3 個のダッシュ（「---」）で区切った四つの値からなる。値は、次のとおりである。
+
+**ドキュメントの種類---ドキュメントの名前---ドキュメントのバージョン---発行日**
+
+このバージョンのこの推奨手順に当たる文字列は、次のとおりである。`CAx-IF Rec.Pracs.---PMI Polyline Presentation---2.3---2014-10-13`
+
+STEP のファイルの中では、次のように現れる。
+
+`FILE_DESCRIPTION(('...','CAx-IF Rec.Pracs.---PMI Polyline Presentation--2.3---2014-10-13',),'2;1');`

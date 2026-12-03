@@ -1,0 +1,9 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 J"
+---
+
+<!-- id: glossary-j | standard: NIST AI 100-2e2025 | kind: terms | words: 26 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 111–113 -->
+
+**J**
+
+ジェイルブレイク（jailbreak）：モデルの出力にかけた制限を回避することを意図した直接プロンプティング攻撃。例えば、誤使用ができるよう、拒否の振る舞いを回避する。（34、38、42、43 ページ）

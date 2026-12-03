@@ -1,0 +1,526 @@
+[
+ {
+  "en": "basic concepts",
+  "ja": "基本的な概念",
+  "unit": "toc"
+ },
+ {
+  "en": "symbols",
+  "ja": "記号",
+  "unit": "toc"
+ },
+ {
+  "en": "tolerance zone defaults",
+  "ja": "公差域の標準",
+  "unit": "toc"
+ },
+ {
+  "en": "tolerance zones of variable width",
+  "ja": "幅が変わる公差域",
+  "unit": "toc"
+ },
+ {
+  "en": "symbol section",
+  "ja": "記号の区画",
+  "unit": "toc"
+ },
+ {
+  "en": "zone, feature and characteristic section",
+  "ja": "公差域、形体及び特性の区画",
+  "unit": "toc"
+ },
+ {
+  "en": "specification element",
+  "ja": "指定要素",
+  "unit": "toc"
+ },
+ {
+  "en": "tolerance zone offset",
+  "ja": "公差域のオフセット",
+  "unit": "toc"
+ },
+ {
+  "en": "constraint specification elements",
+  "ja": "拘束の指定要素",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、公差域の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行に合わせて「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "filter",
+  "ja": "フィルター",
+  "unit": "toc"
+ },
+ {
+  "en": "associated toleranced feature",
+  "ja": "当てはめ公差付き形体",
+  "unit": "toc"
+ },
+ {
+  "en": "derived toleranced feature",
+  "ja": "誘導公差付き形体",
+  "unit": "toc"
+ },
+ {
+  "en": "reference feature association",
+  "ja": "参照形体の当てはめ",
+  "unit": "toc"
+ },
+ {
+  "en": "parameter",
+  "ja": "パラメーター",
+  "unit": "toc"
+ },
+ {
+  "en": "material condition",
+  "ja": "実体状態",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の condition の行の訳語「条件」で訳さない。原文の material condition は、形体の実体の状態を指す。そのため、幾何公差の語の「最大実体状態」と同じく「状態」を使い、「実体状態」と訳した"
+ },
+ {
+  "en": "state specification element",
+  "ja": "状態の指定要素",
+  "unit": "toc"
+ },
+ {
+  "en": "datum section",
+  "ja": "データムの区画",
+  "unit": "toc"
+ },
+ {
+  "en": "plane and feature indicators",
+  "ja": "平面と形体の指示枠",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。原文の見出し Plane and feature indicators の plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "toleranced feature identifiers",
+  "ja": "公差付き形体の識別子",
+  "unit": "toc"
+ },
+ {
+  "en": "patterns",
+  "ja": "パターン",
+  "unit": "toc"
+ },
+ {
+  "en": "stacked tolerance indications",
+  "ja": "積み重ねた公差の指示",
+  "unit": "toc"
+ },
+ {
+  "en": "drawing defaults",
+  "ja": "図面の標準",
+  "unit": "toc"
+ },
+ {
+  "en": "supplementary indications",
+  "ja": "補足の指示",
+  "unit": "toc"
+ },
+ {
+  "en": "restricted toleranced feature",
+  "ja": "限定した公差付き形体",
+  "unit": "toc"
+ },
+ {
+  "en": "moveable assemblies",
+  "ja": "可動のアセンブリー",
+  "unit": "toc"
+ },
+ {
+  "en": "restrictive specifications",
+  "ja": "制限する仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "projected toleranced feature",
+  "ja": "突出公差付き形体",
+  "unit": "toc"
+ },
+ {
+  "en": "family of intersection planes",
+  "ja": "交差平面の族",
+  "unit": "toc"
+ },
+ {
+  "en": "graphical language",
+  "ja": "図示の言語",
+  "unit": "toc"
+ },
+ {
+  "en": "median line",
+  "ja": "中心線",
+  "unit": "toc"
+ },
+ {
+  "en": "datum straight line",
+  "ja": "データム直線",
+  "unit": "toc"
+ },
+ {
+  "en": "datum plane",
+  "ja": "データム平面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。原文の datum plane は、データムになる幾何の平面を指すので、「データム平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "planar surface",
+  "ja": "平面",
+  "unit": "toc"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "derived point",
+  "ja": "誘導点",
+  "unit": "toc"
+ },
+ {
+  "en": "median plane",
+  "ja": "中心面",
+  "unit": "toc"
+ },
+ {
+  "en": "axis",
+  "ja": "軸線",
+  "unit": "toc"
+ },
+ {
+  "en": "radial",
+  "ja": "半径方向",
+  "unit": "toc"
+ },
+ {
+  "en": "axial",
+  "ja": "軸方向",
+  "unit": "toc"
+ },
+ {
+  "en": "deprecated practice",
+  "ja": "推奨しない方法",
+  "unit": "toc"
+ },
+ {
+  "en": "former practice",
+  "ja": "以前の方法",
+  "unit": "toc"
+ },
+ {
+  "en": "any cross-section",
+  "ja": "任意の横断面",
+  "unit": "toc"
+ },
+ {
+  "en": "nesting indices",
+  "ja": "入れ子指数",
+  "unit": "toc"
+ },
+ {
+  "en": "filtering",
+  "ja": "フィルタリング",
+  "unit": "toc"
+ },
+ {
+  "en": "special specification elements",
+  "ja": "特別指定要素",
+  "unit": "toc"
+ },
+ {
+  "en": "introduction to filters",
+  "ja": "フィルターの導入",
+  "unit": "toc"
+ },
+ {
+  "en": "Technical Corrigendum",
+  "ja": "技術正誤表",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "tools",
+  "ja": "手段",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "line type",
+  "ja": "線の種類",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "modifier",
+  "ja": "修飾記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "constraints to the tolerance zone",
+  "ja": "公差域への拘束",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、公差域の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行に合わせて「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "revolute surfaces",
+  "ja": "回転面",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "cones",
+  "ja": "円すい",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "\"from-to\" symbol",
+  "ja": "「from-to」の記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "\"between\" symbol",
+  "ja": "「between」の記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "symbol language",
+  "ja": "記号の言語",
+  "unit": "1"
+ },
+ {
+  "en": "visible annotation",
+  "ja": "表示したアノテーション",
+  "unit": "1"
+ },
+ {
+  "en": "query function",
+  "ja": "クエリー機能",
+  "unit": "1"
+ },
+ {
+  "en": "interrogation",
+  "ja": "問合せ",
+  "unit": "1"
+ },
+ {
+  "en": "geometrical tolerancing",
+  "ja": "幾何公差表示方式",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の tolerancing の行の訳語「公差設定」で訳さない。原文の geometrical tolerancing に当たった。gps.md の geometrical tolerancing の行の「幾何公差表示方式」で訳した"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "ISO 16610 series",
+  "ja": "ISO 16610 規格群",
+  "unit": "3"
+ },
+ {
+  "en": "terminological databases",
+  "ja": "用語のデータベース",
+  "unit": "3"
+ },
+ {
+  "en": "For the purpose of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」と「ドキュメント」で訳さない。原文の決まった文 For the purpose(s) of this document に当たった。この文は、JIS の形の「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "areal surface texture",
+  "ja": "三次元の表面性状",
+  "unit": "3.2"
+ },
+ {
+  "en": "evaluation area",
+  "ja": "評価領域",
+  "unit": "3.2"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "restricted area",
+  "ja": "限定領域",
+  "unit": "3.3"
+ },
+ {
+  "en": "centre point",
+  "ja": "中心点",
+  "unit": "3.3"
+ },
+ {
+  "en": "median straight line",
+  "ja": "中心直線",
+  "unit": "3.3"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "local deviations",
+  "ja": "局部の偏差",
+  "unit": "3.4"
+ },
+ {
+  "en": "direction feature indicator",
+  "ja": "方向形体指示枠",
+  "unit": "3.4"
+ },
+ {
+  "en": "geometry",
+  "ja": "幾何形状",
+  "unit": "3.4"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "UF modifier",
+  "ja": "修飾記号 UF",
+  "unit": "3.5"
+ },
+ {
+  "en": "collection plane",
+  "ja": "集合平面",
+  "unit": "3.5"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "GPS operations",
+  "ja": "GPS の操作",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "用語集の operation の行の訳語「運用」で訳さない。ここの operation は、GPS の仕様と検証で形体に施す操作を指すので、「操作」と訳した。用語集の operation の行は、品質マネジメントシステムの箇条の見出しの「運用」である"
+ },
+ {
+  "en": "extents",
+  "ja": "範囲",
+  "unit": "3.7"
+ },
+ {
+  "en": "For the purpose of this document",
+  "ja": "この規格では",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "用語集の訳語「目的」と「ドキュメント」で訳さない。原文の決まった句 For the purpose of this document に当たった。この句は、JIS の形の「この規格では」で訳した"
+ },
+ {
+  "en": "explicit TED",
+  "ja": "明示の TED",
+  "unit": "3.7"
+ },
+ {
+  "en": "implicit TED",
+  "ja": "暗黙の TED",
+  "unit": "3.7"
+ },
+ {
+  "en": "complete circle",
+  "ja": "完全な円",
+  "unit": "3.7"
+ },
+ {
+  "en": "angular distance",
+  "ja": "角度距離",
+  "unit": "3.7"
+ },
+ {
+  "en": "general specifications",
+  "ja": "普通仕様",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "用語集の general の行の訳語「一般」で訳さない。原文の general specifications は、ISO 22081 の普通幾何仕様と普通サイズ仕様をまとめて指す。そのため、gps.md の general geometrical specification と general size specification の行の「普通」に合わせて「普通仕様」と訳した"
+ },
+ {
+  "en": "datum systems",
+  "ja": "データム系",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "virtual condition",
+  "ja": "実効状態",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "用語集の condition の行の訳語「条件」で訳さない。原文の virtual condition は、ISO 2692 の、形体の実効の状態を指すので、「実効状態」と訳した"
+ },
+ {
+  "en": "maximum material virtual condition (MMVC)",
+  "ja": "最大実体実効状態（MMVC）",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "用語集の condition の行の訳語「条件」で訳さない。原文の maximum material virtual condition（MMVC）は、ISO 2692 の、形体の状態を指すので、「最大実体実効状態」と訳した"
+ },
+ {
+  "en": "actual feature",
+  "ja": "実形体",
+  "unit": "3.8"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "compound integral feature",
+  "ja": "複合の外殻形体",
+  "unit": "3.9"
+ },
+ {
+  "en": "spline",
+  "ja": "スプライン",
+  "unit": "3.9"
+ },
+ {
+  "en": "rectangular tubes",
+  "ja": "角管",
+  "unit": "3.9"
+ },
+ {
+  "en": "planes",
+  "ja": "平面",
+  "unit": "3.9",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ }
+]

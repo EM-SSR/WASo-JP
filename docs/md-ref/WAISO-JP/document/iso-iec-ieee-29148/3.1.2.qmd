@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.2 属性"
+---
+
+<!-- id: 3.1.2 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 81 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 87–91 -->
+
+### 3.1.2
+
+**属性**
+
+エンティティーに本来備わっている性質又は特性で、人又は自動化した手段によって量的又は質的に区別可能なもの。
+
+注記 1：ISO 9000 は、属性を 2 種類に区別している。一つは、あるものに本来備わっている永続的な特性である。もう一つは、製品、プロセス又はシステムに付与した特性（例えば、製品の価格、製品の所有者）である。
+
+（出典：ISO/IEC 25000:2014 の 4.1 を変更した。元の注記 1 を削除し、注記 2 を注記 1 にした。）

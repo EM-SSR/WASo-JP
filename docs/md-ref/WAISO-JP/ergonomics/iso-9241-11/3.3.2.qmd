@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-11 3.3.2 要件"
+---
+
+<!-- id: 3.3.2 | standard: ISO 9241-11 | kind: terms | words: 43 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 247–253 -->
+
+**3.3.2**
+
+**要件**
+
+合意、規格、仕様又はほかの正式に課したドキュメントを満たすために、システム、システムコンポーネント、製品又はサービスが満たすか、持つ必要がある条件又は能力。
+
+（出典：ISO/IEC 24765:2010 の 3.2506 の定義 2 を変更した。注記を省いた。）

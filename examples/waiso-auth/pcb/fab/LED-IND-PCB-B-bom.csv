@@ -1,0 +1,4 @@
+"Reference","Value","Manufacturer","MPN","Footprint","Qty"
+"PF1","Green","Würth Elektronik","150080VS75000","LED_SMD:LED_0805_2012Metric","1"
+"RA1","300Ω","YAGEO","RC0603FR-07300RL","Resistor_SMD:R_0603_1608Metric","1"
+"XD1","Conn_01x02","Würth Elektronik","61300211121","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","1"

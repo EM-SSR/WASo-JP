@@ -1,0 +1,194 @@
+{
+ "review": 210,
+ "owner": "和訳-6",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.6.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.7.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.8.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.9.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.10.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.11.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.12.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.13.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.14.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-11/3.1.15.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "顧客が達成したい結果の達成を容易にすることで",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定又は活動に影響を与えるか、決定又は活動の影響を受けるか",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ユーザーが指定した目標を達成する正確さと完全さ",
+     "rule": "基-2-(1)-ウ",
+     "basis": "誤読されたり複数の意味に解釈されたりするおそれのない書き方をするよう努める。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ユーザーが指定した目標を達成する正確さと完全さ。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザビリティーに影響する可能性があるユーザー、タスク又は環境の特性によって",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定又は活動に影響を与えるか、決定又は活動の影響を受けるか、影響を受けると自ら認識する、人又は組織。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "システムの所有者又は管理者、及びシステム、製品又はサービスの運用によって間接的に影響を受ける人を含むことがある。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "目標は、その達成に使う手段から独立しているが、タスクは、目標を達成する特定の手段を記述する。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ユーザビリティーに影響する可能性がある、ユーザー、タスク又は環境の特性によって",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "システム、製品又はサービスのユーザーには、システムを操作する人、システムの出力を利用する人、及びシステムを支援する人（保守と教育訓練の提供を含む。）が含まれる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "利害関係者は、ユーザー、購入者、システムの所有者又は管理者、及び間接的に影響を受ける人を含むことがある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "システム、製品又はサービスのユーザーには、システムを操作する人、システムの出力を利用する人、及びシステムを支援する人（保守と教育訓練の提供を含む。）が含まれる。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-2"
+   },
+   "reason": "原文の注記 1 は、3 種類の人を一つの段落の文の中に並べている。訳文を箇条書にすると、原文と訳文の段落と箇条の数が変わり、和訳の検査「形が同じ」（docs/waiso/translation.md、tools/check/structure.py）に反する。用語の定義の注記の形は、原文のとおりに保つ（基-2-(1)-ウ「基となる情報の内容や意味を損なわない」）。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、箇条書を必須としていない。受身形の「含まれる」は、能動の「含む」に直した。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書いており箇条書を必須としておらず、和訳では原文の注記 1 が一つの文の中に並べた 3 種類の人をそのままの形で訳すことが基-2-(1)-ウ に沿うため、反論は正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "利害関係者は、ユーザー、購入者、システムの所有者又は管理者、及び間接的に影響を受ける人を含むことがある。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-3"
+   },
+   "reason": "原文の注記 1 は、利害関係者の例を一つの段落の文の中に並べている。訳文を箇条書にすると、原文と訳文の段落と箇条の数が変わり、和訳の検査「形が同じ」（docs/waiso/translation.md、tools/check/structure.py）に反する。用語の定義の注記の形は、原文のとおりに保つ（基-2-(1)-ウ「基となる情報の内容や意味を損なわない」）。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、箇条書を必須としていない。前の回の指摘で、長い修飾節は別の文に移した。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして分かりやすく示す」と書き、箇条書を必須としていない。和訳では原文の注記 1 の段落の形を保つ必要があり、長い修飾節もすでに別の文に移して短い名詞の列挙になっているので、箇条書を求める指摘は当たらない。"
+  }
+ ]
+}

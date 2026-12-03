@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 3864-2 | kind: foreword-changes | words: 42 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 55–59 -->
+
+この第 2 版は、第 1 版（ISO 3864-2:2004）を取り消して置き換える。この版は、第 1 版の内容を技術的に改訂したものである。
+
+この版は、追補 ISO 3864-2:2004/Amd 1:2011 も取り込んでいる。
+
+ISO 3864 シリーズの全ての部のリストは、ISO のウェブサイトにある。

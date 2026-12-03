@@ -1,0 +1,176 @@
+{
+ "review": 6,
+ "owner": "翻訳-6",
+ "kind": "translation",
+ "paths": [
+  ".work/ja/W3C-COGA-JP/design-guide/objective-3/explain-implied-content.md",
+  ".work/ja/W3C-COGA-JP/design-guide/objective-3/provide-alternatives-for-numerical-concepts.md",
+  ".work/ja/W3C-COGA-JP/design-guide/objective-4.md",
+  ".work/ja/W3C-COGA-JP/design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly.md",
+  ".work/ja/W3C-COGA-JP/design-guide/objective-4/let-users-go-back.md",
+  ".work/ja/W3C-COGA-JP/design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task.md",
+  ".work/ja/W3C-COGA-JP/design-guide/objective-4/design-forms-to-prevent-mistakes.md"
+ ],
+ "state": "対応中",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "例えば、とても寒い、寒い、涼しい、穏やか、暖かい、暑い、とても暑いのように示す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、実行機能に困難のある人が、航空券を注文しようとして、最初の価格に入っていない追加の料金（税、国際線の手数料、手荷物の料金など）があることに気付かないことがある。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、「重さと配送の速さによって送料が変わり、地域に応じて 4 ドルから 400 ドルになる」のように示す。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "予約のフォームに、分かりやすいラベルと指示のないカレンダーが二つある。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "カレンダーは、不適切な日付をグレーで表示するだけで、ユーザーはそれに気付かないことがある。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "求人への応募のため、オンラインのフォームに入力している。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザーのいる地域の、標準の温度の形式を使う。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ウィンドウのサイズなどのデバイスのプロパティー",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "全ての人が、数や数の概念を理解できるわけではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではない（否定で説明する文。何であるかを肯定の文で書く）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "冗談や隠喩を誤解するおそれがあるので、説明のない情報、暗に示した情報、曖昧な情報は要らない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "不安を抱える人、記憶に困難のある人、指示に従うのが難しい人にとって、前に戻って入力した情報を見直せることは、とても重要である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "画面を拡大することも、音量を変えることも、コメントを残すこともしなくなる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "認知障害及び学習障害のあるユーザーのうち、記憶、細部への注意、読解に困難のある人は、取引のタスクの初めに料金を明示されていないと、料金に気付かないことがある。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。この文は 80 字を超え、三つの項目の並びも含む。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザーは、自分がどこにいるのか分からなくなったり、混乱したり、コンテンツを誤って理解したりすることもある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "エラーを直すのは、ユーザーにとって難しく、いらだたしいことが多く、認知の疲れも増す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語との呼応が読み取れるようにする。また、主語は、文の途中でできるだけ変えない。「エラーを直すのは」が、中止法でつないだ後の述語「認知の疲れも増す」と呼応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザーは、また主なコンテンツを見失うおそれがあるので",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「また」は「再び」とも、接続詞の「加えて」とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

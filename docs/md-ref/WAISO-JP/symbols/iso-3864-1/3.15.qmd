@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-1 3.15 視力"
+---
+
+<!-- id: 3.15 | standard: ISO 3864-1 | kind: terms | words: 20 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 157–163 -->
+
+**3.15**
+
+**視力**
+
+角度の隔たりがとても小さい細かい部分を、はっきり見分ける能力。
+
+（出典：ISO 17724:2003 の 82）

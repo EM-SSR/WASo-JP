@@ -1,0 +1,201 @@
+---
+title: 製造の指示と書き出しの計画（LED の表示灯）
+legal_owner: WASo-JP
+identification_number: LED-IND-FAB
+revision_index: A
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-3
+document_type: Technical specification
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の製造のデータの案である。書く内容は、次の二つである。
+
+- 製造の指示：基板メーカーに渡す基板の仕様
+- 書き出しの計画：基板の設計データと回路図から、製造のデータのファイルを書き出す命令と、出力の場所
+
+このドキュメントは、CDR に Preliminary の成熟度で出す製造のデータ（成果物 FAB）の最初の版である。
+
+製造のデータの書き出しは、取り消せない操作で、人間の承認が要る（docs/waiso/decisions.md の決定 11）。そのため、CDR では、ファイルを書き出さない。書き出しは、次の二つがそろった後に行う。
+
+- CDR に出した成果物を、メインエージェントが承認している。
+- 人間が、管理 GUI の「承認リクエスト」のタブで、書き出しを承認している。
+
+承認の依頼は、メインエージェントが `waiso_request` で出す。
+
+ドキュメントの種類は、Technical specification にした。docs/waiso-auth/pcb/process.md の成果物の表では、FAB の「15289 の型」の列は「仕様」である。この列は、ISO/IEC/IEEE 15289 が定める情報項目の汎用の型（計画、仕様、記述、報告、記録など）を示す。ドキュメントの一覧の版 B では、種類の予定を Fabrication drawing にしていた。このドキュメントは図面でなく文で書くので、規則 WD-1 の types のうち、仕様に当たる Technical specification を選んだ。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SYRS | LED の表示灯の要求仕様 | REQ-10 の外形、REQ-11 の板厚 |
+| LED-IND-PCB | 基板の設計データ（LED の表示灯） | 書き出す元の基板（版 B） |
+| LED-IND-SCH | LED の表示灯の回路図 | 部品表を書き出す元の回路図（版 B） |
+| LED-IND-BOM | LED の表示灯の部品表 | 書き出した部品表と照らす値（版 B） |
+| LED-IND-LAND | ランドパターンの選定（LED の表示灯） | ドキュメンテーションの等級と完全さのモード |
+| LED-IND-ERC | ERC と DRC の結果の記録（LED の表示灯、CDR） | 導体の幅と間隔（版 B） |
+| IPC-6012 Revision F | Qualification and Performance Specification for Rigid Printed Boards | 性能のクラス（箇条 1.3.1）、プリント配線板のタイプ（箇条 1.3.2） |
+| IPC-2221 Revision C | Generic Standard on Printed Board Design | 電気試験のネットリスト（箇条 3.6.1.3） |
+| IPC-2611 | Generic Requirements for Electronic Product Documentation | 製造の指示の注記（箇条 3.5）、製造データの承認と識別（箇条 4.4.1、4.8.1） |
+| docs/waiso/rules/pcb.md | pcb の規則 | 規則 WP-8、WP-10、WP-11、WP-13、WP-25〜WP-30、WP-39〜WP-42 |
+| docs/waiso/decisions.md | WAISO の設計で決まった点 | 決定 11（人間が承認する操作） |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/led-indicator/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| IPC | 電子回路の基板と組立ての規格を出す業界団体（Global Electronics Association） |
+| ISO、IEC | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission） |
+| IEEE | 米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface）。管理 GUI は、WAISO の管理システムの画面を指す |
+| WAISO | 電子回路を規格に沿って設計するハーネス（エージェントに作業の手順と道具を与える仕組み）の名前（docs/waiso/README.md） |
+| FR-4 | ガラス布にエポキシ樹脂を含ませた基材の等級の名前（Flame Retardant 4） |
+| HASL | 溶けたはんだに基板を浸し、熱風で余分なはんだを除く表面処理（Hot Air Solder Leveling） |
+| oz | 銅はくの重さの単位（ounce）。1 oz は、1 平方フィートに 1 オンスの銅を載せた厚さを表す |
+| GND | 接地（ground） |
+| CSV | 値をコンマで区切って並べるテキストの形式（Comma-Separated Values） |
+| X2 | ガーバーの形式の拡張。ファイルに、層の役割や基板の識別などの属性を書く |
+| DRC | 設計規則の検査（Design Rules Check） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| REQ | 要求（requirement）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 製造の指示
+
+基板メーカーには、次の仕様で基板を作るように指示する（規則 WP-28、WP-39、WP-40、WP-42）。
+
+| 項目 | 値 | 根拠 |
+|---|---|---|
+| 基板の識別 | LED-IND-PCB の版 B | 基板の設計データの表題欄と、シルク印刷の「LED-IND-PCB B」 |
+| 外形 | 縦 13.0 mm、横 19.0 mm の長方形 | REQ-10。基板の設計データの Edge.Cuts |
+| 層の数 | 2 | 基板の設計データの銅の層の数。配線は表の面（F.Cu）だけにある |
+| 基材 | FR-4 | 多くの基板メーカーが標準とする基材である |
+| 板厚 | 1.6 mm | REQ-11 |
+| 外層の銅はく重量 | 1 oz | 規則 WP-14 の netclasses の copper_oz の値 |
+| 表面処理 | 鉛を含まない HASL | 部品は手ではんだ付けする（LED-IND-ASM）。手ではんだ付けする大きさの部品では、ランドの平らさを求めないので、多くの基板メーカーが標準とする HASL にした |
+| ソルダーレジスト | 両面、緑 | 多くの基板メーカーが標準とする色である |
+| シルク印刷 | 表の面だけ、白 | 文字は全て F.SilkS の層にある |
+| 最小の導体の幅 | 0.3 mm | LED_A の配線の幅（LED-IND-ERC の版 B の「導体の幅と間隔」） |
+| 最小の導体の間隔 | 0.2 mm | ネットクラス Default と PWR15 の間隔 |
+| 穴 | めっきした穴が 2 個、径 1.0 mm。めっきしない穴はない | XD1 のフットプリント |
+| IPC-6012 の性能のクラス | クラス 2 | 次の段落にある |
+| IPC-6012 のプリント配線板のタイプ | タイプ 2（両面の基板） | 銅の層が 2 層で、XD1 のめっきした穴が両面をつなぐ |
+| 準拠する IPC-6012 の改訂の記号 | F | src/WAISO-harness/data/standards.tsv の版 |
+| インピーダンスの制御 | しない | 表示灯のネットは直流だけで、制御するネットがない（規則 WP-11、WP-41） |
+| ベアボードの電気試験 | する。試験には、IPC-D-356 のネットリストのファイルを使う | 規則 WP-10 |
+
+性能のクラスは、クラス 2 にした。表示灯は、命や重要な業務に関わる用途には使わない。一方で、表示灯が途中で消えると、ユーザーは電源が切れたと誤って判断する。そのため、途切れずに動くことを求める。クラスの名前と、この区別は知識で書いた。IPC-6012 の本文を買った後に、箇条 1.3.1 の定義と照らす。組立ての等級（LED-IND-ASM）も、同じクラス 2 にした。
+
+板厚の許容差と、基材のガラス転移温度は、指示に書かない。基板メーカーの標準の値を使う。REQ-11 は 1.6 mm の厚さを求めるが、許容差を決めていない。
+
+ドキュメンテーションの等級は B、完全さのモードは 3 である（規則 WP-27）。理由は、ランドパターンの選定（LED-IND-LAND）の「ドキュメンテーションの等級と完全さのモード」の節にある。
+
+## IPC の要求から外れる点
+
+次の点は、IPC の規格の要求から外れる（規則 WP-13）。
+
+| 外れる点 | 規則 | 値 | 理由 |
+|---|---|---|---|
+| フィデューシャルマークを置かない | WP-25（水準は知識） | 0 個 | 部品は手ではんだ付けし、実装機で部品を載せない。フィデューシャルマークは、実装機が基板の位置を読むための印である |
+
+規則 WP-25 は、水準が知識の規則なので、違反は注意として扱う。
+
+# 書き出しの計画
+
+## 書き出すファイル
+
+命令は、examples/led-indicator/ をカレントディレクトリーにして実行する。kicad-cli は、KiCad 9.0.1 の C:/Program Files/KiCad/9.0/bin/kicad-cli.exe である。出力は、全て fab/ に置く。
+
+| ファイル | 中身 | 出力の場所 |
+|---|---|---|
+| ガーバー | 銅、ソルダーレジスト、はんだのペースト、シルク印刷、外形の層 | fab/gerber/ |
+| ドリル | めっきした穴の位置と径（Excellon の形式）と、穴の図（ガーバーの X2） | fab/drill/ |
+| 電気試験のネットリスト | ベアボードの電気試験に使うネットリスト（IPC-D-356） | fab/LED-IND-PCB-B.d356 |
+| 実装の座標 | 部品の位置と向き（CSV） | fab/LED-IND-PCB-B-pos.csv |
+| 部品表 | 参照指定、値、メーカー、型番、フットプリント、数量（CSV） | fab/LED-IND-PCB-B-bom.csv |
+
+## 命令と引数
+
+ガーバーを書き出す命令は、次のとおりである。
+
+```
+kicad-cli pcb export gerbers --output fab/gerber/ --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.SilkS,Edge.Cuts --subtract-soldermask kicad/led-indicator.kicad_pcb
+```
+
+ドリルのファイルを書き出す命令は、次のとおりである。
+
+```
+kicad-cli pcb export drill --output fab/drill/ --format excellon --excellon-units mm --excellon-zeros-format decimal --generate-map --map-format gerberx2 kicad/led-indicator.kicad_pcb
+```
+
+電気試験のネットリストを書き出す命令は、次のとおりである。
+
+```
+kicad-cli pcb export ipcd356 --output fab/LED-IND-PCB-B.d356 kicad/led-indicator.kicad_pcb
+```
+
+実装の座標を書き出す命令は、次のとおりである。
+
+```
+kicad-cli pcb export pos --output fab/LED-IND-PCB-B-pos.csv --side front --format csv --units mm kicad/led-indicator.kicad_pcb
+```
+
+部品表を書き出す命令は、次のとおりである。
+
+```
+kicad-cli sch export bom --output fab/LED-IND-PCB-B-bom.csv --fields 'Reference,Value,Manufacturer,MPN,Footprint,${QUANTITY}' --labels 'Reference,Value,Manufacturer,MPN,Footprint,Qty' --group-by 'Value,MPN' kicad/led-indicator.kicad_sch
+```
+
+引数を選んだ理由は、次のとおりである。
+
+| 引数 | 理由 |
+|---|---|
+| ガーバーの --layers | 基板メーカーが使う層だけを書き出す。裏の面のシルク印刷とはんだのペーストは、何も置いていないので書き出さない |
+| ガーバーの --subtract-soldermask | ソルダーレジストの開口から、シルク印刷を除く。DRC の silk_over_copper（規則 WP-6）が違反を出さないことも確かめたが、念のため除く |
+| ガーバーの X2 の属性 | 既定のまま使う（--no-x2 を付けない）。X2 の属性に、基板の表題欄の改訂の記号が入る（規則 WP-30） |
+| ドリルの --excellon-units mm | 寸法を mm で表す（規則 WP-8） |
+| 実装の座標の --units mm | 寸法を mm で表す（規則 WP-8） |
+| 実装の座標の --side front | 部品は全て表の面にある |
+| 部品表の --fields | 規則 WP-20 が求めるメーカーと型番（回路図の Manufacturer と MPN の属性）を入れる |
+| ファイルの名前の LED-IND-PCB-B | 名前で、基板の識別番号と改訂の記号を示す（規則 WP-30） |
+
+回路図の電源の印（#FLG01、#FLG02）は、回路図の属性で部品表から除いた（LED-IND-SCH の版 B）。そのため、書き出した部品表には、XD1、RA1、PF1 の 3 個だけが載る。
+
+## 書き出しの前に確かめること
+
+1. 成果物 SCH、BOM、LAND、PCB、ERC が、CDR で承認されている。
+2. waiso_check で、回路図、ネットリスト、基板に、承認した規則のうちプログラムで判定するもの（規則の表の「範囲」の列が S の規則）の違反がない。
+3. 人間が、管理 GUI の「承認リクエスト」のタブで、書き出しを承認している。
+4. fab/ のディレクトリーがない。前の書き出しのファイルと混ざらないようにする。
+
+## 書き出しの後に確かめること
+
+| 確かめること | 規則 | 確かめ方 |
+|---|---|---|
+| 各ファイルの寸法の単位が mm である | WP-8 | ドリルと実装の座標のファイルの先頭の単位の行を読む。ガーバーは、%MOMM*% の行を読む |
+| 電気試験のネットリストがある | WP-10 | fab/LED-IND-PCB-B.d356 に、+5V、GND、LED_A の 3 個のネットがある |
+| 各ファイルが、基板の識別番号と改訂の記号を持つ | WP-30 | ガーバーとドリルは、X2 の属性（TF.ProjectId）の改訂の記号が B である。ほかのファイルは、名前に LED-IND-PCB-B がある |
+| 部品表が、部品表（LED-IND-BOM）と同じである | WP-9、WP-20 | 参照指定、メーカー、型番、数量を、LED-IND-BOM の版 B の表と照らす |
+| 実装の座標が、基板の設計データと同じである | — | XD1、RA1、PF1 の 3 行があり、位置と向きが基板の設計データ（LED-IND-PCB の版 B）と同じである |
+| 外形と穴が、基板の設計データと同じである | WP-2 | KiCad 9 のガーバーのビューアーで、外形が 19.0 mm × 13.0 mm で、穴が 2 個であることを見る |
+
+ガーバーとドリルが X2 の属性に改訂の記号を書くことは、知識で書いた。書き出した後に確かめ、属性がないときは、ファイルの名前で示す。
+
+このドキュメントの次の版には、書き出しの後に確かめた結果と、書き出しを承認した人と日（規則 WP-29）を書く。書き出したファイルは、手で直さない。直すときは、基板の設計データを直して改訂の記号を進め、書き出し直す。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。CDR に出す | 事例-3 |

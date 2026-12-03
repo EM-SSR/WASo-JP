@@ -1,0 +1,185 @@
+{
+ "review": 169,
+ "owner": "定式化の直し-2",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/design/formalization.md",
+  "docs/waiso-auth/design/checks.md",
+  "docs/waiso-auth/design/headers.md",
+  "docs/waiso-auth/design/README.md",
+  "docs/waiso-auth/pcb/process.md",
+  "docs/waiso-auth/cad/process.md",
+  "docs/waiso-auth/design/process.md",
+  "docs/waiso-auth/software/process.md",
+  "docs/waiso-auth/neuralware/process.md"
+ ],
+ "state": "完了",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "z^{H}_q(\\delta) & z^{H}_q(\\delta) \\text{ がある} \\",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（docs/waiso-auth/design/formalization.md「判定者」の z_q(δ) の式。cases の行末が「\\\\」でなく「\\」なので改行にならず、3 行の場合分けが 1 行に崩れる）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "\\text{最終} & \\exists \\delta \\in D :\\ \\mathrm{fin}(\\delta) \\",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（docs/waiso-auth/design/formalization.md「提供の流れ」の m(D) の式。行末が「\\」1 個なので改行にならず、場合分けが崩れる）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "\\text{待つ} & \\lnot\\mathrm{rated}(D) \\",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（docs/waiso-auth/design/formalization.md「提供の流れ」の状態遷移の式。行末が「\\」1 個なので 4 個の場合が改行されず、式が崩れる）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "W3C のウェブコンテンツのアクセシビリティー指針（Web Content Accessibility Guidelines）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（docs/waiso-auth/design/process.md の「略語」の表。W3C の元の用語は、この表にも、参照先として挙げた PCB と CAD の表の略語にもない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "z^{H}_q(\\delta) & z^{H}_q(\\delta) \\text{ がある} \\",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。cases の行の区切りが「\\\\」でなく「\\」なので、式が 1 行につながり、意図した場合分けにならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "\\text{最終} & \\exists \\delta \\in D :\\ \\mathrm{fin}(\\delta) \\",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。m(D) の式も行の区切りが「\\」で、場合分けとして表示されない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "\\text{待つ} & \\lnot\\mathrm{rated}(D) \\",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。提供の流れの遷移の式も行の区切りが「\\」で、4 個の場合が分かれて表示されない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "1 行目と 2 行目は $\\eta(q, \\delta) = H$ の場合、3 行目は $\\eta(q, \\delta) = L$ の場合である。途中の成果物でも、人間が評定すれば、人間の値を使う。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。1 行目を η=H の場合とした直後に、途中の成果物（η=L）でも 1 行目を使うと書いていて、二つの文が食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$b$ は、領域の内側に沿った幅 1 画素の縁で、最も多い画素値である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「縁で」が場所（縁の中で）とも、b が縁そのものである（縁であり）とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15289 の型の列が記録の行は、作った後に内容を変えない",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「型の列が記録の」と「行は」の二つの主語が重なり、何が何であるかが読み取りにくい（pcb、cad、design、software の process.md に同じ文がある）。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次のことを決める。<br>・システムの構造<br>・主な部品<br>・検証の方法<br>・解析の報告書では、手順 4〜6 を終える",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「次のことを決める」の項目に、決めることでない「手順 4〜6 を終える」が入り、述語と項目が呼応しない（SRR の欄の「手順 1〜3 を終える」も同じ）。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "付録 2 は、Q-submission（FDA に意見を求める申請）の構成も示す。この項目は、その構成の 7.f から取った。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。「この項目」が指す「事前に十分さを評価する項目」は前の前の文にあり、直前の文には項目がない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "z^{H}_q(\\delta) & z^{H}_q(\\delta) \\text{ がある} \\",
+     "rule": "基-1-(1)-オ",
+     "basis": "有効な手段・媒体を選択し、読み手にとっての利便性に配慮する。cases の行の区切りが「\\\\」でなく「\\」なので、判定の値の式、m(D) の式、状態の遷移の式の各行が 1 行につながって描画され、読み手が式を読めない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "WAISO は、電子回路を規格に沿って設計するハーネスの名前である",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。pcb/process.md には「範囲」と「参照するドキュメント」の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "waiso-for-cad は、機械の設計（CAD。Computer-Aided Design、コンピューターによる設計）を規格に沿って審査するプロファイルである",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。cad/process.md には「範囲」と「参照するドキュメント」の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO の工程と成果物の表",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。鍵となる言葉は、取り上げる事柄を特定できるようにする。PCB のプロファイルの表なのに、標題が「WAISO」の表となっていて、ほかの「CAD の」「Design の」「Software の」の表と分けられない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## loudness と true-peak",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。ほかの検査の見出し（「contrast：コントラスト比」など）は検査の名前と中身を示すが、この見出しは検査の名前だけで、何を検査するかが見出しから分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

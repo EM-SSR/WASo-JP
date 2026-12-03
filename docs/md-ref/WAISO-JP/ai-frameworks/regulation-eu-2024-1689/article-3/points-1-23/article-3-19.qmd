@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (19) 通知当局"
+---
+
+<!-- id: article-3-19 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 31 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 33–33 -->
+
+- (19) 「通知当局」とは、適合性評価機関の評価、指定及び通知と、その監視に必要な手続を定めて実施する責任を持つ国の当局をいう。

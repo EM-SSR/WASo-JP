@@ -1,0 +1,429 @@
+{
+ "review": 360,
+ "owner": "Docs の例-1",
+ "kind": "document",
+ "paths": [
+  "examples/waiso-auth/documentation/README.md",
+  "examples/waiso-auth/documentation/docs/records/revm-cdr.qmd",
+  "examples/waiso-auth/documentation/docs/records/chk-cdr.qmd",
+  "examples/waiso-auth/documentation/docs/records/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "result: 4 回の検閲の後、レビュー 357 の状態は確認待ちになった",
+     "rule": "基-2-(2)-エ",
+     "basis": "専門用語や外来語をむやみに用いないようにし、読み手に通じる言葉を選ぶ。",
+     "severity": "Major",
+     "reason": "「検閲」は公権力による表現の審査を指す語で、本文が記録するドキュメントのレビューの回と意味が違う。読み手に意図が通じない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "`waiso_check` は、14 個の成果物の全てに、差戻しの所見を出さなかった。",
+     "rule": "基-2-(2)-エ",
+     "basis": "出す（基-2-(2)-エ、「出力する」「提出する」と書く。「呼び出す」は使える）",
+     "severity": "Major",
+     "reason": "用法で判定する語「出す」を、ツールが所見を出力する意味で使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ライターは、反論を出していない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "出す（基-2-(2)-エ、「出力する」「提出する」と書く。「呼び出す」は使える）",
+     "severity": "Major",
+     "reason": "用法で判定する語「出す」を、反論を提出する意味で使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "管理システムは、パスのファイルと基になるファイルの SHA-256 を記録する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語 SHA-256 の元の用語（Secure Hash Algorithm）を、略語の表にも本文にも示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "hum | 真 | 判定者が LH の Docs の規則がない",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語 LH の元の用語と意味を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "qmd を HTML に描画するときは、リポジトリーのルートで次のコマンドを実行する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語 HTML の元の用語を、略語の表に示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "fastText は、この 2 文字の行の言語を uk と判定した。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "言語の符号 uk が何語を指すのか（ウクライナ語）を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "WI | Docs の規則の ID の接頭辞",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語の表の「元の用語」の列に、WI の元の用語でなく役割の説明だけを記載している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Docs の成果物は解析の報告書を含まないので、式の $\\nu(\\delta, k)$ は全て 0 である。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（水準は知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "直後に示す式に $\\nu(\\delta, k)$ がなく、記号の定義もないので、この記号が式のどこに当たるのかを一つに解釈できない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Docs の成果物は解析の報告書を含まないので、式の $\\nu(\\delta, k)$ は全て 0 である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、…表現を工夫して伝えるものである。",
+     "reason": "直後に示した式に ν(δ, k) が現れないので、読み手はこの文が式のどこを指すのか分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "説明書は、`charcount` の使い方、オプション、計数の方法、終了の状態を記載する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "reason": "1 文の中で 4 個の情報を並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルのパスのうち、`docs/waiso/`、`docs/waiso-auth/`、`.claude/`、`src/` を先頭に有するものは、WASo-JP のリポジトリーのルートからの相対パスである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "reason": "1 文の中で 4 個のパスを並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テスト `docs-language` を直接呼ぶと、候補の行は、`docs/docl.qmd` の列の項目「題名」の 1 行であった。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「docl.qmd の列の項目「題名」の 1 行」で助詞「の」が連続する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テスト `docs-language` を直接呼ぶと、候補の行は、`docs/docl.qmd` の列の項目「題名」の 1 行であった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "reason": "「呼ぶ」の主語が分からず、誰がいつ呼んだのかも示されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "fastText は、この 2 文字の行の言語を uk と判定した。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "reason": "判定が誤りであるのか、成果物に影響するのかを書いておらず、結論を読み手の推測に任せている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この議事録は、詳細設計レビューの前のドキュメントのレビューを記録する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「詳細設計レビューの前のドキュメントのレビュー」で助詞「の」が連続する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この議事録は、詳細設計レビューの前のドキュメントのレビューを記録する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "reason": "「詳細設計レビューの前の」が「ドキュメント」に係るのか「レビュー」に係るのか判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この記録は、詳細設計レビューの前のテスト `waiso_check` の結果を記録する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「詳細設計レビューの前のテスト waiso_check の結果」で助詞「の」が連続する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "詳細設計レビューの前のドキュメントのレビューの議事録",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "助詞「の」が 4 回連続する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "詳細設計レビューの前のテスト `waiso_check` の結果の記録",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "助詞「の」が連続する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "改行の制御文字の復帰（Carriage Return）",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "reason": "CR は「復帰」の制御文字であるのに、「改行の制御文字の復帰」と書いているので、改行（LF）の制御文字の一種のようにも読める。助詞「の」も連続する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "result: 4 回の検閲の後、レビュー 357 の状態は確認待ちになった",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "reason": "ドキュメントのレビューを「検閲」と書いており、行った作業を正確に表していない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "各 qmd の YAML のヘッダーは、`type` に 15289 の型を 1 個有する。SYRS の `type` は「要求仕様、仕様」で",
+     "rule": "WI-15",
+     "basis": "ISO/IEC/IEEE 24765 3.798（知識）：without internal conflicts",
+     "reason": "全ての qmd が型を 1 個有するとした直後に、SYRS の type が 2 個の値（要求仕様、仕様）を有すると書いており、記述が食い違う。成果物の一覧の表でも SYRS の型は「仕様」だけである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "result: 4 回の検閲の後、レビュー 357 の状態は確認待ちになった",
+     "rule": "WI-51",
+     "basis": "ASD-STE100 9.4（知識）：When you select terminology or wording, always use a consistent style.",
+     "reason": "本文と表では「レビュー」「回」とする行為を、ヘッダーだけ「検閲」と呼んでいて、用語が統一されていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| hum | 真 | 判定者が LH の Docs の規則がない |",
+     "rule": "WI-14",
+     "basis": "ISO/IEC/IEEE 24765 3.686（知識）：including all critical information and any necessary, relevant information for the intended audience",
+     "reason": "項 hum の根拠になる判定者 LH が、略語の表にも本文にも説明されず、読み手は項 hum が真である理由を判断できない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "jReadability は、日本語の文章の読みやすさを測定する Web のツールである。",
+     "rule": "Ⅰ-3",
+     "basis": "必要があって第２表に基づく場合には、一つの文書内で異同が生じないようにする。",
+     "severity": "Minor",
+     "reason": "同じ README の略語の表では「ウェブページ」と片仮名で書き、ここと「人間に依頼する承認」の表（「jReadability は Web のツールなので」）では英字の「Web」と書いている。同じ語の表記が混ざっている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "15289 の型を YAML の `type` に有する qmd の成果物",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "README で、略語の 15289、YAML、qmd を「パスと略語」の表より前の箇条書で使用している。元の用語を示す前に略語を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "`docs/` の 12 個の qmd。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "revm-cdr.qmd の略語の表には CR だけがある。qmd の元の用語が、この文書のどこにも示されていない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "どのドキュメントも、YAML のヘッダーに、しきい値と jReadability の記録を有しない。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "chk-cdr.qmd の略語の表には WI だけがある。YAML の元の用語が、この文書で示されていない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "テストは、2026-11-30 に、各ドキュメントのパスを引数にして実行した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "reason": "主語「テストは」が述語「実行した」と合わない。テストは実行される側で、実行した主体（ライター）が示されていない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "各 qmd の YAML のヘッダーの `type` は、15289 の型を 1 個含む。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "主語の部分で、助詞「の」が 3 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テストが出力した候補の行は、`docs/docl.qmd` の列の項目「題名」の 1 行である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "述部で、助詞「の」が 3 回続く。そのうえ「列の項目「題名」」の係り方が分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この記録は、テスト `waiso_check` の結果を記録する。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。",
+     "severity": "Minor",
+     "reason": "主語の「記録」と述語の「記録する」で、同じ語を繰り返している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "規則 WI-38 の所見は、判定の値が情報不足の所見である。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+     "severity": "Minor",
+     "reason": "主語と述部の両方で「所見」を繰り返している。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "成果物の記号は、`docs/waiso-auth/documentation/process.md` の成果物の表の記号である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「の成果物の表の記号」で、助詞「の」が 3 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物の条件 $\\mathrm{deliv}(\\delta)$ の 7 個の項の状態は、次のとおりである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「成果物の条件 … の 7 個の項の状態」で、助詞「の」が 3 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ドキュメントのプロファイルの分野の名前",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "助詞「の」が 3 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "記録は、作成した後に内容を変更しない（規則 WD-17）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "規則の識別子の接頭辞 WD は、README の略語の表にも本文にも説明がない。chk-cdr.qmd は接頭辞 WI を略語として定義しているが、README は WI も WD も定義していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "2026-11-30 の実行では、6 個の試験が全て合格した（`docs/verr.qmd`）。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "同じ文書で、プログラムの自動の判定を「テスト」（`waiso_check`、`docs-items` など）とも「試験」（`test_charcount.py`）とも呼んでいる。二つの語が同じものを指すのか、別のものを指すのかが一つに定まらない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "そのため、人間が次の承認をすると、3 回のレビューの条件は真になる。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "reason": "「次の承認」が指すのは、次の節の承認の表である。その間に関係のない lint.py の段落があり、指示語と指示される内容が離れている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

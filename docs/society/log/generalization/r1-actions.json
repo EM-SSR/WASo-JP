@@ -1,0 +1,576 @@
+[
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "基-2-(1)-ウ",
+  "quote": "2026-11-16 の回答で、和訳は済んでいる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "基-2-(1)-ウ",
+  "quote": "メインの会話から 3 層まで",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "基-2-(1)-ウ",
+  "quote": "メインエージェントが自分で書く利益は、順に制約を満たす作業とツールの多い作業で大きい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "基-2-(1)-ウ",
+  "quote": "注意は約 30 分で落ちる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "基-2-(1)-ウ",
+  "quote": "LanguageTool と prh は、例文のテストとコーパスでの試行で誤検出を確かめる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "基-2-(1)-ウ",
+  "quote": "フックの設定とスクリプトを書き換えるのは、スキルと管理者である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "基-2-(1)-ウ",
+  "quote": "合成した例が増えるほど共謀は難しくなる。トークンは増える",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "基-2-(1)-ウ",
+  "quote": "LLM が書いたジャーゴンは予測しやすい語として現れる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "基-2-(1)-ウ",
+  "quote": "項目にない指摘で、出力の一致は 55.33 % に下がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "基-2-(1)-ウ",
+  "quote": "段落全体の点数は 24 % である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "基-2-(1)-ウ",
+  "quote": "長さの上限も規則で検出する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "基-2-(1)-ウ",
+  "quote": "連結の前に、ルールの間の食い違いを取り除く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "レビューの基準のずれ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "指摘が出るかは、その回のレビューエージェントで変わる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "レビューの基準のずれ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "強調の「だけ」のように用法で意味が変わる語と、否定で説明する文は、弱いルールの校正者に回す（lexical-check「要件との対応」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "エージェントソサエティのスキルの要件の一般化",
+  "rule": "Ⅰ-3",
+  "quote": "エージェントソサエティのスキルの要件の一般化",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅰ-6-ク",
+  "quote": "KQML、FIPA ACL、A2A、MCP の項目",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態と来歴",
+  "rule": "Ⅰ-6-ク",
+  "quote": "来歴は PROV-DM で記録する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "Ⅰ-6-ク",
+  "quote": "SUS と NASA-TLX で別に測る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅰ-6-ク",
+  "quote": "頻度による方法は CWI で上位に入り",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "Ⅰ-6-ケ",
+  "quote": "| 制約 | 中身 | 出典 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "この検閲は enforcement（違反を見付けて制裁する方式）と同じ性質を持つ（organization「このスキルの検閲の位置付け」、lexical-check「ルールベースのチェックと LLM の分担」）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "委任は正答率を有意に上げなかった（organization「組織と役割」「リードエージェントが自分で行う作業」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "項目にない指摘で、出力の一致は 55.33 % に下がった（oversight「再現率を優先したときの精度」、lexical-check「語のなじみの近似」「ルールベースのチェックと LLM の分担」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "関与はユーザーに高い認知負荷を掛けた（oversight「監視する人間の負担と見逃し」、visualization「操作できる画面と介入」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "モデルは相手の誤解に合わせることがある（oversight「指示を受ける側からの監視と、仕組みによる強制」「能力の低い側による監督」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "判断を ledger として見せる（organization「組織と役割」、visualization「状態機械の記法と、LLM の作業の状態」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "校正者に一覧を変える権限を与える規則が要る（lexical-check「一覧と品詞のパターンによる検出」、organization「これから確かめる問い」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "取れる記録の形はスパンの木である（visualization「階層とコンパートメントの表示」、claude-code「これから確かめる問い」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組み立て",
+  "rule": "Ⅱ-2-イ",
+  "quote": "$\\Delta$ は非可換性の大きさを表し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "記号のそろえ方",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "校正者 $j$ の再現率と精度",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態と来歴",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "サブエージェントの呼出しは submachine State に",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態と来歴",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "並行するサブエージェントは直交する Region に当たる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "Ⅱ-2-イ",
+  "quote": "これは、Mei らの $F^{*}$ の Reward を、残る違反の少なさに置き換えた形である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "Ⅱ-4-イ",
+  "quote": "フックの設定とスクリプトを書き換えるのは、スキルと管理者である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "ロールによる優先順位は弱い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-2-イ",
+  "quote": "判定エージェントには指摘と反論の両方を読ませる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "珍しさには頻度と親密度の表を使い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "surprisal は補助の値にする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-イ",
+  "quote": "長さの上限も規則で検出する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "窓を文の中に置き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-2-イ",
+  "quote": "長さと見出しの数で神ファイルの候補を出し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-イ",
+  "quote": "害は行動の選択を機械へ移したときに大きい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-イ",
+  "quote": "メインエージェントが自分で書く利益は、順に制約を満たす作業とツールの多い作業で大きい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "黒板の構成は、最良のベースラインより成功率が相対で 13〜57 % 高い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "調査の結果の間の緊張",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅱ-2-イ",
+  "quote": "単一のエージェントが 67.7 で最大、集中型は 21.5 である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "同じモデルの監視の安全性は 79 % で、弱いモデルの 62 % より高い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅱ-4-イ",
+  "quote": "関与はユーザーに高い認知負荷を掛けた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "判断を ledger として見せる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-2-イ",
+  "quote": "取れる記録の形はスパンの木である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-2-イ",
+  "quote": "C：電子制度のシーン",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "シーンと遷移をつないだ performative structure をグラフと読む",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "届いた順にメインのセッションへ届く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "レビューの基準のずれ",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "lexical-check には「だった」が多く残る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "エージェントソサエティのスキルの要件の一般化",
+  "rule": "Ⅲ-3-キ",
+  "quote": "# エージェントソサエティのスキルの要件の一般化",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "エージェントソサエティのスキルの要件の一般化",
+  "rule": "Ⅲ-3-キ",
+  "quote": "エージェントソサエティのスキルの要件を、コンテクストエンジニアリングの一つの問題にまとめる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "エージェントソサエティのスキルの要件の一般化",
+  "rule": "Ⅲ-3-シ",
+  "quote": "ここで示すのは、問題の変数、目的、制約の形である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "一般化した問題",
+  "rule": "Ⅲ-3-シ",
+  "quote": "制約は、検閲の経路、校正者の独立、トークンと人間の注意の予算である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "記号のそろえ方",
+  "rule": "Ⅲ-3-オ",
+  "quote": "調査の間で同じ文字が別の意味を持つ箇所は、次のように付け替えた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組み立て",
+  "rule": "Ⅲ-3-イ",
+  "quote": "$\\Delta$ は非可換性の大きさを表し、並べ替えで約 9〜40 ポイントになる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "エージェントの間の通信、管理システムへの記載、ユーザーのチャットへの文は、全てメッセージ $m$ として扱う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-オ",
+  "quote": "要件は、$\\kappa_j$ を「ルールとコンテクスト」の二つにする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-シ",
+  "quote": "強いルールの $\\mathrm{check}_j$ は、形態素解析の結果と一覧の照合で作れる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-イ",
+  "quote": "そのため $\\hat V_j$ は $V_j$ に近く、検閲は regimentation（違反をできなくする方式）として働く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-イ",
+  "quote": "ほかの 3 種類の $\\mathrm{check}_j$ は LLM で、検閲の効果は $R_j$ と $P_j$ で決まる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態と来歴",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "ファイル $f_i$ と $C_a$ は entity、$C_a$ を作る連結は derivation、エージェントの 1 回の実行は activity、メインエージェントからの依頼は delegation である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-シ",
+  "quote": "通信と管理システムへの記載は MCP のツールにし、PreToolUse で送る前に止める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-オ",
+  "quote": "文をまたぐ飛躍は指摘の外に出て、要件の「文脈の飛躍は許す」に合う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-オ",
+  "quote": "文ごとの判定の F1 は 67〜72 % で、段落全体の点数は 24 % である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-イ",
+  "quote": "ディレクトリーは 2 階層を基準にし、校正者にはディレクトリーツリーと見出しの一覧を渡す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-シ",
+  "quote": "メインエージェントが自分で書く利益は、順に制約を満たす作業とツールの多い作業で大きい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-オ",
+  "quote": "2026-11-16 の回答で、和訳は済んでいる。7 本の調査の対象の外にある",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅲ-3-オ",
+  "quote": "1,000 トークン当たりの成功は、単一のエージェントが 67.7 で最大、集中型は 21.5 である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅲ-3-イ",
+  "quote": "役割を分けると品質が上がり（ChatDev で 0.1419 から 0.3953）、監視の独立には別のエージェントが要る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅲ-3-オ",
+  "quote": "書き手の数を抑え、エージェントの数は校正者に使う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅲ-3-キ",
+  "quote": "7B のモデルの JSON 形式の正解率",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅲ-3-シ",
+  "quote": "項目にない指摘で、出力の一致は 55.33 % に下がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果の間の緊張",
+  "rule": "Ⅲ-3-オ",
+  "quote": "一つにまとめると 95.1 % を保った",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-3-サ",
+  "quote": "前者はトレースへの注記、後者は設定の変更に当たり、画面に分けて置ける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-3-オ",
+  "quote": "届いた順にメインのセッションへ届く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-3-イ",
+  "quote": "頻度による方法は CWI で上位に入り、形態素解析は CPU の 1 スレッドで動く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "レビューの基準のずれ",
+  "rule": "Ⅲ-2-オ",
+  "quote": "## レビューの基準のずれ",
+  "action": "修正",
+  "decision": null
+ }
+]

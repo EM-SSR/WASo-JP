@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>FreeCAD-WAISO</name>
+  <description>PMI (dimensions, geometric tolerances, datums), saved views and geometric validation properties as FreeCAD objects, exported to STEP AP242 through the OCCT XCAF.</description>
+  <version>0.1.0</version>
+  <date>2026-11-24</date>
+  <maintainer email="noreply@example.invalid">WASo-JP</maintainer>
+  <license>LGPL-2.1-or-later</license>
+  <content>
+    <workbench>
+      <name>WAISO</name>
+      <classname>WaisoWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <freecadmin>1.1.0</freecadmin>
+    </workbench>
+  </content>
+</package>

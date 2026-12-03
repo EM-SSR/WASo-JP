@@ -1,0 +1,803 @@
+{
+ "review": 374,
+ "owner": "ハーネスの設計 H6 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/math/design-branches.md",
+  ".work/tarski-mbom/code-design/criticality.qmd"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| JSON、YAML | 記録と証明書のデータの形式 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md の略語の表。JSON と YAML の元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "REQ-10〜REQ-13（枝の集合、リーク、受理の式 $\\alpha(x)$、MBOM の記録）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md。MBOM の元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "VERR で、FRM の依存と部品の表から組み合わせる",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md。VERR と FRM の元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Isabelle（AFP Tarskis_Geometry）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md の枝の種類の表。AFP の元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Lean の 3 本の枝は同じ宣言を読み、Z3 と cvc5 は同じ .smt2 のファイルを読む。",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "design-branches.md の節「枝の種類」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "`thm` の出力を標準出力から読む（仮説）",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "design-branches.md の節「Isabelle」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "H6 は、H1〜H5 のアダプターの出力を読む。",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "design-branches.md の節「H1〜H5 のアダプターに求める条件」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "### 既存の行の読み方",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "design-branches.md の見出し。",
+     "censor": "W'"
+    },
+    {
+     "quote": "sha256 は、人間が画面で読んだ文の $H$ である",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "design-branches.md の API の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "unsat 以外の結果を合格と読むと",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "criticality.qmd のコンポーネント smt の reason。",
+     "censor": "W'"
+    },
+    {
+     "quote": "show_types と show_sorts は、型を文に出す。",
+     "rule": "基-2-(2)-エ",
+     "basis": "出す（基-2-(2)-エ、「出力する」「提出する」と書く。「呼び出す」は使える）",
+     "severity": "Minor",
+     "reason": "design-branches.md の節「Isabelle」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "機能の重大度は、ECSS-Q-ST-80C の附属書 D.1 の I〜IV で書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd の節「分類の理由」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "評価の前に、版 1 と同じ値を案として書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd の節「しきい値の理由」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "そのため、mcdc のしきい値は書かない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd の節「しきい値の理由」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "complexity_reason を書かないので",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd の節「しきい値の理由」。",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査 math-theorems",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "design-branches.md の節「範囲」。ハーネスによる自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Lean の証明の検査と、SARIF の ruleId",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "design-branches.md の参照の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "rule をカーネルの検査の失敗にし",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "design-branches.md の条件 A-2。",
+     "censor": "W'"
+    },
+    {
+     "quote": "登録か呼出しが誤ると、全ての言語の証明の検査が誤る。",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd のコンポーネント adapter-registry の reason。",
+     "censor": "W'"
+    },
+    {
+     "quote": "SOS の証明書の検査と、SARIF の作成（H4）",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd のコンポーネント sos の functions。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Math の 8 個の検査と、枝ごとの定理の受理の条件（H6）",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "criticality.qmd のコンポーネント math の functions。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Z3 と cvc5 の結果からの SARIF の作成（H3）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "criticality.qmd。SARIF の元の用語をこのファイルのどこにも示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "SHA-256 の照合と、organize の P-4 による THM の要更新",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "criticality.qmd。THM の元の用語をこのファイルのどこにも示していない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "document_status: Baseline",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Major",
+     "reason": "表題が「（案）」、各コンポーネントの status が「案」、変更の履歴が「最初の版（案）」である。それなのに、文書の状態が Baseline になっていて、記録の中で食い違う。",
+     "censor": "N"
+    },
+    {
+     "quote": "Lean では file が lakefile の result で、既存の条件と同じ値になる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "「同じ値になる」の主語が、2 個目の項なのか rej(r) なのか読み取れない。",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{accept}_u(t) = \\alpha(t) \\land \\alpha(c_{\\mathrm{leak}}(u(t)))$ は、VERR で、FRM の依存と部品の表から組み合わせる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "reason": "「accept は」は組み合わせる対象であり、動作の主体が書かれていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "`About` は、文のほかにライブラリーのパスと引数の情報を出力し、その行は定理の文と関係のない変更でも変わる（仮説）。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "reason": "中止法で、About の出力と、その行が変わることの 2 個の論点を、主語を変えてつないでいる。",
+     "censor": "N"
+    },
+    {
+     "quote": "実行は `isabelle process -d P -l セッション -T Statement` で、`thm` の出力を標準出力から読む（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "reason": "主語「実行は」が「読む」の主語にならず、文の途中で動作の主体が不明になる。",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、それぞれの行の $\\mathrm{stmt}$ は同じ文字列になる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "Lean の 3 本と SMT の 2 本のそれぞれの組の中で同じなのか、全ての行で同じなのか、二通りに読める。",
+     "censor": "N"
+    },
+    {
+     "quote": "プロセスの隔離が停止する干渉は、共有の資源による干渉である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「隔離が停止する」は、隔離が止める干渉とも、隔離が止まるときの干渉とも読める。",
+     "censor": "N"
+    },
+    {
+     "quote": "分類 C の網羅率としきい値は、出典に値がない",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "reason": "主語「網羅率としきい値は」と述語「出典に値がない」が呼応しない。",
+     "censor": "N"
+    },
+    {
+     "quote": "design-branches.md「試験の設計」は、9 個の枝の種類に 5 個のケースと、15 個の共通のケースを置く。この試験で、この値を満たす（仮説）",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "しきい値は 8 個のコンポーネント全てに適用するが、根拠に挙げた試験は H6（waiso_for_math）の試験で、H1〜H5 のアダプターの網羅は示していない。",
+     "censor": "N"
+    },
+    {
+     "quote": "人間は、既存の管理 GUI のビュー「定理の文」で、枝ごとの文を承認する（決定 7）。API の URL と、承認の手順 1〜5（[formalization.md](formalization.md)「定理と形式の証明」）は変えない。ツールの動作について確認していない主張には、文の後に「（仮説）」を付ける。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "severity": "Minor",
+     "reason": "一つの段落に、承認の画面、変えない点、仮説の付け方という別の話題を並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "次のコマンドだけを保持する：set-logic、declare-sort、define-sort、declare-const、declare-fun、define-fun、define-fun-rec、assert。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "8 個のコマンドを、一文の中に読点で並べている。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "document_status: Baseline",
+     "rule": "WI-15",
+     "basis": "ISO/IEC/IEEE 24765 3.798（知識）: without internal conflicts",
+     "severity": "Minor",
+     "reason": "criticality.qmd では、標題が「（案）」で、各コンポーネントの status も「案」、承認者も空である。一方で document_status は Baseline になっていて、文書の中で状態が食い違う。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "次のどれかのとき、関数 rows は MissingData を送信する。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "例外の送出に「送信する」を使用しており、ネットワークやプロセスへの送信とも解釈できる。「ValueError を送信して記録を変えない」も同じである。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ValueError を送信して記録を変えない",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "例外の送出を「送信」と記載しており、解釈が一つに定まらない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての項の注釈 `(! 項 :属性 値 …)` を、項に置き換える。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "手順 1 では「;」から行末までのコメントを「注釈」と呼び、手順 4 では項の annotation `(! …)` も「注釈」と呼んでいる。同じ語が二つの概念を指すので、C-8 の「注釈」がどちらを指すかも定まらない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "OR 隔壁ユニットのほかの枝の判定と、人間による文の承認",
+     "rule": "Ⅱ-2-イ",
+     "basis": "日常語では言い換えることができない専門用語も多く…専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+     "severity": "Minor",
+     "reason": "「OR 隔壁ユニット」は、説明も略語の表もないまま使用されている。本文では受理の式を全ての枝の AND と説明しており、OR との関係が読み手に伝わらない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "R2 と N の主張では、Isabelle は Lean のほかの唯一の枝である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "「R2」と「N」の元の用語が、略語の表にも本文にも示されていない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "この記録は、ハーネスの変更 H1〜H6 で追加か変更するコンポーネントの",
+     "rule": "WI-20",
+     "basis": "ASD-STE100 4.2（本文）：Each sentence must have all its parts.",
+     "severity": "Minor",
+     "reason": "「追加」の後の「する」が省かれており、並列する述部の要素が欠けている。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "H6 は、[TMB-SDP](../../../../common_lang_works/docs/math/process/sdp.qmd)「ハーネスの変更が必要な点」の 6 番目の変更で、ユーザーが承認した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。",
+     "reason": "design-branches.md の一文の中で、主語が「H6 は」から「ユーザーが」に変わる。H6 の位置付けと承認の事実の二つの論点が、中止法でつながれている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "API、GUI | Application Programming Interface、グラフィカルユーザーインターフェース",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "reason": "design-branches.md と criticality.qmd の略語の表で、元の用語が API は英語、GUI はカタカナ語になっている。GUI の行には、略語の元の英語が示されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての系統で、文 $\\mathrm{stmt}_b(P, \\lambda)$ は、ツールの出力の空白の連なりを空白 1 個にし、両端の空白を除いた文字列である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "design-branches.md の「ツールの出力の空白の連なり」で、「の」が 3 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "実行は、Rocq 9 の `rocq compile` に、_CoqProject の `-R` と `-Q` を付けて行う（仮説）。`@` を付けると、暗黙の引数も文に含まれる。これは、Lean の `#check @` と同じ目的である。`About` は、文のほかに、ライブラリーのパスと引数の情報を出力する（仮説）。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "reason": "design-branches.md の一つの段落に、実行のコマンド、`@` の目的、`About` ではなく `Check` を選んだ理由の三つの話題がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "セッションは、H2 のアダプターがプロジェクトの ROOT から決定する。理論の名前は、$\\lambda$ の最初の要素である。printers/isabelle.py は、`isabelle process -d P -l セッション -T Statement` を実行する。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "reason": "design-branches.md の一つの段落に、セッションと理論の決め方、実行のコマンド、出力先、show_types の目的が混ざっている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間が承認する文に型を含めるためで、Lean の `@` と同じ目的である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "reason": "design-branches.md のこの文には主語がなく、何の目的なのかが文から分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 個目の項は、プロジェクト全体の失敗である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "reason": "design-branches.md の「2 個目の項」が指す式は、この段落の後に置かれている。また、式の項は失敗の条件で、失敗そのものではないので、主語と述語が対応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "計算できない値があるとき、テストはその kind の行を、判定の値 z を情報不足にして返す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "design-branches.md のこの文で、「行を」と「z を」の二つの「を」が続き、係り方が読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$B_{\\mathrm{rec}}(t) = I(t)$ のとき、この式は REQ-12 の $\\alpha(t)$ に一致する。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "reason": "design-branches.md で、$I(t)$、$\\nu_i$、$c_{\\mathrm{leak}}(u)$、$u$ が記号の表にも本文にも定義されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$c_{\\mathrm{leak}}(u)$ は、独自のラベルを有する定理である。テストは、そのラベルにも同じ式を適用する。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "reason": "design-branches.md の一つの段落に、$\\alpha$ との一致、リークの定理への適用、検証者の手順の三つの話題がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの系統の入力は、tests/fixtures/math/branches/ の rocq、isabelle、smt、sos に置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "reason": "design-branches.md のこの文で、4 個のディレクトリーが一文に並べられている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各系統の試験は、ツールがない端末で skipUnless で飛ばす。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "design-branches.md のこの文で、「端末で」と「skipUnless で」の二つの「で」が続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "実装のときは、design.md、checks.md「math-theorems」、formalization.md「確認する点」、waiso_for_math の README.md に、この設計を反映する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "reason": "design-branches.md のこの文で、4 個のドキュメントが一文に並べられている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "H1〜H4 は、この import の行にモジュールを追加する。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "reason": "criticality.qmd の adapter-registry の reason で、「この import の行」が指す import の行が、前の文に出てこない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "R2 と N の主張では、Isabelle は Lean のほかの唯一の枝である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "reason": "criticality.qmd で、「R2」と「N」が記録の中のどこにも定義されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テストの誤りで、受理してはいけない定理を受理できる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "reason": "criticality.qmd の math の reason で、「受理できる」の主語がなく、誰が受理するのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表示か送信が誤ると、人間は画面と違う枝の文を承認できる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "reason": "criticality.qmd の math-gui の reason で、「画面と違う」が「枝」と「文」のどちらに掛かるのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "案の記録は .work/tarski-mbom/code-design/ に置く。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "reason": "criticality.qmd の節「範囲」の段落に、パスの基準と、承認の後に既存の記録へ反映する手順の二つの話題がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "revision_index: 2",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "reason": "criticality.qmd のヘッダーでは版が 2 である。しかし、変更の履歴は「最初の版（案）」とし、本文は承認の後に「版を 2 にする」としていて、互いに矛盾する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 2 個のコンポーネントの組の干渉は API の本文による故障の伝搬なので、組は $I$ に入る。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "criticality.qmd の「この 2 個のコンポーネントの組の干渉」で、「の」が 3 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、全ての組で欄 separations は空である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "reason": "criticality.qmd で、「そのため」が受けるのは直前の「ほかの組」の文だけである。それなのに、プロセスが隔離された math-gui と math の組も含め、「全ての組」の結論を述べている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "入れ子の項にも、同じ置換えを適用する。",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名の付け方は、「送り仮名の付け方」（昭和48年内閣告示第２号）に基づくものとする。",
+     "severity": "Minor",
+     "reason": "「置換え」は、公用文で送り仮名を省く 186 語に含まれない。本則に従う送り方と違う。",
+     "censor": "W'"
+    },
+    {
+     "quote": "一時のディレクトリーに、理論のファイル Statement.thy を記載する。",
+     "rule": "基-2-(2)-エ",
+     "basis": "専門用語や外来語をむやみに用いないようにし、読み手に通じる言葉を選ぶ。",
+     "severity": "Minor",
+     "reason": "ここでの動作はファイルの作成で、「記載する」は内容を書き記す意味の語である。ファイルを記載するという言い方では、動作が読み手に正しく伝わらない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "記載しないときは、`-e` の ML の式で文を出力する",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語「ML」が略語の表になく、元の用語も示されていない。機械学習の略と取り違えるおそれがある。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C の 6.2.2.10 の注記は、分離の手段として、次の 3 個を挙げる。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語「ECSS」が略語の表になく、元の用語も示されていない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ビューの表の列は、定理、ドキュメント、枝、宣言、形式の文、状態、ボタン「承認する」である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "1 文の中に 7 個の列を並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "要素の欄は、label、document、branch、name、stmt、sha256、approved_sha256、status、error である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "1 文の中に 9 個の欄を並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "値は、枝の表の 1 行に 1 個を対応させた。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "「値は」と「対応させた」が呼応しない。値は対応させる動作の主体ではなく、主体も書かれていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "各枝のプロジェクトのルートの comparator.json は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "助詞「の」が 3 回続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "プロジェクト全体の失敗の result の file を lakefile にする",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "助詞「の」が 3 回続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "$m = 0$ のとき、`->` の前の部分を除く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「`->` の前の部分」は、文字どおりには `forall x_1 … x_n.` も含む。仮定の部分だけを除くのか、量化子まで除くのか判然としない。",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの組は、同じプロセスで動き、メモリーを共有する。そのため、全てのコンポーネントで、欄 separations は空の列である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "reason": "「そのため」の直前の文は「ほかの組」だけを述べている。「全てのコンポーネント」という結論の根拠には、前の文の math-gui と math の組の説明も要る。指示語が指す範囲が合わない。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "展開した形を比べるので、多項式が同じであれば、式の書き方を変えても文は変わらない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "design-branches.md。コードを書く用法ではない「書き方」を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "rule を ruleId の値「カーネルの検査の失敗」にし",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "design-branches.md。プログラムによる自動の判定を「検査」と記載している（languages-lean.md の ruleId の値を引いたもの）。同じ値は rej(r) の式の「カーネルの検査の失敗」にも現れる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "API の URL と、承認の手順 1〜5",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md。URL は略語の表になく、元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "その文字列の UTF-8 の SHA-256 を 16 進で記載した値である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md。UTF-8 は略語の表になく、元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ハーネスの変更 H6 の設計を規定する。H6 は、[TMB-SDP]",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "design-branches.md。THM、FRM、VERR は略語の表にあるが、TMB-SDP、TMB-SYRS、TMB-VERP の TMB、SDP、SYRS、VERP は元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "H1〜H6 は、TMB-SDP「ハーネスの変更が必要な点」の変更である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "criticality.qmd。TMB-SDP は略語の表になく、元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "一時のファイル Statement.v は、次の 3 個の文を有する。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "design-branches.md。文書では「文」を定理の形式の文 stmt の意味で使用しているが、ここでは Rocq のコマンドを「文」と呼んでいて、二通りに解釈できる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$c_{\\mathrm{leak}}(u)$ は、独自のラベルを有する定理である。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "design-branches.md。記号 c_leak、u、u(t)、accept_u、ν_i は記号の表になく、文書の中でも定義していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての $c_0$ が C なので、$I^{*}$ でたどれるコンポーネントの $c_0$ も C である。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "severity": "Minor",
+     "reason": "criticality.qmd。I*、cap_python、θ_cx を文書の中で定義しておらず、参照先も示していない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "そのため、誤った定理が受理されるのは、全ての枝が誤った合格を出力したときだけである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "reason": "同じ記録の箇条書とコンポーネント math の reason は、math-theorems が誤ると、受理してはいけない定理を受理するとしている。「全ての枝が誤った合格を出力したときだけ」とする記述は、この箇所と矛盾する。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "補償の手段は、コンポーネントごとに違う。OR 隔壁ユニットは、一つの主張と、その主張の全ての枝の組である。",
+     "rule": "WI-28",
+     "basis": "ASD-STE100 6.4（知識）：In STE, a paragraph starts with a \"topic sentence\" which tells the reader about the topic of that paragraph.",
+     "reason": "冒頭の文は、補償の手段がコンポーネントごとに違うと述べている。しかし、段落はそれ以降、受理の式が AND であることと Lean の枝の共有を説明していて、冒頭の文が段落の話題を示していない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "title: ハーネスの変更 H1〜H6 のコードの重要度の分類の記録（案）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「の」が 4 個続く（変更 H1〜H6 の・コードの・重要度の・分類の）。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "行 $r$ の証明のプロジェクトのディレクトリーと、proof の SARIF のパス",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「行 r の証明のプロジェクトのディレクトリー」で「の」が 3 個続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "show_types と show_sorts は、型を文に出力する。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "reason": "show_sorts が出力するのは型ではなくソートなので、二つの設定をまとめて「型を文に出力する」と書くと不正確になる。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

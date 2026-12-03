@@ -1,0 +1,597 @@
+[
+ {
+  "unit": "survey/discourse-structure#結束性と一貫性",
+  "rule": "基-2-(1)-ウ",
+  "quote": "共参照の結束性は、文 $i$ と文 $j$ が名詞を共有すれば $R_{ij}=1$ とする $n \\times n$ の行列から求める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#結束性と一貫性",
+  "rule": "基-2-(2)-カ",
+  "quote": "まとめると、結束性は語と語の関係で、計算で検出できる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "基-2-(1)-ア",
+  "quote": "GPT-3.5 のゼロショットで、文ごとの判定は適合率 75 %、再現率 70 %、F1 72 %。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "基-2-(1)-ウ",
+  "quote": "英語学習者の小論文 1,352 文を、前の文脈とつながるかで判定",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#日本語",
+  "rule": "基-2-(1)-ウ",
+  "quote": "日本語の entity grid に接続詞、指示表現、語彙的連鎖、「は」の役割を加えた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#日本語",
+  "rule": "基-2-(1)-ア",
+  "quote": "京都大学ウェブ文書リードコーパスの 6,445 文書、40,067 節ペア",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#日本語",
+  "rule": "基-2-(1)-ア",
+  "quote": "専門家3名の Krippendorff の α は 0.861 だった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#話題の切れ目",
+  "rule": "基-2-(1)-ウ",
+  "quote": "正解は3名以上が付けた境目で、各読み手と正解の κ の平均は 0.647 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#まとまりと読み手の理解",
+  "rule": "基-2-(1)-ウ",
+  "quote": "宮田ら（2012）の制限言語の規則では、文を分ける規則が日本語の読みやすさを下げた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#まとまりと読み手の理解",
+  "rule": "基-2-(2)-カ",
+  "quote": "関係の薄い文章でもまとまっていれば注意を取られる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "基-2-(2)-カ",
+  "quote": "まとめると、どの枠組みも、単位に一つの主題を持たせ、単独で読めるようにし、見出しを付ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#階層の深さと幅",
+  "rule": "基-2-(1)-ウ",
+  "quote": "速かったのは、最上位を狭く下の階層を広くした2階層の構造（8×2、4 の後に 16、16×32）である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#LLM による一貫性と構造の判定",
+  "rule": "基-2-(1)-ア",
+  "quote": "要約の coherence を、文から文へ積み上げた、よく構造化された全体と定義",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#要件との対応",
+  "rule": "基-2-(1)-ウ",
+  "quote": "結束性は語と語、一貫性は文と文の関係",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/結束性と一貫性",
+  "rule": "Ⅰ-6-ク",
+  "quote": "LSA の指標は、$R_{ij}$ の代わりに文のベクトルのコサインを使う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+  "rule": "Ⅰ-1",
+  "quote": "専門家どうしの重み付き κ は 0.181〜0.386 ／ 人どうしの κ 0.83 ／ 段落全体に点数を付ける方式より人どうしの一致が高かった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+  "rule": "Ⅰ-1",
+  "quote": "CoheSentia では、文ごとに判定する方式のほうが、段落全体に点数を付ける方式より",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+  "rule": "Ⅰ-6-ク",
+  "quote": "（ICC 0.968 対 0.804）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅰ-1",
+  "quote": "実際の文章では、人どうしの一致も低い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅰ-5-(2)-エ",
+  "quote": "LLM が文ごとに前の文脈とのつながりを判定すると F1 は 0.7 前後で、段落全体の点数の F1 は 0.24 にとどまる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/距離",
+  "rule": "Ⅰ-4-カ",
+  "quote": "Morris & Hirst は5つの文章で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/まとまりと読み手の理解",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "既存の調査で扱ったもの：宮田ら 2012、Chen ら 2024、Chroma \"Context Rot\"",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅰ-4-カ",
+  "quote": "情報の種類は7つ（構造、概念、手順、プロセス、分類、原則、事実）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅰ-4-カ",
+  "quote": "読み手の4つのニーズに対応する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "[Chen ら 2024 (Dense X Retrieval)]",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/凝集度と結合度",
+  "rule": "Ⅰ-6-ク",
+  "quote": "Bunch（Mancoridis ら）の MQ は、凝集度を上げ結合度を下げる分け方を高く評価する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅰ-6-ク",
+  "quote": "ATFD は他のクラスの属性を直接使う数、WMC はクラスの機能の複雑さ、TCC はクラスの凝集度を表す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅰ-4-カ",
+  "quote": "Schumacher ら（2010）の企業の2つのプロジェクトでは",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅰ-1",
+  "quote": "人どうしの一致は κ −0.02 と 0.48 で低かった ／ God Class の判定は人どうしでも割れる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅰ-1",
+  "quote": "説明が長すぎる ／ 長すぎる説明は、長さの規則で F1 0.90 で検出できた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/LLM による一貫性と構造の判定",
+  "rule": "Ⅰ-1",
+  "quote": "人どうし 0.93",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/LLM による一貫性と構造の判定",
+  "rule": "Ⅰ-6-ク",
+  "quote": "GPT-4 と人の QWK 0.78〜0.82",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/要件との対応",
+  "rule": "Ⅰ-1",
+  "quote": "遠いルール（分けすぎ） ／ God Class と長すぎる説明は規則で検出できる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/これから確かめる問い",
+  "rule": "Ⅰ-1",
+  "quote": "神ファイルと分けすぎのしきい値",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/これから確かめる問い",
+  "rule": "Ⅰ-1",
+  "quote": "階層の深さ）をいくつにするか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/これから確かめる問い",
+  "rule": "Ⅰ-5-(2)-エ",
+  "quote": "文ごとの F1 72 %、段落の点数の F1 24 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/これから確かめる問い",
+  "rule": "Ⅰ-1",
+  "quote": "結束性の低い文章のほうが良いか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "DECOR と CoheSentia は、つながらない理由を結束性、矛盾（consistency）、関連（relevance）に分けた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/要件との対応",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "理由を結束性、矛盾、関連で返させる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "文の順を入れ替えた文章は英語で 9 割近く見分けられ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "LLM が文ごとに前の文脈とのつながりを判定すると F1 は 0.7 前後で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/要件との対応",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "文ごとの判定は F1 0.7 前後、段落全体の点数は F1 0.24",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/これから確かめる問い",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "英語の LLM は文ごとに F1 0.7 前後",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "TextTiling（境目を多めに置く）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "TextTiling（境目を少なめに置く）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/モジュール分割の指標とドキュメントへの当てはめ",
+  "rule": "Ⅱ-2-イ",
+  "quote": "### 神ファイルの検出",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+  "rule": "Ⅱ-2-イ",
+  "quote": "学習したモデルの $P_k$ は 22.13（無作為 53.09）で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "Ⅱ-2-イ",
+  "quote": "（ICC 0.968 対 0.804）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/LLM による一貫性と構造の判定",
+  "rule": "Ⅱ-2-イ",
+  "quote": "GPT-4 と人の QWK 0.78〜0.82",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/要件との対応",
+  "rule": "Ⅱ-4-イ",
+  "quote": "近いルール（万有引力）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/要件との対応",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "検閲の対象（メッセージ）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/標題",
+  "rule": "Ⅲ-2-ア",
+  "quote": "文章のまとまりと、ファイルとディレクトリーへの分け方",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/冒頭",
+  "rule": "Ⅲ-4-イ",
+  "quote": "ここでは、この三つについて先行研究の数値をまとめる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/冒頭",
+  "rule": "Ⅲ-3-イ",
+  "quote": "遠いルールは、文章をまとまりに分け、まとまりの中のつながりを密に、まとまりの間のつながりを疎にする問題で、ソフトウェアのモジュール分割と同じ形をしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/結束性と一貫性",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "指示、省略、代用、接続、語彙的結束性がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/結束性と一貫性",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "詳述、根拠、原因、例示などがある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/結束性と一貫性",
+  "rule": "Ⅲ-3-キ",
+  "quote": "読み手の頭の中の表象の性質",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/結束性と一貫性",
+  "rule": "Ⅲ-3-イ",
+  "quote": "結束性を文章の性質、一貫性を読み手の頭の中の表象の性質と定義し、200 を超える指標を計算する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/理論とモデル",
+  "rule": "Ⅲ-3-イ",
+  "quote": "発話の中心 $C_b(U_n)$ の移り方を continuation、retaining、shifting に分け、この順に好まれるとした（Rule 2）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/理論とモデル",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "文を行、共参照でまとめた対象を列とし、セルに主語 S、目的語 O、その他 X、出現なし – を書く表である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/理論とモデル",
+  "rule": "Ⅲ-3-キ",
+  "quote": "列の中の長さ $k$ の遷移 $t$ の確率で表す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/理論とモデル",
+  "rule": "Ⅲ-3-シ",
+  "quote": "元の文章と文の順を入れ替えた文章を見分ける課題で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+  "rule": "Ⅲ-3-キ",
+  "quote": "Wikipedia の文書での文の単位の F1",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "日本語の entity grid に接続詞、指示表現、語彙的連鎖、「は」の役割を加えた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅲ-3-キ",
+  "quote": "朝日新聞の記事の文の順を無作為に入れ替えた課題で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅲ-3-イ",
+  "quote": "約8割は「談話関係なし」で、専門家3名の Krippendorff の α は 0.861 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/距離",
+  "rule": "Ⅲ-3-キ",
+  "quote": "語彙の連鎖の語の間の距離を調べた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "Ⅲ-3-カ",
+  "quote": "トークン列をブロック $b_1, b_2$ とし、語の頻度 $w$ で類似度を求め、谷の深さで境目を決める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "Ⅲ-3-サ",
+  "quote": "比べた結果は次のとおりである。正解は3名以上が付けた境目で、各読み手と正解の κ の平均は 0.647 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "Ⅲ-3-キ",
+  "quote": "正解の区間の平均の長さの半分",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "Ⅲ-3-キ",
+  "quote": "Wikipedia の目次の節の境目を正解にして",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/まとまりと読み手の理解",
+  "rule": "Ⅲ-3-サ",
+  "quote": "Graesser らは McNamara ら（1996）の結果を、予備知識の少ない読み手は結束性の高い文章で助けられ、予備知識の多い読み手は結束性の隙間から得をする、とまとめている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/まとまりと読み手の理解",
+  "rule": "Ⅲ-3-イ",
+  "quote": "LLM は文の順の乱れで正解率を落とし、関係の薄い文章でもまとまっていれば注意を取られる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/まとまりと読み手の理解",
+  "rule": "Ⅲ-3-シ",
+  "quote": "既存の調査で扱ったもの：宮田ら 2012、Chen ら 2024、Chroma \"Context Rot\"",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Horn は、まとまりを作る性質を「stickiness」と呼び、ラベルが文の間のつなぎの役目を引き受けると述べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅲ-3-ア",
+  "quote": "Dense X Retrieval では、Wikipedia を命題の単位で索引にすると、100 語のパッセージの単位より Recall@20 が平均 +10.1（教師なしの検索器）、+2.7（教師ありの検索器）上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "見出しだけを追えば内容と流れがつかめるようにすること（Ⅲ-2-エ）、結論を最初の段落に置き、具体例や細目は後に置くか別に添えること（Ⅲ-4-イ）、書く前に分量の限度を決めること（Ⅲ-4-オ）を求めている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/凝集度と結合度",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "分け方を見直すべきだとした。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/全体",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "Accidents 90.4 % だった／0.719〜0.725 だった／α は 0.861 だった／κ の平均は 0.647 だった／人は 14.97 だった／適合率は 71 % だった／κ は 0.83 だった／BERT で 0.75 だった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅲ-3-オ",
+  "quote": "God Class を検出する Lanza & Marinescu の規則は、指標としきい値の組で書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅲ-3-オ",
+  "quote": "この規則は人が God Class とした全てのクラスを拾い（再現率 100 %）、適合率は 71 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅲ-3-イ",
+  "quote": "778 件に一つ以上の問題があり、ラベルを付けた2名の κ は 0.83 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/神ファイルの検出",
+  "rule": "Ⅲ-3-キ",
+  "quote": "長さの規則で F1 0.90 で検出できた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/階層の深さと幅",
+  "rule": "Ⅲ-3-シ",
+  "quote": "表の $b \\times d$ は、1階層の項目の数 $b$ と階層の数 $d$ を表す。Larson & Czerwinski の $16 \\times 32$ は、最上位に 16、2階層目に 32 の項目を置いた構造である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "discourse-structure/LLM による一貫性と構造の判定",
+  "rule": "Ⅲ-3-キ",
+  "quote": "LLM のレビューの指摘の適合率は",
+  "action": "修正",
+  "decision": null
+ }
+]

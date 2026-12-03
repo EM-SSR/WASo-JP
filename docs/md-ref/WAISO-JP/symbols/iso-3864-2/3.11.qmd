@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.11 リスク"
+---
+
+<!-- id: 3.11 | standard: ISO 3864-2 | kind: terms | words: 22 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 167–173 -->
+
+**3.11**
+
+**リスク**
+
+危害の発生確率と、その危害の重大さの組合せ。
+
+（出典：ISO/IEC Guide 51:2014 の 3.9 を変更した。）

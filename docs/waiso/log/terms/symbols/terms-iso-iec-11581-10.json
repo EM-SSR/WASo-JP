@@ -1,0 +1,125 @@
+[
+ {
+  "en": "framework",
+  "ja": "フレームワーク",
+  "unit": "toc"
+ },
+ {
+  "en": "rendering",
+  "ja": "レンダリング",
+  "unit": "toc"
+ },
+ {
+  "en": "comprehensibility",
+  "ja": "理解のしやすさ",
+  "unit": "toc"
+ },
+ {
+  "en": "sensitive region",
+  "ja": "感応領域",
+  "unit": "toc"
+ },
+ {
+  "en": "opacity",
+  "ja": "不透明度",
+  "unit": "toc"
+ },
+ {
+  "en": "aspect ratio",
+  "ja": "縦横比",
+  "unit": "toc"
+ },
+ {
+  "en": "metaphor",
+  "ja": "メタファー",
+  "unit": "toc"
+ },
+ {
+  "en": "color coding",
+  "ja": "色の符号化",
+  "unit": "toc"
+ },
+ {
+  "en": "intensity",
+  "ja": "明るさ",
+  "unit": "toc"
+ },
+ {
+  "en": "description attributes",
+  "ja": "記述属性",
+  "unit": "toc"
+ },
+ {
+  "en": "icon registries",
+  "ja": "アイコンの登録簿",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "activation function",
+  "ja": "起動する",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "原文の例の the activation function is performed（起動の機能を実行する）に当たった。ニューラルネットワークの活性化関数ではないので「起動する」と訳した"
+ },
+ {
+  "en": "modality",
+  "ja": "モダリティー",
+  "unit": "3.4"
+ },
+ {
+  "en": "auditory icons",
+  "ja": "聴覚的なアイコン",
+  "unit": "3.4"
+ },
+ {
+  "en": "tactile icons",
+  "ja": "触覚的なアイコン",
+  "unit": "3.4"
+ },
+ {
+  "en": "Blissymbols",
+  "ja": "ブリスシンボル",
+  "unit": "3.9"
+ },
+ {
+  "en": "selection indication",
+  "ja": "選択表示",
+  "unit": "3.13"
+ },
+ {
+  "en": "wiring diagram",
+  "ja": "配線図",
+  "unit": "3.18"
+ },
+ {
+  "en": "grouping boxes",
+  "ja": "グループボックス",
+  "unit": "3.18"
+ },
+ {
+  "en": "grouping",
+  "ja": "グループボックス",
+  "unit": "3.18",
+  "exception": true,
+  "reason": "原文の grouping boxes（GUI のコンテナーの一種）に当たった。アイコンのグループ化の概念ではないので、GUI の部品の名前の「グループボックス」と訳した"
+ },
+ {
+  "en": "audio user interface",
+  "ja": "オーディオユーザーインターフェース",
+  "unit": "3.18"
+ }
+]

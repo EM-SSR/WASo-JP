@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3.8 周波数成分"
+---
+
+<!-- id: 3.8 | standard: ISO 7731 | kind: terms | words: 14 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 161–165 -->
+
+**3.8**
+
+**周波数成分**
+
+信号か暗騒音の、周波数の内容の全体。

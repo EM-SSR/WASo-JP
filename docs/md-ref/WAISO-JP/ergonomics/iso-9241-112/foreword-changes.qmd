@@ -1,0 +1,12 @@
+---
+pagetitle: "ISO 9241-112 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 9241-112 | kind: foreword-changes | words: 34 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 63–68 -->
+
+この第 2 版は、第 1 版（ISO 9241-112:2017）を技術的に改訂したもので、第 1 版を取り消して置き換える。
+
+主な変更点は、次のとおりである。
+
+- 用語及び定義を更新した。
+- 指針を更新した。

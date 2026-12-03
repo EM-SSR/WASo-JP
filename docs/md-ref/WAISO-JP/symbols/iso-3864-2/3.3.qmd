@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.3 危険"
+---
+
+<!-- id: 3.3 | standard: ISO 3864-2 | kind: terms | words: 22 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 103–107 -->
+
+**3.3**
+
+**危険**
+
+避けなければ、死亡又は重傷を招く、差し迫った危険な状況を示すために使うシグナルワード。

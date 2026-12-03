@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF PMI 4.1 C.2 AP203／AP214"
+---
+
+<!-- id: C.2 | standard: CAx-IF PMI 4.1 | kind: body | words: 93 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 4253–4255 -->
+
+### C.2 AP203／AP214
+
+この推奨手順が記述する機能に完全に対応するのは、AP242 だけである。AP203 の第 2 版と AP214 の第 3 版は、意味を持つ PMI の表現に一部対応する。しかし、これらのデータモデルの制限は、厳しすぎると判断された。そのため、CAx-IF は、意味を持つ PMI の表現を AP242 だけで扱うことに合意した。
+
+AP203 の第 2 版と AP214 の第 3 版は、ポリラインによる表示に対応するが、実装に幾つかの大きな違いがある。そのため、ポリラインによる表示は、別のドキュメント「CAx-IF Recommended Practices for Polyline Presentation」のバージョン 2.0 以降で記述する。

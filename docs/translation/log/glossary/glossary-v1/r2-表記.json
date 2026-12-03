@@ -1,0 +1,19 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "glossary/glossary#Cognitive and Learning Disabilities",
+      "quote": "日本の「学習障害」は、読み書きや計算に限った困難（LD）を指すことが多い。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Objective",
+      "quote": "COGA の goal（9回）は「ねらい」と訳し",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    }
+  ]
+}

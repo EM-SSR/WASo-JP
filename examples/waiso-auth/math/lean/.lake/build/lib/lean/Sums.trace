@@ -1,0 +1,30 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["610b5172b3722bbe.olean"],
+  "m": false,
+  "i": "cbf0e1c33d6d2c00.ilean",
+  "c": "17aa8ffc3f49c317.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\.lake\\build\\lib\\lean c:\\Users\\three\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\Sums.lean -o D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\.lake\\build\\lib\\lean\\Sums.olean -i D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\.lake\\build\\lib\\lean\\Sums.ilean -c D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\.lake\\build\\ir\\Sums.c --setup D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\.lake\\build\\ir\\Sums.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["deps",
+   [["sums/Sums:extraDep", [["@sums:extraDep", "00000000000006bb"]]],
+    ["imports", "00000000000006bb"]]],
+  ["libs",
+   [["import dynlibs", "00000000000006bb"],
+    ["package external libraries", "00000000000006bb"],
+    ["module dynlibs", "00000000000006bb"],
+    ["module plugins", "00000000000006bb"]]],
+  ["Lean 4.36.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+   "bd5dd4b1191d6a49"],
+  ["D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\Sums.lean",
+   "c5eb33441ab2773d"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: Sums", "3a74e20b35969481"],
+  ["Package.id?: (some sums)", "6b9d94c8d23479f7"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "d6da6c2832dbb6b0"}

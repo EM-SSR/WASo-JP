@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (56) AI リテラシー"
+---
+
+<!-- id: article-3-56 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 56 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 40–40 -->
+
+- (56) 「AI リテラシー」とは、技能、知識及び理解で、次の二つを可能にするものをいう。一つは、提供者、導入者及び影響を受ける者が、情報に基づいて AI システムを導入することである。もう一つは、それらの者が、AI の機会とリスク、及び AI によって生じる可能性のある危害を認識することである。どちらも、それらの者が、この規則の文脈でのそれぞれの権利と義務を考慮して行う。

@@ -1,0 +1,103 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/lexical-check",
+      "quote": "禁止する語と言い回し、ジャーゴンを検出する方法の調査",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/担当する要件",
+      "quote": "全体の指示書（docs/society/prompts/surveyor.md）の「スキルの要件」のうち",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/担当する要件",
+      "quote": "校正者が近くの語のつながりを読んで、ジャーゴンを指摘する方法を調べる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "外来語と、それを直訳した語との頻度の比は、この検出に使えるか。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "禁止する語と言い回しを、一覧と置き換えの表で検出する方法（制御言語のチェッカー、textlint、prh）では、適合率と再現率はどの程度か。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "（制御言語のチェッカー、textlint、prh）",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "違反の指摘を加える読み方：ルールベースのチェックが見逃した違反を、校正者が指摘に足す構成が当たる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "この構成で、再現率はどれだけ上がり、誤検出はどれだけ増えるか。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "禁止する語を一覧に加える読み方：校正者が一覧に項目を足す運用が当たる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "頻度と親密度の表：現代日本語書き言葉均衡コーパス（BCCWJ）の語彙表、日本語教育語彙表、単語親密度（語にどの程度なじみがあるかを、人が評定した値）",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "$w_t$ は文の $t$ 番目の語、$w_{<t}$ はその前の語の列である。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "検閲の対象（通信、管理システムへの記載、ユーザーのチャットへのメッセージ）の全てに",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "語の珍しさの値は、人の判定でジャーゴンとされた語に、どの程度一致するか。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/既存の調査で扱ったもの",
+      "quote": "次の節で扱った研究は、ファイル名と節を示して参照する。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    }
+  ]
+}

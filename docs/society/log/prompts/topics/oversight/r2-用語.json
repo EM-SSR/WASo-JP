@@ -1,0 +1,47 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+      "quote": "校正者が違反を全て挙げる方針は、見逃しを減らす側の設定に当たる。",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "ルールとコンテクストの二つを渡す場合と、書き手の推論の過程や依頼の経緯も渡す場合を比べる。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "比べる値は、見つけた誤りの割合と、誤った指摘の割合である。",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/監視のコスト",
+      "quote": "見つかった誤りの割合",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+      "quote": "長い文脈の中央にある情報をモデルが使いにくい結果（Liu ら）",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+      "quote": "CriticGPT と prover-verifier game",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    }
+  ]
+}

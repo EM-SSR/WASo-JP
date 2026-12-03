@@ -1,0 +1,79 @@
+---
+title: 部品の良否判定モデルのソフトウェア要求仕様
+legal_owner: WASo-JP
+identification_number: PCHK-SRS
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Requirement specification
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、Python のパッケージ partcheck のソフトウェア要求仕様（成果物 SRS）である。partcheck は、部品の良否判定モデル（以下、PCHK）を作り、動かすパッケージである。システムの要求（PCHK-SYRS の REQ-1〜REQ-16）のうち、ソフトウェアに割り当てた要求を、ソフトウェアの要求（SR-1〜SR-7）にした。この版 A は、PDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | システムの要求 |
+| PCHK-IRD | 部品の良否判定モデルのインターフェース要求ドキュメント | IFR-1〜IFR-5 |
+| PCHK-ARCH | システムの構造 | 要求の割当て |
+| PCHK-TRC | 部品の良否判定モデルのトレース行列 | 要求を検証する試験 |
+| docs/waiso-auth/neuralware/checks.md | 検査に共通する定め | 評価の記録の形 |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| FP32、FP16 | 32 ビットと 16 ビットの浮動小数点数 |
+| JSON、CSV | データを書く形式の名前（JavaScript Object Notation）、値をコンマで区切ったテキストの形式 |
+| SR | ソフトウェアの要求（software requirement）の記号に付ける接頭辞 |
+| UT、IT、VT | 単体試験、結合試験、妥当性確認の試験の記号に付ける接頭辞 |
+| REQ、IFR | システムの要求（requirement）と、インターフェースの要求（interface requirement）の記号に付ける接頭辞 |
+| npy | NumPy が配列を保存するファイルの形式 |
+| PC | パーソナルコンピューター |
+| CPU | 中央処理装置（Central Processing Unit） |
+| PDR | 基本設計レビュー |
+| PCHK と、SYRS ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# ソフトウェアの要求
+
+| 記号 | 要求 | 基になった要求 |
+|---|---|---|
+| SR-1 | partcheck は、学習した重みから、IFR-1〜IFR-3 と IFR-5 を満たす FP32 と FP16 の ONNX のモデルを書き出さなければならない | REQ-1、REQ-12、REQ-13、REQ-14 |
+| SR-2 | partcheck は、ONNX のモデルが出す確率が 0.5 以上の部品を、不良（1）と判定しなければならない | REQ-2 |
+| SR-3 | partcheck は、試験データの判定から、Neuralware の検査が読む形の評価の記録（JSON）を書かなければならない | REQ-3〜REQ-9 |
+| SR-4 | partcheck は、FP32 と FP16 のモデルの出力と、層ごとの入力の活性を、npy の配列に書かなければならない | REQ-10〜REQ-13 |
+| SR-5 | Windows 11、Python 3.12.10、CPU が Intel Core i5-9400 の PC で動かすとき、partcheck は、2,000 件の訓練データの学習を 5 分以内に終えなければならない | REQ-15 |
+| SR-6 | partcheck は、同じ乱数の種から、同じ合成データの CSV と同じ重みの JSON を作らなければならない | REQ-16 |
+| SR-7 | partcheck は、既にある評価の記録のファイルに、上書きしてはならない | 9.5.14 の情報管理の要件 |
+
+# 検証
+
+各ソフトウェアの要求は、試験で検証する。要求と試験の対応は、トレース行列（PCHK-TRC）にある。
+
+| 要求 | 方法 | 試験 |
+|---|---|---|
+| SR-1 | 試験 | IT-1、IT-2、VT-6 |
+| SR-2 | 試験 | IT-3 |
+| SR-3 | 試験 | UT-15〜UT-17、UT-19、UT-21、IT-3、VT-1〜VT-3 |
+| SR-4 | 試験 | UT-18、IT-3、IT-4、VT-4、VT-5 |
+| SR-5 | 試験 | UT-8〜UT-14、VT-7 |
+| SR-6 | 試験 | UT-1〜UT-7、VT-8 |
+| SR-7 | 試験 | UT-20 |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PDR に出す | 例-3 |

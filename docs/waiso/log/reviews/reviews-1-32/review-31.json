@@ -1,0 +1,143 @@
+{
+ "review": 31,
+ "owner": "和訳-1",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/iec-81346-1/catalog-abstract.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "81346 シリーズの国際規格に従うよう、参照指定システムの枠組みの情報モデルを導入した。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての技術分野（例えば、機械工学、電気工学、建設工学、プロセス工学）に適用する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この原則は、システムについての情報の構造化を含む。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "81346 シリーズの国際規格に適合する参照指定システムの枠組みについて、情報モデルを導入した。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このドキュメントは、水平刊行物でもある。",
+     "rule": "Ⅱ-2-イ",
+     "basis": "日常語では言い換えることができない専門用語も多く、そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "全ての技術分野（例えば、機械工学、電気工学、建設工学、プロセス工学）に適用する。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-2"
+   },
+   "reason": "原文は 4 つの分野を括弧の中の例として一文で示している（for example mechanical engineering, electrical engineering, construction engineering, process engineering）。和訳では段落と箇条の数と並びを原文と同じにすることが決まっており（docs/waiso/translation.md の検査「形が同じ」）、箇条書にすると箇条が原文にない 4 個増え、検査に通らない。基-2-(1)-ウ により、原文の形を保つ訳を優先する。",
+   "decision": "認める",
+   "judge_reason": "原文で 4 分野は括弧の中の例として一文で示されており、和訳では原文の段落と箇条の形を保つ必要があるため、Ⅲ-3-ウ の「箇条書を利用するなどして」は箇条書の追加を義務付けるものとは読めず、括弧でまとめた現在の訳文で分かりやすさも保たれているから。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "このドキュメントは、水平刊行物でもある。",
+    "rule": "Ⅱ-2-イ",
+    "basis": "日常語では言い換えることができない専門用語も多く、そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "3-1"
+   },
+   "reason": "原文は「This document is also a horizontal publication」と書くだけで、水平刊行物の説明を持たない。訳文に書くのは原文の内容であり、説明を足すと原文にない内容が加わる（基-2-(1)-ウ）。レビューの手順（docs/translation/standard/review.md）は、用語の説明を求める指摘には説明を用語集の注記の案としてログに残し、訳文は原文のままにすると定めている。注記の案は docs/waiso/log/terms-iec-81346-1.json の horizontal publication の行に書いた。",
+   "decision": "認める",
+   "judge_reason": "対象は和訳で、指摘は原文にない水平刊行物の説明を求めるものだが、訳文に書くのは原文の内容である（基-2-(1)-ウ）ため、説明は訳文に足さず用語集の注記の案に回すとした反論は正しい。"
+  }
+ ]
+}

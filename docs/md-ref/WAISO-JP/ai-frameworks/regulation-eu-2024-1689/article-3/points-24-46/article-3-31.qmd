@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (31) 検証データセット"
+---
+
+<!-- id: article-3-31 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 23 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 45–45 -->
+
+- (31) 「検証データセット」とは、別個のデータセット、又は訓練データセットの一部をいう。分け方は、固定の分割か可変の分割である。

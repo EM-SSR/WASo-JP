@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-210 3.16 ユーザーインターフェース"
+---
+
+<!-- id: 3.16 | standard: ISO 9241-210 | kind: terms | words: 31 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 252–258 -->
+
+**3.16**
+
+**ユーザーインターフェース**
+
+インタラクティブシステムの全ての構成要素（ソフトウェア又はハードウェア）。この構成要素は、ユーザーがインタラクティブシステムで特定のタスクを達成するための情報とコントロールを提供する。
+
+（出典：ISO 9241-110:2006）

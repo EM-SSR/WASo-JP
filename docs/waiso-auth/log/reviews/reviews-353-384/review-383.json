@@ -1,0 +1,285 @@
+{
+ "review": 383,
+ "owner": "語彙の修正 H6 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/math/design-branches.md",
+  "docs/waiso-auth/math/design-branches-tests.md",
+  "docs/waiso-auth/math/design-branches-printers.md",
+  ".work/tarski-mbom/criticality.qmd",
+  ".work/tarski-mbom/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "lean.py（既存の関数 stmt を移す。処理は変えない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "reason": "括弧の中の 2 文目「処理は変えない」は文で終わっているが、句点がない。1 文目には句点を打っているので、同じ括弧の中で扱いが一致しない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての枝の条件の AND をとる（TMB-SYRS の REQ-12）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "reason": "criticality.qmd の略語の表に REQ がなく、本文でも元になった用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$c_0$ は、ソフトウェアの信頼性と安全性の解析（ECSS-Q-ST-80C の 6.2.2.2a）で決定した。解析では、各コンポーネントの欄 reason に記載した故障の影響と、補償の手段を評価した（附属書 D.1）。",
+     "rule": "WF-21（ECSS-Q-ST-80C Rev.2 6.2.2.2a、本文）",
+     "basis": "The supplier shall perform a software dependability and safety analysis of the software products, using the results of system-level safety and dependability analyses, in order to determine the criticality of the individual software components.",
+     "reason": "解析にシステムのレベルの安全性と信頼性の解析の結果を使ったと書いていない。重大度 III も仮説にとどまっている。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "ユーザーの依頼と、人間が承認する前のコードの設計の案を置く。ハーネスの変更 H6 の設計のファイルは、docs/waiso-auth/math/design-branches.md である。",
+     "rule": "WI-15（ISO/IEC/IEEE 24765 3.798、知識）",
+     "basis": "without internal conflicts",
+     "reason": "範囲では、このディレクトリーにコードの設計の案を置くと書いている。一方で、同じ段落では設計のファイルを docs に置くと書いている。表「ファイル」にも設計の案のファイルはない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "サーバーは、POST の sha256 と、POST の branch の行の今の文の SHA-256 を照合し",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「の」が 5 回続き、何が何を修飾するのかを読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ディレクトリーには、ユーザーの依頼と、人間が承認する前の重要度の分類の記録の案を置く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「前の重要度の分類の記録の案」と「の」が 4 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ハーネスの変更 H1〜H6 の、重要度の分類の記録の案。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「の」が 5 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "共通の 15 個のケースは、no-record、MissingData、SMT と SOS の文の正規化、API、関数 approve、定数 KERNEL の分岐を実行する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "reason": "一文の中に 6 個の情報が並んでいる。表の一つのセルに、ほかの論点を述べる文と一緒に詰め込まれている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "承認は元の行の辞書を書き換えるので、既存の行は既存の形を保つ。",
+     "rule": "基-2-(2)-ア",
+     "severity": "Minor",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "reason": "「書き換える」から「形を保つ」を導いており、矛盾して読める。辞書のどの欄を書き換えて、どの形を保つのかが示されていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "証明書の JSON は、次の 3 個のキーを有する。値は、SymPy の式の文字列である。",
+     "rule": "基-2-(1)-ア",
+     "severity": "Minor",
+     "basis": "誤りのない正確な文書を作成する。",
+     "reason": "直後の箇条書では、variables は変数の名前の列、hypotheses は多項式の列である。全ての値が SymPy の式の文字列だとする文と食い違う。",
+     "censor": "N"
+    },
+    {
+     "quote": "math-gui を含まない組のコンポーネントは、同じプロセスで実行され、メモリーを共有する。",
+     "rule": "WI-29（ASD-STE100 6.5、知識）",
+     "severity": "Minor",
+     "basis": "Make sure that each paragraph has only one topic.",
+     "reason": "math-gui と math の間の伝搬を述べる段落の最後に、ほかのコンポーネントがメモリーを共有するという別の話題が入っている。そのうえ、この話題を受ける結論は次の段落に「も」で暗に示すだけである。",
+     "censor": "N"
+    },
+    {
+     "quote": "ハーネスの変更 H1〜H6 で、重要度を分類した記録の案",
+     "rule": "Ⅲ-3-シ",
+     "severity": "Minor",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "reason": "「H1〜H6 で」が、「分類した」の手段とも、分類する対象（H1〜H6 で変更するコンポーネント）とも読める。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "以上から、全てのコンポーネントで、欄 separations は空の列である。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。",
+     "reason": "節「分離の手段」の結論が、節の最後の段落で初めて示される。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "関数 stmt(branch, project, name) は、系統の関数を呼ぶ。",
+     "rule": "N-4",
+     "basis": "名前には、省略形や 1 文字より単語を使用する。",
+     "reason": "新しい引数を持つ関数の名前に、単語 statement の省略形 stmt を使用している。この関数は使用する範囲の短い変数ではない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3. 次のコマンドだけを保持する。push か pop があるとき、例外 MissingData を送出する。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "係り受けの関係がある語は、近くに置くと関係が分かりやすい。同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "reason": "「次のコマンド」と箇条書の間に push と pop の別の文が入っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "Math の受理の式 $\\alpha(x)$ は、主張 $x$ の各枝に、テストの合格、文の承認、文の SHA-256 の一致の 3 条件を求め、全ての枝の条件の AND をとる（TMB-SYRS の REQ-12）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "3 個の条件を 1 文に並べたうえ、中止法の「求め、」で別の論点を続けている。",
+     "censor": "N"
+    },
+    {
+     "quote": "承認した後に、コンポーネントを src/WAISO-harness/criticality.qmd に追加する",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "承認する人と追加する人の主語がなく、誰が何をするのか読み取れない。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# ハーネスの変更 H6 の、系統ごとの形式の文の出力",
+     "rule": "Ⅲ-2-ア",
+     "basis": "Ⅲ-2-ア：報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+     "reason": "ほかの 2 個のファイルの標題には「設計」「試験の設計」とあるが、このファイルの標題には文書の性格を示す言葉がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "guard.md の形 B の集合 $\\mathcal{A}_h$ も変えない。",
+     "rule": "基-2-(1)-エ",
+     "basis": "基-2-(1)-エ：関係法令等を適宜参照できるように、別のページやリンク先に別途示す。",
+     "reason": "guard.md にリンクがなく、「参照するドキュメント」の表にも載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 2026-12-01 | 最初の版 |",
+     "rule": "WI-15",
+     "basis": "WI-15（ISO/IEC/IEEE 24765 3.798、知識）：without internal conflicts",
+     "reason": "design-branches-tests.md と design-branches-printers.md の変更の履歴には、design-branches.md の節を移したとある。しかし、design-branches.md の変更の履歴には「最初の版」しかなく、記録が食い違う。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": "関数 stmt(branch, project, name) は、系統の関数を呼ぶ。",
+    "rule": "N-4",
+    "basis": "名前には、省略形や 1 文字より単語を使用する。",
+    "reason": "新しい引数を持つ関数の名前に、単語 statement の省略形 stmt を使用している。この関数は使用する範囲の短い変数ではない。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "4-1"
+   },
+   "reason": "stmt は、既存のコードの関数の名前である。design-branches.md の表「枝ごとの文の出力」の Lean の行と、節「モジュールの変更」の printers/ の行は、既存の関数 stmt を printers/lean.py に移し、処理を変えないと規定する。また、記号 $\\mathrm{stmt}(t)$ は、TMB-SYRS と checks.md「math-theorems」が定義した形式の文の記号で、関数の名前はこの記号に対応する。このドキュメントは既存の識別子を記述する設計であり、名前を変えると、既存のコード、checks.md、TMB-SYRS の記号との対応が崩れる。N-4 は新しく付ける名前の規則であり、既存の識別子を記述する文には該当しない。",
+   "decision": "認める",
+   "judge_reason": "design-branches.md の printers/ の行（「既存の関数 stmt を移す。処理は変えない。」）と design-branches-printers.md の範囲（「既存の関数 stmt の処理のまま」）から、stmt は既存のモジュールの関数の名前で、記号 $\\mathrm{stmt}$ にも対応することが対象のファイルで確かめられるので、ここで新しい名前を付ける N-4 の指摘は当たらない。"
+  }
+ ]
+}

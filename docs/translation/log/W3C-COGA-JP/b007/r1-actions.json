@@ -1,0 +1,317 @@
+[
+ {
+  "unit": "design-guide/objective-1/make-each-step-clear",
+  "rule": "基-2-(1)-ウ",
+  "quote": "パンくずリスト、「ここまでの経路」ボタン、見出しを用意し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "基-2-(1)-ウ",
+  "quote": "新しいデザインのメタファーを簡単には覚えられず、記憶にとどめておくこともできない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "基-2-(1)-ウ",
+  "quote": "規定である WCAG [WCAG22] には含められなかったバリアや、ほかの方法では対処されない可能性があるバリアに対処することを意図している。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+  "rule": "基-2-(1)-ウ",
+  "quote": "アイコンだらけでごちゃごちゃした、文字の詰まったページ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-2",
+  "rule": "基-2-(1)-ア",
+  "quote": "多くのテキストを読まなくても見分けられるようにする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "Ⅰ-3",
+  "quote": "デザインとデザインのプロセスのアクセシビリティを高めるための",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "Ⅰ-3",
+  "quote": "コンテンツのアクセシビリティを高められることがある",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅰ-6-ク",
+  "quote": "WAI-ARIA のオーサリングのベストプラクティス [wai-aria-practices-1.2]",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅰ-4-カ",
+  "quote": "覚えにくい3つ目のページに進むと",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅰ-4-カ",
+  "quote": "ウェブサイトにある2つの送信ボタンが",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅰ-4-カ",
+  "quote": "ページにレベル2の見出しが6つある。そのうち4つは Times New Roman で、2つは Helvetica でスタイルを付けてある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅰ-4-カ",
+  "quote": "3つのページに送信ボタンがある。1つはフォームの一番上に、1つは一番下に、1つはサイドバーに置かれている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "コントロールに一般的なスタイルを使う（例えば、リンクに下線を引く）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "（例えば、リンクをクリックすると、そのページに移動する）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "（境界を付ける例として、ヘルプのアイコンがある）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "（リンクの文字の色は、サイトのリンクではないテキストには使わない）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅰ-4-カ",
+  "quote": "例えば、2つのスクロールバーを近くに置かない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅰ-4-カ",
+  "quote": "コンテンツを2つのページに分ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅰ-4-カ",
+  "quote": "2つ目の検索ボックスは、蔵書目録を検索する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅰ-4-カ",
+  "quote": "ページの1つのセクションに、スクロールバーが必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅰ-4-カ",
+  "quote": "ある1つのセクションのためのコントロールなのに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+  "rule": "Ⅰ-4-カ",
+  "quote": "それぞれ1つの意味だけを伝えるものにし",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "デザインとデザインのプロセスのアクセシビリティを高めるための",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "自分が選べる選択肢",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "自分が選べる選択肢",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-each-step-clear",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "選んだ選択肢を、コンテンツを隠したり表示したりするコントロール（アコーディオンなど）の中に置く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "自分が選べる選択肢",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "コントロールを見分け、理解し、使うことが簡単にできるようにする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "サイト全体を検索する検索ボックス",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "Ⅲ-3-シ",
+  "quote": "デザインとデザインのプロセスのアクセシビリティを高めるための、実践的な指針を示す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1",
+  "rule": "Ⅲ-3-オ",
+  "quote": "そうすると、起こり得るアクションの結果をユーザーが理解しやすくなり、混乱も減らせる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-purpose-of-your-page-clear",
+  "rule": "Ⅲ-3-オ",
+  "quote": "記憶や注意に障害のある人のほか、加齢に伴う物忘れや注意欠陥（多動性）障害（AD(H)D）のために気が散りやすい人も含まれる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅲ-3-オ",
+  "quote": "このユーザーは、このサイトでは買物ができず、情報を提供しているだけだと思うかもしれない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅲ-3-キ",
+  "quote": "ナビゲーションの仕組みとアイコンについての、プラットフォーム（オペレーティングシステム）ごとのユーザーインターフェースのデザイン",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅲ-3-オ",
+  "quote": "一度覚えた要素は、サイト全体で使うべきである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅲ-3-オ",
+  "quote": "覚えにくい3つ目のページに進むと、認知負荷が大きくなりすぎ、タスクを完了できなくなる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅲ-3-シ",
+  "quote": "これには、テキストのブロック、アイコン、画像、箇条書の並べ方も含まれる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-each-step-clear",
+  "rule": "Ⅲ-3-オ",
+  "quote": "複数のステップからなるプロセスでは、次のものを示すことが含まれる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅲ-3-シ",
+  "quote": "似たコントロールと動きが少し違うだけでも、毎回使い方を覚え直さなければならないユーザーもいる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅲ-3-シ",
+  "quote": "標準的なボタンのデザイン（立体的な長方形）を使い、標準的なユーザーのアクションに対応し、押されたときにそれが分かりやすいボタン。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅲ-1-オ",
+  "quote": "完全に分かりやすく、曖昧さがないものにするべきである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅲ-3-シ",
+  "quote": "コントロールと関係するセクションを、境界線やほかの視覚的な手掛かりで囲むと、分かりやすくなる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅲ-3-シ",
+  "quote": "このボックスは、分かりやすい境界線で囲まれ、背景の色が違い、「蔵書目録」という見出しの付いたセクションの中にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅲ-3-キ",
+  "quote": "サイトのメインのナビゲーションの右上にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "重要なテキスト、見出し、メディアのセクション、「お問い合わせ」ボタン、「ヘルプ」ボタンの隣に、一般的なアイコンを置く。",
+  "action": "反論",
+  "decision": "却下"
+ }
+]

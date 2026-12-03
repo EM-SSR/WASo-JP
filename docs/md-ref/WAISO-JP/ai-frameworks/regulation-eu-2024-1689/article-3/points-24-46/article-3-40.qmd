@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (40) 生体分類システム"
+---
+
+<!-- id: article-3-40 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 40 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 18–18 -->
+
+- (40) 「生体分類システム」とは、自然人を、その生体データに基づいて特定のカテゴリーに割り当てることを目的とする AI システムをいう。ただし、ほかの商業のサービスに付随し、客観的な技術上の理由で厳密に必要なものは除く。

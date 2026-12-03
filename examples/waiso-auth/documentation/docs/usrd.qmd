@@ -1,0 +1,124 @@
+---
+title: charcount の取扱説明書
+type: 記述
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-USRD
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 取扱説明書
+document_status: Preliminary
+maturity: Preliminary
+---
+
+# 範囲
+
+この説明書は、コマンド `charcount` の使い方を記載する。`charcount` は、テキストファイルの行数と文字数を出力する。読み手は、端末でコマンドを実行できる技術者である。
+
+この説明書は、`charcount` の版 A の動作を記載する。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-SYRS`（`syrs.qmd`） | charcount の要求仕様 | 動作の要求 |
+| `CHARCOUNT-STYP`（`styp.qmd`） | charcount のドキュメントの書き方の方針 | 文と表記の規則 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| UTF-8 | Unicode の文字を 1〜4 バイトで表す符号化の方式（Unicode Transformation Format, 8-bit） |
+| CR、LF | 改行の制御文字。復帰（Carriage Return）と改行（Line Feed） |
+
+# 表記
+
+次のものは、等幅の書体で記載する。
+
+- コマンド
+- ファイルのパス
+- コマンドが出力する文字列
+
+例で行頭にある `$` は、端末が入力を待つことを表す記号（プロンプト）である。`$` は入力しない。
+
+# 要約
+
+`charcount` は、UTF-8 のテキストファイルを読み込み、ファイルごとに 1 行を出力する。行には、行数と文字数とパスを、タブで区切って記載する。読み込めないファイルがあると、`charcount` は誤りを出力する。そのときの終了の状態は 1 である。
+
+# 実行する環境
+
+`charcount` を実行するには、Python 3.12 以上が必要である。標準のライブラリーのほかに、インストールするパッケージはない。
+
+`charcount` の本体は、ファイル `charcount/charcount.py` である。このパスは、`examples/waiso-auth/documentation/` からの相対パスである。
+
+# 使い方
+
+次の形で、`charcount` を実行する。
+
+```
+$ python charcount.py [-l | -c] FILE [FILE ...]
+```
+
+`FILE` には、計数するファイルのパスを 1 個以上指定する。`charcount` は、指定した順にファイルを読み込む。
+
+次の例では、`charcount/samples/` のディレクトリーでコマンドを実行する。
+
+```
+$ python ../charcount.py greeting.txt
+2	9	greeting.txt
+```
+
+`greeting.txt` は、「こんにちは」と「世界」の 2 行から成るファイルである。各行の終わりに、LF の改行がある。文字数 9 は、7 個の文字と 2 個の改行の和である。
+
+# オプション
+
+オプションは、`-l` と `-c` の 2 個である。2 個のオプションは、同時に指定できない。オプションごとの出力する値は、次の表のとおりである。
+
+| オプション | 出力する値 |
+|---|---|
+| `-l`、`--lines` | 行数とパス |
+| `-c`、`--chars` | 文字数とパス |
+| 指定しない | 行数、文字数、パス |
+
+`-l` を指定した例は、次のとおりである。
+
+```
+$ python ../charcount.py -l greeting.txt
+2	greeting.txt
+```
+
+# 計数の方法
+
+`charcount` は、ファイルを UTF-8 で読み込む。改行の文字は変換しない。
+
+行数は、Python の `str.splitlines` が返す要素の数である。最後の行に改行がなくても、その行を 1 行として計数する。
+
+文字数は、Unicode の符号位置の数である。改行の文字も計数する。CR と LF の 2 文字から成る改行は、2 文字として計数する。
+
+# 誤りと終了の状態
+
+`charcount` は、終了するときに、次の表の終了の状態を返す。
+
+| 終了の状態 | 条件 | 出力 |
+|---|---|---|
+| 0 | 全てのファイルを計数した | ファイルごとに 1 行 |
+| 1 | 指定したファイルの中に、ないファイルか、UTF-8 で読み込めないファイルがあった | 読み込めた各ファイルの 1 行と、読み込めない各ファイルの誤りの行 |
+| 2 | オプションか引数の指定に誤りがあった | 使い方と誤りの行。ファイルは読み込まない |
+
+誤りの行の出力先は、標準エラー出力である。誤りの行の形は、`charcount: パス: 理由` である。読み込めないファイルがあっても、`charcount` は残りのファイルを計数する。
+
+ファイルがないときの例は、次のとおりである。
+
+```
+$ python ../charcount.py missing.txt
+charcount: missing.txt: [Errno 2] No such file or directory: 'missing.txt'
+```
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

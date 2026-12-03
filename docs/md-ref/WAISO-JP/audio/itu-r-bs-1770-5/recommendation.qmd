@@ -1,0 +1,13 @@
+---
+pagetitle: "ITU-R BS.1770-5 勧告の題名"
+---
+
+<!-- id: recommendation | standard: ITU-R BS.1770-5 | kind: body | words: 17 | source: docs/sources/standards/design/audio/itu-r-2023-bs-1770-5-loudness-true-peak-1.md 行 10–16 -->
+
+## 勧告 ITU-R BS.1770-5
+
+**音声の番組ラウドネスとトゥルーピーク音声レベルを測定するアルゴリズム**
+
+（課題 ITU-R 135-2/6）
+
+（2006-2007-2011-2012-2015-2023）

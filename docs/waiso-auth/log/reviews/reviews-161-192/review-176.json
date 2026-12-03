@@ -1,0 +1,653 @@
+{
+ "review": 176,
+ "owner": "用語集-1",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/glossary/design-ergonomics.md",
+  "docs/md-ref/WAISO-JP/glossary/design-accessibility.md",
+  "docs/md-ref/WAISO-JP/glossary/design-color-symbols.md",
+  "docs/md-ref/WAISO-JP/glossary/design-audio.md",
+  "docs/md-ref/WAISO-JP/glossary.md",
+  "docs/md-ref/WAISO-JP/glossary/README.md",
+  "docs/md-ref/WAISO-JP/glossary/lifecycle.md",
+  "docs/md-ref/WAISO-JP/glossary/documents.md",
+  "docs/md-ref/WAISO-JP/glossary/simulation-nasa.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "与えた音と同じ大きさに聞こえる 1 000 Hz の基準の音",
+     "rule": "Ⅰ-4-イ",
+     "basis": "四桁以上の数は三桁ごとにコンマで区切って書く。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "色を知覚させる、眼に入る放射を指す。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表にない漢字（表外漢字）や漢字が表にあっても採用されていない音訓は、原則として用いない。「眼」の訓「め」は常用漢字表にない。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "主にすい体が働く、正常な眼の視覚を指す。",
+     "rule": "Ⅰ-1",
+     "basis": "漢字が表にあっても採用されていない音訓は、原則として用いない。「眼」を「め」と読ませる箇所で、design-accessibility.md の薄明視と暗所視の行にも同じ書き方がある。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "図記号と背景の輝度率の差を、大きいほうの輝度率で割った値",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。比較の「ほう」は「方」で書け、仮名で書く例外に当たらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "標本の間に起きうる値も含めた",
+     "rule": "Ⅲ-1-エ",
+     "basis": "文語の名残に当たる言い方は、分かりやすい口語体に言い換える。「うる」は文語の「得」の形である。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "COGA の用語集の control の訳語「コントロール」に合わせた。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。COGA の元の用語が design-ergonomics.md と design-accessibility.md のどこにもない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO/CIE 11664-1（CIE 測色用標準観測者）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。CIE の元の用語が design-color-symbols.md と design-accessibility.md にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "その値は Programme Loudness Level と呼び、単位は LUFS である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。LUFS の元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "W3C の WCAG 2.2 の用語集（Glossary）の項。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。WCAG の元の用語が design-accessibility.md と glossary.md にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "GPS の基本原則、幾何公差、データム、普通仕様の語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。glossary.md には GPS の元の用語がなく、日常の GPS（位置の測定）と取り違えやすい（Ⅱ-4-ウ）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "製品データの交換と PMI の用語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。README.md には PMI の元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ASME の VVUQ の規格",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。README.md には ASME と VVUQ の元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Design の 4 本の表のうち、次の 12 行は、既にある規格の訳文で別の意味に使われていた。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。別の意味に使われていたのは英語の語で、表の「行」ではない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の用語は、ほかのファイルの行の「概念の番号」の列に、Design の規格の箇条を足した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「用語は」を主語に読むと、「足した」と呼応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の用語は、ほかのファイルの行の「概念の番号」の列に、この規格の箇条を足した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「用語は」が「足した」と呼応しない。また、8 本の規格を対象にするファイルなので、「この規格」がどの規格を指すか分からない（Ⅲ-3-サ：指示語は指示される内容の近くに置く）。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "対象は、人間とシステムのインタラクションを定めた ISO 9241 の 6 本と、ユーザーインターフェースのアイコンを定めた ISO/IEC 11581-10 の用語である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「の用語」が両方に掛かるのか、対象が「ISO 9241 の 6 本」と「11581-10 の用語」なのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製造業者の意図か、ユーザーの期待と違う結果になる、ユーザーの行為か行為の欠如を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「か」が「製造業者の意図」と「ユーザーの期待」を並べるのか、「製造業者の意図」と「期待と違う結果」を並べるのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間とシステムのほかの要素との相互作用を理解する科学と、その知識を設計に使う専門職を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「人間とシステム」の、ほかの要素とも、「人間」と「システムのほかの要素」とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAIC の WCAG 2.2 の訳の用語集の『状態 (state)』と同じ語にした。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「の」が 4 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "W3C の WCAG 2.2 の用語集（Glossary）の項。WCAG 2.2 の和訳で訳す、三つの達成基準が使う項である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。「三つの達成基準」とするが、表の箇条の列は 1.4.3、1.4.6、1.4.11、1.4.12、2.5.8 の五つの達成基準を挙げている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WCAG 2.2 の和訳で訳す、三つの達成基準が使う項である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「和訳で訳す」が「達成基準」に掛かるのか「項」に掛かるのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 29845 3.1.9、IEC 60617 販売ページの概要",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。glossary.md と design-color-symbols.md は documents.md の graphical symbol の行の「概念の番号」の列に ISO 22727 3.1 を足したと書くが、この行の列には ISO 22727 がない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 24500 の operation と、ISO 24501 と ISO 24503 の consumer product は、[design-ergonomics.md](design-ergonomics.md) の行で訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。design-ergonomics.md の consumer product の行の箇条は「ISO 9241-11 3.1.3、ISO 24503 2.1」で、ISO 24501 を挙げていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "障害のある人が、参加のため、心身の機能と活動を守り、支え、訓練し、測り、代えるため、機能障害、活動制限、参加制約を防ぐために使う製品を指す。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "一文が長くなると、その構造は複雑になりやすい。三つの目的と、その中の動詞と名詞の列挙を一文に入れ、どの語がどの目的に属するかが読み取りにくい（Ⅲ-3-ウ：三つ以上の情報を並べるときには、箇条書を利用する）。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "実際のものか肯定のものがないこと、又はその反対を示すことを指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「ないこと」が「実際のもの」と「肯定のもの」の両方に掛かるのか、「又はその反対」が何の反対なのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製品の動作を中断し、続ける前にユーザーが異常を直す必要があることを知らせる報知音を指す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「中断し」の主語が、報知音とも製品ともユーザーとも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ラジオ、テレビ、ほかの電子メディアで示す、独立した音声と映像か音声だけの項目を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「音声と映像か音声だけ」は、「音声と（映像か音声だけ）」とも「（音声と映像）か音声だけ」とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "繰り返しの試行で決めた割合の正しい検出の反応が得られる音圧レベルから、基準等価しきい値音圧レベルを引いた値を指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「割合の正しい検出の反応」で「の」が続き、修飾の係り方も読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "暗騒音の音響の性質と、聴覚保護具、難聴、ほかのマスキングの効果を考える。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「考える」の主語が書かれておらず、誰が何を考えるのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 測色と安全標識の用語",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題には、主題となる案件を示す言葉を入れる。ファイルは ISO 22727 の案内用図記号など、安全標識でない図記号の語も扱い、本文の対象も「安全標識と図記号」と書くが、標題に図記号がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "英語の列の括弧と、JIS の訳語の確かめ方は、[design-ergonomics.md](design-ergonomics.md) と同じである。",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。Design の 4 本の表に共通の決め方が、人間工学の語の表のファイルに置かれていて、ほかの 3 本はそこを参照している。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "照らし方は、[design-ergonomics.md](glossary/design-ergonomics.md) の冒頭に書いた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。照らし方の節は design-ergonomics.md の冒頭になく、4 番目の位置にあり、参照の案内が実際と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [simulation-nasa.md](simulation-nasa.md) | NASA-STD-7009B の略語と定義の用語 |",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。用語の表のファイルの一覧が glossary.md と glossary/README.md の両方にあり、中身の書き方も二つの表で違う。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "単位はホンである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（ラウドネスレベルの単位 phon の表記は「フォン」で、「ホン」は日本で騒音レベルに使われた別の単位を指す）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このレベルは、暗騒音の音響の性質と、聴覚保護具、難聴、ほかのマスキングの効果を考慮して決める。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「の効果」が並べた語の全てに係るのか、「ほかのマスキング」だけに係るのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "その値は Programme Loudness Level と呼び、単位は LUFS",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 9241-11 では、人か機械が作る物品を指し、サービスとは並べて書く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（「並べて書く」の主語と、何を並べるのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「規格、推奨手順、ガイダンスの構成の語」の節には、this document の行が 3 行ある。3 行は、規格、CAx-IF（CAx Implementor Forum）の推奨手順、米国食品医薬品局（FDA。Food and Drug Administration）のガイダンスのそれぞれを指す",
+     "rule": "基-2-(2)-イ",
+     "basis": "正確に誤りなく書こうという意識が強いと、持っている詳細な情報までを全て詰め込もうとしてしまいがちである。（ファイルの一覧の表のセルに、個別の行の詳細を書いている）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "COGA（認知と学習の障害のある人への配慮を書いた W3C のドキュメント）の用語集の、User Need の訳語「ユーザーニーズ」に合わせた。",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "むやみに使用しないようにし、必要な場合には文書内で用法を統一して使う。（同じファイルの WCAG 2.2 の行は WAIC の訳語を『』で引き、COGA の訳語は「」で引いていて、外部の用語集の訳語を引く括弧が統一されていない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "FDA の 2016 年と 2023 年のガイダンス",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（README.md では FDA の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAx-IF の推奨手順 4 本",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（README.md では CAx-IF の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "WCAG 2.2 の用語集と、アクセシビリティーの用語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（README.md では WCAG の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "18 ポイント以上か、14 ポイント以上の太字のテキストを指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「太字の」が 14 ポイントだけに係るのか、18 ポイントにも係るのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間とシステムのインタラクションとアイコンの用語",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「と」が三つの語をどう並べているかが分からない。「人間」「システムのインタラクション」「アイコン」の三つを並べたとも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "治療か屈折矯正の後も、視力が 0.3 未満か、視野が狭い、視機能の障害を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「視野が狭い、」で文が切れていて、並立の条件と「視機能の障害」との係り方がはっきりしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "音声アナウンスと暗騒音のオクターブバンドの音圧レベルの差だけで計算する STI を指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。この箇所では「の」が4回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 9241-11 は、product と service を別の語として並べて書く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。glossary.md は、複数の規格の番号を並べた行を同じ概念として扱うとしている。一方、この行の ISO 29845 の product はサービスを含み、ISO 9241-11 の product はサービスと別の物品を指す。違う概念が同じ行に入っていて、glossary.md の記述と食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| 英語 | 訳語 | 種類 | 箇条 | 根拠 | 水準 | 注記 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。glossary.md の「列の意味」と design-ergonomics.md の本文は、この列を「概念の番号」と呼んでいる。しかし、Design の表の見出しは「箇条」で、列の名前が一致しない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "W3C の WCAG 2.2",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。同じファイルでは CIE と WAIC の元の名前を示しているが、W3C は元になった用語を示さずに使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "W3C のドキュメント",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。design-ergonomics.md では、W3C の元になった用語をどこにも示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "M&S は、V&V の領域の外でも、この限界の中なら外挿に使える。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。simulation-nasa.md では、V&V を元の用語（verification and validation）の行より前のこの注記で使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO 3864-4 では、記号は $k$ で、対比色の輝度と安全色の輝度の比を指す。ISO 24502 では、検出する特徴の高い輝度と低い輝度の比を指し、式は注記に三つある。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。（主語「記号は」が述語「比を指す」に続き、次の文では定義と式の所在の二つの論点を一文で述べている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "行は、用語と定義のユニットに、定義まで出た用語である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（「行は」に「用語である」が続き、主語と述語が呼応しない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "番組ラウドネスの値は、Programme Loudness Level と呼ぶ。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（「値は」に他動詞の「呼ぶ」が続き、呼応しない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "緊急の度合いと、危険が人に与える影響で、聴覚の緊急信号、聴覚の緊急避難信号、聴覚の警告信号の三つに分ける。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。（何を三つに分けるのかが省略され、danger signal が何を指すかの記述もない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WCAG 2.2 の行の根拠の列の WAIC は、ウェブアクセシビリティ基盤委員会である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "バージョン 5 では、Design の 28 本の規格と資料の語の表を 4 本足す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Design の規格の用語の表 4 本に共通の決め方",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（design- で始まる 4 本のファイルの冒頭に同じ句がある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "バージョン 5 では、service、stakeholder、system、task、user の 5 行の概念の番号の列に、Design の規格の箇条を足した。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "28 本は、src/WAISO-harness/data/standards.tsv の group が web、ergonomics、color、symbols、accessibility、audio の行である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "色名ごとに定めた、CIE 2° 標準観測者の色度座標 $x$、$y$ と、輝度率か輝度の境界の値を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「境界の値」が色度座標にも係るのか、輝度率か輝度だけに係るのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ドキュメントと線図の語（ISO 29845、ISO 7200、IEC の線図の規格、IPC-2611、IPC-2612）と、規格、CAx-IF（CAx Implementor Forum）の推奨手順、米国食品医薬品局（FDA。Food and Drug Administration）のガイダンスの構成の語",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「構成の語」が規格と推奨手順にも係るのか、ガイダンスだけに係るのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# ドキュメント、線図と規格の構成の語",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 英語 | 訳語 | 種類 | 箇条 | 根拠 | 水準 | 注記 |",
+     "rule": "基-1-(1)-エ",
+     "basis": "一つの文書の中で、同じ用語に幾つもの表記が混在することのないようにする",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### バージョン 2 で選んだ訳語の理由",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| audibility | 聞き取りやすさ | 優先 | ISO 24504 3.10、ISO 24501 3.3 | 新規。 | 無料 | ISO 24504 では、音声アナウンスの語を、聞き手が認識できる度合いを指す。 |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 145,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「層間剝離」は、バージョン 2 で人間が承認した glossary.md の既存の文で、今回の作業では書き換えていない。delamination の JIS の訳語の候補として挙げた語で、積層板の層の間が離れることを指す、プリント配線板の技術者に通じる技術用語である。この文は、JIS C 5603 の本文で訳語を確かめたら訳語を変える、という判断の根拠なので、語を替えると意味が変わる。",
+   "decision": "認める",
+   "judge_reason": "glossary.md 自体が「積層板の層の間が離れる意味を表す訳語には、「層間剝離」もある」と同じ文の中で語の意味を書いていて、この語は JIS C 5603 の本文と照らすときの訳語の候補なので、ほかの語に替えると「JIS の訳語が「層間剝離」なら訳語を変える」という判断の根拠が成り立たなくなる。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 145,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-2"
+   },
+   "reason": "S1-1 と同じ箇所の同じ語である。「層間剝離」は、バージョン 2 で人間が承認した glossary.md の既存の文で、今回の作業では書き換えていない。delamination の JIS の訳語の候補として挙げた、プリント配線板の技術者に通じる技術用語である。語を替えると、JIS の訳語を照らす判断の根拠の意味が変わる。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の delamination の節は「層間剝離」を JIS C 5603 で確かめる訳語の候補として名指ししていて、ほかの語に替えると照らす対象の語が変わるので、この箇所では語そのものを書く必要がある。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "| [simulation-nasa.md](simulation-nasa.md) | NASA-STD-7009B の略語と定義の用語 |",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。用語の表のファイルの一覧が glossary.md と glossary/README.md の両方にあり、中身の書き方も二つの表で違う。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-33"
+   },
+   "reason": "二つの一覧は役割が違い、どちらも消せない。glossary.md の一覧は、用語集の索引である。tools/check/terms.py は、glossary.md からリンクしたファイルだけを用語の表として読む（terms.py の glossary_files）。そのため、表のファイルへのリンクは glossary.md に要る。glossary/README.md は、ディレクトリーごとに README を置く構造の規則で求められる、ディレクトリーの説明で、design-rules.md のような表を持たないファイルも挙げる。二つの一覧はバージョン 2 から両方にあり、今回は両方に同じ 4 本（README には design-rules.md も）を足しただけである。",
+   "decision": "認める",
+   "judge_reason": "G-1 は 1 ファイルに一つの主題を書くことを求めるルールであり、対象のファイルを読むと、glossary.md は用語集の索引として、glossary/README.md はディレクトリーの説明として、それぞれ一つの主題を持つので、一覧が二つのファイルにあることや書き方の違いは G-1 違反の根拠にならない（ただし、反論が挙げた terms.py の glossary_files と、ディレクトリーごとに README を置く規則は、対象のファイルに書かれておらず、判定の根拠にしていない）。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "「規格、推奨手順、ガイダンスの構成の語」の節には、this document の行が 3 行ある。3 行は、規格、CAx-IF（CAx Implementor Forum）の推奨手順、米国食品医薬品局（FDA。Food and Drug Administration）のガイダンスのそれぞれを指す",
+    "rule": "基-2-(2)-イ",
+    "basis": "正確に誤りなく書こうという意識が強いと、持っている詳細な情報までを全て詰め込もうとしてしまいがちである。（ファイルの一覧の表のセルに、個別の行の詳細を書いている）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-5"
+   },
+   "reason": "指摘の箇所は、バージョン 4 で人間が承認した glossary.md の documents.md の行で、今回の作業では書き換えていない。このセルの this document の 3 行の説明は、バージョン 4 の変更点（this document を概念ごとの 3 行に分けたこと）に対応する、承認済みの記述である。用語集の承認済みの内容を変えるには、バージョンを上げる人間の承認が要る（glossary.md の冒頭）。今回のバージョン 5 の案の対象は Design の語の追加であり、この記述の変更は対象の外である。",
+   "decision": "却下",
+   "judge_reason": "ファイルの一覧のセルに this document の 3 行の内訳を書くのは、documents.md と「バージョン 4 の変更点」の節に既にある副次的な情報を詰め込んだもので基-2-(2)-イ の指摘は正しく、このセルを人間がバージョン 4 で承認したことは glossary.md の「バージョン 4 の変更点」の表（変えた行は用語の表の 5 行だけ）に書かれておらず、バージョン 5 も承認待ちなので、案に直しを含めることはできる。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "### バージョン 2 で選んだ訳語の理由",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-17"
+   },
+   "reason": "glossary.md の主題は、用語集の決め方の一つである。冒頭に書いたとおり、このファイルには「対象の語、訳語の選び方、列の意味、バージョン」の 4 点を書き、用語の表は glossary/ に分けた。「バージョン 2 で選んだ訳語の理由」の節は、「訳語の選び方」の節の下位の節で、決定 10 の選び方を個別の語（interface、delamination、vertical fill、peel strength）に当てた理由を書く。訳語の選び方の一部なので、別の主題ではない。この節は今回の作業で書き換えていない。",
+   "decision": "認める",
+   "judge_reason": "glossary.md は冒頭で書く範囲を「対象の語、訳語の選び方、列の意味、バージョン」の 4 点と示していて、「バージョン 2 で選んだ訳語の理由」はそのうち「訳語の選び方」の節の下にあり、決定 10 の選び方を interface、delamination、vertical fill、peel strength に当てた理由を書いた部分なので、別の主題とは言えず F-3 の指摘は当たらない。"
+  }
+ ]
+}

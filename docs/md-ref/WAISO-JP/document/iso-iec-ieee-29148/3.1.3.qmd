@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.3 ベースライン"
+---
+
+<!-- id: 3.1.3 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 30 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 93–96 -->
+
+### 3.1.3
+
+**ベースライン**
+
+構成品目の正式に承認したバージョンで、媒体にかかわらず、構成品目のライフサイクルの特定の時点で正式に指定し、固定したもの。
+
+（出典：ISO/IEC/IEEE 15288:2015 の 4.1.10）

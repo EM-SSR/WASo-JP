@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 3864-4 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 3864-4 | kind: foreword-changes | words: 19 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 58–58 -->
+
+この規格と ISO 3864-1:— は、ISO 3864-1:2002 を取り消して置き換える。この 2 本の規格は、取り消した規格の内容を技術的に改訂したものである。

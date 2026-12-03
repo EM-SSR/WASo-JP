@@ -1,0 +1,12 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "書き手が起動した校正者による監視で、校正者の独立性はどの条件で保たれるか。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.5 内部照明式安全標識"
+---
+
+<!-- id: 3.5 | standard: ISO 3864-4 | kind: terms | words: 16 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 113–117 -->
+
+**3.5**
+
+**内部照明式安全標識**
+
+必要なときに、内部の光源で照らす安全標識。

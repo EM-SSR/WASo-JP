@@ -1,0 +1,29 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7.5 全周と全面の指示子"
+---
+
+<!-- id: 7.5 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 121 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 552–565 -->
+
+### 7.5 全周と全面の指示子
+
+全周か全面の指示子は、表題欄かほかの仕様に書いたものと異なるパラメーターを要する表面を定める。この指示子は、除去加工の指示子の後に付ける。
+
+#### 7.5.1 全周（A）
+
+表面性状のアノテーションの指示で、プロセスの指示子の後に付ける。
+
+SRFAPAA\w1.6\n0.8\w\w\w0.8
+
+#### 7.5.2 全周でない（N）
+
+Unicode 文字列には、「N」を含めることが望ましい。「N」がない場合の扱いは、次のとおりである。最後の位置の文字が A 以外の文字であるか、最後の位置に文字がなければ、全周でないと解釈する。
+
+SRFMRRN\w1.6\n0.8\w\w0.8
+
+#### 7.5.3 全面（AOS）
+
+SRFAPAAOS\w\w\wTXT\u0.8/Ra 1.6\u
+
+SRFAPA\w\w\wTXT2.5/Ry 0.5
+
+APA の後にテキストがないことは、表面仕上げが全面でないことを示す。

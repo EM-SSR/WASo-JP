@@ -1,0 +1,19 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "次の三種類に分けて調べる",
+      "rule": "Ⅰ-4-ア",
+      "basis": "横書きでは、算用数字を使う。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "三種類の方法をローカルで動かすと",
+      "rule": "Ⅰ-4-ア",
+      "basis": "横書きでは、算用数字を使う。",
+      "severity": "Minor"
+    }
+  ]
+}

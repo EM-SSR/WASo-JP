@@ -1,0 +1,682 @@
+[
+  {
+    "en": "Abstract",
+    "ja": "要約",
+    "unit": "toc"
+  },
+  {
+    "en": "Status of This Document",
+    "ja": "このドキュメントの位置付け",
+    "unit": "toc"
+  },
+  {
+    "en": "Guidance",
+    "ja": "ガイダンス",
+    "unit": "toc"
+  },
+  {
+    "en": "Layers of Guidance",
+    "ja": "ガイダンスの階層",
+    "unit": "toc"
+  },
+  {
+    "en": "Supporting Documents",
+    "ja": "補うドキュメント",
+    "unit": "toc"
+  },
+  {
+    "en": "Perceivable",
+    "ja": "知覚可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Text Alternatives",
+    "ja": "テキストによる代替",
+    "unit": "toc"
+  },
+  {
+    "en": "Non-text Content",
+    "ja": "非テキストコンテンツ",
+    "unit": "toc"
+  },
+  {
+    "en": "Time-based Media",
+    "ja": "時間依存メディア",
+    "unit": "toc"
+  },
+  {
+    "en": "Prerecorded",
+    "ja": "収録済み",
+    "unit": "toc"
+  },
+  {
+    "en": "Audio-only",
+    "ja": "音声専用",
+    "unit": "toc"
+  },
+  {
+    "en": "Video-only",
+    "ja": "映像専用",
+    "unit": "toc"
+  },
+  {
+    "en": "Captions",
+    "ja": "キャプション",
+    "unit": "toc"
+  },
+  {
+    "en": "Sign Language",
+    "ja": "手話",
+    "unit": "toc"
+  },
+  {
+    "en": "Adaptable",
+    "ja": "適応可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Distinguishable",
+    "ja": "判別可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Contrast (Minimum)",
+    "ja": "コントラスト（最低限）",
+    "unit": "toc"
+  },
+  {
+    "en": "Contrast (Enhanced)",
+    "ja": "コントラスト（高度）",
+    "unit": "toc"
+  },
+  {
+    "en": "Non-text Contrast",
+    "ja": "非テキストのコントラスト",
+    "unit": "toc"
+  },
+  {
+    "en": "Text Spacing",
+    "ja": "テキストの間隔",
+    "unit": "toc"
+  },
+  {
+    "en": "Reflow",
+    "ja": "リフロー",
+    "unit": "toc"
+  },
+  {
+    "en": "Operable",
+    "ja": "操作可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Navigable",
+    "ja": "ナビゲーション可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Seizures",
+    "ja": "発作",
+    "unit": "toc"
+  },
+  {
+    "en": "Flashes",
+    "ja": "せん光",
+    "unit": "toc"
+  },
+  {
+    "en": "Threshold",
+    "ja": "しきい値",
+    "unit": "toc"
+  },
+  {
+    "en": "Input Modalities",
+    "ja": "入力モダリティー",
+    "unit": "toc"
+  },
+  {
+    "en": "Target Size (Minimum)",
+    "ja": "ターゲットのサイズ（最低限）",
+    "unit": "toc"
+  },
+  {
+    "en": "Target Size (Enhanced)",
+    "ja": "ターゲットのサイズ（高度）",
+    "unit": "toc"
+  },
+  {
+    "en": "Understandable",
+    "ja": "理解可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Readable",
+    "ja": "読みやすさ",
+    "unit": "toc"
+  },
+  {
+    "en": "Predictable",
+    "ja": "予測可能",
+    "unit": "toc"
+  },
+  {
+    "en": "Input Assistance",
+    "ja": "入力支援",
+    "unit": "toc"
+  },
+  {
+    "en": "Accessible Authentication",
+    "ja": "アクセシブルな認証",
+    "unit": "toc"
+  },
+  {
+    "en": "Robust",
+    "ja": "堅ろう性",
+    "unit": "toc"
+  },
+  {
+    "en": "Compatible",
+    "ja": "互換性",
+    "unit": "toc"
+  },
+  {
+    "en": "Parsing (Obsolete and removed)",
+    "ja": "構文解析（廃止し、削除した）",
+    "unit": "toc"
+  },
+  {
+    "en": "Normative Requirements",
+    "ja": "規定の要件",
+    "unit": "toc"
+  },
+  {
+    "en": "Accessibility-Supported",
+    "ja": "アクセシビリティーサポーテッド",
+    "unit": "toc"
+  },
+  {
+    "en": "Non-Interference",
+    "ja": "非干渉",
+    "unit": "toc"
+  },
+  {
+    "en": "Conformance Claims",
+    "ja": "適合性の表明",
+    "unit": "toc"
+  },
+  {
+    "en": "Statement of Partial Conformance",
+    "ja": "部分適合性の表明",
+    "unit": "toc"
+  },
+  {
+    "en": "Third Party Content",
+    "ja": "第三者のコンテンツ",
+    "unit": "toc"
+  },
+  {
+    "en": "Glossary",
+    "ja": "用語集",
+    "unit": "toc"
+  },
+  {
+    "en": "Change Log",
+    "ja": "変更履歴",
+    "unit": "toc"
+  },
+  {
+    "en": "Acknowledgments",
+    "ja": "謝辞",
+    "unit": "toc"
+  },
+  {
+    "en": "Enabling funders",
+    "ja": "資金を提供した団体",
+    "unit": "toc"
+  },
+  {
+    "en": "References",
+    "ja": "参考文献",
+    "unit": "toc"
+  },
+  {
+    "en": "Informative references",
+    "ja": "参考として引用した文献",
+    "unit": "toc"
+  },
+  {
+    "en": "Web Content Accessibility Guidelines",
+    "ja": "Web Content Accessibility Guidelines",
+    "unit": "abstract"
+  },
+  {
+    "en": "guidelines",
+    "ja": "ガイドライン",
+    "unit": "abstract"
+  },
+  {
+    "en": "web content",
+    "ja": "ウェブコンテンツ",
+    "unit": "abstract"
+  },
+  {
+    "en": "accessible",
+    "ja": "アクセシブル",
+    "unit": "abstract"
+  },
+  {
+    "en": "success criteria",
+    "ja": "達成基準",
+    "unit": "abstract"
+  },
+  {
+    "en": "W3C Recommendation",
+    "ja": "W3C 勧告",
+    "unit": "abstract"
+  },
+  {
+    "en": "WG",
+    "ja": "作業部会（WG）",
+    "unit": "abstract"
+  },
+  {
+    "en": "photosensitivity",
+    "ja": "光過敏性",
+    "unit": "abstract"
+  },
+  {
+    "en": "deafness",
+    "ja": "ろう",
+    "unit": "abstract"
+  },
+  {
+    "en": "hearing loss",
+    "ja": "難聴",
+    "unit": "abstract"
+  },
+  {
+    "en": "blindness",
+    "ja": "全盲",
+    "unit": "abstract"
+  },
+  {
+    "en": "learning disabilities",
+    "ja": "学習障害",
+    "unit": "abstract"
+  },
+  {
+    "en": "user need",
+    "ja": "ユーザーニーズ",
+    "unit": "abstract"
+  },
+  {
+    "en": "deprecate",
+    "ja": "非推奨にする",
+    "unit": "abstract"
+  },
+  {
+    "en": "Guideline",
+    "ja": "ガイドライン",
+    "unit": "1.4"
+  },
+  {
+    "en": "foreground",
+    "ja": "前景",
+    "unit": "1.4"
+  },
+  {
+    "en": "background",
+    "ja": "背景",
+    "unit": "1.4"
+  },
+  {
+    "en": "Success Criterion",
+    "ja": "達成基準",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "Level",
+    "ja": "レベル",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "visual presentation",
+    "ja": "視覚的な提示",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "Incidental",
+    "ja": "付随的なもの",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "Logotypes",
+    "ja": "ロゴタイプ",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "inactive",
+    "ja": "アクティブでない",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "author",
+    "ja": "コンテンツ制作者",
+    "unit": "1.4.11"
+  },
+  {
+    "en": "adjacent color",
+    "ja": "隣接する色",
+    "unit": "1.4.11"
+  },
+  {
+    "en": "Graphical Objects",
+    "ja": "グラフィカルオブジェクト",
+    "unit": "1.4.11"
+  },
+  {
+    "en": "markup language",
+    "ja": "マークアップ言語",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "Line height",
+    "ja": "行の高さ",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "Letter spacing",
+    "ja": "文字の間隔",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "tracking",
+    "ja": "トラッキング",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "Word spacing",
+    "ja": "単語の間隔",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "font size",
+    "ja": "フォントサイズ",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "scripts",
+    "ja": "文字体系",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "Note",
+    "ja": "注記",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "Exception",
+    "ja": "例外",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "legibility",
+    "ja": "判読しやすさ",
+    "unit": "1.4.12"
+  },
+  {
+    "en": "New",
+    "ja": "新規",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "Undersized targets",
+    "ja": "サイズの足りないターゲット",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "Spacing",
+    "ja": "間隔",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "Equivalent",
+    "ja": "同等",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "Inline",
+    "ja": "インライン",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "User Agent Control",
+    "ja": "ユーザーエージェントのコントロール",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "control",
+    "ja": "コントロール",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "line-height",
+    "ja": "行の高さ（line-height）",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "slider",
+    "ja": "スライダー",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "color picker",
+    "ja": "カラーピッカー",
+    "unit": "2.5.8"
+  },
+  {
+    "en": "anti-aliasing",
+    "ja": "アンチエイリアス",
+    "unit": "glossary-contrast-ratio"
+  },
+  {
+    "en": "font smoothing",
+    "ja": "フォントのスムージング",
+    "unit": "glossary-contrast-ratio"
+  },
+  {
+    "en": "failure",
+    "ja": "不適合",
+    "unit": "glossary-contrast-ratio"
+  },
+  {
+    "en": "halo",
+    "ja": "ハロー",
+    "unit": "glossary-contrast-ratio"
+  },
+  {
+    "en": "border",
+    "ja": "縁取り",
+    "unit": "glossary-contrast-ratio"
+  },
+  {
+    "en": "reference pixel",
+    "ja": "参照ピクセル",
+    "unit": "glossary-css-pixel"
+  },
+  {
+    "en": "density-independent",
+    "ja": "密度に依存せず",
+    "unit": "glossary-css-pixel"
+  },
+  {
+    "en": "viewing distance",
+    "ja": "視距離",
+    "unit": "glossary-css-pixel"
+  },
+  {
+    "en": "visual angle",
+    "ja": "視角",
+    "unit": "glossary-css-pixel"
+  },
+  {
+    "en": "large print",
+    "ja": "大活字",
+    "unit": "glossary-large-scale-text"
+  },
+  {
+    "en": "bold",
+    "ja": "太字",
+    "unit": "glossary-large-scale-text"
+  },
+  {
+    "en": "relative units",
+    "ja": "相対単位",
+    "unit": "glossary-large-scale-text"
+  },
+  {
+    "en": "font metrics",
+    "ja": "フォントのメトリクス",
+    "unit": "glossary-large-scale-text"
+  },
+  {
+    "en": "roman texts",
+    "ja": "ラテン文字のテキスト",
+    "unit": "glossary-large-scale-text"
+  },
+  {
+    "en": "colorspace",
+    "ja": "色空間",
+    "unit": "glossary-relative-luminance"
+  },
+  {
+    "en": "dithering",
+    "ja": "ディザリング",
+    "unit": "glossary-relative-luminance"
+  },
+  {
+    "en": "exponentiation operator",
+    "ja": "べき乗の演算子",
+    "unit": "glossary-relative-luminance"
+  },
+  {
+    "en": "prosody",
+    "ja": "韻律",
+    "unit": "glossary-style-property"
+  },
+  {
+    "en": "braille display",
+    "ja": "点字ディスプレイ",
+    "unit": "glossary-style-property"
+  },
+  {
+    "en": "padding",
+    "ja": "パディング",
+    "unit": "glossary-style-property"
+  },
+  {
+    "en": "style sheets",
+    "ja": "スタイルシート",
+    "unit": "glossary-style-property"
+  },
+  {
+    "en": "programmatically determined",
+    "ja": "プログラムによる解釈が可能な",
+    "unit": "glossary-text"
+  },
+  {
+    "en": "assistive technologies",
+    "ja": "支援技術",
+    "unit": "glossary-user-agent"
+  },
+  {
+    "en": "plug-ins",
+    "ja": "プラグイン",
+    "unit": "glossary-user-agent"
+  },
+  {
+    "en": "media players",
+    "ja": "メディアプレーヤー",
+    "unit": "glossary-user-agent"
+  },
+  {
+    "en": "applet",
+    "ja": "アプレット",
+    "unit": "glossary-user-interface-component"
+  },
+  {
+    "en": "user interface element",
+    "ja": "ユーザーインターフェース要素",
+    "unit": "glossary-user-interface-component"
+  },
+  {
+    "en": "support",
+    "ja": "サポート",
+    "unit": "1.4.12",
+    "exception": true,
+    "reason": "マークアップ言語がスタイルプロパティーに対応していることを表す動詞なので、用語集の support の行（NAFEMS の支援）の訳語「支援」で訳さず、WAIC の訳と COGA の用語集の support の行の「サポート」で訳した"
+  },
+  {
+    "en": "system",
+    "ja": "表記体系",
+    "unit": "1.4.12",
+    "exception": true,
+    "reason": "原文の Writing systems。言語の文字の書き方の体系を指すので、用語集の system の行の訳語「システム」で訳さず、言語学の語「表記体系」で訳した"
+  },
+  {
+    "en": "introduction",
+    "ja": "紹介",
+    "unit": "abstract",
+    "exception": true,
+    "reason": "WCAG Overview が WCAG を紹介することを表す一般の語で、規格の箇条の Introduction ではないので、用語集の introduction の行の訳語「序文」で訳さなかった"
+  },
+  {
+    "en": "include",
+    "ja": "含まない",
+    "unit": "glossary-large-scale-text",
+    "exception": true,
+    "reason": "原文の does not include。原文は否定の does not include なので、用語集の訳語「含む」の否定形「含まない」で訳した"
+  },
+  {
+    "en": "actual size",
+    "ja": "実際のサイズ",
+    "unit": "glossary-large-scale-text",
+    "exception": true,
+    "reason": "ユーザーが見る文字の実際の大きさを指し、GPS の当てはめ外殻形体のサイズではないので、用語集の actual size の行の訳語「当てはめサイズ」で訳さなかった"
+  },
+  {
+    "en": "process",
+    "ja": "処理",
+    "unit": "glossary-relative-luminance",
+    "exception": true,
+    "reason": "色空間でコンテンツを処理することを表す動詞なので、用語集の process の行（名詞のプロセス）の訳語「プロセス」で訳さず、「処理」で訳した"
+  },
+  {
+    "en": "source",
+    "ja": "元",
+    "unit": "glossary-relative-luminance",
+    "exception": true,
+    "reason": "ディザリングの前の元の色と元の段階を指し、用語の項目の出典ではないので、用語集の source の行の訳語「出典」で訳さなかった"
+  },
+  {
+    "en": "volume",
+    "ja": "音量",
+    "unit": "glossary-style-property",
+    "exception": true,
+    "reason": "音声で描画するときの音の大きさを指すので、用語集の volume の行（CAx-IF GVP の体積）の訳語「体積」で訳さなかった"
+  },
+  {
+    "en": "description",
+    "ja": "音声解説",
+    "unit": "toc",
+    "exception": true,
+    "reason": "原文の Audio Description。映像の内容を音声で説明するコンテンツの名前なので、用語集の description の行の訳語「記述」で訳さず、WAIC の訳「音声解説」で訳した"
+  },
+  {
+    "en": "user interaction",
+    "ja": "ユーザーのインタラクション",
+    "unit": "glossary-state",
+    "exception": true,
+    "reason": "原文の user interaction possibilities は、ユーザーが行えるインタラクションを指す。用語集の user-system interaction、user interaction の行の訳語「ユーザーとシステムのインタラクション」は、原文にない「システム」を足すとレビューで指摘されたので、原文のとおり「ユーザーのインタラクション」と訳した"
+  }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "en": "basic terminology",
+  "ja": "基本の用語",
+  "unit": "toc"
+ },
+ {
+  "en": "designations",
+  "ja": "記号",
+  "unit": "toc"
+ },
+ {
+  "en": "magnitude of the tolerance",
+  "ja": "公差の大きさ",
+  "unit": "toc"
+ },
+ {
+  "en": "placement of tolerance interval",
+  "ja": "公差区間の配置",
+  "unit": "toc"
+ },
+ {
+  "en": "fundamental deviation",
+  "ja": "基礎となる許容差",
+  "unit": "toc"
+ },
+ {
+  "en": "writing rules",
+  "ja": "表示の規則",
+  "unit": "toc"
+ },
+ {
+  "en": "reading rules",
+  "ja": "読み方の規則",
+  "unit": "toc"
+ },
+ {
+  "en": "Δ-values",
+  "ja": "Δ の値",
+  "unit": "toc"
+ },
+ {
+  "en": "generics of fits",
+  "ja": "はめあいの総則",
+  "unit": "toc"
+ },
+ {
+  "en": "span of a fit",
+  "ja": "はめあいの範囲",
+  "unit": "toc"
+ },
+ {
+  "en": "ISO system of limits and fits",
+  "ja": "ISO の許容限界及びはめあいの方式",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "toleranced size",
+  "ja": "公差を付けたサイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "former practice",
+  "ja": "以前の慣行",
+  "unit": "toc"
+ },
+ {
+  "en": "standard tolerance grades",
+  "ja": "基本サイズ公差等級",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「グレード」で訳さない。standard tolerance grade は、用語集の standard tolerance grade の行の「基本サイズ公差等級」で訳した"
+ },
+ {
+  "en": "general title",
+  "ja": "総称",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「一般」で訳さない。原文の general title は、規格群の題名の総称を指すので「総称」と訳した"
+ },
+ {
+  "en": "ISO code system",
+  "ja": "ISO コード方式",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "standard tolerance grades",
+  "ja": "基本サイズ公差等級",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「グレード」で訳さない。standard tolerance grade は、用語集の standard tolerance grade の行の「基本サイズ公差等級」で訳した"
+ },
+ {
+  "en": "two parallel opposite surfaces",
+  "ja": "対向する平行な 2 面",
+  "unit": "1"
+ },
+ {
+  "en": "basic concepts",
+  "ja": "基本の概念",
+  "unit": "1"
+ },
+ {
+  "en": "constraints of orientation and location",
+  "ja": "姿勢及び位置の拘束",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「制約」は、ライフサイクルプロセスの語である。GPS の当てはめの拘束は、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した"
+ },
+ {
+  "en": "ISO code system",
+  "ja": "ISO コード方式",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "For the purposes of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of の決まった句に当たった。JIS の形の「この規格で用いる」「〜では」で訳した"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "plain workpiece",
+  "ja": "単純な加工物",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "single features",
+  "ja": "単独形体",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "For the purpose of ISO 286",
+  "ja": "ISO 286 は",
+  "unit": "3.1.1",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of の決まった句に当たった。JIS の形の「この規格で用いる」「〜では」で訳した"
+ },
+ {
+  "en": "technical drawing",
+  "ja": "製図",
+  "unit": "3.1.2",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ },
+ {
+  "en": "SEE",
+  "ja": "参照",
+  "unit": "3.1.4"
+ },
+ {
+  "en": "hole-basis fit system",
+  "ja": "穴基準はめあい方式",
+  "unit": "3.1.4",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "For the purpose of the ISO code system",
+  "ja": "ISO コード方式では",
+  "unit": "3.1.4",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of の決まった句に当たった。JIS の形の「この規格で用いる」「〜では」で訳した"
+ },
+ {
+  "en": "shaft-basis fit system",
+  "ja": "軸基準はめあい方式",
+  "unit": "3.1.6",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "For the purposes of the ISO code system",
+  "ja": "ISO コード方式では",
+  "unit": "3.1.6",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of の決まった句に当たった。JIS の形の「この規格で用いる」「〜では」で訳した"
+ },
+ {
+  "en": "drawing specification",
+  "ja": "図面の仕様",
+  "unit": "3.2.1"
+ },
+ {
+  "en": "basic size",
+  "ja": "基準寸法",
+  "unit": "3.2.1"
+ },
+ {
+  "en": "size deviations",
+  "ja": "サイズ差",
+  "unit": "3.2.4"
+ },
+ {
+  "en": "reference value",
+  "ja": "基準値",
+  "unit": "3.2.4"
+ }
+]

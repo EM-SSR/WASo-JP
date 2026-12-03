@@ -1,0 +1,205 @@
+[
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "基-2-(1)-ウ",
+  "quote": "実行中のエージェントのコンテクストを、人間が画面で編集できる研究と製品はあるか。メッセージの書き換えと、途中の状態からのやり直しが、作業の結果をどう変えたかを調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+  "rule": "基-2-(1)-ウ",
+  "quote": "可視化は、オーケストレーションに使うチャットのセッションにとっても、オペレーターの人間にとっても、分かりやすく、何より操作しやすいものにする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/管理 GUI",
+  "rule": "基-2-(1)-ウ",
+  "quote": "人間による監視と LLM の相互監視には、チャットの機能ではいくらか不足する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/監視の分担",
+  "rule": "基-2-(1)-ウ",
+  "quote": "依頼の文は「管理UI越しに「部下からも監視される」状態をオーケストレーターに強要する」である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/人間による利用",
+  "rule": "基-2-(1)-ウ",
+  "quote": "人間が読んで操作できる画面にするための設計の指針と、操作しやすさの測り方を扱う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ノードのグループを入れ子にして描く記法を集め、それぞれで作業の進捗をどう分けられるかを調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/管理 GUI",
+  "rule": "基-2-(1)-ウ",
+  "quote": "管理 GUI は、localhost で動く Web アプリである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+  "rule": "Ⅰ-2",
+  "quote": "入れ子になったサブエージェントの呼び出しを、各記法はどう表すか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅰ-2",
+  "quote": "入れ子になったサブエージェントの呼び出しをどう表すか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅰ-2",
+  "quote": "各呼び出しの入力と出力から何を記録し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅰ-2",
+  "quote": "メッセージの書き換えと、途中の状態からのやり直しが",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "mermaid のテキストと JSON の状態の一覧を比べた結果があれば",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅰ-6-ク",
+  "quote": "OpenTelemetry が生成 AI 向けに定めた semantic conventions",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/実行の記録",
+  "rule": "Ⅰ-6-ク",
+  "quote": "IEEE 1849：XES（eXtensible Event Stream。イベントログの規格）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/監視と画面の設計",
+  "rule": "Ⅰ-6-ク",
+  "quote": "ANSI/ISA-101.01-2015：プロセス制御で使う監視画面の規格",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+  "rule": "Ⅱ-3-ア",
+  "quote": "人間がノードリンク図を読める規模を、ノードと辺の数で測った実験の結果も集める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態機械とワークフローの記法",
+  "rule": "Ⅱ-3-ア",
+  "quote": "Harel 1988：higraph（集合の包含とグラフの辺を一つの図で表す記法）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/グラフと階層の描画",
+  "rule": "Ⅱ-3-ア",
+  "quote": "Purchase 1997：辺の交差と読みやすさ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態機械とワークフローの記法",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "OMG（Object Management Group）の BPMN（Business Process Model and Notation）2.0：プールとレーン",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態機械とワークフローの記法",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "OMG の UML（Unified Modeling Language）2.5.1：状態機械の複合状態と領域",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/実行の記録",
+  "rule": "Ⅱ-2-イ",
+  "quote": "W3C（World Wide Web Consortium）の PROV-DM（PROV Data Model）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization",
+  "rule": "Ⅲ-2-ア",
+  "quote": "# エージェントの状態とコンテクストの可視化と操作",
+  "action": "反論",
+  "decision": "却下"
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件",
+  "rule": "Ⅲ-3-サ",
+  "quote": "人間がその画面でコンテクストの供給をグラフィカルに監視し、編集する操作も扱う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件",
+  "rule": "Ⅲ-3-ス",
+  "quote": "グラフィカルに監視し、編集する操作も扱う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件",
+  "rule": "Ⅲ-3-キ",
+  "quote": "人間と LLM の監視の役割の分け方",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い",
+  "rule": "Ⅲ-3-ア",
+  "quote": "OpenTelemetry が生成 AI 向けに定めた semantic conventions（トレースの属性の名前と意味の規約）で、どの属性を記録するかも確かめる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "トレースの属性の名前と意味の規約",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "チャットの画面と状態を一覧する画面では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり",
+  "rule": "Ⅲ-2-カ",
+  "quote": "- 状態機械とワークフローの記法",
+  "action": "修正",
+  "decision": null
+ }
+]

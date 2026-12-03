@@ -1,0 +1,14 @@
+---
+pagetitle: "ISO 9241-125 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 9241-125 | kind: terms | words: 42 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 28–35 -->
+
+## 3 用語及び定義
+
+この規格には、次の用語及び定義を適用する。
+
+ISO 及び IEC は、標準化で使う用語のデータベースを、次のアドレスで管理している。
+
+- http://www.iso.org/obp にある ISO Online browsing platform
+- http://www.electropedia.org/ にある IEC Electropedia

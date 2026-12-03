@@ -1,0 +1,23 @@
+---
+pagetitle: "ISO 286-2 目次"
+---
+
+<!-- id: toc | standard: ISO 286-2 | kind: toc | words: 83 | source: docs/sources/standards/mechanical/gps/iso-2010-286-2-limit-deviations-preview.md 行 10–26 -->
+
+- まえがき
+- 序文
+- 1 適用範囲
+- 2 引用規格
+- 3 基本サイズ公差
+- 4 穴の許容差
+- 5 軸の許容差
+- 6 表 2〜表 32 の表記
+- 附属書 A 穴及び軸の公差区間の図による概観
+  - A.1 穴の公差区間の表現
+  - A.2 軸の公差区間の表現
+- 附属書 B GPS マトリックスモデルとの関係
+  - B.1 一般
+  - B.2 この規格とその使い方に関する情報
+  - B.3 GPS マトリックスモデルでの位置付け
+  - B.4 関連する国際規格
+- 参考文献

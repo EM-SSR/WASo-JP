@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.8 対流"
+---
+
+<!-- id: 1.4.8 | standard: IPC-2152 | kind: terms | words: 25 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 542–544 -->
+
+### 1.4.8 対流
+
+固体と流体又は気体との界面で、両者の温度差によって起こる熱伝達。

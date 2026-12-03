@@ -1,0 +1,156 @@
+[
+ {
+  "unit": "glossary/Autistic",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| Autistic | 自閉スペクトラム症 | … COGA は Autistic people のように、特性を先に置く書き方を選んでいる。訳文では「自閉スペクトラム症の人」と訳す。別名の autism spectrum disorder、ASD、autism も、この訳語で訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/control",
+  "rule": "基-2-(1)-ウ",
+  "quote": "制御や主導権の意味の control は、名詞も動詞も「制御」と訳す（WAIC の 1.4.2 音声の制御）。stay in control のような箇所がこれに当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/directions",
+  "rule": "基-2-(1)-ア",
+  "quote": "COGA の directions は、主に目的地までの道案内を指す（Provide Help with Directions）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Anxiety Disorders",
+  "rule": "基-2-(1)-ア",
+  "quote": "DSM-5（米国精神医学会の精神疾患の診断・統計マニュアル 第5版）の日本精神神経学会による病名は「不安症／不安障害」である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Voice User Interfaces、VUI",
+  "rule": "基-2-(1)-ア",
+  "quote": "user の訳語「ユーザー」と、docs/translation/standard/units.md の「インターフェース」の表記に合わせた。",
+  "action": "反論",
+  "decision": "却下"
+ },
+ {
+  "unit": "glossary/glossary#Cognitive and Learning Disabilities",
+  "rule": "Ⅰ-6-ク",
+  "quote": "日本の「学習障害」は、読み書きや計算に限った困難（LD）を指すことが多い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Objective",
+  "rule": "Ⅰ-1",
+  "quote": "COGA の goal（9回）は「ねらい」と訳し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/learning-disability",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "| learning disability | 学習障害 | WAIC の訳を使う（…）。 | Cognitive and Learning Disabilities の注記と同じ地域差がある。 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/cognitive-disability",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "| cognitive disability | 認知障害 | WAIC の訳を使う（…）。 | 医学の「認知障害」は、認知症などで認知機能が下がった状態を指すことが多い。COGA の定義は、この語の意味が地域によって違うとしている。 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/adaptation-adapt",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "| adaptation、adapt | 適応 | WAIC の訳を使う（…）。 | ユーザーが自分の必要に合わせて、コンテンツや表示を変えることを指す。 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/control",
+  "rule": "Ⅱ-3-エ",
+  "quote": "制御や主導権の意味の control は、名詞も動詞も「制御」と訳す（WAIC の 1.4.2 音声の制御）。stay in control のような箇所がこれに当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅲ-3-サ",
+  "quote": "WAIC（ウェブアクセシビリティ基盤委員会）による WCAG（Web Content Accessibility Guidelines）2.2 の訳に訳語がある語は、その訳語を使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Anxiety Disorders",
+  "rule": "Ⅲ-3-サ",
+  "quote": "DSM-5（米国精神医学会の精神疾患の診断・統計マニュアル 第5版）の日本精神神経学会による病名は「不安症／不安障害」である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/cognitive disability",
+  "rule": "Ⅲ-3-サ",
+  "quote": "COGA の定義は、この語の意味が地域によって違うとしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/working memory",
+  "rule": "Ⅲ-3-オ",
+  "quote": "心理学ではカタカナでも呼ぶ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Mild Cognitive Impairment、MCI",
+  "rule": "Ⅲ-3-イ",
+  "quote": "COGA の定義は、加齢に伴う物忘れと認知症の間の段階とみなされることがあるとし、MCI の人の多くは認知症にならないとも書いている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Help Users Understand What Things are and How to Use Them",
+  "rule": "Ⅲ-3-キ",
+  "quote": "ユーザーが、ものが何であるかと、その使い方を理解できるようにする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Help Users Find What They Need",
+  "rule": "Ⅲ-3-エ",
+  "quote": "必要なものをユーザーが見つけられるようにする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/page",
+  "rule": "Ⅲ-3-キ",
+  "quote": "COGA の PDF のテキストでは、page の 219 回のうち web page は 27 回である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/site",
+  "rule": "Ⅲ-3-キ",
+  "quote": "COGA の PDF のテキストでは、site の 187 回のうち web site は 68 回である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/interruptions",
+  "rule": "Ⅲ-3-オ",
+  "quote": "WAIC の WCAG 2.2 の訳は「割込み」と書く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/interruptions",
+  "rule": "Ⅲ-3-イ",
+  "quote": "「割込み」は「公用文における漢字使用等について」が送り仮名を省くとする語に入っていないので、「送り仮名の付け方」の本則の「割り込み」を選んだ。",
+  "action": "修正",
+  "decision": null
+ }
+]

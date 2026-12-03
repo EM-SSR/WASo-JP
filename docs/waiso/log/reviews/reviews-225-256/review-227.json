@@ -1,0 +1,249 @@
+{
+ "review": 227,
+ "owner": "和訳-8",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/toc.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.2.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.4.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.5.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.6.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一般警告標識は、ISO 7010-W001 として標準化し、登録している。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "製品安全標識、補足安全情報、ハザードの重大度パネルのうち、一つ以上を組み合わせて、一つの長方形のラベルに置いたもの。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は combination of ... and/or ... on one rectangular label で、「一つ以上」の数の条件はない。また、一つだけでは「組み合わせ」にならず、意味が変わる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 3864-2 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "製品安全標識、補足安全情報、ハザードの重大度パネルの組合せを、一つの長方形のラベルに置いたもの。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文の and/or は、どの組合せでもよいことを表す。訳文は三つを読点で並べただけなので、三つ全てを組み合わせる意味に読める。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "危険な物質と調剤の輸送に使う安全ラベル",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "日常では別の意味で使われる語は、混同を避けるようにする。「調剤」は日常では薬を調合する意味で使う。原文の preparations（混合物）と取り違えやすい。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "製品安全標識、補足安全情報、ハザードの重大度パネルの組合せを、一つの長方形のラベルに置いたもの。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文の and/or は、三つの要素のうち一部だけの組合せも含む。訳文の並べ方では、三つ全てを組み合わせる意味に読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この第 2 版は、第 1 版（ISO 3864-2:2004）を取り消して置き換えるもので、その内容を技術的に改訂した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。（「第 2 版は」に「改訂した」が係り、何が改訂されたのかが分かりにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規格に盛り込んだ設計の原則は、ISO の全ての専門委員会と、製品安全ラベルを設計する全ての人が使うことを意図している。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（「原則は」が「意図している」の主語になり、原則が意図する主体に読める）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 3864-2 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「目次」なのに、本文の唯一の見出しは「検査のスクリプト」で、標題と呼応していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "製品安全標識、補足安全情報、ハザードの重大度パネルの組合せを、一つの長方形のラベルに置いたもの。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の and/or が訳に出ておらず、三つの要素が全てそろう組合せとも読め、どれかを組み合わせればよいという原文の意味が変わる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "押しつぶしのハザード",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。（「潰」は常用漢字表にあり、訓「つぶす」も表にある。用語集の assembly.md も「潰れるボール」と漢字で書いている。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO 7010 は、一般警告標識を ISO 7010-W001 として標準化し、登録している。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文は The general warning sign is standardized/registered as ISO 7010-W001. という主語のない受け身の文で、主語の「ISO 7010 は」は原文にない。規格が自ら登録する意味になり、原文の「W001 として標準化／登録されている」から意味がずれる。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "D.4 複合製品安全ラベルを使うときの決め方",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "安全に関わる問題を提起する可能性のある全ての業界の、全ての製品に適用する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "危険な物質と混合物の輸送に使う安全ラベル",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO 3864-2 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-2"
+   },
+   "reason": "エディターの報告では、この指摘は toc.qmd にある見出しか一文（「≪注意≫ この設定を変えると…」など）が標題と呼応しないことによる。その文は、訳文のファイル docs/md-ref/WAISO-JP/symbols/iso-3864-2/toc.qmd にない（ファイルは pagetitle と ID のコメントと目次の箇条だけである）。pagetitle「ISO 3864-2 目次」は、ファイルの中身（目次）と呼応している。また、原文の目次のユニットには見出しがなく、訳文に「目次」の見出しを足すと、structure.py が見出しの数の外れ（原文 0、訳文 1）を出す。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には見出しがなく、中身は目次の箇条だけなので標題「ISO 3864-2 目次」と食い違う見出しはそもそもなく、指摘が根拠にした文もファイルにないため、Ⅲ-2-オ の「標題と見出しを呼応させる」に反するところは見当たらない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "pagetitle: \"ISO 3864-2 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「目次」なのに、本文の唯一の見出しは「検査のスクリプト」で、標題と呼応していない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-6"
+   },
+   "reason": "指摘が挙げる見出し「検査のスクリプト」は、訳文のファイル docs/md-ref/WAISO-JP/symbols/iso-3864-2/toc.qmd にない。ファイルは pagetitle、ID のコメント、目次の箇条だけで、見出しは一つもない。pagetitle「ISO 3864-2 目次」は、ファイルの中身（目次）と呼応している。2 回目の同じ指摘 2-2 への反論も認められた。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には指摘が挙げる見出し「検査のスクリプト」はなく、見出しのない目次の箇条だけで構成されており、pagetitle「ISO 3864-2 目次」は中身と呼応しているため、Ⅲ-2-オ 違反という指摘は事実に反する。"
+  }
+ ]
+}

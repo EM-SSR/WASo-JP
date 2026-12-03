@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 22081 3.2 普通サイズ仕様"
+---
+
+<!-- id: 3.2 | standard: ISO 22081 | kind: terms | words: 46 | source: docs/sources/standards/mechanical/gps/iso-2021-22081-general-specifications-preview.md 行 98–104 -->
+
+### 3.2
+
+**普通サイズ仕様**
+
+製品技術ドキュメンテーション（TPD）に指示したサイズの仕様（長さに関わるサイズの仕様又は角度サイズの仕様）のうち、個別仕様でないもの。
+
+注記 1：長さに関わるサイズの仕様は、ISO 14405-1 で定める。角度サイズの仕様は、ISO 14405-3 で定める。

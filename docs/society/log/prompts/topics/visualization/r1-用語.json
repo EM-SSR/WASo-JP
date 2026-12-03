@@ -1,0 +1,47 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+      "quote": "人間がノードリンク図を読める規模を、ノードと辺の数で測った実験の結果も集める。",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。（docs/translation/standard/review.md は、技術者が普段使うカタカナ語を Ⅱ-3-ア の定着した外来語として扱うと決めている。この文書は node を「ノード」と外来語で書き、同じ句の edge だけを「辺」に言い換えている。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態機械とワークフローの記法",
+      "quote": "Harel 1988：higraph（集合の包含とグラフの辺を一つの図で表す記法）",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。（edge を「辺」に言い換えている。文書のほかの箇所ではノードを外来語で書いている。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/グラフと階層の描画",
+      "quote": "Purchase 1997：辺の交差と読みやすさ",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。（edge を「辺」に言い換えている。同じ分野の手掛かりの Sugiyama・Misue 1991 と Ghoniem ら 2004 の説明では「ノード」と外来語で書いている。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態機械とワークフローの記法",
+      "quote": "OMG（Object Management Group）の BPMN（Business Process Model and Notation）2.0：プールとレーン",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。（BPMN のプールは作業の参加者を、レーンはその中の役割の区切りを表す。技術者がふだん使う「プール」（コネクションプールなど）とは意味が違う。同じ一覧の higraph やワークフローネットには説明が付いている。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態機械とワークフローの記法",
+      "quote": "OMG の UML（Unified Modeling Language）2.5.1：状態機械の複合状態と領域",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。（UML の「領域」（region）は、複合状態の中で並行して動く部分を指す。一般の「領域」は範囲や分野の意味に読まれる。説明がないと、問いの「並行の状態」を表す手掛かりであることが読み取れない。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/実行の記録",
+      "quote": "W3C（World Wide Web Consortium）の PROV-DM（PROV Data Model）",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。（括弧の中は略語を展開しただけで、PROV が何を記録する規格かを書いていない。問いの「誰がどのデータを使い、何を作ったかを記録する規格」に当たることが読み取れない。同じ一覧の XES には「イベントログの規格」と説明が付いている。）",
+      "severity": "Minor"
+    }
+  ]
+}

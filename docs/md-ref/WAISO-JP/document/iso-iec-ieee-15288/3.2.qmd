@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.2 取得"
+---
+
+<!-- id: 3.2 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 14 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 24–26 -->
+
+### 3.2
+
+**取得**
+
+システム（3.46）、製品（3.32）又はサービス（3.42）を得るプロセス（3.27）。

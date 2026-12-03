@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.6 全面（AOS）"
+---
+
+<!-- id: 6.6 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 13 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 489–491 -->
+
+### 6.6 全面（AOS）
+
+DIM か FCF の指示子の前に付ける。
+
+AOS\w\FCF\w \w0.05\wA\wB

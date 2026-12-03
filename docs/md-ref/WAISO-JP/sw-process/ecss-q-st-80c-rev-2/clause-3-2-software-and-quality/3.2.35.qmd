@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.35 使用性（品質特性）"
+---
+
+<!-- id: 3.2.35 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 24 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 49–53 -->
+
+**3.2.35**
+
+**使用性（品質特性）**
+
+指定した条件で使うときに、ユーザーがソフトウェアを理解し、習得し、使い、好むことを可能にする、ソフトウェアの能力。

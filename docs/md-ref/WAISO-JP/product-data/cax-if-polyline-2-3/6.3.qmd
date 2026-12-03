@@ -1,0 +1,108 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 6.3 ポリラインのアノテーションに付ける検証用のプロパティー"
+---
+
+<!-- id: 6.3 | standard: CAx-IF Polyline 2.3 | kind: body | words: 1233 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 713–830 -->
+
+### 6.3 ポリラインのアノテーションに付ける検証用のプロパティー
+
+ポリラインのアノテーションは、その性質上、情報の内容の検証が限られる。一度描画すると、その内容についての情報は全て失われるからである。そのため、ポリラインによる表示のために設ける検証用のプロパティーは、主に幾何的なものである。内容の検証のための情報は、特定の Unicode 文字列を使って与えることが可能である。
+
+ポリラインのアノテーションの「アンカー」のエンティティーは、annotation_occurrence か annotation_fill_area_occurrence である。アノテーションが幾つかの部分集合からなるときは、検証用のプロパティーは、それを付けた部分集合の内容と一致していなければならない。
+
+**重要な注記**
+
+draughting_model にプロパティーを付けるときの制限は、ここにも当てはまる。また、AP203e2 と AP214e3 で使うために、似た回避策を提案する。annotation_occurrence か annotation_fill_area_occurrence を、characterized_object と組み合わせた複合インスタンスを作る方法である。
+
+この方法は、現在、上の箇条 6.2 で述べたものと同じ EXPRESS の規則に反する。
+
+この問題も、AP242 で解決済みである。ただし、解決の方法は違う。ここで述べた複合エンティティーは、新しい中間のエンティティー characterized_item_within_representation に置き換わった。実装の詳細は、包括的な PMI の推奨手順のバージョン 3.6 以降を参照する。
+
+**6.3.1 ポリラインの曲線の長さ** 描画したアノテーションの一部が失われていないことを確かめるために、曲線の長さの合計を持つ検証用のプロパティーを定める。曲線の長さの合計は、ポリラインのアノテーションを作る全ての線分と円弧の長さの和である。
+
+**Part 21 の例**
+
+`#100=DRAUGHTING_MODEL('',(#150,#160,#170,#180), #80)); #150=ANNOTATION_PLANE('',(#151),#155,(#200,#220,#240)); #200= 200=(ANNOTATION_OCCURRENCE() CHARACTERIZED_OBJECT(*,*) REPRESENTATION_ITEM('linear dimension')STYLED_ITEM((#201),#205)); #205=GEOMETRIC_CURVE_SET('linear dimension',(#206,#207,#208,#209)); #210=PROPERTY_DEFINITION('pmi validation property','',#205); #211=PROPERTY_DEFINITION_REPRESENTATION(#210,#212); #212=REPRESENTATION('',(#213),#80); #213=MEASURE_REPRESENTATION_ITEM('polyline curve length', POSITIVE_LENGTH_MEASURE(25.4),#50);`
+
+**図 24：ポリラインの曲線の長さを表す、PMI の検証用のプロパティー**
+
+#### 6.3.2 ポリラインの重心
+
+ポリラインのアノテーションの位置を確かめるために、次のアルゴリズムで、アノテーションの重心を計算しなければならない。
+
+- 各ポリラインのアノテーションは、線分と円弧からなる。
+
+- 線分の「重心」は、線分の中点である。
+
+- 円弧の「重心」は、円弧の中心を通る半径の上の、次の位置にある。radius * sin( arc _ angle ) * 2 p
+
+2
+arc _ angle
+
+- 線分と円弧の集合の「重心」は、各線分か円弧の長さを重みにして、全ての要素の重心を合成して求める（立体や面の集合の場合と同様）。
+
+なお、ポリラインの重心を合成するときは、線分と円弧の長さを重みに使う。そのため、ポリラインの曲線の長さとポリラインの重心の検証用のプロパティーは、同時に計算すると、とても効率が良い。
+
+使う方法とファイルの構造は、箇条 6.3.1 でポリラインの曲線の長さのために定めたものと似ている。違うのは、representation に入る項目が cartesian_point であることで、その name は 'polyline centre point' でなければならない。
+
+**属性 property_definition.name**
+
+**推奨する値 'pmi validation property'**
+**representation.name**
+
+**''**
+**cartesian_point.name**
+
+**'polyline centre point'**
+
+**表 4：PMI の検証用のプロパティー「poyline centroid」の属性の値**
+
+**6.3.3 等価な Unicode 文字列** PMI のデータは、一度ポリラインに描画すると、機械が直接読める形ではなくなる。そのため、特に長期保管の文脈では、表示した内容を検証する手段が必要である。そこで、次の検証のプロセスを支えるために、「等価な Unicode 文字列」の検証用のプロパティーを導入する。
+
+- PMI の要素を、Unicode 文字列に変換する。この変換は、設計に使う CAD システムにも、使うデータ交換の規格にもよらない。
+
+Unicode 文字列の定義は、「Unicode String Specification」（改訂版 J）を参照する。このドキュメントは、CAx-IF のウェブサイトの「Joint Testing Information」の下にある。
+
+http://www.cax-if.de/documents/rec_prac_unicode_strings_rev_j_2011-05-25.pdf
+
+- 得られた文字列は、検証用のプロパティーとして annotation_occurrence（の下位の型）に含める。この文字列は、対応する部分集合に入るものと等価な内容を含むものでなければならない。
+
+- 内容を検証するために、ポリラインのデータに文字認識のソフトウェアを適用し、その出力を Unicode 文字列と比べる。
+
+- 文字認識のソフトウェアがより良い結果を出せるように、追加の情報として、元の CAD システムでそのアノテーションに定めたフォントの名前も含めることが望ましい。
+
+STEP での実装は、6.3.1 と 6.3.2 と似ている。name が 'equivalent unicode string' の descriptive_representation_item を使い、その description の属性に Unicode 文字列を持たせる。
+
+**図 25：等価な Unicode 文字列の検証用のプロパティー**
+
+**6.3.4 影響を受ける形状** 内容が完全であることの検証に加えて、PMI の記述がモデルのどの要素に適用されるかも、PMI の定義の重要な部分である。STEP を介した変換の間に形状の位相の定義が変わる例は、数多くある。最もよく知られた例は、円筒が二つの半円筒に分かれることである。そのため、PMI の記述が影響を与える形状は全体として変わらないことを、検証する手段を設けることが重要である。
+
+元の PMI の記述の種類に応じて、「影響を受ける形状」の検証用のプロパティーは、次のどちらかを転送する。
+
+- 面（例えば、平面度の公差が影響を与える面）に関連付けた PMI では、表面積の合計
+
+- 曲線に関連付けた PMI（例えば、寸法）では、曲線の長さの合計
+
+この検証用のプロパティーを定める STEP のファイルの構造は、6.3.1 でポリラインの曲線の長さのために示したものと同じである。違うのは、measure_representation_item の name を 'affected area' か 'affected curve length' にしなければならない点だけである。
+
+注記：PMI のアノテーションは、補助形状の要素、例えば参照平面にも付けることが可能である（対応する推奨手順を参照）。アノテーションと補助形状の間のリンクは、上の箇条 5.3.1 で述べた、アノテーションと部品の形状の間のリンクと同じに働く。
+
+CAD システムには、参照平面と軸を、境界のない（無限の）要素として定めるものもある。そのときは、意味のある結果を出せないので、「影響を受ける形状」の検証用のプロパティーを適用してはならない。
+
+シナリオは二つある。一つ目は、エクスポートするシステムで要素に境界がない場合である。このときは、STEP のファイルに検証用のプロパティーを作ってはならない。二つ目は、次の場合である。エクスポートするシステムでは要素に境界があり、ファイルに検証用のプロパティーを作る。一方、インポートするシステムは、境界のない要素を使い、ファイルに定めた境界を捨てる。このときは、インポートするシステムは、検証用のプロパティーを評価してはならない。
+
+**6.3.5 PMI の検証用のプロパティーを組み合わせた効率の良い実装** 上に述べた PMI の検証用のプロパティーは、どれも、定義に全く同じパターンを使う。そのパターンは、property_definition → property_definition_representation → representation → representation_item である。大きなファイルには、多くの検証用のプロパティーを含むものがある。そうなるのは、特に、多くの PMI のアノテーションが、それぞれ自分のプロパティーの集合を持つときである。このときは、このパターンによって、エンティティー、特に representation がかなりの数になる。これは、システムの性能に影響することがある。
+
+そのため、次のことが合意された。特定の条件の下では、複数の検証用のプロパティーをまとめ、同じ property_definition、property_definition_representation と representation を共有させることが可能である。その結果の構造を、下の図 26 に示す。
+
+検証用のプロパティーは、次の条件を満たすとき、このようなまとめ方が可能である。
+
+- 同じ型である（property_definition.name）
+
+- 同じモデルの要素に付ける（property_definition.definition）
+
+なお、representation.name は空でなければならない。個々の検証用のプロパティーは、それぞれの representation_item.name で区別が可能である。各検証用のプロパティーは、モデルの要素ごとに多くても 1 回しかインスタンス化しないので、これによって曖昧さは生じない。
+
+**図 26：ポリラインによる表示の全ての検証用のプロパティーを、一つのプロパティーにまとめる組合せ**
+
+**Part 21 の例** `#100=DRAUGHTING_MODEL('',(#150,#160,#170,#180), #80)); #150=ANNOTATION_PLANE('',(#151),#155,(#200,#220,#240)); #200= 200=(ANNOTATION_OCCURRENCE() CHARACTERIZED_OBJECT(*,*) REPRESENTATION_ITEM('linear dimension')STYLED_ITEM((#201),#205)); #205=GEOMETRIC_CURVE_SET('linear dimension',(#206,#207,#208,#209)); #210=PROPERTY_DEFINITION('pmi validation property','',#205); #211=PROPERTY_DEFINITION_REPRESENTATION(#210,#212); #212=REPRESENTATION('',(#213,#214,#215,#216),#80); #213=MEASURE_REPRESENTATION_ITEM('polyline curve length', POSITIVE_LENGTH_MEASURE(25.4),#50); #214=CARTESIAN_POINT('polyline centre point', (0.003890,1.298767,17.390785)); #215=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string','DIM\\w\S\X.995-1.005'); #216=DESCRIPTIVE_REPRESENTATION_ITEM('font name','Arial');`

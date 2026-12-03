@@ -1,0 +1,767 @@
+[
+ {
+  "en": "Recommended Practices",
+  "ja": "推奨手順",
+  "unit": "cover"
+ },
+ {
+  "en": "contacts",
+  "ja": "連絡先",
+  "unit": "cover"
+ },
+ {
+  "en": "Services",
+  "ja": "Services",
+  "unit": "cover",
+  "exception": true,
+  "reason": "会社の名前の AFNeT Services に当たった。会社の名前は英字のまま書いた"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "cover",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "computer-aided design",
+  "ja": "コンピューター支援設計",
+  "unit": "1"
+ },
+ {
+  "en": "sustainment",
+  "ja": "維持",
+  "unit": "1"
+ },
+ {
+  "en": "Engineering Product Definition and Related Documentation Practices",
+  "ja": "製品技術定義と関連するドキュメンテーションの実践",
+  "unit": "1"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "document history",
+  "ja": "ドキュメントの履歴",
+  "unit": "1.1"
+ },
+ {
+  "en": "supplier",
+  "ja": "供給者",
+  "unit": "1.1"
+ },
+ {
+  "en": "LOTAR",
+  "ja": "LOTAR",
+  "unit": "1.1",
+  "exception": true,
+  "reason": "団体の名前の LOTAR International に当たった。用語集の注記のとおり、プロジェクトの名前は英字で書いた"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "1.1",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "graphical representation",
+  "ja": "図形による表現",
+  "unit": "2"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI validation property",
+  "ja": "PMI の検証用のプロパティー",
+  "unit": "3.1"
+ },
+ {
+  "en": "graphic PMI",
+  "ja": "図形による表示の PMI",
+  "unit": "3.1"
+ },
+ {
+  "en": "semantic PMI",
+  "ja": "意味を持つ PMI",
+  "unit": "3.1"
+ },
+ {
+  "en": "datum reference frame",
+  "ja": "データム系",
+  "unit": "3.1"
+ },
+ {
+  "en": "escaped",
+  "ja": "エスケープ",
+  "unit": "3.1"
+ },
+ {
+  "en": "worksheet",
+  "ja": "ワークシート",
+  "unit": "3.1"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表示",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "PMI の表示を指す presentation である。用語集の presentation（PMI の表示）の行の「表示」で訳した。「表記」の行は、寸法と単位の書き方の節の見出しの語である"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "flag note",
+  "ja": "旗の注記",
+  "unit": "3.2"
+ },
+ {
+  "en": "Datum Feature Symbol",
+  "ja": "データム記号",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "datum feature symbol の一部に当たった。用語集の datum feature symbol の行の「データム記号」で訳した"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "plain text",
+  "ja": "プレーンテキスト",
+  "unit": "3.3"
+ },
+ {
+  "en": "Associated Least Square Feature",
+  "ja": "最小二乗の当てはめ形体",
+  "unit": "3.3"
+ },
+ {
+  "en": "Associated Minimum Inscribed Feature",
+  "ja": "最小内接の当てはめ形体",
+  "unit": "3.3"
+ },
+ {
+  "en": "Associated Maximum Inscribed Feature",
+  "ja": "最大内接の当てはめ形体",
+  "unit": "3.3"
+ },
+ {
+  "en": "Associated Min/Max Feature",
+  "ja": "最小最大の当てはめ形体",
+  "unit": "3.3"
+ },
+ {
+  "en": "Between",
+  "ja": "区間",
+  "unit": "3.3"
+ },
+ {
+  "en": "Circularity",
+  "ja": "真円度",
+  "unit": "3.3"
+ },
+ {
+  "en": "Conical Taper",
+  "ja": "円すいテーパー",
+  "unit": "3.3"
+ },
+ {
+  "en": "Continuous Feature",
+  "ja": "連続形体",
+  "unit": "3.3"
+ },
+ {
+  "en": "Controlled Radius",
+  "ja": "制御半径",
+  "unit": "3.3"
+ },
+ {
+  "en": "Counterbore",
+  "ja": "深ざぐり",
+  "unit": "3.3"
+ },
+ {
+  "en": "Countersink",
+  "ja": "皿ざぐり",
+  "unit": "3.3"
+ },
+ {
+  "en": "Spotface",
+  "ja": "ざぐり",
+  "unit": "3.3"
+ },
+ {
+  "en": "Dimension Origin",
+  "ja": "寸法の起点",
+  "unit": "3.3"
+ },
+ {
+  "en": "Dynamic Profile",
+  "ja": "動的輪郭",
+  "unit": "3.3"
+ },
+ {
+  "en": "Free State",
+  "ja": "自由状態",
+  "unit": "3.3"
+ },
+ {
+  "en": "Independency",
+  "ja": "独立",
+  "unit": "3.3"
+ },
+ {
+  "en": "Least Material Condition",
+  "ja": "最小実体状態",
+  "unit": "3.3"
+ },
+ {
+  "en": "Max Material Condition、Maximum Material Condition",
+  "ja": "最大実体状態",
+  "unit": "3.3"
+ },
+ {
+  "en": "Projected Tolerance Zone",
+  "ja": "突出公差域",
+  "unit": "3.3"
+ },
+ {
+  "en": "Reciprocity",
+  "ja": "相互依存",
+  "unit": "3.3"
+ },
+ {
+  "en": "Regardless of Feature Size",
+  "ja": "形体のサイズに無関係",
+  "unit": "3.3"
+ },
+ {
+  "en": "Slope",
+  "ja": "勾配",
+  "unit": "3.3"
+ },
+ {
+  "en": "Statistical Tolerance",
+  "ja": "統計的公差",
+  "unit": "3.3"
+ },
+ {
+  "en": "Tangent Plane or Associated Tangent Feature",
+  "ja": "接平面又は接する当てはめ形体",
+  "unit": "3.3"
+ },
+ {
+  "en": "Translation Modifier",
+  "ja": "並進の修飾記号",
+  "unit": "3.3"
+ },
+ {
+  "en": "Unilaterally / Unequally Disposed",
+  "ja": "片側／不均等な配置",
+  "unit": "3.3"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表示",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "PMI の表示を指す presentation である。用語集の presentation（PMI の表示）の行の「表示」で訳した。「表記」の行は、寸法と単位の書き方の節の見出しの語である"
+ },
+ {
+  "en": "Envelope Requirement",
+  "ja": "包絡の条件",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "envelope requirement の一部に当たった。用語集の envelope requirement の行の「包絡の条件」で訳した"
+ },
+ {
+  "en": "Plane",
+  "ja": "接平面",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "幾何公差の Tangent Plane（接平面）を指す。プリント配線板の導体層を指す「プレーン」の行とは別の概念である"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "Datum Feature Symbols",
+  "ja": "データム記号",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "datum feature symbol の一部に当たった。用語集の datum feature symbol の行の「データム記号」で訳した"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "Unicode placeholder character",
+  "ja": "Unicode の代替文字",
+  "unit": "3.5"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "superstring",
+  "ja": "スーパーストリング",
+  "unit": "3.6"
+ },
+ {
+  "en": "field",
+  "ja": "フィールド",
+  "unit": "3.6"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "operation",
+  "ja": "操作",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "文字列をつなぐ操作を指す。品質マネジメントシステムの箇条の見出しの「運用」の行とは別の概念である"
+ },
+ {
+  "en": "operator",
+  "ja": "演算子",
+  "unit": "4"
+ },
+ {
+  "en": "hard carriage return",
+  "ja": "ハードリターン（強制改行）",
+  "unit": "4.3"
+ },
+ {
+  "en": "soft return",
+  "ja": "ソフトリターン",
+  "unit": "4.3"
+ },
+ {
+  "en": "FCF",
+  "ja": "FCF",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "Unicode 文字列の例の中のキーワード FCF に当たった。キーワードは原文のまま書いた"
+ },
+ {
+  "en": "fraction",
+  "ja": "分数",
+  "unit": "4.5"
+ },
+ {
+  "en": "Reference dimension",
+  "ja": "参考寸法",
+  "unit": "5.1"
+ },
+ {
+  "en": "indicator",
+  "ja": "指示子",
+  "unit": "5.1"
+ },
+ {
+  "en": "hexagon",
+  "ja": "六角形",
+  "unit": "5.2"
+ },
+ {
+  "en": "oval",
+  "ja": "長円",
+  "unit": "5.2"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表示",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "PMI の表示を指す presentation である。用語集の presentation（PMI の表示）の行の「表示」で訳した。「表記」の行は、寸法と単位の書き方の節の見出しの語である"
+ },
+ {
+  "en": "Maximum Material Condition",
+  "ja": "最大実体状態",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "Maximum Material Condition の一部に当たった。円の中の Ⓜ が表す最大実体状態を指し、条件の一般の意味とは別の概念である"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "FCF",
+  "ja": "FCF",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "Unicode 文字列の例の中のキーワード FCF に当たった。キーワードは原文のまま書いた"
+ },
+ {
+  "en": "basic dimension",
+  "ja": "理論的に正確な寸法",
+  "unit": "5.3"
+ },
+ {
+  "en": "degree of freedom",
+  "ja": "自由度",
+  "unit": "5.3"
+ },
+ {
+  "en": "Datum Feature Simulator",
+  "ja": "データム形体シミュレーター",
+  "unit": "5.3"
+ },
+ {
+  "en": "balloon",
+  "ja": "バルーン",
+  "unit": "5.4"
+ },
+ {
+  "en": "Enterprise Identification",
+  "ja": "企業の識別",
+  "unit": "5.4"
+ },
+ {
+  "en": "Locator designator",
+  "ja": "位置決めの指示子",
+  "unit": "5.4"
+ },
+ {
+  "en": "FCF",
+  "ja": "FCF",
+  "unit": "5.4",
+  "exception": true,
+  "reason": "Unicode 文字列の例の中のキーワード FCF に当たった。キーワードは原文のまま書いた"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "6",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "composite FCF",
+  "ja": "複合の FCF",
+  "unit": "6.2"
+ },
+ {
+  "en": "segment",
+  "ja": "セグメント",
+  "unit": "6.2"
+ },
+ {
+  "en": "FCF",
+  "ja": "FCF",
+  "unit": "6.5",
+  "exception": true,
+  "reason": "Unicode 文字列の例の中のキーワード FCF に当たった。キーワードは原文のまま書いた"
+ },
+ {
+  "en": "FCF",
+  "ja": "FCF",
+  "unit": "6.6",
+  "exception": true,
+  "reason": "Unicode 文字列の例の中のキーワード FCF に当たった。キーワードは原文のまま書いた"
+ },
+ {
+  "en": "thread",
+  "ja": "ねじ",
+  "unit": "6.7"
+ },
+ {
+  "en": "hole callout",
+  "ja": "穴の指示",
+  "unit": "6.8"
+ },
+ {
+  "en": "chamfer",
+  "ja": "面取り",
+  "unit": "6.8"
+ },
+ {
+  "en": "lay",
+  "ja": "筋目",
+  "unit": "7"
+ },
+ {
+  "en": "roughness",
+  "ja": "粗さ",
+  "unit": "7"
+ },
+ {
+  "en": "waviness",
+  "ja": "うねり",
+  "unit": "7"
+ },
+ {
+  "en": "designator",
+  "ja": "指示子",
+  "unit": "7.4"
+ },
+ {
+  "en": "Angular (X)",
+  "ja": "交差（X）",
+  "unit": "7.6"
+ },
+ {
+  "en": "Circular (C)",
+  "ja": "同心円（C）",
+  "unit": "7.6"
+ },
+ {
+  "en": "Particulate (P)",
+  "ja": "粒子状（P）",
+  "unit": "7.6"
+ },
+ {
+  "en": "Radial (R)",
+  "ja": "放射状（R）",
+  "unit": "7.6"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "7.6",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "8.1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "8.1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "8.2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document（this document の行）",
+  "ja": "この推奨手順",
+  "unit": "8.2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、レビュー 114 の判定（反論 1007 の却下、基-2-(1)-ウ）に従い「この推奨手順」と訳した。用語集の document の行の「ドキュメント」と、this document の行の「この規格」は、訳文に入らない"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表示",
+  "unit": "8.2",
+  "exception": true,
+  "reason": "PMI の表示を指す presentation である。用語集の presentation（PMI の表示）の行の「表示」で訳した。「表記」の行は、寸法と単位の書き方の節の見出しの語である"
+ },
+ {
+  "en": "arrow side",
+  "ja": "矢の側",
+  "unit": "8.2"
+ },
+ {
+  "en": "other side",
+  "ja": "反対側",
+  "unit": "8.2"
+ },
+ {
+  "en": "Field Weld",
+  "ja": "現場溶接",
+  "unit": "8.4"
+ },
+ {
+  "en": "Elementary Weld Symbols",
+  "ja": "溶接記号の基本記号",
+  "unit": "8.7"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表示",
+  "unit": "8.8",
+  "exception": true,
+  "reason": "PMI の表示を指す presentation である。用語集の presentation（PMI の表示）の行の「表示」で訳した。「表記」の行は、寸法と単位の書き方の節の見出しの語である"
+ },
+ {
+  "en": "Backing",
+  "ja": "裏当て",
+  "unit": "8.8"
+ },
+ {
+  "en": "Bevel Butt",
+  "ja": "レ形の突合せ溶接",
+  "unit": "8.8"
+ },
+ {
+  "en": "Fillet",
+  "ja": "すみ肉溶接",
+  "unit": "8.8"
+ },
+ {
+  "en": "Edge",
+  "ja": "へり溶接",
+  "unit": "8.8"
+ },
+ {
+  "en": "Plug",
+  "ja": "プラグ溶接",
+  "unit": "8.8"
+ },
+ {
+  "en": "Overlay",
+  "ja": "肉盛溶接",
+  "unit": "8.8"
+ },
+ {
+  "en": "Toes Blended Smoothly",
+  "ja": "止端を滑らかに仕上げる",
+  "unit": "8.8"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表示",
+  "unit": "toc",
+  "exception": true,
+  "reason": "PMI の表示を指す presentation である。用語集の presentation（PMI の表示）の行の「表示」で訳した。「表記」の行は、寸法と単位の書き方の節の見出しの語である"
+ },
+ {
+  "en": "Datum Feature Symbol",
+  "ja": "データム記号",
+  "unit": "toc",
+  "exception": true,
+  "reason": "datum feature symbol の一部に当たった。用語集の datum feature symbol の行の「データム記号」で訳した"
+ },
+ {
+  "en": "GD&T",
+  "ja": "GD&T",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文が略語の GD&T だけで書く箇所である。略語のまま「GD&T」と書いた。元の用語の「幾何寸法公差」は箇条 1 で示している"
+ },
+ {
+  "en": "validation",
+  "ja": "検証用",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "PMI validation property に当たった。交換を確かめるプロパティーなので、用語集の product-data.md の validation properties の行の「検証用のプロパティー」で訳した。計算モデルの妥当性確認とは別の概念である"
+ },
+ {
+  "en": "DIMENSIONS",
+  "ja": "DIMENSIONS",
+  "unit": "5.4",
+  "exception": true,
+  "reason": "アノテーションの例の文字列 UNLESS OTHERWISE SPECIFIED, ALL DIMENSIONS ARE IN MILLIMETERS に当たった。例の文字列は原文のまま書いた"
+ }
+]

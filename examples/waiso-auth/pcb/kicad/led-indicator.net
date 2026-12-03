@@ -1,0 +1,221 @@
+(export 
+  (version "D")
+  (design
+    (source "led_indicator.py")
+    (date "11/21/2026 02:39 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "..\kicad\led_indicator.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "#FLG01")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "flg01")
+        (field
+          (name "SKiDL Line") "led_indicator.py:61"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6ed7c125-ffa4-5755-a686-cd490c1da8b0"))
+    (comp
+      (ref "#FLG02")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "flg02")
+        (field
+          (name "SKiDL Line") "led_indicator.py:62"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d7635593-a182-5652-9856-e510624bfb3e"))
+    (comp
+      (ref "PF1")
+      (value "Green")
+      (description "Light emitting diode")
+      (footprint "LED_SMD:LED_0805_2012Metric")
+      (fields
+        (field
+          (name "Manufacturer") "Würth Elektronik")
+        (field
+          (name "MPN") "150080VS75000")
+        (field
+          (name "Description") "Light emitting diode")
+        (field
+          (name "Footprint") "LED_SMD:LED_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "pf1")
+        (field
+          (name "SKiDL Line") "led_indicator.py:46"))
+      (libsource
+        (lib "Device")
+        (part "LED"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "414421f7-ccb7-5692-895c-dc308ccaff7a"))
+    (comp
+      (ref "RA1")
+      (value "300Ω")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Manufacturer") "YAGEO")
+        (field
+          (name "MPN") "RC0603FR-07300RL")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ra1")
+        (field
+          (name "SKiDL Line") "led_indicator.py:44"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "03ca136c-01ed-5c0c-8431-d73a90ec8d78"))
+    (comp
+      (ref "XD1")
+      (value "Conn_01x02")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Manufacturer") "Würth Elektronik")
+        (field
+          (name "MPN") "61300211121")
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "xd1")
+        (field
+          (name "SKiDL Line") "led_indicator.py:42"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "5a2fd4d3-71eb-5bf6-8322-ce7948e4dbbe")))
+  (nets
+    (net
+      (code 1)
+      (name "+5V")
+      (class "Default")
+      (node
+        (ref "#FLG01")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "RA1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "XD1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 2)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "#FLG02")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "PF1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "XD1")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 3)
+      (name "LED_A")
+      (class "Default")
+      (node
+        (ref "PF1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "RA1")
+        (pin "2")
+        (pintype "PASSIVE")))))

@@ -1,0 +1,190 @@
+[
+ {
+  "en": "AI Risk Management Framework (AI RMF)",
+  "ja": "AI リスクマネジメントフレームワーク（AI RMF）",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "Executive Summary",
+  "ja": "エグゼクティブサマリー",
+  "unit": "toc"
+ },
+ {
+  "en": "Framework",
+  "ja": "フレームワーク",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "AI actor",
+  "ja": "AI アクター",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "trustworthy",
+  "ja": "信頼できる",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "responsible AI",
+  "ja": "責任ある AI",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "deploy、deployment",
+  "ja": "配備",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "impact",
+  "ja": "影響",
+  "unit": "1"
+ },
+ {
+  "en": "socio-technical",
+  "ja": "社会技術的",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "sustainability",
+  "ja": "持続可能性",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "professional responsibility",
+  "ja": "専門職の責任",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "National Artificial Intelligence Initiative Act of 2020",
+  "ja": "2020 年国家人工知能イニシアチブ法",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "National Security Commission on Artificial Intelligence",
+  "ja": "人工知能に関する国家安全保障委員会",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "Organisation for Economic Co-operation and Development (OECD)",
+  "ja": "経済協力開発機構（OECD）",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "Playbook",
+  "ja": "プレイブック",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "Roadmap",
+  "ja": "ロードマップ",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "GOVERN、MAP、MEASURE、MANAGE",
+  "ja": "GOVERN（統治）、MAP（マップ）、MEASURE（測定）、MANAGE（管理）",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "Core",
+  "ja": "コア",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "Profiles",
+  "ja": "プロファイル",
+  "unit": "toc"
+ },
+ {
+  "en": "category、subcategory",
+  "ja": "カテゴリー、サブカテゴリー",
+  "unit": "executive-summary"
+ },
+ {
+  "en": "valid and reliable",
+  "ja": "妥当で信頼性がある",
+  "unit": "toc"
+ },
+ {
+  "en": "secure and resilient",
+  "ja": "セキュアでレジリエントである",
+  "unit": "toc"
+ },
+ {
+  "en": "explainable and interpretable",
+  "ja": "説明可能で解釈可能である",
+  "unit": "toc"
+ },
+ {
+  "en": "privacy-enhanced",
+  "ja": "プライバシーが強化されている",
+  "unit": "toc"
+ },
+ {
+  "en": "civil liberties",
+  "ja": "市民的自由",
+  "unit": "1"
+ },
+ {
+  "en": "likelihood",
+  "ja": "起こりやすさ",
+  "unit": "1.1"
+ },
+ {
+  "en": "test, evaluation, verification, and validation (TEVV)",
+  "ja": "テスト、評価、検証、妥当性確認（TEVV）",
+  "unit": "2"
+ },
+ {
+  "en": "Application Context、Data and Input、AI Model、Task and Output",
+  "ja": "アプリケーションの文脈、データと入力、AI モデル、タスクと出力",
+  "unit": "2"
+ },
+ {
+  "en": "People & Planet",
+  "ja": "人々と地球",
+  "unit": "2"
+ },
+ {
+  "en": "end users",
+  "ja": "エンドユーザー",
+  "unit": "2"
+ },
+ {
+  "en": "standards developing organizations",
+  "ja": "標準化団体",
+  "unit": "2"
+ },
+ {
+  "en": "risk tolerance",
+  "ja": "リスクの許容度",
+  "unit": "toc"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容度",
+  "unit": "toc",
+  "exception": true,
+  "reason": "目次 1.2.2 の Risk Tolerance は、組織が受け入れるリスクの度合いを指す。寸法の公差（GPS）とは別の概念である。"
+ },
+ {
+  "en": "source",
+  "ja": "源",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文は be a source of formal or quasi-formal norms で、規範と指針の源を指す。用語の項目の SOURCE（出典）とは別の概念である。"
+ },
+ {
+  "en": "policy",
+  "ja": "政策",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文は AI policy and governance で、公共の政策を指す。組織の方針（ISO/IEC 42001 の policy）とは別の概念である。"
+ },
+ {
+  "en": "dimension",
+  "ja": "次元",
+  "unit": "2",
+  "exception": true,
+  "reason": "OECD の AI システムの分類の社会技術的な次元を指す。図面の寸法（dimension）とは別の概念である。"
+ }
+]

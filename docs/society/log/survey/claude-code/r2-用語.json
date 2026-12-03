@@ -1,0 +1,82 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "判定には、ルールベースの規則か LLM の判定器を使う。",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "停止、ユーザーの確認、決めた行動、LLM の自己点検／AgentSpec は LLM の自己点検と決めた行動も持つ",
+      "rule": "Ⅱ-8-エ",
+      "basis": "ただし、訓読みの動詞は意味の範囲が広いため、厳密に意味を特定しなければならないときには不向きなこともあることに留意する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "攻撃の成功率を AgentDojo で 39.9 → 1.0 %",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "GAIA の完了率が、模擬ユーザーの助けで 30.3 → 51.9 %",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#冒頭",
+      "quote": "**検閲の対象**",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#四つの仕組みに入れられるもの",
+      "quote": "設定ファイル、managed settings、プラグインのフックは、サブエージェントの中でも動く。",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#フックのイベントと出力",
+      "quote": "フックの判定は、設定の deny と ask のルールを飛ばさない。",
+      "rule": "Ⅱ-8-エ",
+      "basis": "ただし、訓読みの動詞は意味の範囲が広いため、厳密に意味を特定しなければならないときには不向きなこともあることに留意する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#フックの種類",
+      "quote": "prompt と agent が使えるのは、PreToolUse、PostToolUse、Stop、SubagentStop などの 12 のイベントである。",
+      "rule": "Ⅱ-5-イ-(ウ)",
+      "basis": "伝える必要がある事柄は、全て示すか、本当に必要なものだけを取り上げ、できるだけこれらの語を使わずに書くようにするとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "`omitClaudeMd` を付けると、CLAUDE.md は managed policy のファイルだけになる。",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#管理 GUI からの指示と停止",
+      "quote": "セッション間のメッセージ（Windows では名前付きパイプとトークン）／MCP サーバーのプロセスに、受信のソケットのトークンは渡るか",
+      "rule": "Ⅱ-5-ア-(ア)",
+      "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#要件との対応",
+      "quote": "送る前の行為を仲介層で止める",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    }
+  ]
+}

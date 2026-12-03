@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7010 3.3 安全標識"
+---
+
+<!-- id: 3.3 | standard: ISO 7010 | kind: terms | words: 33 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 81–85 -->
+
+**3.3**
+
+**安全標識**
+
+色と幾何学的形状の組合せによって一般的な安全メッセージを伝え、図記号を加えることによって特定の安全メッセージを伝える標識。

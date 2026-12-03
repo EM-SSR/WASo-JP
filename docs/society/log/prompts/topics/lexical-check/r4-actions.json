@@ -1,0 +1,44 @@
+[
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅰ-4-ア",
+  "quote": "次の三種類に分けて調べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅰ-4-ア",
+  "quote": "三種類の方法をローカルで動かすと",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "外来語で自然に言える語を、不自然に直訳した語がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "複数の語から成る言い回しを、どこまで検出できるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/担当する要件/強いルール",
+  "rule": "Ⅲ-3-シ",
+  "quote": "調査の対象は、両方の読み方に当たる仕組みである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅲ-3-サ",
+  "quote": "強いルールのチェックは、次の文章を送る前に、全件に掛ける。そのため、処理時間は送るまでの待ち時間に加わる。",
+  "action": "修正",
+  "decision": null
+ }
+]

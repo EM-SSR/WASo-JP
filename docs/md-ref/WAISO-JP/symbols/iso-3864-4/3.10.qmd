@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.10 物体色"
+---
+
+<!-- id: 3.10 | standard: ISO 3864-4 | kind: terms | words: 30 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 155–159 -->
+
+**3.10**
+
+**物体色**
+
+CIE 2° 測色用標準観測者の色度座標 $x$、$y$ と、輝度率又は輝度のどちらかとで定めた、安全標識の要素の、色名を付けた色。

@@ -1,0 +1,159 @@
+[
+ {
+  "en": "Regulation",
+  "ja": "規則",
+  "unit": "title"
+ },
+ {
+  "en": "European Parliament and Council",
+  "ja": "欧州議会及び理事会",
+  "unit": "title"
+ },
+ {
+  "en": "harmonised rules",
+  "ja": "整合規則",
+  "unit": "title"
+ },
+ {
+  "en": "Digital Omnibus on AI",
+  "ja": "AI に関するデジタルオムニバス",
+  "unit": "title"
+ },
+ {
+  "en": "European Economic Area (EEA)",
+  "ja": "欧州経済領域（EEA）",
+  "unit": "title"
+ },
+ {
+  "en": "Article、paragraph、subparagraph、point",
+  "ja": "条、項、段落、号",
+  "unit": "article-1"
+ },
+ {
+  "en": "Chapter、Section、Annex",
+  "ja": "章、節、附属書",
+  "unit": "article-1"
+ },
+ {
+  "en": "small mid-cap enterprise (SMC)",
+  "ja": "小規模ミッドキャップ企業（SMC）",
+  "unit": "article-1"
+ },
+ {
+  "en": "micro, small and medium-sized enterprise",
+  "ja": "零細・中小企業",
+  "unit": "article-1"
+ },
+ {
+  "en": "small and medium-sized enterprises (SMEs)",
+  "ja": "中小企業（SME）",
+  "unit": "article-1"
+ },
+ {
+  "en": "start-ups",
+  "ja": "スタートアップ",
+  "unit": "article-1"
+ },
+ {
+  "en": "measures to support innovation",
+  "ja": "イノベーションを支援する措置",
+  "unit": "article-1"
+ },
+ {
+  "en": "high-risk AI system",
+  "ja": "高リスク AI システム",
+  "unit": "article-1"
+ },
+ {
+  "en": "Union harmonisation legislation",
+  "ja": "EU 整合法令",
+  "unit": "article-1"
+ },
+ {
+  "en": "Union law",
+  "ja": "EU 法",
+  "unit": "article-1"
+ },
+ {
+  "en": "Directive",
+  "ja": "指令",
+  "unit": "article-1"
+ },
+ {
+  "en": "Recommendation",
+  "ja": "勧告",
+  "unit": "article-1"
+ },
+ {
+  "en": "fundamental rights",
+  "ja": "基本権",
+  "unit": "article-1"
+ },
+ {
+  "en": "Commission",
+  "ja": "欧州委員会",
+  "unit": "article-1"
+ },
+ {
+  "en": "delegated acts",
+  "ja": "委任法令",
+  "unit": "article-1"
+ },
+ {
+  "en": "malfunctioning",
+  "ja": "誤作動",
+  "unit": "article-1"
+ },
+ {
+  "en": "technical documentation",
+  "ja": "技術ドキュメンテーション",
+  "unit": "article-1"
+ },
+ {
+  "en": "form",
+  "ja": "様式",
+  "unit": "article-1"
+ },
+ {
+  "en": "notification procedure",
+  "ja": "通知の手続",
+  "unit": "article-1"
+ },
+ {
+  "en": "designation",
+  "ja": "指定",
+  "unit": "article-1"
+ },
+ {
+  "en": "third-party",
+  "ja": "第三者",
+  "unit": "article-1"
+ },
+ {
+  "en": "Without prejudice to",
+  "ja": "…の規定に影響を与えることなく",
+  "unit": "article-1"
+ },
+ {
+  "en": "Official Journal of the European Union",
+  "ja": "欧州連合官報",
+  "unit": "article-4"
+ },
+ {
+  "en": "enter into force",
+  "ja": "発効する",
+  "unit": "article-4"
+ },
+ {
+  "en": "SME",
+  "ja": "SME（中小企業）",
+  "unit": "article-1",
+  "exception": true,
+  "reason": "原文の SME は small and medium-sized enterprise の略語で、中小企業を指す。用語集の SME（subject matter expert、対象分野の専門家）とは別の概念である。"
+ },
+ {
+  "en": "text (Text with EEA relevance)",
+  "ja": "テキスト",
+  "unit": "title"
+ }
+]

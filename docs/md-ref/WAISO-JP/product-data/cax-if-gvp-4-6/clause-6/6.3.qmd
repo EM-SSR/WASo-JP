@@ -1,0 +1,35 @@
+---
+pagetitle: "CAx-IF GVP 4.6 6.3 インスタンス化"
+---
+
+<!-- id: 6.3 | standard: CAx-IF GVP 4.6 | kind: body | words: 148 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 564–588 -->
+
+### 6.3 インスタンス化
+
+次のページの図 18 は、検証のための「点群」の割当てに使う、関係するエンティティーとその必須の属性を示す。また、サンプリング点と、サンプリング点を定めた対象の面の間のリンクも示す。
+
+一つの面について、同じ種類のサンプリング点（滑らか／鋭い）の全ての CARTESIAN_POINTS を、同じ REPRESENTATION に集めなければならない。その REPRESENTATION は、同じ PROPERTY_DEFINITION を通して、検証する面を識別する SHAPE_ASPECT にリンクしなければならない。
+
+なお、ここでは、2 種類のサンプリング点を区別するのに REPRESENTATION.NAME を使う。そのため、上の箇条 4.12 で述べた方法で、COPS をほかの形状の検証用のプロパティーとまとめることは不可能である。
+
+**Part 21 の例**
+
+**図 18：点群の検証用のプロパティー**
+
+`#251=ADVANCED_FACE('',(#236,#239,#242,#245),#250,.T.);`
+
+`#471=CARTESIAN_POINT('#471',(13.33333333,10.,1.03163017));`
+
+`#937=SHAPE_ASPECT('#937','aspect of #251',#419,.F.);`
+
+`#938=REPRESENTATION('smooth sampling points',(#471,#472,#473,#474,#475);`
+
+`#939=PROPERTY_DEFINITION('geometric validation property', 'surface validation data for #251',#937);`
+
+`#940=PROPERTY_DEFINITION_REPRESENTATION(#939,#938);`
+
+`#942=PROPERTY_DEFINITION('','shape for validation properties',#937);`
+
+`#943=SHAPE_DEFINITION_REPRESENTATION(#942,#941);`
+
+`#941=SHAPE_REPRESENTATION('',(#251),#407);`

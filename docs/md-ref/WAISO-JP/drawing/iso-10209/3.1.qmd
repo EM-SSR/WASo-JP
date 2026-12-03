@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 10209 3.1 一般的な用語"
+---
+
+<!-- id: 3.1 | standard: ISO 10209 | kind: terms | words: 3 | source: docs/sources/standards/mechanical/drawing/iso-2022-10209-vocabulary-preview.md 行 72–72 -->
+
+### 3.1 一般的な用語

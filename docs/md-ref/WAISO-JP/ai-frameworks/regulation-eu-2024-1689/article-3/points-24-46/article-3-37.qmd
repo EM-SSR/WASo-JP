@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (37) 特別な種類の個人データ"
+---
+
+<!-- id: article-3-37 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 34 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 15–15 -->
+
+- (37) 「特別な種類の個人データ」とは、次の 3 個の規定にいう種類の個人データをいう。1 個目は、規則 (EU) 2016/679 の第 9 条第 1 項である。2 個目は、指令 (EU) 2016/680 の第 10 条である。3 個目は、規則 (EU) 2018/1725 の第 10 条第 1 項である。

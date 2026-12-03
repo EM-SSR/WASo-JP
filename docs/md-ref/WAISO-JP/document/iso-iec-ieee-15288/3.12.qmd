@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.12 顧客"
+---
+
+<!-- id: 3.12 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 38 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 74–78 -->
+
+### 3.12
+
+**顧客**
+
+製品（3.32）又はサービス（3.42）を受け取る組織（3.25）又は人。
+
+例：消費者、クライアント、ユーザー（3.53）、取得者（3.1）、買い手又は購入者。
+
+注記 1：顧客は、組織の内部にいる場合も、外部にいる場合もある。

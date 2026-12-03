@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 3 規則"
+---
+
+<!-- id: 3 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 85 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 67–69 -->
+
+### 3 規則
+
+PMI の Unicode 文字列は、次の四つの項目で指定する。1. 一つ目は、Unicode 文字列で表す PMI の種類を示すキーワード（箇条 3.2）である。2. 二つ目は、GD&T、溶接と表面仕上げに使う記号で、Unicode 文字で定めるもの（箇条 3）である。3. 三つ目は、情報を区画（箇条 3.4）にまとめる区切り文字（箇条 4）である。4. 四つ目は、寸法、公差などに関係する数値とテキストである。
+
+この四つの項目の規則によって、CAD モデルにある図形のアノテーションのうち、特によく使う種類を作ることが可能になる。

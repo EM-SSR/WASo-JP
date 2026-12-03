@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 29845 3.1.6 図面"
+---
+
+<!-- id: 3.1.6 | standard: ISO 29845 | kind: terms | words: 24 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 75–78 -->
+
+### 3.1.6
+
+**図面**
+
+取り決めた規則に従って情報媒体の上に図として表した技術情報であり、通常は尺度に合わせて描いたもの。
+
+（出典：ISO 10209-1:1992 の 2.11）

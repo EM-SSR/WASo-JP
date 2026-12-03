@@ -1,0 +1,23 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 1 序文"
+---
+
+<!-- id: 1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 142 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 41–49 -->
+
+### 1 序文
+
+製品製造情報（PMI）は、製品の要件のうち、製造、検査と維持に関わる情報を伝えるために、3 次元のコンピューター支援設計（CAD）のシステムで使う。この情報は、製品の幾何形状を補う。PMI は、3 次元のアノテーションとして定めた寸法と公差を含む。表面仕上げと溶接記号、材料の仕様とユーザー定義の属性も含む。PMI が含むものは、これらに限らない。この情報を Unicode 文字列で表現すると、STEP への変換で、一貫した定義が可能になる。
+
+この報告は、米国機械学会（ASME）と国際標準化機構（ISO）の規格が定める幾何寸法公差（GD&T）、表面仕上げと溶接記号について、Unicode 文字列の規則を定める。
+
+この推奨手順の参考には、製品技術定義と、それに関連するドキュメンテーションの実践（Engineering Product Definition and Related Documentation Practices）の、次の規格を使った。
+
+- ASME Y14.5-2018 寸法記入と公差設定
+
+- ASME Y14.36-2018 表面性状の記号
+
+- ISO 2553:2019 溶接と関連プロセス
+
+- ISO 1101:2017 製品の幾何特性仕様
+
+- ISO 14405-3:2016 GPS 長さに関わるサイズの寸法公差表示方式

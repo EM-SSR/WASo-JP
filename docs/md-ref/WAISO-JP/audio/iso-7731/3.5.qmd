@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO 7731 3.5 1/3 オクターブ"
+---
+
+<!-- id: 3.5 | standard: ISO 7731 | kind: terms | words: 73 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 135–145 -->
+
+**3.5**
+
+**1/3 オクターブ（1/3 octave）**
+
+**1/3 オクターブ（fractional-octave-band filter）**
+
+周波数の範囲が $\sqrt[3]{2}$ 倍になるフィルターの帯域幅。
+
+注記 1：つまり、遮断周波数 $f_2$ は、下側の $f_1$ の $\sqrt[3]{2}$ 倍である（すなわち、IEC 61260 が規定するとおり、$f_2 = \sqrt[3]{2}\, f_1$ である。）。
+
+注記 2：バンドパスフィルターは、オクターブフィルターより周波数の範囲が狭い。オクターブフィルターは、三つの 1/3 オクターブバンドに分割可能である。

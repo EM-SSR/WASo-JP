@@ -1,0 +1,114 @@
+[
+ {
+  "unit": "design-guide/objective-2",
+  "rule": "基-2-(1)-ウ",
+  "quote": "分かりやすく単純なレイアウトを使い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ごちゃごちゃしたページや文字の詰まったページを",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "Ⅰ-3",
+  "quote": "ほかの方法でも対処されない可能性があるバリアに対処することを意図している。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅰ-2",
+  "quote": "上部のナビゲーション領域に「お問い合わせ」へのリンク",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+  "rule": "Ⅰ-2",
+  "quote": "「お問い合わせ」ボタンと「ヘルプ」ボタンの隣にも置く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "見分ける（そこにあると分かる）／理解する（何をするものか分かる）／使う（使い方が分かる）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "ある一つのセクションのためのコントロールなのに、ページ全体や別のセクションに影響しそうに見えるコントロール。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/introduction",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "ここに示す目標とパターンは、Web Content Accessibility Guidelines（以下「WCAG」という。）[WCAG22] の要件を超えて、補足の指針を示すものである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅲ-3-サ",
+  "quote": "例えば、リンクに下線がなく、文字が青や紫でもないと、（フォーカスが当たったときにはそう表示されるとしても）そこにリンクがあると分からないユーザーがいる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅲ-3-シ",
+  "quote": "プラットフォーム（オペレーティングシステム）ごとに決まった、ナビゲーションの仕組みとアイコンのユーザーインターフェースデザイン",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅲ-3-キ",
+  "quote": "コントロールとボタンとリンクの見た目",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "一貫したデザインのテーマ。見出しのスタイル、フォントの選び方、アイコン、色、コントロールとボタンとリンクの見た目を含む。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+  "rule": "Ⅲ-3-カ",
+  "quote": "標準的なボタンのデザイン（立体的な長方形）を使い、ユーザーの標準的なアクションに対応し、押されたときにそれが分かりやすいボタン。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-the-purpose-of-your-page-clear",
+  "rule": "Ⅲ-3-オ",
+  "quote": "ユーザーが今どこにいるのかを示さないページの見出し。例えば、「サービスは利用できません」という見出しのページである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/make-each-step-clear",
+  "rule": "Ⅲ-3-オ",
+  "quote": "例えば、次のものである。\n\n   - 完了したステップを、前のページに置く。\n   - 選んだ内容を、コンテンツを隠したり表示したりするコントロール（アコーディオンなど）の中に置く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+  "rule": "Ⅲ-3-オ",
+  "quote": "リンクに見えるリンクと、ボタンに見えてボタンのように動くボタン。例えば、次のものである。\n\n  - ページ全体で、リンクに標準のスタイルで下線を引く",
+  "action": "修正",
+  "decision": null
+ }
+]

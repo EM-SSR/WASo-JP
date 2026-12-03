@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 3864-1 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 3864-1 | kind: foreword-changes | words: 19 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 39–39 -->
+
+この規格と ISO 3864-4 は、ISO 3864-1:2002 を取り消して置き換える。この 2 本の規格は、取り消した規格の内容を技術的に改訂したものである。

@@ -1,0 +1,40 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "glossary/help-users-understand-what-things-are-and-how-to-use-them",
+      "quote": "ユーザーが、ページの要素の意味と使い方を理解できるようにする",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/support-adaptation-and-personalization",
+      "quote": "コンテンツの適応とパーソナライズをサポートする",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/neurodiversity",
+      "quote": "脳の働き方や情報の受け取り方の違いを、人の自然な多様性として捉える考え方を指す",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/help",
+      "quote": "（Provide Human Help、Make It Easy to Find Help）",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/help",
+      "quote": "動詞の help は「助ける」と訳す。",
+      "rule": "基-2-(1)-ア",
+      "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+      "severity": "Minor"
+    }
+  ]
+}

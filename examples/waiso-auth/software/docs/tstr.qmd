@@ -1,0 +1,92 @@
+---
+title: unitconv の試験の報告
+type: 試験報告、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-TSTR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Test report
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+この報告は、パッケージ unitconv の次の試験の結果を書く。
+
+- 単体試験
+- 結合試験
+- 妥当性確認の試験
+
+この報告は、CDR に Baseline の成熟度で出す試験の報告（成果物 TSTR）の版 A である。試験の結果の記録は、JUnit XML のファイル out/test.xml である。
+
+結論として、13 個の試験ケースは、全て合格した。異常な終わり方をした試験はない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-TSTP | unitconv の単体と結合の試験計画 | UT-1〜UT-9 |
+| UNITCONV-SVS | unitconv の妥当性確認の仕様 | VT-1〜VT-4 |
+| UNITCONV-SRC | unitconv のソースコード（版 A） | 試験の対象 |
+| out/test.xml | 試験の結果（JUnit XML） | 試験ケースごとの結果 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+out/ と unitconv/ で始まるパスは、examples/waiso-auth/software/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| JUnit XML | 試験の結果の共通の形式 |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| TSTR | 成果物の記号。試験の報告を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 試験の実行
+
+| 項目 | 値 |
+|---|---|
+| 実行した日 | 2026-11-25 |
+| 実行したコマンド | リポジトリーのルートで `py -3.12 -m waiso_for_software.adapters python examples/waiso-auth/software examples/waiso-auth/software/out` |
+| 環境 | Windows 11、Python 3.14.6（uv 0.11.25 の一時的な環境） |
+| ツール | pytest 9.2.0、coverage 7.17.5 |
+| 対象 | unitconv/ の 4 個のファイル（版 A） |
+
+# 結果
+
+out/test.xml の testsuite は、試験の数 13、失敗 0、エラー 0、スキップ 0 である。
+
+| ID | 試験の関数 | 結果 |
+|---|---|---|
+| UT-1 | tests.test_validate::test_ut1_accepts_non_negative_numbers | 合格 |
+| UT-2 | tests.test_validate::test_ut2_rejects_non_numbers | 合格 |
+| UT-3 | tests.test_validate::test_ut3_rejects_non_finite_values | 合格 |
+| UT-4 | tests.test_validate::test_ut4_rejects_negative_values | 合格 |
+| UT-5 | tests.test_validate::test_ut5_accepts_known_units | 合格 |
+| UT-6 | tests.test_validate::test_ut6_rejects_unknown_units | 合格 |
+| UT-7 | tests.test_convert::test_ut7_converts_between_metric_units | 合格 |
+| UT-8 | tests.test_convert::test_ut8_converts_imperial_units_exactly | 合格 |
+| UT-9 | tests.test_convert::test_ut9_rejects_invalid_input_before_converting | 合格 |
+| VT-1 | tests.test_convert::test_vt1_package_exports_convert | 合格 |
+| VT-2 | tests.test_convert::test_vt2_round_trip_keeps_value | 合格 |
+| VT-3 | tests.test_convert::test_vt3_zero_stays_zero | 合格 |
+| VT-4 | tests.test_convert::test_vt4_package_rejects_invalid_input | 合格 |
+
+試験は、全て最後まで実行した。試験は、欠陥を 1 件も見付けなかった。
+
+# 結論
+
+UNITCONV-TSTP と UNITCONV-SVS の 13 個の試験ケースは、全て合格した。UNITCONV-TSTP と UNITCONV-SVALP は、試験ケースが期待する結果のとおりに終わることを、合格の基準の一つにする。この結果は、その基準を満たす。網羅率の結果は、網羅率の検証の報告 UNITCONV-COV にある。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

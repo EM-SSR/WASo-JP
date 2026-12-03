@@ -1,0 +1,177 @@
+[
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "基-2-(1)-ウ",
+  "quote": "次の三つが、結果とトークンの消費に与える効果を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "基-2-(1)-ウ",
+  "quote": "メインエージェントが自分で書くファイルは、少なめにする。利益が大きい場合は、メインエージェントが書いてよい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "基-2-(1)-ウ",
+  "quote": "割り振りと取りまとめに専念する構成",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/通信",
+  "rule": "Ⅰ-1",
+  "quote": "エージェントどうしが直接メッセージを送る通信を比べた研究を調べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅰ-1",
+  "quote": "エージェントどうしが直接メッセージを送る通信を比べると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅰ-3",
+  "quote": "「エージェント・ソサエティ」（agent society）",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/organization/手掛かり/スウォームとソサエティ",
+  "rule": "Ⅰ-3",
+  "quote": "スウォームとソサエティ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/手掛かり/通信プロトコル",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "FIPA ACL Message Structure Specification（SC00061）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/手掛かり/通信プロトコル",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "FIPA Communicative Act Library Specification（SC00037）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/作業の分担",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "メインエージェントが自分で書くファイルは、少なめにする。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/検閲の対象",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "次の三つは、送る前に検閲を受ける。／通信",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "三つの検閲の対象を送る前に検閲し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization",
+  "rule": "Ⅲ-2-ア",
+  "quote": "# エージェントの組織と通信",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-4-イ",
+  "quote": "対象は、docs/society/prompts/surveyor.md の「スキルの要件」のうち、次の四つの項目である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-3-ア",
+  "quote": "管理 GUI のように、エージェントのやり取りを仲介する仕組みを通す通信と、エージェントどうしが直接メッセージを送る通信を比べた研究を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-3-シ",
+  "quote": "次の三つが、結果とトークンの消費に与える効果を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-3-サ",
+  "quote": "スウォームと「エージェント・ソサエティ」の違いを、先行研究での使われ方を調べて確かめるとある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-2-ウ",
+  "quote": "## 調べる問い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-3-ア",
+  "quote": "やり取りを仲介する仕組みを通す通信と、エージェントどうしが直接メッセージを送る通信を比べると、課題の成功率とトークンの消費はどう違うか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "全てのメッセージが仲介する仕組みを通る構成では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "メッセージのログと内容の検査を、どの段階で行っているか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-3-イ",
+  "quote": "階層の深さを変えたとき、また中央でまとめる構成と分散した構成を比べたとき、次の値はどう変わるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-3-ア",
+  "quote": "メインエージェントに当たるエージェントが自分でも作業する構成と、割り振りと取りまとめに専念する構成を比べると、結果はどう違うか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "三つの検閲の対象を送る前に検閲し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/手掛かり",
+  "rule": "Ⅲ-2-イ",
+  "quote": "## 手掛かり",
+  "action": "反論",
+  "decision": "認める"
+ }
+]

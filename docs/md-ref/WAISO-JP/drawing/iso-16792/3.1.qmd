@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 16792 3.1 一般的な用語及び定義"
+---
+
+<!-- id: 3.1 | standard: ISO 16792 | kind: terms | words: 5 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 18–18 -->
+
+### 3.1 一般的な用語及び定義

@@ -1,0 +1,105 @@
+---
+title: 部品の良否判定モデルの検証の計画
+legal_owner: WASo-JP
+identification_number: PCHK-VERP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）の検証の計画（成果物 VERP）である。要求仕様（PCHK-SYRS）の各要求を、どの方法で、どの道具で、いつ検証するかを定める。この版 A は、CDR に Updated の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | 要求と 9.5.18 の検証の方法 |
+| PCHK-TSTP | 部品の良否判定モデルの単体と結合の試験計画 | 単体試験と結合試験 |
+| PCHK-SVS | 部品の良否判定モデルの妥当性確認の仕様 | 妥当性確認の試験 |
+| docs/waiso-auth/neuralware/metrics.md | 記録から量を計算する検査の定め | 評価の量の検査 |
+| docs/waiso-auth/software/languages.md | 言語のアダプター | 試験と網羅率と診断の記録 |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| UT、IT、VT | 単体試験（unit test）、結合試験（integration test）、妥当性確認の試験（validation test）の記号に付ける接頭辞 |
+| JUnit XML、LCOV、SARIF | 試験の結果、網羅率、静的解析の結果の共通の形式 |
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| MCE | 区間ごとの校正の誤差の最大値 |
+| CDR | 詳細設計レビュー |
+| PC | パーソナルコンピューター |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| REQ | システムの要求（requirement）の記号に付ける接頭辞 |
+| WD | WAISO のドキュメントの規則の ID に付ける接頭辞 |
+| PCHK と、SYRS ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 検証の方法
+
+| 記号 | 方法 | 道具 |
+|---|---|---|
+| I | 検査。ファイルの中身を読むか、形式の検査のツールで読む | onnx の検査、waiso_check |
+| A | 解析。モデルのファイルから量を計算する | WAISO-Auth の nw-neurobench |
+| T | 試験。プログラムを動かし、結果を値と比べる | pytest、partcheck.evaluate、WAISO-Auth の Neuralware の検査 |
+
+# 要求ごとの検証
+
+| 要求 | 方法 | 試験か検査 | 時期 |
+|---|---|---|---|
+| REQ-1 | T | IT-1 | CDR の前 |
+| REQ-2 | I、T | IT-3、評価の記録の予測 | CDR の前 |
+| REQ-3〜REQ-6 | T | VT-1 | CDR の前 |
+| REQ-7、REQ-8 | T | VT-2 | CDR の前 |
+| REQ-9 | T | VT-3 | CDR の前 |
+| REQ-10、REQ-11 | T | VT-4 | CDR の前 |
+| REQ-12、REQ-13 | A | VT-5 | CDR の前 |
+| REQ-14 | I | VT-6 | CDR の前 |
+| REQ-15 | T | VT-7 | CDR の前 |
+| REQ-16 | T | UT-1、VT-8 | CDR の前 |
+
+# 成果物に掛ける検査
+
+| 成果物 | 検査 |
+|---|---|
+| ONNX のモデル | nw-format |
+| 評価の記録を挙げたモデルの評価の報告書 | nw-classification、nw-ece、nw-fairness、nw-quantization、nw-ratio、nw-neurobench |
+| モデルカード、データの記録、影響評価、モデルの評価の報告書 | nw-items |
+| 試験の結果、網羅率の記録、診断の記録 | sw-test、sw-cov-stmt、sw-cov-dec、sw-lint、sw-type、sw-complexity、sw-5055 |
+| 重要度の分類の記録、トレース行列 | sw-component-map、sw-crit、sw-trace |
+| qmd のドキュメント | ドキュメントの規則（WD-1〜WD-37） |
+
+# 日程
+
+全ての検証は、2026-11-25 に、CDR の前に行う。
+
+# 資源
+
+Windows 11 の PC 1 台。uv の一時の環境に、onnx 1.23.2 と NumPy 2.5.5 を入れる。
+
+# 責任
+
+ライター（例-3）が検証し、検証の報告（PCHK-VERR）に結果を書く。人間の承認者が、結果を承認する。
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| Software のアダプターの試験の環境には onnx がないので、onnx を使う試験が実行されない | onnx を入れた環境で全ての試験を走らせ、結果を網羅率の検証の報告（PCHK-COV）に書く |
+| 試験データが 1,000 件なので、要素の少ない区間の MCE がばらつく | 結果をそのまま報告し、扱いを CDR で決める |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR、PDR、CDR に出す | 例-3 |

@@ -1,0 +1,60 @@
+---
+title: 有限和の公式の記号表
+type: 記号表、記述
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-SYM
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Technical specification
+document_status: Baseline
+maturity: Baseline
+symbols:
+  n: 自然数。和の項の数を表す
+  i: 自然数。和の項の番号を表す
+  k: 自然数。数学的帰納法で、等式が成り立つと仮定する値を表す
+  f: 自然数から自然数への関数。和の項を表す
+  ϵ_rel: 実数。合成した計算の相対誤差の許容幅を表す
+---
+
+# 範囲
+
+このドキュメントは、SUMS-FRM（frm.qmd）の数式が使用する記号の意味を規定する。このドキュメントは、CDR に Baseline の成熟度で提出する記号表（成果物 SYM）の版 A である。記号と意味の対は、YAML のヘッダーの欄 symbols にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| ISO/IEC Directives Part 2 | Principles and rules for the structure and drafting of ISO and IEC documents | 27.5 の記号の定義 |
+| SUMS-FRM | 有限和の公式の定式化 | 記号を使用する数式 |
+| math/process.md | Math の工程と成果物の表（docs/waiso-auth/math/process.md） | 成果物の記号 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission） |
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| YAML | データを記載する形式の名前（YAML Ain't Markup Language） |
+| SYM | 成果物の記号。記号表を指す（math/process.md の成果物の表） |
+
+# 記号
+
+| 記号 | 意味 |
+|---|---|
+| $n$ | 自然数。和の項の数を表す |
+| $i$ | 自然数。和の項の番号を表す |
+| $k$ | 自然数。数学的帰納法で、等式が成り立つと仮定する値を表す |
+| $f$ | 自然数から自然数への関数。和の項を表す |
+| $\epsilon_{\mathrm{rel}}$ | 実数。合成した計算の相対誤差の許容幅を表す |
+
+自然数は、0 を含む。和の記号 $\sum$ の意味は、ISO 80000-2 の和の記号と同じである。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1、Math の例-2 |

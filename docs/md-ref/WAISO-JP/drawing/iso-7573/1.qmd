@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 7573 1 適用範囲"
+---
+
+<!-- id: 1 | standard: ISO 7573 | kind: scope | words: 36 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 50–52 -->
+
+### 1 適用範囲
+
+この規格は、例えば部品の製造、調達又は保守に必要な情報を示すための、部品リストの最低限の要件を示す。この規格は、手作業で作成するものとコンピューターで作成するものの両方の部品リストを対象とする。

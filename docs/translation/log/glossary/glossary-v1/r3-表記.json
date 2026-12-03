@@ -1,0 +1,103 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "glossary/glossary#intro",
+      "quote": "W3C COGA（Making Content Usable for People with Cognitive and Learning Disabilities）を訳すときの用語集である。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#intro",
+      "quote": "WCAG（Web Content Accessibility Guidelines）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#intro",
+      "quote": "WAIC（ウェブアクセシビリティ基盤委員会）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "文書中に繰り返し出てくる場合は、初出箇所で、「知的財産（以下「知財」という。）」などと示し、以降は省略した語をそのまま用いることができる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#intro",
+      "quote": "W3C WAI（Web Accessibility Initiative）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Anxiety Disorders",
+      "quote": "DSM-5（精神疾患の診断・統計マニュアル 第5版）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#intro",
+      "quote": "カタカナで定着した語はカタカナで、英字で書くのが普通の語は英字で書く。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Mental Health",
+      "quote": "日本でもカタカナで定着している語を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Neurodiversity",
+      "quote": "日本でもカタカナで使われている語を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Pattern",
+      "quote": "技術者がデザインパターンの意味で使う、定着したカタカナ語を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Design Guide",
+      "quote": "カタカナで定着した語を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Scenario",
+      "quote": "カタカナで定着した語を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Use Case",
+      "quote": "カタカナで定着した語を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#critical path",
+      "quote": "技術者に定着したカタカナ語を当て、初出で説明を付ける",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#cognitive stress",
+      "quote": "stress には定着したカタカナ語の「ストレス」を当てた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    }
+  ]
+}

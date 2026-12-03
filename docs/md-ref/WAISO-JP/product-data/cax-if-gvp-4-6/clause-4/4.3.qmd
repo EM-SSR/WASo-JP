@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.3 単位の定義"
+---
+
+<!-- id: 4.3 | standard: CAx-IF GVP 4.6 | kind: body | words: 84 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 191–192 -->
+
+### 4.3 単位の定義
+
+この推奨手順で定める検証用のプロパティーは、異なる種類の量を表す。体積、面積と長さである。どの量にも、STEP のファイルの中での、適用する単位の正しい定義が必要である。
+
+これらの単位とほかの単位を正しく定める方法の包括的な手引は、CAx Interoperability Forum（CAx-IF）のユーザー定義属性の推奨手順の附属書 C にある。ユーザー定義属性の推奨手順は、CAx-IF のホームページ（www.mbx-if.de/cax/ と www.mbx-if.org/cax/）の「Implementor Group → CAx Recommended Practices」で見ることが可能である。

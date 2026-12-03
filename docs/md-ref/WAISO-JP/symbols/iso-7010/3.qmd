@@ -1,0 +1,14 @@
+---
+pagetitle: "ISO 7010 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 7010 | kind: terms | words: 42 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 60–67 -->
+
+## 3 用語及び定義
+
+この規格には、次の用語及び定義を適用する。
+
+ISO 及び IEC は、標準化に使う用語のデータベースを、次のアドレスで管理している。
+
+- ISO Online browsing platform：https://www.iso.org/obp で利用できる
+- IEC Electropedia：http://www.electropedia.org/ で利用できる

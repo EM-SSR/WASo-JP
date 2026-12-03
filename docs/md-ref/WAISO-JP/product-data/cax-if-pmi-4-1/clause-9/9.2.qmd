@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF PMI 4.1 9.2 全体の製図モデル"
+---
+
+<!-- id: 9.2 | standard: CAx-IF PMI 4.1 | kind: body | words: 124 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2523–2535 -->
+
+### 9.2 全体の製図モデル
+
+全てのアノテーションを STEP のファイルの構造に正しく入れ、後で容易に見付けて構成できるように、アノテーションを一つの draughting_model にまとめる。この draughting_model はファイルの全てのアノテーションに関係するので、「全体の」draughting_model と呼ぶ。この draughting_model は、ファイルの全ての annotation_plane を参照する。そして、これらの annotation_plane が、その要素の集合に全ての draughting_callout を含む。
+
+**図 88：アノテーション同士のリンク**
+
+この全体の draughting_model は、モデルを見るときに表示しなければならない全ての形状への参照も含む。スタイルの適用と解釈の詳細は、「モデルのスタイル設定と構成の推奨手順」の箇条 4.1（「全体のスタイル設定のコンテナー」）と、この推奨手順の箇条 9.3.2（「保存ビュー」）で記述している。

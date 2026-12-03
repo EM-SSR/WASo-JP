@@ -1,0 +1,47 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/organization/担当する要件/通信",
+      "quote": "エージェントどうしが直接メッセージを送る通信を比べた研究を調べる",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "エージェントどうしが直接メッセージを送る通信を比べると",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "「エージェント・ソサエティ」（agent society）",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/手掛かり/スウォームとソサエティ",
+      "quote": "スウォームとソサエティ",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/手掛かり/通信プロトコル",
+      "quote": "FIPA ACL Message Structure Specification（SC00061）",
+      "rule": "Ⅰ-5-(1)-キ",
+      "basis": "むやみに使用しないようにし、必要な場合には文書内で用法を統一して使う。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/手掛かり/通信プロトコル",
+      "quote": "FIPA Communicative Act Library Specification（SC00037）",
+      "rule": "Ⅰ-5-(1)-キ",
+      "basis": "むやみに使用しないようにし、必要な場合には文書内で用法を統一して使う。",
+      "severity": "Minor"
+    }
+  ]
+}

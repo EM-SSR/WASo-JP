@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8 溶接の用語と区切り文字"
+---
+
+<!-- id: 8 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 21 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 604–605 -->
+
+### 8 溶接の用語と区切り文字
+
+溶接記号は、材料（普通は金属か熱可塑性樹脂）を接合するのに使う製造プロセスを示す。

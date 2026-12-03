@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 8015 3.3 ISO 標準 GPS 仕様"
+---
+
+<!-- id: 3.3 | standard: ISO 8015 | kind: terms | words: 12 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 102–106 -->
+
+### 3.3
+
+**ISO 標準 GPS 仕様**
+
+ISO の規格で定めた標準 GPS 仕様。

@@ -1,0 +1,153 @@
+---
+title: LED の表示灯のレビューの計画
+legal_owner: WASo-JP
+identification_number: LED-IND-REVP
+revision_index: B
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の SRR、PDR、CDR の進め方を定める。書く内容は、次のとおりである。
+
+- 各レビューで決めることと、各レビューの入力
+- レビューを通る条件
+- 出席する役割
+- 日程、資源、責任、リスク
+
+このドキュメントは、PDR に Updated の成熟度で出すレビューの計画（成果物 REVP）の版 B である。版 A は、SRR に Baseline の成熟度で出した。版 A からの変更は、「変更の履歴」の節にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SDP | LED の表示灯の開発の計画 | 工程、日程、役割 |
+| docs/waiso-auth/pcb/process.md | WAISO の工程と成果物の表 | 各レビューで決めることと、成果物の成熟度 |
+| docs/waiso/formalization.md | WAISO の式 | 判定の式 pass(k) |
+| .claude/skills/waiso/SKILL.md | WAISO で電子回路を規格に沿って設計する手順 | レビューを通る条件 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 表 A-1 のレビューの列 |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/pcb/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface）。管理 GUI は、WAISO の管理システムの画面を指す |
+| WAISO | 電子回路を規格に沿って設計するハーネスの名前（docs/waiso/README.md） |
+| JSON | データを書く形式の名前（JavaScript Object Notation） |
+| RR | このドキュメント（レビューの計画）のリスク（risk）の記号に付ける接頭辞 |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 各レビューで決めること
+
+docs/waiso-auth/pcb/process.md の「レビューの列」から、表示灯に当たる部分を取った。
+
+| レビュー | 決めること |
+|---|---|
+| SRR | 要求仕様を固定する。開発の計画、レビューの計画、作るドキュメントの一覧を決める |
+| PDR | システムの構造と参照指定を決める。部品（XD1、RA1、PF1）の型番を決める。検証の方法を決める |
+| CDR | 回路図、部品表、ランドパターン、基板の設計データを固定し、試作に進めるかを決める |
+
+# 各レビューの入力
+
+各レビューに出す成果物と、求める成熟度は次のとおりである。「—」は、そのレビューで新しい成熟度を求めないことを表す。あるレビューで成熟度を求めた成果物は、その後の「—」のレビューにも出す。「—」のレビューで求める成熟度は、直前に求めた成熟度と同じである。例えば、REVP は CDR に Updated の成熟度で出す。あるレビューまでの列が全て「—」の成果物は、そのレビューに出さない。例えば、ARCH は SRR に出さない。
+
+| 記号 | 成果物 | SRR | PDR | CDR |
+|---|---|---|---|---|
+| SYRS | 要求仕様 | Baseline | Updated | Updated |
+| SDP | 開発の計画 | Baseline | Updated | Updated |
+| REVP | レビューの計画 | Baseline | Updated | — |
+| VERP | 検証の計画 | Preliminary | Baseline | Updated |
+| VERR | 検証の報告 | Initial | Preliminary | Preliminary |
+| DOCL | ドキュメントの一覧 | Baseline | Updated | Updated |
+| HDR | 各ドキュメントのヘッダー | Baseline | Updated | Updated |
+| ARCH | システムの構造と参照指定の表 | — | Baseline | Updated |
+| SCH | 回路図 | — | Preliminary | Baseline |
+| BOM | 部品表 | — | Preliminary | Baseline |
+| LAND | ランドパターンの選定 | — | Preliminary | Baseline |
+| PCB | 基板の設計データ | — | Preliminary | Baseline |
+| ERC | ERC と DRC の結果の記録 | — | Preliminary | Baseline |
+| FAB | 製造のデータ | — | — | Preliminary |
+| ASM | 組立てと受入れの基準の記録 | — | — | Preliminary |
+| USRD | 取扱説明書 | — | — | Preliminary |
+
+成熟度は、Initial、Preliminary、Baseline、Updated、Final の順に進む（docs/waiso-auth/pcb/process.md の「成熟度」）。
+
+# 通る条件
+
+レビュー $k$ は、そのレビューに出す全ての成果物 $\delta$ が、次のどちらかであれば通る。
+
+- 承認されていて、承認したときの成熟度 $\hat\mu(\delta)$ が、レビュー $k$ で求める成熟度 $\mu(\delta, k)$ 以上である。
+- 除外されている。
+
+この条件を、式で次のように書く（docs/waiso/formalization.md）。$\mathrm{req}(\delta, k)$ は、$\delta$ をレビュー $k$ に出すときは 1、出さないときは 0 である。$\mu(\delta, k)$ は、レビュー $k$ とその前のレビューで $\delta$ に求めた成熟度のうち、最後のものである。$\sigma(\delta)$ は $\delta$ の状態で、式の $\mathrm{appr}$ は承認を、$\mathrm{excl}$ は除外を表す。
+
+$$
+\mathrm{pass}(k) \iff \forall \delta :\ \mathrm{req}(\delta, k) = 1 \Rightarrow \bigl(\sigma(\delta) = \mathrm{appr} \land \hat\mu(\delta) \ge \mu(\delta, k)\bigr) \lor \sigma(\delta) = \mathrm{excl}
+$$
+
+管理システムは、この式で各レビューを判定し、結果を `waso_organize_state` で返す。
+
+成果物を承認する前に、次のことを確かめる。
+
+| 確かめること | 道具 | 扱い |
+|---|---|---|
+| 承認した規則のうち、プログラムで判定する規則に違反がない | `waiso_check` | 差戻しの指摘が残る成果物は承認しない。注意の指摘は数を記録する |
+| 日本語がルールに合う | `python tools/check/lint.py` | 指摘を直す |
+| 内容に誤りがない | `waso_review` | レビューが「完了」か「確認待ち」になるまで続ける |
+
+# 出席する役割
+
+| 役割 | SRR | PDR | CDR | レビューでの務め |
+|---|---|---|---|---|
+| メインエージェント | 出席 | 出席 | 出席 | 成果物を読み、承認するか差し戻すかを決める。承認したときの成熟度を付ける |
+| ライター | 出席 | 出席 | 出席 | 成果物を出し、指摘に答える |
+| レビューエージェント | 出席 | 出席 | 出席 | 成果物ごとに新しく起動し、指摘を出す |
+| ジャッジ | 必要なとき | 必要なとき | 必要なとき | ライターが指摘に反論したときに起動する。反論を 1 件ずつ読み、認めるかどうかを決める |
+| 人間 | 任意 | 任意 | 出席 | 管理 GUI で規則を承認する。CDR の後に、製造のデータの書き出しを承認する |
+
+# 日程
+
+| レビュー | 予定の日 | 成果物を出す期限 |
+|---|---|---|
+| SRR | 2026-11-24 | 2026-11-21 |
+| PDR | 2026-12-01 | 2026-11-28 |
+| CDR | 2026-12-08 | 2026-12-05 |
+
+予定の日は、開発の計画（LED-IND-SDP）の日程と同じである。
+
+# 資源
+
+レビューに使う資源は、開発の計画の「資源」の節のとおりである。レビューの記録は、docs/waiso/log/reviews/ に、レビューごとの JSON のファイルで残す。
+
+# 責任
+
+レビューを開き、成果物を承認するのは、メインエージェントである。レビューを通ったかは、管理システムが「通る条件」の式で判定する。指摘に答え、成果物を直すのは、ライターである。規則と取り消せない操作を承認するのは、人間である。
+
+# リスク
+
+| 記号 | リスク | 影響 | 対策 |
+|---|---|---|---|
+| RR-1 | 成果物の種類（`waiso_check` の target）によっては、承認された規則がなく、`waiso_check` がその成果物を検査しない | レビューが規則の違反を見逃す | 検証の報告に、検査に使った規則の数を書く。規則の数が 0 のときは、レビューエージェントの指摘で補う |
+| RR-2 | レビューエージェントの指摘に誤りが混じる | 正しい成果物を誤って直す | ライターは、誤った指摘に `waso_rebut` で反論する。反論を認めるかどうかは、ジャッジが決める |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。SRR に出す | 事例-1 |
+| B | 2026-11-21 | PDR に出す。LED の参照指定を PG1 から PF1 に変えた（メインエージェントの決定） | 事例-2 |

@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.14 ミッションプロダクト"
+---
+
+<!-- id: 3.2.14 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 18 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 275–281 -->
+
+**3.2.14**
+
+**ミッションプロダクト**
+
+宇宙システムが提供する製品とサービス。
+
+注記 例えば、通信のサービスや科学データである。

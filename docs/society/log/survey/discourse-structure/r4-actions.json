@@ -1,0 +1,247 @@
+[
+ {
+  "unit": "survey/discourse-structure#LLM による一貫性と構造の判定",
+  "rule": "基-2-(1)-ウ",
+  "quote": "構造を評価させると、LLM は太字やリストそのものを好む。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+  "rule": "基-2-(1)-ア",
+  "quote": "表の κ と α は、評価者の一致を表す係数である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#結束性と一貫性",
+  "rule": "基-2-(1)-ア",
+  "quote": "人は容易に見つける。語彙的結束性は計算でも見つかる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#結束性と一貫性",
+  "rule": "基-2-(1)-ア",
+  "quote": "共参照は、二つの語句が同じ対象を指す関係である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/距離",
+  "rule": "基-2-(1)-ア",
+  "quote": "今回読んだ範囲で、関係を距離で割って重みを付ける式は、Coh-Metrix の $1/d$ である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "基-2-(1)-ア",
+  "quote": "二つのブロックの語の頻度 $w$ で類似度を求める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#要件との対応",
+  "rule": "基-2-(2)-カ",
+  "quote": "最上位を狭くした2段の階層が速い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出/理論とモデル",
+  "rule": "基-2-(1)-ウ",
+  "quote": "中心が文から文へ続く遷移は、中心が移る遷移より好ましい（Rule 2）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "基-2-(1)-ウ",
+  "quote": "WIKI-50 18.24 / Human 14.97",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Structure, Concept, Procedure, Process, Classification, Principle, Fact",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "基-2-(1)-ウ",
+  "quote": "With those four principles—chunking, relevancy, labeling, and consistency—I built the information block as a substitute for the paragraph.",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "基-2-(1)-ウ",
+  "quote": "When these distinctions are allowed to blur, the different kinds of documentation bleed into each other.",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "基-2-(1)-ウ",
+  "quote": "calling the claim span a nucleus and the evidence span a satellite / for carefully written texts, virtually every text has an RST analysis that provides a structural place for every element of the text",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "基-2-(1)-ウ",
+  "quote": "The average improvement over passage-based retrieval of Recall@20 is +10.1 on unsupervised dense retrievers and +2.7 on supervised retrievers",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "Ⅰ-6-ケ",
+  "quote": "| 方法 | 適合率 | 再現率 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/話題の切れ目",
+  "rule": "Ⅰ-5-(2)-エ",
+  "quote": "学習したモデルの $P_k$ は、WIKI-727K で 22.13（無作為 53.09）であった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+  "rule": "Ⅰ-6-ク",
+  "quote": "DITA 1.3（OASIS）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "まとめると、関係する語は2〜3文の範囲でつながり、それより離れると戻りとして働く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目/距離",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "4文以上離れた語は、前の連鎖への「戻り」として働く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/LLM による一貫性と構造の判定",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "点数が大きく割れた例を見直した2回目 0.7127",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "40,067 組の節（clause）の対",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+  "rule": "Ⅱ-4-イ",
+  "quote": "GPT-4o の重み付き F1 はゼロショット 66.56 %、16 例 69.33 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/ドキュメントを分ける単位",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "2〜7 個のブロックを map にまとめる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/全てを詰め込んだファイル（神ファイル）と、情報の散らばりの検出",
+  "rule": "Ⅱ-4-イ",
+  "quote": "\\mathrm{GodClass} = (\\mathrm{ATFD} > \\mathrm{Few}) \\wedge (\\mathrm{WMC} \\ge \\mathrm{VeryHigh}) \\wedge (\\mathrm{TCC} < 1/3)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+  "rule": "Ⅱ-2-イ",
+  "quote": "40,067 組の節（clause）の対に7種類の談話関係を付けた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#文章のまとまりとファイルの分け方の先行研究",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "結論は三つである。LLM の校正者が文ごとに前の文脈とのつながりを判定すると、F1 は 67〜72 % である。段落全体に点数を付けると、F1 は 24 % にとどまる。長過ぎる説明は、長さの規則により F1 90 % で見つかる。情報の散らばりを規則で探すと、F1 は 47 % である。分ける単位の条件は、一つの主題を持ち、単独で読めることである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#文章のまとまりとファイルの分け方の先行研究",
+  "rule": "Ⅲ-3-キ",
+  "quote": "スキルの要件の次の3項目",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#結束性と一貫性",
+  "rule": "Ⅲ-3-キ",
+  "quote": "結束性は指示や接続などの要素の間の関係である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出",
+  "rule": "Ⅲ-3-シ",
+  "quote": "40,067 組の節（clause）の対に7種類の談話関係を付けた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目",
+  "rule": "Ⅲ-3-イ",
+  "quote": "戻りは4〜19文の後に現れ、脱線の後で元の話題へ戻る箇所に多い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目",
+  "rule": "Ⅲ-4-エ",
+  "quote": "各読み手の判定と正解の一致は、κ の平均で 0.647 であった。Hearst によれば、段落の区切りは話題の変化を示すほか、文章を読みやすく見せるためにも入る。結果は次のとおりである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#モジュール分割の指標とドキュメントへの当てはめ",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Gall ら（1998）は、リリースの履歴で同じ変わり方をする要素の関係を logical coupling と呼び、交換機のソフトウェアの 20 リリースで調べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#階層の深さと幅",
+  "rule": "Ⅲ-3-シ",
+  "quote": "表の $b^d$ は、各階層に $b$ 個の項目を置き、階層を $d$ 段重ねた構造である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#LLM による一貫性と構造の判定",
+  "rule": "Ⅲ-3-シ",
+  "quote": "Zhang らが調べた人の選好のデータ（LMSYS-Arena）では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/discourse-structure#これから確かめる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "同じ作業を続けて予備知識の多いエージェントには、結束性の低い文章の方が良いか",
+  "action": "修正",
+  "decision": null
+ }
+]

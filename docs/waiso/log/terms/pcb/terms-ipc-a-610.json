@@ -1,0 +1,1652 @@
+[
+ {
+  "en": "General",
+  "ja": "一般",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Measurement Units",
+  "ja": "計量単位",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Verification of Dimensions",
+  "ja": "寸法の検証",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Acceptance Criteria",
+  "ja": "受入れ基準",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Acceptable",
+  "ja": "合格",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Defect",
+  "ja": "欠陥",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Disposition",
+  "ja": "処置",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Process Indicator",
+  "ja": "プロセス指標",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conditions Not Specified",
+  "ja": "規定していない条件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Specialized Designs",
+  "ja": "特殊な設計",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Process Control Methodologies",
+  "ja": "プロセス管理の方法論",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Order of Precedence",
+  "ja": "優先順位",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clause References",
+  "ja": "箇条の参照",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Appendices",
+  "ja": "附属書",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terms and Definitions",
+  "ja": "用語と定義",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Board Orientation",
+  "ja": "基板の向き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Primary Side",
+  "ja": "一次側",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Secondary Side",
+  "ja": "二次側",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Source Side",
+  "ja": "はんだ供給側",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Destination Side",
+  "ja": "はんだ到達側",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bubble",
+  "ja": "気泡",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bridging Bubble",
+  "ja": "ブリッジ状の気泡",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Cold Solder Connection",
+  "ja": "冷えはんだの接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Common Conductors",
+  "ja": "共通導体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductor Overlap",
+  "ja": "導体の重なり",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductor Overwrap",
+  "ja": "導体の重ね巻き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electrical Clearance",
+  "ja": "電気的なクリアランス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Engineering Documentation",
+  "ja": "エンジニアリングドキュメンテーション",
+  "unit": "toc#01"
+ },
+ {
+  "en": "FOD (Foreign Object Debris)",
+  "ja": "FOD（異物）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Form, Fit, Function (F/F/F)",
+  "ja": "形状、適合、機能（F/F/F）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "High Voltage",
+  "ja": "高電圧",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Intrusive Solder",
+  "ja": "イントルーシブはんだ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Kink",
+  "ja": "キンク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Locking Mechanism",
+  "ja": "ロック機構",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Manufacturer",
+  "ja": "製造業者",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Meniscus",
+  "ja": "メニスカス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Noncommon Conductors",
+  "ja": "非共通導体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Nonfunctional Land",
+  "ja": "非機能ランド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pin-in-Paste",
+  "ja": "ピンインペースト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Balls",
+  "ja": "はんだボール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Standard Industry Practice (SIP)",
+  "ja": "業界の標準的な慣行（SIP）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stress Relief",
+  "ja": "ストレスリリーフ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tempered Leads",
+  "ja": "焼き戻したリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Requirements Flowdown",
+  "ja": "要件のフローダウン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Personnel Proficiency",
+  "ja": "要員の技能",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Acceptance Requirements",
+  "ja": "受入れ要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Missing Parts and Components",
+  "ja": "部材と部品の欠落",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Jumper Wire",
+  "ja": "ジャンパー線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Z-Wire",
+  "ja": "Z ワイヤー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Minimum Electrical Clearance (MEC)",
+  "ja": "最小の電気的なクリアランス（MEC）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Inspection Methodology",
+  "ja": "検査の方法論",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lighting",
+  "ja": "照明",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Magnification Aids",
+  "ja": "拡大補助具",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Applicable Documents",
+  "ja": "適用するドキュメント",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Joint Industry Documents",
+  "ja": "業界共同のドキュメント",
+  "unit": "toc#01"
+ },
+ {
+  "en": "International Electrotechnical Commission",
+  "ja": "国際電気標準会議",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Military Standards",
+  "ja": "軍用規格",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Handling",
+  "ja": "取扱い",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electronic Assemblies",
+  "ja": "電子アセンブリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hardware",
+  "ja": "ハードウェア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hardware Installation",
+  "ja": "ハードウェアの取付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Interference",
+  "ja": "干渉",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Component Mounting",
+  "ja": "部品の実装",
+  "unit": "toc#01"
+ },
+ {
+  "en": "High Power",
+  "ja": "高電力",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Heatsinks",
+  "ja": "ヒートシンク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Insulators",
+  "ja": "絶縁体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Thermal Compounds",
+  "ja": "熱伝導コンパウンド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Threaded Fasteners",
+  "ja": "ねじ締結部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Threaded Hardware",
+  "ja": "ねじ付きハードウェア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Torque",
+  "ja": "トルク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solid Wires",
+  "ja": "単線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stranded Wires",
+  "ja": "より線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Jackpost",
+  "ja": "ジャックポスト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Connector Pins",
+  "ja": "コネクターピン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Edge Connector Pins",
+  "ja": "エッジコネクターピン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Press Fit Pins",
+  "ja": "プレスフィットピン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Annular Ring",
+  "ja": "アニュラーリング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wire Bundle",
+  "ja": "電線の束",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Securing",
+  "ja": "固定",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Routing",
+  "ja": "配線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Soldering",
+  "ja": "はんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Acceptability Requirements",
+  "ja": "合否判定要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Soldering Anomalies",
+  "ja": "はんだ付けの異常",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Exposed Basis Metal",
+  "ja": "素地金属の露出",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pin Holes/Blow Holes/Voids",
+  "ja": "ピンホール／ブローホール／ボイド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Reflow",
+  "ja": "リフロー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Paste",
+  "ja": "はんだペースト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Nonwetting",
+  "ja": "不ぬれ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Cold Connection",
+  "ja": "冷えはんだの接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dewetting",
+  "ja": "ディウェッティング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Excess Solder",
+  "ja": "過剰なはんだ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bridging",
+  "ja": "ブリッジ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Webbing/Splashes",
+  "ja": "はんだのウェビング／飛散",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Disturbed Solder",
+  "ja": "乱れたはんだ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Cooling Lines",
+  "ja": "冷却線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Secondary Reflow",
+  "ja": "二次リフロー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fractured Solder",
+  "ja": "割れたはんだ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Projections",
+  "ja": "はんだの突起",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pb-Free",
+  "ja": "鉛フリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fillet Lift",
+  "ja": "フィレットリフト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hot Tear/Shrink Hole",
+  "ja": "ホットティア／引け巣",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Probe Marks",
+  "ja": "プローブ跡",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Joints",
+  "ja": "はんだ接合部",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Inclusions",
+  "ja": "介在物",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hidden Solder Connections",
+  "ja": "隠れたはんだ接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Heat Shrinkable Soldering Devices",
+  "ja": "熱収縮はんだ付けデバイス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terminal Connections",
+  "ja": "端子の接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Swaged Hardware",
+  "ja": "かしめたハードウェア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terminals",
+  "ja": "端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terminal Base to Land Separation",
+  "ja": "端子の基部とランドの離れ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Turret",
+  "ja": "タレット",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bifurcated",
+  "ja": "二股",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Rolled Flange",
+  "ja": "ロールドフランジ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flared Flange",
+  "ja": "フレアードフランジ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Controlled Split",
+  "ja": "制御した割れ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Insulation",
+  "ja": "絶縁被覆",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Damage",
+  "ja": "損傷",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Presolder",
+  "ja": "はんだ付け前",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Post-Solder",
+  "ja": "はんだ付け後",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clearance",
+  "ja": "クリアランス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Insulation Sleeving",
+  "ja": "絶縁スリーブ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Placement",
+  "ja": "配置",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductor",
+  "ja": "導体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Deformation",
+  "ja": "変形",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Strand Separation (Birdcaging)",
+  "ja": "素線の広がり（バードケージ）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tinning",
+  "ja": "予備はんだ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Service Loops",
+  "ja": "サービスループ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bend Radius",
+  "ja": "曲げ半径",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lead",
+  "ja": "リード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "General Requirements",
+  "ja": "一般要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Straight Pins",
+  "ja": "ストレートピン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Side Route Attachments",
+  "ja": "サイドルートの取付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Staked Wires",
+  "ja": "固定した電線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bottom and Top Route Attachments",
+  "ja": "ボトムルートとトップルートの取付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Slotted",
+  "ja": "スロット付き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pierced/Perforated",
+  "ja": "穴あき／多孔",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hook",
+  "ja": "フック",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Cups",
+  "ja": "はんだカップ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "AWG 30 and Smaller Diameter Wires",
+  "ja": "AWG 30 とそれより細い電線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Series Connected",
+  "ja": "直列接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Edge Clip",
+  "ja": "エッジクリップ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Through-Hole Technology",
+  "ja": "スルーホール技術",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Orientation",
+  "ja": "向き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Horizontal",
+  "ja": "水平",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Vertical",
+  "ja": "垂直",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lead Forming",
+  "ja": "リードの成形",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Seal/Weld",
+  "ja": "封止部／溶接部",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hole Obstruction",
+  "ja": "穴の塞がり",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Sockets",
+  "ja": "ソケット",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Radial Leads",
+  "ja": "ラジアルリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Spacers",
+  "ja": "スペーサー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Right Angle",
+  "ja": "直角",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Shrouded Pin Headers",
+  "ja": "シュラウド付きピンヘッダー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Receptacle Connectors",
+  "ja": "レセプタクルコネクター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Component Securing",
+  "ja": "部品の固定",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Mounting Clips",
+  "ja": "取付けクリップ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Adhesive Bonding",
+  "ja": "接着",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Nonelevated Components",
+  "ja": "浮かせない部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Elevated Components",
+  "ja": "浮かせた部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Supported Holes",
+  "ja": "支持穴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Axial Loaded",
+  "ja": "アキシャルの搭載",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Protrusion",
+  "ja": "突き出し",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clinches",
+  "ja": "クリンチ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Vertical Fill",
+  "ja": "垂直方向のはんだ上がり",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Barrel",
+  "ja": "バレル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Area Coverage",
+  "ja": "ランド面積の被覆",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Conditions",
+  "ja": "はんだの状態",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lead Cutting",
+  "ja": "リードの切断",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Coated Wire",
+  "ja": "被覆電線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Interfacial Connection",
+  "ja": "層間の接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Board in Board",
+  "ja": "ボードインボード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Unsupported Holes",
+  "ja": "非支持穴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Axial Leads",
+  "ja": "アキシャルリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Surface Mount Assemblies",
+  "ja": "表面実装アセンブリー",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Staking Adhesive",
+  "ja": "固定用の接着剤",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Component Bonding",
+  "ja": "部品の接着",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Mechanical Strength",
+  "ja": "機械的な強度",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Plastic Components",
+  "ja": "プラスチック部品",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flattening",
+  "ja": "平たん化",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Chip Components",
+  "ja": "チップ部品",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Bottom Only Terminations",
+  "ja": "底面だけの端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Side Overhang",
+  "ja": "側面はみ出し",
+  "unit": "toc#02"
+ },
+ {
+  "en": "End Overhang",
+  "ja": "端面はみ出し",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Toe Overhang",
+  "ja": "トウはみ出し",
+  "unit": "toc#02"
+ },
+ {
+  "en": "End Joint Width",
+  "ja": "端面接合幅",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Side Joint Length",
+  "ja": "側面接合長さ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Side Joint Height",
+  "ja": "側面接合高さ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Fillet Height",
+  "ja": "フィレット高さ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Heel Fillet Height",
+  "ja": "ヒールフィレット高さ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Solder Thickness",
+  "ja": "はんだ厚さ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "End Overlap",
+  "ja": "端面重なり",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Side Termination(s)",
+  "ja": "面の端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Termination Variations",
+  "ja": "端子のバリエーション",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Billboarding",
+  "ja": "ビルボーディング",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Mounting Upside Down",
+  "ja": "上下逆の実装",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Stacking",
+  "ja": "積み重ね",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Tombstoning",
+  "ja": "ツームストーン",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Center and Lateral Terminations",
+  "ja": "中央と側方の端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Cylindrical End Cap Terminations",
+  "ja": "円筒形のエンドキャップ端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Castellated Terminations",
+  "ja": "キャスタレーション端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flat Gull Wing Leads",
+  "ja": "フラットガルウィングリード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Coplanarity",
+  "ja": "コプラナリティー",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Coined",
+  "ja": "コイニングした",
+  "unit": "toc#02"
+ },
+ {
+  "en": "J Leads",
+  "ja": "J リード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Butt/I Connections",
+  "ja": "バット／I 接続",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Modified Through-Hole Terminations",
+  "ja": "変更したスルーホール端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Solder Charged Terminations",
+  "ja": "はんだを付加した端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flat Lug Leads",
+  "ja": "フラットラグリード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Tall Profile Components",
+  "ja": "背の高い部品",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Ribbon Leads",
+  "ja": "リボンリード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Area Array",
+  "ja": "エリアアレイ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Alignment",
+  "ja": "位置合わせ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Voids",
+  "ja": "ボイド",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Underfill",
+  "ja": "アンダーフィル",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Package on Package",
+  "ja": "パッケージオンパッケージ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Bottom Termination Components (BTC)",
+  "ja": "底面端子部品（BTC）",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Bottom Thermal Pad Terminations",
+  "ja": "底面のサーマルパッドの端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flattened Post Connections",
+  "ja": "平たんにしたポストの接続",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Solder Land",
+  "ja": "はんだランド",
+  "unit": "toc#02"
+ },
+ {
+  "en": "P-Style Terminations",
+  "ja": "P スタイル端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Cylindrical Cans",
+  "ja": "円筒形の缶",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Rigid Flex",
+  "ja": "リジッドフレキシブル",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Printed Circuitry",
+  "ja": "プリント回路",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flat Uniformed Leads (表 8-21 の Flat Unformed Leads と同じ項目。Uniformed は Unformed の誤記と読んだ)",
+  "ja": "成形していないフラットリード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Wrapped Terminals",
+  "ja": "巻き付けた端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Surface Mount Connectors",
+  "ja": "表面実装コネクター",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Surface Mount Threaded Standoffs (SMTS)",
+  "ja": "表面実装のねじ付きスタンドオフ（SMTS）",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Surface Mount Fasteners",
+  "ja": "表面実装の締結部品",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Component Damage",
+  "ja": "部品の損傷",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Loss of Metallization",
+  "ja": "メタライゼーションの欠損",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Chip Resistor Element",
+  "ja": "チップ抵抗器の抵抗体",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Leaded/Leadless Devices",
+  "ja": "リード付き／リードレスのデバイス",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Ceramic Chip Capacitors",
+  "ja": "セラミックチップコンデンサー",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Relays",
+  "ja": "リレー",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Ferrite Core",
+  "ja": "フェライトコア",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Extractors",
+  "ja": "エクストラクター",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Latches",
+  "ja": "ラッチ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Backplane",
+  "ja": "バックプレーン",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Threaded Items",
+  "ja": "ねじ付きの部材",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Printed Boards and Assemblies",
+  "ja": "プリント配線板とアセンブリー",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Non-Soldered Contact Areas",
+  "ja": "はんだ付けしない接触領域",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Contamination",
+  "ja": "汚染",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Laminate Conditions",
+  "ja": "積層板の状態",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Measling and Crazing",
+  "ja": "ミーズリングとクレージング",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Blistering",
+  "ja": "膨れ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Delamination",
+  "ja": "デラミネーション",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Weave Texture/Weave Exposure",
+  "ja": "織り目の浮き出し／織り目の露出",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Haloing",
+  "ja": "ハローイング",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Nicks and Cracks",
+  "ja": "切れ込みと割れ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Burns",
+  "ja": "焼け",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Depanelization",
+  "ja": "分割",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Reduction",
+  "ja": "減少",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Lifted",
+  "ja": "浮き",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Flex",
+  "ja": "フレキシブル部",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Stiffener",
+  "ja": "スティフナー",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Solder Wicking",
+  "ja": "はんだの吸い上がり",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Etched",
+  "ja": "エッチング",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Hand Printing",
+  "ja": "手書き",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Screened",
+  "ja": "スクリーン印刷",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Stamped",
+  "ja": "スタンプ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Labels",
+  "ja": "ラベル",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Bar Coding/Data Matrix",
+  "ja": "バーコード／データマトリックス",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Readability",
+  "ja": "読みやすさ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Radio Frequency Identification (RFID) Tags",
+  "ja": "無線周波数識別（RFID）タグ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Cleanliness",
+  "ja": "清浄度",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Flux Residues",
+  "ja": "フラックスの残留物",
+  "unit": "toc#03"
+ },
+ {
+  "en": "No Clean Process",
+  "ja": "無洗浄のプロセス",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Foreign Object Debris (FOD)",
+  "ja": "異物（FOD）",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Chlorides, Carbonates and White Residues",
+  "ja": "塩化物、炭酸塩及び白色の残留物",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Surface Appearance",
+  "ja": "表面の外観",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Solder Mask Coating",
+  "ja": "ソルダーマスクのコーティング",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Wrinkling/Cracking",
+  "ja": "しわ／割れ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Scratches",
+  "ja": "傷",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Breakdown",
+  "ja": "劣化",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Discoloration",
+  "ja": "変色",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Coverage",
+  "ja": "被覆範囲",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Electrical Insulation Coating",
+  "ja": "電気絶縁のコーティング",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Encapsulation",
+  "ja": "封止",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Discrete Wiring",
+  "ja": "ディスクリート配線",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Solderless Wrap",
+  "ja": "はんだを使わないラッピング",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Wire Staking",
+  "ja": "電線の固定",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Terminations",
+  "ja": "端子接続",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Lap",
+  "ja": "重ね",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Wire in Hole",
+  "ja": "穴の中の電線",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Inspection Magnification",
+  "ja": "検査の倍率",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Strand Damage",
+  "ja": "素線の損傷",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Straight Through Connections",
+  "ja": "ストレートスルー接続",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Dimensional Criteria",
+  "ja": "寸法の基準",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Collapsing Balls",
+  "ja": "潰れるボール",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Noncollapsing Balls",
+  "ja": "潰れないボール",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Ball Grid Array",
+  "ja": "ボールグリッドアレイ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Column Grid Array",
+  "ja": "カラムグリッドアレイ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Flat Unformed Leads",
+  "ja": "成形していないフラットリード",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Nick or Chip-Out",
+  "ja": "切れ込み又は欠け",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Static Charge Sources",
+  "ja": "静電気の発生源",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Static Voltage Generation",
+  "ja": "静電気の電圧の発生",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Recommended Practices",
+  "ja": "推奨事項",
+  "unit": "toc#03"
+ },
+ {
+  "en": "ESD Prevention",
+  "ja": "ESD の防止",
+  "unit": "toc#03"
+ },
+ {
+  "en": "ESD Control Program",
+  "ja": "ESD 管理プログラム",
+  "unit": "toc#03"
+ },
+ {
+  "en": "ESD Protective Area (EPA)",
+  "ja": "ESD 保護区域（EPA）",
+  "unit": "toc#03"
+ },
+ {
+  "en": "ESD Protective Packaging",
+  "ja": "ESD 保護の包装",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Training",
+  "ja": "教育訓練",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Tools And Equipment",
+  "ja": "工具と装置",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Compliance Verification",
+  "ja": "適合性の検証",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Warning Labels",
+  "ja": "警告ラベル",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Gloves and Finger Cots",
+  "ja": "手袋と指サック",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Moisture Sensitive Devices",
+  "ja": "湿気に敏感なデバイス",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Index",
+  "ja": "索引",
+  "unit": "toc#03"
+ },
+ {
+  "en": "visual quality acceptability requirements",
+  "ja": "目視での品質の合否判定要件",
+  "unit": "1.1"
+ },
+ {
+  "en": "cross-section evaluation",
+  "ja": "断面の評価",
+  "unit": "1.1"
+ },
+ {
+  "en": "x-ray inspection",
+  "ja": "X 線検査",
+  "unit": "1.1"
+ },
+ {
+  "en": "tutorial",
+  "ja": "解説",
+  "unit": "1.1"
+ },
+ {
+  "en": "repair/modification",
+  "ja": "リペア／改造",
+  "unit": "1.1"
+ },
+ {
+  "en": "workmanship requirements",
+  "ja": "作業品質の要件",
+  "unit": "1.1"
+ },
+ {
+  "en": "bare board",
+  "ja": "未実装基板",
+  "unit": "1.1"
+ },
+ {
+  "en": "land patterns",
+  "ja": "ランドパターン",
+  "unit": "1.1"
+ },
+ {
+  "en": "substrates",
+  "ja": "基材",
+  "unit": "1.1"
+ },
+ {
+  "en": "end product",
+  "ja": "最終製品",
+  "unit": "1.1"
+ },
+ {
+  "en": "Pictorial interpretive document",
+  "ja": "図で解釈するドキュメント",
+  "unit": "1.1"
+ },
+ {
+  "en": "out-of-control",
+  "ja": "管理外れ",
+  "unit": "1.1"
+ },
+ {
+  "en": "corrective action",
+  "ja": "是正処置",
+  "unit": "1.1"
+ },
+ {
+  "en": "Rework and Repair",
+  "ja": "リワークとリペア",
+  "unit": "1.1"
+ },
+ {
+  "en": "solder resist",
+  "ja": "ソルダーレジスト",
+  "unit": "1.1"
+ },
+ {
+  "en": "PTHs (plated through-holes)",
+  "ja": "PTH（めっきスルーホール）",
+  "unit": "1.1"
+ },
+ {
+  "en": "Assembly and Joining Handbook",
+  "ja": "組立てと接合のハンドブック",
+  "unit": "1.1"
+ },
+ {
+  "en": "supporting document",
+  "ja": "補助のドキュメント",
+  "unit": "1.1"
+ },
+ {
+  "en": "technical rationale",
+  "ja": "技術的な根拠",
+  "unit": "1.1"
+ },
+ {
+  "en": "visual standards",
+  "ja": "目視の規格",
+  "unit": "1.2"
+ },
+ {
+  "en": "conditions (desirable conditions, out-of-control conditions, Defect condition)",
+  "ja": "状態",
+  "unit": "1.1"
+ },
+ {
+  "en": "Wrapped (13.3.3), Wire Wrap (表 6-10)",
+  "ja": "巻付け",
+  "unit": "toc#03"
+ }
+]

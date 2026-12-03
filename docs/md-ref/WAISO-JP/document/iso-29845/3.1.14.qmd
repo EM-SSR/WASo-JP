@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.14 テキスト形式"
+---
+
+<!-- id: 3.1.14 | standard: ISO 29845 | kind: terms | words: 13 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 109–111 -->
+
+### 3.1.14
+
+**テキスト形式**
+
+文字を用いる表現形式（例えば、書面による指示や記述）。

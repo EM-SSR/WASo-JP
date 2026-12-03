@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.26 ソフトウェア製品"
+---
+
+<!-- id: 3.2.26 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 20 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 371–377 -->
+
+**3.2.26**
+
+**ソフトウェア製品**
+
+ソフトウェア、手順、スクリプト、ドキュメンテーションと、それらに関連するデータの集合。
+
+注記 「ソフトウェア品目」という語は、同義である。

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.10 等色関数"
+---
+
+<!-- id: 3.10 | standard: ISO/CIE 11664-1 | kind: terms | words: 29 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 158–164 -->
+
+**3.10**
+
+**等色関数（複数形）**
+
+〈三色表色系の〉 放射束が等しい単色刺激の三刺激値。
+
+（出典：CIE S 017:— の項目 17-23-039 を変更した。注記を削除した。）

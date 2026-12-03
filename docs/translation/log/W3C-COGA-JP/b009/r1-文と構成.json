@@ -1,0 +1,138 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "コンテンツの作り手は、次の方法で助けられる。",
+      "rule": "Ⅲ-3-ケ",
+      "basis": "なお、「れる」「られる」には「～できる」「（自然と）～になる」といった意味や尊敬を表す用法もある。",
+      "severity": "Major"
+    },
+    {
+      "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+      "quote": "一番単純な動詞の形と文の構造を使う。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-literal-language",
+      "quote": "しかし、それはユーザーを混乱させ、ユーザーは必要な仕事をこなせなくなる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-literal-language",
+      "quote": "まず、見出し、ラベル、ナビゲーションの要素、指示、エラーメッセージ、ユーザーの権利や健康と暮らしに関わるおそれのあるコンテンツに、分かりやすく文字どおりのテキストを使う。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/keep-text-succinct",
+      "quote": "処理速度や言語に関わる学習障害や認知障害のある人",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "コンテンツの負担を大きすぎると感じると、",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "例えば、コンテンツを読み上げるテキスト読み上げである。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "しかし、コンテンツ、特に数字や記号が誤って読まれたり、飛ばされたりして、理解できないこともある。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "区切り記号がその音声の言語の形式で使われていると見なす。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+      "quote": "同じ文字の並びの語の多くに、",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+      "quote": "語を読み解けて、正しい意味のとおりに発音できる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media",
+      "quote": "理解しやすく短い要約か、理解しやすい言葉の版を選べることが必要である。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-white-spacing",
+      "quote": "余白を使うと、ページの中のナビゲーションを助け、ページを読む助けになる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-white-spacing",
+      "quote": "余白は読みの困難を和らげ、コンテンツの理解を高めることが示されている。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-white-spacing",
+      "quote": "オブジェクトとテキストの周りの余白の量を調整できるようにもする。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-white-spacing",
+      "quote": "ウェブページのコンテンツの中から重要な要素を見分ける力をサポートする。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+      "quote": "音声のコンテンツの後ろの背景雑音を取り除く選択肢を用意する",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+      "quote": "前景の音声のコンテンツの後ろに、",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+      "quote": "伝統的な文字と音の対応に当てはまらない語",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    }
+  ]
+}

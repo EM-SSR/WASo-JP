@@ -1,0 +1,13 @@
+P  JOB   led-indicator                                                          
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+317+5V              XD1   -1    D0394PA00X+040945Y-041339X0669Y0669R000 S0      
+327+5V              RA1   -1          A01X+042982Y-041339X0315Y0374R000 S2      
+317GND              XD1   -2    D0394PA00X+040945Y-042339X0669Y0000R000 S0      
+327GND              PF1   -1          A01X+045645Y-041339X0384Y0551R180 S2      
+327LED_A            RA1   -2          A01X+043632Y-041339X0315Y0374R000 S2      
+327LED_A            PF1   -2          A01X+044906Y-041339X0384Y0551R180 S2      
+999                                                                             

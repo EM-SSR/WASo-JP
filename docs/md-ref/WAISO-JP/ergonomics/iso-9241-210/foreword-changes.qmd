@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 9241-210 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 9241-210 | kind: foreword-changes | words: 57 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 71–75 -->
+
+この第 2 版は、第 1 版（ISO 9241-210:2010）の小規模な改訂版であり、第 1 版を取り消して置き換える。前の版からの変更点は、次のとおりである。
+
+- 分かりやすくするために、図 1 を更新した。
+- 7.1 に、アクセシビリティーについての情報を追加した。
+- ISO/IEC Directives, Part 2 と整合させるため、編集上の変更を加えた。

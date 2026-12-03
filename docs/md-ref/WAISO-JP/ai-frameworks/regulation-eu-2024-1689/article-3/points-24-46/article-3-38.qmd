@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (38) 機微な運用データ"
+---
+
+<!-- id: article-3-38 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 30 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 16–16 -->
+
+- (38) 「機微な運用データ」とは、犯罪の防止、検知、捜査又は訴追の活動に関する運用データで、その開示が刑事手続の完全性を危うくし得るものをいう。

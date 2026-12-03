@@ -1,0 +1,124 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "user-stories/objective-1/clear-purpose",
+      "quote": "ウェブサイト、アプリケーション、又は複数のステップからなるプロセス",
+      "rule": "Ⅱ-1",
+      "basis": "最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-operation",
+      "quote": "記憶障害、学習障害、シンボルを使うコミュニケーション障害、又は実行機能の障害",
+      "rule": "Ⅱ-1",
+      "basis": "最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-operation",
+      "quote": "自分が選べる選択肢",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts",
+      "quote": "見て分かるシンボル、パーソナライズできるシンボル、又は広く使われているシンボル",
+      "rule": "Ⅱ-1",
+      "basis": "最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts",
+      "quote": "見て分かるシンボル、パーソナライズできるシンボル、又は広く使われているシンボル",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-2/findable",
+      "quote": "記憶障害、実行機能の障害、又は言語処理能力の障害",
+      "rule": "Ⅱ-1",
+      "basis": "最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "言語障害、情報処理の障害、又は記憶障害",
+      "rule": "Ⅱ-1",
+      "basis": "最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "発音区別符号",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/visual-presentation",
+      "quote": "言語障害、コミュニケーション障害、ディスレクシア、又は記憶障害",
+      "rule": "Ⅱ-1",
+      "basis": "最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/visual-presentation",
+      "quote": "小さなまとまりや短いまとまりにしてほしい",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-4/assistance-and-support",
+      "quote": "ミスをしないように止めてくれるインターフェースがほしい。また、フォームの入力やそれに似たタスクをうまく終えられるように、助けてくれるインターフェースがほしい。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-5/distractions",
+      "quote": "文脈を知る必要がある。つまり、自分がどこにいるか、何をしたばかりか、自分に何が起きたばかりかを知る必要がある。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-5/distractions",
+      "quote": "プロセスの中で自分がどこにいるかを知る必要がある。何を終えたかと、次のステップが何かも含めて知る必要がある。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-6/voice-menus",
+      "quote": "特別なお得情報",
+      "rule": "Ⅱ-6-エ",
+      "basis": "ただし、広い意味での公用文であることを意識して一定の品位を保つとともに、文法の枠組みから過度に外れたり、誤りとされる慣用表現・語句を用いたりしないよう留意したい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/help",
+      "quote": "サイトも私のニーズを知ることができる",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/cognitive-stress",
+      "quote": "ごちゃごちゃしたコンテンツ",
+      "rule": "Ⅱ-6-エ",
+      "basis": "ただし、広い意味での公用文であることを意識して一定の品位を保つとともに、文法の枠組みから過度に外れたり、誤りとされる慣用表現・語句を用いたりしないよう留意したい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/cognitive-stress",
+      "quote": "ごちゃごちゃしたコンテンツ、混乱させるコンテンツ、気分を落ち込ませるコンテンツ、大きな音のあるコンテンツへの敏感さ",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    }
+  ]
+}

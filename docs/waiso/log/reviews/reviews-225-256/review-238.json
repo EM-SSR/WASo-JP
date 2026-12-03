@@ -1,0 +1,72 @@
+{
+ "review": 238,
+ "owner": "和訳-9",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/toc.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.2.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.4.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.5.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-210/3.6.qmd"
+ ],
+ "state": "対応中",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "特定した目標を特定した利用状況（3.10）で達成するために",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間とシステムのほかの要素との相互作用の理解に関わる科学分野",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "多くの規格がより十分に扱っている",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、既製の（シュリンクラップの）ソフトウェア製品、特注のオフィスシステム、プロセス制御システム、自動化した銀行システム、ウェブサイトとアプリケーション、並びに自動販売機、携帯電話、デジタルテレビなどの消費生活製品がある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

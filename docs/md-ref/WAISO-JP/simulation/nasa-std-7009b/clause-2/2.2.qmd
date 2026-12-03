@@ -1,0 +1,11 @@
+---
+pagetitle: "NASA-STD-7009B 2.2 政府のドキュメント"
+---
+
+<!-- id: 2.2 | standard: NASA-STD-7009B | kind: body | words: 14 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 85–91 -->
+
+### 2.2 政府のドキュメント
+
+NASA
+
+NPR 7120.5「宇宙飛行のプログラムとプロジェクトを NASA が管理するための要件」

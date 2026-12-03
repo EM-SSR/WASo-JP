@@ -1,0 +1,837 @@
+[
+ {
+  "en": "Scope",
+  "ja": "適用範囲",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Purpose",
+  "ja": "目的",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Documentation Hierarchy",
+  "ja": "ドキュメンテーションの階層",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Pattern",
+  "ja": "ランドパターン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Family Structure",
+  "ja": "ファミリーの構成",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Performance Classification",
+  "ja": "性能の分類",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Producibility Levels",
+  "ja": "製造性のレベル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Pattern Determination",
+  "ja": "ランドパターンの決め方",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terms and Definitions",
+  "ja": "用語と定義",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Revision Level Changes",
+  "ja": "改訂での変更点",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Applicable Documents",
+  "ja": "適用するドキュメント",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electronic Industries Association",
+  "ja": "米国電子工業会",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Joint Industry Standards",
+  "ja": "業界共同規格",
+  "unit": "toc#01"
+ },
+ {
+  "en": "International Electrotechnical Commission",
+  "ja": "国際電気標準会議",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Joint Electron Device Engineering Council (JEDEC)",
+  "ja": "電子デバイス技術合同協議会（JEDEC）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Design Requirements",
+  "ja": "設計要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dimensioning Systems",
+  "ja": "寸法記入のシステム",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tolerancing",
+  "ja": "公差設定",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fabrication Allowances",
+  "ja": "製造上の余裕",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dimension and Tolerance Analysis",
+  "ja": "寸法と公差の解析",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Design Producibility",
+  "ja": "設計の製造性",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Circuit Substrate",
+  "ja": "回路基板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Provision for Automated Test",
+  "ja": "自動試験への備え",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Environmental Constraints",
+  "ja": "環境の制約",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Moisture Sensitive Components",
+  "ja": "湿気に敏感な部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "End-Use Environment",
+  "ja": "最終使用環境",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Design Rules",
+  "ja": "設計ルール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Component Spacing",
+  "ja": "部品の間隔",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Printed Board Assembly",
+  "ja": "プリント配線板アセンブリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stand-off Height",
+  "ja": "スタンドオフ高さ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fiducial Marks",
+  "ja": "フィデューシャルマーク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Via Guidelines",
+  "ja": "ビアのガイドライン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Panelization",
+  "ja": "面付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Outer Layer Surface Finishes",
+  "ja": "外層の表面仕上げ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Mask",
+  "ja": "ソルダーマスク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clearance",
+  "ja": "クリアランス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Component Quality Validation",
+  "ja": "部品の品質の妥当性確認",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Testability",
+  "ja": "試験容易性",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bare Printed Board",
+  "ja": "未実装のプリント配線板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Assembled Printed Board",
+  "ja": "実装済みのプリント配線板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Nodal Access",
+  "ja": "ノードへのアクセス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Test Philosophy",
+  "ja": "試験の考え方",
+  "unit": "toc#01"
+ },
+ {
+  "en": "In-Circuit Test",
+  "ja": "インサーキット試験",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Multi-Probe Testing",
+  "ja": "マルチプローブ試験",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clam-Shell Fixtures",
+  "ja": "クラムシェル治具",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Test Land",
+  "ja": "テストランド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Design for Test",
+  "ja": "試験容易化設計",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Thermal Expansion Mismatch",
+  "ja": "熱膨張の不整合",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Organic-Base Material",
+  "ja": "有機の基材",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Supporting-Plane",
+  "ja": "支持プレーン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Constraining Core",
+  "ja": "拘束コア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Porcelainized Metal (Metal Core)",
+  "ja": "ほうろう引きの金属（メタルコア）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Surface Mount Technology (SMT)",
+  "ja": "表面実装技術（SMT）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Adhesive Application",
+  "ja": "接着剤の塗布",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Paste",
+  "ja": "はんだペースト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Preforms",
+  "ja": "はんだプリフォーム",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Component Placement",
+  "ja": "部品の搭載",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wave Soldering",
+  "ja": "ウェーブはんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Vapor Phase (VP) Soldering",
+  "ja": "ベーパーフェーズ（VP）はんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Reflow Soldering",
+  "ja": "リフローはんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conduction Reflow Soldering",
+  "ja": "伝導リフローはんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Repair/Rework",
+  "ja": "リペア／リワーク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Heatsink",
+  "ja": "ヒートシンク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Discrete Components",
+  "ja": "ディスクリート部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Basic Construction",
+  "ja": "基本構造",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Marking",
+  "ja": "マーキング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Carrier Package Format",
+  "ja": "キャリアパッケージの形式",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Resistance to Soldering Process Temperatures",
+  "ja": "はんだ付けプロセスの温度への耐性",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Chip Resistors",
+  "ja": "チップ抵抗器",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Chip Capacitors",
+  "ja": "チップコンデンサー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Inductors",
+  "ja": "インダクター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Molded Body",
+  "ja": "モールド本体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Metal Electrode Face",
+  "ja": "金属電極面",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electrolytic Aluminum Capacitor",
+  "ja": "アルミ電解コンデンサー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Small Outline Diode, Flat Lead",
+  "ja": "スモールアウトラインダイオード、フラットリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Small Outline Transistor, Flat Lead",
+  "ja": "スモールアウトライントランジスター、フラットリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Gullwing Leaded Components",
+  "ja": "ガルウィングリードの部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Two Sides",
+  "ja": "2 辺",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Four Sides",
+  "ja": "4 辺",
+  "unit": "toc#01"
+ },
+ {
+  "en": "J-Leaded Components",
+  "ja": "J リードの部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Premolded Plastic Chip Carriers",
+  "ja": "プリモールドのプラスチックチップキャリア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Postmolded Plastic Chip Carriers",
+  "ja": "ポストモールドのプラスチックチップキャリア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Post (DIP) Leads",
+  "ja": "ポスト（DIP）リード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Termination Materials",
+  "ja": "端子の材料",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Area Array Components",
+  "ja": "エリアアレイの部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Column Grid Arrays",
+  "ja": "カラムグリッドアレイ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Grid Arrays",
+  "ja": "ランドグリッドアレイ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Contact Matrix",
+  "ja": "接点のマトリックス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Selective Depopulation",
+  "ja": "選択的な間引き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Attachment Site",
+  "ja": "実装箇所",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Contact Assignment",
+  "ja": "接点の割当て",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Approximation",
+  "ja": "ランドの概算",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Pattern Calculator",
+  "ja": "Land Pattern Calculator",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Concave",
+  "ja": "凹形",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Convex",
+  "ja": "凸形",
+  "unit": "toc#01"
+ },
+ {
+  "en": "No-Lead Components",
+  "ja": "リードなしの部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Quad Flat No-Lead (QFN)",
+  "ja": "クワッドフラットノーリード（QFN）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Small Outline No-Lead (SON)",
+  "ja": "スモールアウトラインノーリード（SON）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pullback Leads",
+  "ja": "プルバックリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dual Flat No-Lead (DFN)",
+  "ja": "デュアルフラットノーリード（DFN）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Zero Component Orientations",
+  "ja": "部品のゼロ回転の向き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Appendix",
+  "ja": "附属書",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Informative",
+  "ja": "参考",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Test Vehicle",
+  "ja": "テストビークル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "In-Process Validator",
+  "ja": "工程内のバリデーター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stress Testing",
+  "ja": "ストレス試験",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Profile Tolerancing",
+  "ja": "輪郭による公差設定",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Fillet",
+  "ja": "はんだフィレット",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Land Shape Modifiers",
+  "ja": "ランド形状の修飾子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Chamfered Corner Modifiers",
+  "ja": "面取りした角の修飾子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Global/Panel Fiducials",
+  "ja": "グローバル／パネルのフィデューシャル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Local Fiducials",
+  "ja": "ローカルフィデューシャル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Filled and Capped Via",
+  "ja": "穴埋めしてキャップしたビア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Via-in-Pad",
+  "ja": "ビアインパッド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Copper Glass Laminate",
+  "ja": "銅張りガラス積層板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Modified Landscapes",
+  "ja": "形を変えたランドスケープ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "V-Groove Scoring",
+  "ja": "V 溝加工",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Breakaway (Routed Pattern)",
+  "ja": "分離部（ルーター加工のパターン）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Gang Solder Mask Window",
+  "ja": "一括のソルダーマスクの開口",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pocket Solder Mask Window",
+  "ja": "個別のソルダーマスクの開口",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Test Probe Misses",
+  "ja": "テストプローブの接触ミス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Break-Away Diagram",
+  "ja": "切り欠き図",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Staggered Matrix",
+  "ja": "千鳥配置のマトリックス",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Perimeter",
+  "ja": "外周配置",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Thermally Enhanced",
+  "ja": "熱強化型",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Cross-Sectional View",
+  "ja": "断面図",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Paste Mask Apertures",
+  "ja": "ペーストマスクの開口",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Primary Side",
+  "ja": "一次側",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Photoimage",
+  "ja": "写真画像",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Tolerance Analysis",
+  "ja": "公差解析",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flat Ribbon L",
+  "ja": "フラットリボン L リード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Square-End Components",
+  "ja": "角形端面の部品",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Cylindrical End Cap Terminations",
+  "ja": "円筒形のエンドキャップ端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Leadless Chip Carrier",
+  "ja": "リードレスチップキャリア",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Castellated Terminations",
+  "ja": "キャスタレーション端子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Butt Joints",
+  "ja": "バットジョイント",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Polarized Capacitors",
+  "ja": "有極性コンデンサー",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Flat Lug Leads",
+  "ja": "フラットラグリード",
+  "unit": "toc#02"
+ },
+ {
+  "en": "2-pin Crystal",
+  "ja": "2 ピンの水晶振動子",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Naming Convention",
+  "ja": "命名規則",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Worst-Case Use Environments",
+  "ja": "最悪の使用環境",
+  "unit": "toc#02"
+ },
+ {
+  "en": "For Reference Only",
+  "ja": "参考",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Feature Location Accuracy",
+  "ja": "形体の位置精度",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Solderability",
+  "ja": "はんだ付け性",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Bath Method",
+  "ja": "はんだ槽法",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Test Severities",
+  "ja": "試験の厳しさ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Peak Reflow Temperatures",
+  "ja": "リフローのピーク温度",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Collapsible Solder Balls",
+  "ja": "潰れるはんだボール",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Non-Collapsible Solder Balls",
+  "ja": "潰れないはんだボール",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Variation",
+  "ja": "バリエーション",
+  "unit": "toc#02"
+ },
+ {
+  "en": "surface attachment",
+  "ja": "表面実装",
+  "unit": "1"
+ },
+ {
+  "en": "solder joints",
+  "ja": "はんだ接合部",
+  "unit": "1"
+ },
+ {
+  "en": "generic requirements",
+  "ja": "一般要件",
+  "unit": "1"
+ },
+ {
+  "en": "rework",
+  "ja": "リワーク",
+  "unit": "1.1"
+ },
+ {
+  "en": "computer-aided design",
+  "ja": "コンピューター支援設計",
+  "unit": "1.1"
+ },
+ {
+  "en": "registration",
+  "ja": "位置合わせ",
+  "unit": "1.1"
+ },
+ {
+  "en": "conductor patterns",
+  "ja": "導体パターン",
+  "unit": "1.1"
+ },
+ {
+  "en": "mounting conditions",
+  "ja": "実装条件",
+  "unit": "1.1"
+ },
+ {
+  "en": "stencil aperture",
+  "ja": "ステンシルの開口",
+  "unit": "1.1"
+ },
+ {
+  "en": "keep-out areas",
+  "ja": "キープアウト領域",
+  "unit": "1.1"
+ },
+ {
+  "en": "data sheet",
+  "ja": "データシート",
+  "unit": "1.1"
+ },
+ {
+  "en": "component outlines",
+  "ja": "部品の外形",
+  "unit": "1.1"
+ },
+ {
+  "en": "courtyard",
+  "ja": "コートヤード",
+  "unit": "1.1"
+ },
+ {
+  "en": "eutectic tin lead solders",
+  "ja": "共晶のすず鉛はんだ",
+  "unit": "1.1"
+ },
+ {
+  "en": "Caution",
+  "ja": "注意",
+  "unit": "1.1"
+ },
+ {
+  "en": "shareware",
+  "ja": "シェアウェア",
+  "unit": "1.2"
+ },
+ {
+  "en": "graphical user interface",
+  "ja": "グラフィカルユーザーインターフェース",
+  "unit": "1.2"
+ }
+]

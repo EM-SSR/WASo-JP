@@ -1,0 +1,256 @@
+[
+ {
+  "en": "Recommendation (ITU-R)",
+  "ja": "勧告",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Question ITU-R 135-2/6",
+  "ja": "課題 ITU-R 135-2/6",
+  "unit": "recommendation"
+ },
+ {
+  "en": "ITU Radiocommunication Assembly",
+  "ja": "ITU 無線通信総会",
+  "unit": "recommends"
+ },
+ {
+  "en": "considering",
+  "ja": "次のことを考慮し",
+  "unit": "recommends"
+ },
+ {
+  "en": "recommends",
+  "ja": "次のことを勧告する",
+  "unit": "recommends"
+ },
+ {
+  "en": "multichannel",
+  "ja": "マルチチャンネル",
+  "unit": "keywords"
+ },
+ {
+  "en": "advanced sound system",
+  "ja": "先進的音響システム",
+  "unit": "keywords"
+ },
+ {
+  "en": "dynamic range",
+  "ja": "ダイナミックレンジ",
+  "unit": "recommends"
+ },
+ {
+  "en": "channel-, object- and scene-based",
+  "ja": "チャンネルベース、オブジェクトベース、シーンベース",
+  "unit": "recommends"
+ },
+ {
+  "en": "headroom",
+  "ja": "ヘッドルーム",
+  "unit": "recommends"
+ },
+ {
+  "en": "clipping level",
+  "ja": "クリッピングレベル",
+  "unit": "recommends"
+ },
+ {
+  "en": "post-production",
+  "ja": "ポストプロダクション",
+  "unit": "recommends"
+ },
+ {
+  "en": "programme delivery",
+  "ja": "番組の送出",
+  "unit": "recommends"
+ },
+ {
+  "en": "Annex",
+  "ja": "附属書",
+  "unit": "annex-1"
+ },
+ {
+  "en": "frequency weighting",
+  "ja": "周波数重み付け",
+  "unit": "annex-1"
+ },
+ {
+  "en": "K-weighting",
+  "ja": "K 重み付け",
+  "unit": "annex-1"
+ },
+ {
+  "en": "mean square",
+  "ja": "二乗平均",
+  "unit": "annex-1"
+ },
+ {
+  "en": "gating",
+  "ja": "ゲーティング",
+  "unit": "annex-1"
+ },
+ {
+  "en": "gating block",
+  "ja": "ゲーティングブロック",
+  "unit": "annex-1"
+ },
+ {
+  "en": "gated loudness",
+  "ja": "ゲーティングしたラウドネス",
+  "unit": "annex-1"
+ },
+ {
+  "en": "threshold",
+  "ja": "しきい値",
+  "unit": "annex-1"
+ },
+ {
+  "en": "absolute threshold",
+  "ja": "絶対しきい値",
+  "unit": "annex-1"
+ },
+ {
+  "en": "relative threshold",
+  "ja": "相対しきい値",
+  "unit": "annex-1"
+ },
+ {
+  "en": "pre-filter",
+  "ja": "プリフィルター",
+  "unit": "annex-1"
+ },
+ {
+  "en": "shelving filter",
+  "ja": "シェルビングフィルター",
+  "unit": "annex-1"
+ },
+ {
+  "en": "high-pass filter",
+  "ja": "ハイパスフィルター",
+  "unit": "annex-1"
+ },
+ {
+  "en": "rigid sphere",
+  "ja": "剛球",
+  "unit": "annex-1"
+ },
+ {
+  "en": "weighting coefficient",
+  "ja": "重み係数",
+  "unit": "annex-1"
+ },
+ {
+  "en": "measurement interval",
+  "ja": "測定区間",
+  "unit": "annex-1"
+ },
+ {
+  "en": "sampling rate、sample rate",
+  "ja": "サンプリング周波数",
+  "unit": "annex-1"
+ },
+ {
+  "en": "sample",
+  "ja": "標本",
+  "unit": "annex-1"
+ },
+ {
+  "en": "low frequency effects (LFE) channel",
+  "ja": "低域効果（LFE）チャンネル",
+  "unit": "annex-1"
+ },
+ {
+  "en": "surround",
+  "ja": "サラウンド",
+  "unit": "annex-1"
+ },
+ {
+  "en": "centre",
+  "ja": "センター",
+  "unit": "annex-1"
+ },
+ {
+  "en": "pure tone",
+  "ja": "純音",
+  "unit": "annex-1"
+ },
+ {
+  "en": "over-sampling",
+  "ja": "オーバーサンプリング",
+  "unit": "annex-2"
+ },
+ {
+  "en": "low-pass filter",
+  "ja": "ローパスフィルター",
+  "unit": "annex-2"
+ },
+ {
+  "en": "attenuation",
+  "ja": "減衰",
+  "unit": "annex-2"
+ },
+ {
+  "en": "unipolar",
+  "ja": "単極性",
+  "unit": "annex-2"
+ },
+ {
+  "en": "floating point",
+  "ja": "浮動小数点",
+  "unit": "annex-2"
+ },
+ {
+  "en": "Attachment 1",
+  "ja": "添付 1",
+  "unit": "annex-2"
+ },
+ {
+  "en": "block diagram",
+  "ja": "ブロック図",
+  "unit": "annex-1",
+  "exception": true,
+  "reason": "信号処理のブロック図で、ドキュメントの種類の diagram（線図）とは別の概念である。分野で定着した「ブロック図」で訳した。"
+ },
+ {
+  "en": "signal flow diagram",
+  "ja": "信号の流れ図",
+  "unit": "annex-1",
+  "exception": true,
+  "reason": "信号処理の流れを示す図で、ドキュメントの種類の diagram（線図）とは別の概念である。"
+ },
+ {
+  "en": "block diagram",
+  "ja": "ブロック図",
+  "unit": "annex-2",
+  "exception": true,
+  "reason": "見出しの Block diagram は信号処理のブロック図で、ドキュメントの種類の diagram（線図）とは別の概念である。"
+ },
+ {
+  "en": "FS",
+  "ja": "FS",
+  "unit": "annex-1",
+  "exception": true,
+  "reason": "0 dB FS の FS はフルスケール（full scale）を表し、安全率（factor of safety）の略語の FS とは別の語である。単位の表記として原文のまま書いた。"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "recommends",
+  "exception": true,
+  "reason": "モノラル、ステレオ、3/2 マルチチャンネルなどの音声の形式を指す。ドキュメントの様式（format）とは別の概念である。"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "annex-2",
+  "exception": true,
+  "reason": "値を表す数値の形式（numeric format）を指す。ドキュメントの様式（format）とは別の概念である。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "recommends",
+  "exception": true,
+  "reason": "音声番組の供給元（different sources、mono source）を指す。用語の項目の SOURCE（出典）とは別の概念である。"
+ }
+]

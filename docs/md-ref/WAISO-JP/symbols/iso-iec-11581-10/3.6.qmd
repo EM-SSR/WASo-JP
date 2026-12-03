@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.6 機能"
+---
+
+<!-- id: 3.6 | standard: ISO/IEC 11581-10 | kind: terms | words: 11 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 194–198 -->
+
+**3.6**
+
+**機能**
+
+アイコンが表す、コンピューターシステムの能力。

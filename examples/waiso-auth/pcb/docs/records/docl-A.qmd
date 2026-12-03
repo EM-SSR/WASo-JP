@@ -1,0 +1,120 @@
+---
+title: LED の表示灯のドキュメントとヘッダーの一覧
+legal_owner: WASo-JP
+identification_number: LED-IND-DOCL
+revision_index: A
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-1
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の開発で作るドキュメントと、各ドキュメントのヘッダーの一覧である。このドキュメントは、次の二つの成果物を兼ねる。どちらも、SRR に Baseline の成熟度で出す。
+
+- 成果物 DOCL：ドキュメントの一覧（「ドキュメントの一覧」の節）
+- 成果物 HDR：各ドキュメントのヘッダー（「ヘッダー」の節）
+
+各レビューで、作ったドキュメントを足し、版と状態を直す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SDP | LED の表示灯の開発の計画 | 作る成果物とファイル |
+| docs/waiso/process.md | WAISO の工程と成果物の表 | 成果物の記号と成熟度 |
+| ISO 7200:2004 | Technical product documentation — Data fields in title blocks and document headers | ヘッダーのデータフィールド |
+| ISO 29845:2011 | Technical product documentation — Document types | ドキュメントの種類 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| WAISO | 電子回路を規格に沿って設計するハーネスの名前（docs/waiso/README.md） |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso/process.md の成果物の表で定めた |
+
+# ドキュメントの一覧
+
+パスは、examples/waiso-auth/pcb/ からの相対パスである。状態は、管理システムの成果物の状態である。成熟度は、そのドキュメントを SRR に出すときの成熟度である。
+
+| 記号 | 識別番号 | 題名 | ファイル | 改訂の記号 | ドキュメントの種類 | 状態 | 成熟度 |
+|---|---|---|---|---|---|---|---|
+| SYRS | LED-IND-SYRS | LED の表示灯の要求仕様 | docs/syrs.qmd | A | Requirement specification | レビュー中 | Baseline |
+| SDP | LED-IND-SDP | LED の表示灯の開発の計画 | docs/sdp.qmd | A | Plan | レビュー中 | Baseline |
+| REVP | LED-IND-REVP | LED の表示灯のレビューの計画 | docs/revp.qmd | A | Plan | レビュー中 | Baseline |
+| VERP | LED-IND-VERP | LED の表示灯の検証の計画 | docs/verp.qmd | A | Plan | レビュー中 | Preliminary |
+| VERR | LED-IND-VERR | LED の表示灯の検証の報告 | docs/verr.qmd | A | Report | レビュー中 | Initial |
+| DOCL | LED-IND-DOCL | LED の表示灯のドキュメントとヘッダーの一覧 | docs/docl.qmd | A | Document list | レビュー中 | Baseline |
+| HDR | LED-IND-HDR | 各ドキュメントが持つヘッダー（LED の表示灯） | docs/docl.qmd の「ヘッダー」の節 | A | Document list | レビュー中 | Baseline |
+
+PDR と CDR で作るドキュメントは、次のとおりである。識別番号は、作るときにこの形で付ける。改訂の記号は、最初の版を A にする。ドキュメントの種類は予定の値で、作るときに規則 WD-1 の types と照らし合わせて決める。
+
+| 記号 | 識別番号 | 題名 | ファイル | 改訂の記号 | ドキュメントの種類（予定） | 最初に出すレビュー |
+|---|---|---|---|---|---|---|
+| ARCH | LED-IND-ARCH | システムの構造と参照指定の表（LED の表示灯） | docs/arch.qmd | A | Structure diagram | PDR |
+| SCH | LED-IND-SCH | LED の表示灯の回路図 | circuit/led_indicator.py、kicad/led_indicator.kicad_sch | A | Circuit diagram | PDR |
+| BOM | LED-IND-BOM | LED の表示灯の部品表 | kicad/led_indicator.csv | A | Bill-of-material | PDR |
+| LAND | LED-IND-LAND | ランドパターンの選定（LED の表示灯） | docs/land.qmd | A | Technical specification | PDR |
+| PCB | LED-IND-PCB | 基板の設計データ（LED の表示灯） | kicad/led_indicator.kicad_pcb | A | Layout drawing | PDR |
+| ERC | LED-IND-ERC | ERC と DRC の結果の記録（LED の表示灯） | docs/erc.qmd | A | Test report | PDR |
+| FAB | LED-IND-FAB | 製造のデータ（LED の表示灯） | fab/ | A | Fabrication drawing | CDR |
+| ASM | LED-IND-ASM | 組立てと受入れの基準の記録（LED の表示灯） | docs/asm.qmd | A | Test specification | CDR |
+| USRD | LED-IND-USRD | LED の表示灯の取扱説明書 | docs/usrd.qmd | A | Technical specification | CDR |
+
+HDR は独立したファイルを持たない。HDR の実体は、各 qmd の YAML のヘッダーである。HDR には、識別番号 LED-IND-HDR を付ける。HDR の値の一覧は、このドキュメントの「ヘッダー」の節にある。
+
+# ヘッダー
+
+各 qmd の先頭にある YAML のヘッダーには、次のデータフィールドを書く。名前は、ISO 7200 の目次にある見出しの英語を小文字にし、語の間を「_」でつないだものである（docs/waiso/rules/document.md の「WD-5〜WD-7 の fields」）。
+
+| データフィールド | ISO 7200 の箇条 | 規則 | このプロジェクトの値 |
+|---|---|---|---|
+| legal_owner | 5.1.2 | WD-5 | WASo-JP |
+| identification_number | 5.1.3 | WD-5 | LED-IND- と成果物の記号 |
+| revision_index | 5.1.4 | WD-5 | A から始め、承認の後に内容を変えるたびに B、C と進める（WD-10） |
+| date_of_issue | 5.1.5 | WD-5 | その版を出した日（YYYY-MM-DD） |
+| language_code | 5.1.8 | WD-5 | ja |
+| title | 5.2.2 | WD-6 | ドキュメントの題名 |
+| responsible_department | 5.3.2 | WD-7 | WAISO ケーススタディー |
+| creator | 5.3.5 | WD-7 | 事例-1 |
+| document_type | 5.3.6 | WD-7、WD-1 | WD-1 の types の名前のうち一つ |
+| document_status | 5.3.8 | WD-7 | 管理システムの成果物の状態（作成中、レビュー中、承認） |
+
+このほかに、maturity のフィールドに、そのドキュメントを出すレビューで求める成熟度を書く。maturity は、WAISO の成熟度を示すために、このプロジェクトが足したフィールドである。
+
+各ドキュメントのヘッダーの値は、次のとおりである。
+
+| ファイル | identification_number | revision_index | date_of_issue | document_type | document_status | maturity |
+|---|---|---|---|---|---|---|
+| docs/syrs.qmd | LED-IND-SYRS | A | 2026-11-21 | Requirement specification | レビュー中 | Baseline |
+| docs/sdp.qmd | LED-IND-SDP | A | 2026-11-21 | Plan | レビュー中 | Baseline |
+| docs/revp.qmd | LED-IND-REVP | A | 2026-11-21 | Plan | レビュー中 | Baseline |
+| docs/verp.qmd | LED-IND-VERP | A | 2026-11-21 | Plan | レビュー中 | Preliminary |
+| docs/verr.qmd | LED-IND-VERR | A | 2026-11-21 | Report | レビュー中 | Initial |
+| docs/docl.qmd | LED-IND-DOCL | A | 2026-11-21 | Document list | レビュー中 | Baseline |
+
+次のデータフィールドは、どのファイルでも同じ値である。
+
+- legal_owner：WASo-JP
+- language_code：ja
+- responsible_department：WAISO ケーススタディー
+- creator：事例-1
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。SRR に出す | 事例-1 |

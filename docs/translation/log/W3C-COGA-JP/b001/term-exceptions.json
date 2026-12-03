@@ -1,0 +1,38 @@
+[
+ {
+  "en": "task, Cognitive and Learning Disabilities",
+  "ja": "Task Force、Cognitive and Learning Disabilities Task Force",
+  "unit": "status, appendix/acknowledgments",
+  "reason": "Cognitive and Learning Disabilities Accessibility Task Force と Cognitive and Learning Disabilities Task Force は W3C のグループの名前なので、英語のまま書いた。作業としての task ではない。"
+ },
+ {
+  "en": "process",
+  "ja": "Process Document、作業中",
+  "unit": "status, appendix/change-log",
+  "reason": "W3C Process Document は文書の名前なので、英語のまま書いた。change-log の still in process は「まだ作業中」の意味で、手順としての process ではない。"
+ },
+ {
+  "en": "focus",
+  "ja": "重点を置く、中心とする",
+  "unit": "status, appendix/change-log",
+  "reason": "動詞の focus（focuses on、to focus the main portion on）で、Objective 5 の「集中」の意味ではない。"
+ },
+ {
+  "en": "error",
+  "ja": "誤り",
+  "unit": "appendix/change-log",
+  "reason": "editing errors は文書の編集の誤りで、ユーザーの入力のエラーではない。"
+ },
+ {
+  "en": "Persona, page, content",
+  "ja": "Persona、page_id、内容",
+  "unit": "appendix/acknowledgments",
+  "reason": "MOOCAP Erasmus + Persona は資料の名前で、page は URL の一部（page_id）なので、英語のまま残した。The content of this publication は出版物の「内容」の意味で、ウェブのコンテンツではない。"
+ },
+ {
+  "en": "content, help, support, task, authentication, personalization",
+  "ja": "（英語のまま）",
+  "unit": "appendix/references",
+  "reason": "参考文献の題名と発行者の名前（Personalization Semantics Content Module 1.0、Personalization Help and Support 1.0、Internet Engineering Task Force、Web Content Accessibility Guidelines、Web Authentication など）なので、英語のまま書いた。"
+ }
+]

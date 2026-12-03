@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF PMI 4.1 3.8 形体のエンティティーと属性"
+---
+
+<!-- id: 3.8 | standard: CAx-IF PMI 4.1 | kind: body | words: 118 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 402–404 -->
+
+### 3.8 形体のエンティティーと属性
+
+寸法と寸法公差は、製品の形状の側面に適用する。製品と製品の形状は、ほかの形状のアプリケーションや製品データ管理（PDM）のアプリケーションと同じようにモデル化する。
+
+STEP では、GD&T の形体を shape_aspect のエンティティーとしてモデル化する。寸法記入の規格の一部では、「形体」という用語を、部品の表面にある定義の要素に限って使う。この場合、誘導した形状には「誘導要素」などの用語を使う。コンピューターのシステムと、寸法記入の規格の一部では、どちらも形体と呼び、「外殻」形体と「誘導」形体として区別する。この推奨手順では、全てを shape aspect としてモデル化する。外殻形体では、shape_aspects.product_definitional=.T.（TRUE）である。誘導要素では、shape_aspects.product_definitional=.F.（FALSE）である。

@@ -1,0 +1,117 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.6 データムターゲットの実装"
+---
+
+<!-- id: 6.6 | standard: CAx-IF PMI 4.1 | kind: body | words: 894 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1274–1406 -->
+
+### 6.6 データムターゲットの実装
+
+データムターゲットは、部品の表面の点、線、曲線か限られた領域である。データムターゲットは、形体の全体か広い領域を使うのが実際的でないときに、データムを構成するのに使う。データムは、一つ以上のデータムターゲットからなる。データムは、部品の表面からオフセットしていることがある。データムターゲットは、placed_datum_target_feature か datum_target を、それが定義の一部となるデータムに、shape_aspect_relationship で関係付けて実装する。
+
+配置したデータムターゲットは、axis2_placement_3d と、ターゲットの種類に応じた追加の length_measure で、形状を暗黙に指定する。これは、箇条 6.6.1 で定める。
+
+配置したデータムターゲットは、後の箇条 6.6.3 で定めるとおり、幾何の面の参照も可能である。
+
+#### 6.6.1 暗黙のデータムターゲットの種類
+
+データムターゲットをなす幾何の表現は、パラメーターを持つ形状の表現と、placed_datum_target_feature.description のフィールドで定める。どちらの場合も、shape_representation_with_parameters には、ターゲットの形状を伝える特定の representation_item を、事前に定めた文字列と共に入れる必要がある。
+
+なお、データムターゲットの明示的な表現を加えて与えることも可能である。これには、適切な型の geometric_representation_item を使い、geometric_item_specific_usage で placed_datum_target_feature にリンクする。
+
+次の表 10 は、全ての暗黙のデータムターゲットの種類を、関係するエンティティーと必要な値と共に定める。
+
+**ターゲットの種類**
+
+**表現のエンティティー**
+
+**円**
+
+**使うエンティティーは二つある。一つは、name が “orientation” の配置のエンティティー（A2PL3D）である。もう一つは、name が “target diameter” の複合インスタンスで、measure_representation_item と length_measure_with_unit のエンティティーからなる。A2PL3D の原点は円の中心を定め、配置の Z 軸は、材料から外に向かう面の法線を表す。これは、囲んだ領域を意味する。図 43 を参照する。**
+
+**円の曲線**
+
+**使うエンティティーは二つある。一つは、name が “orientation” の配置のエンティティー（A2PL3D）である。もう一つは、name が “target diameter” の複合インスタンスで、measure_representation_item と length_measure_with_unit のエンティティーからなる。A2PL3D の原点は円の中心を定め、円は配置の X-Y 平面で定める。“circle” と違い、“circular curve” は円の輪郭だけを定める。図 43 を参照する。**
+
+**線**
+
+**使うエンティティーは二つある。一つは、name が “orientation” の配置のエンティティー（A2PL3D）である。もう一つは、name が “target length” の複合インスタンスで、measure_representation_item と length_measure_with_unit のエンティティーからなる。“target length” は、配置の “X” 軸に沿った長さを表す。配置の “Z” 軸は、材料から外に向かう面の法線を表す。図 43 を参照する。**
+
+**点**
+
+**使うエンティティーは、name が “orientation” の配置のエンティティー（A2PL3D）である。配置の “Z” 軸は、材料から外に向かう面の法線を表す。図 43 を参照する。**
+
+**ターゲットの種類**
+
+**表現のエンティティー**
+
+**長方形**
+
+**使うエンティティーは三つある。一つは、name が “orientation” の配置のエンティティー（A2PL3D）である。残りの二つは複合インスタンスで、どちらも measure_representation_item と length_measure_with_unit のエンティティーからなる。二つの複合インスタンスの name は、“target length” と “target width” である。長さは配置の “X” 軸に沿い、幅は誘導した “Y” 軸に沿う。配置そのものは、長方形の中心に置く。配置の “Z” 軸は、材料から外に向かう面の法線を表す。図 43 を参照する。これは、囲んだ領域を意味する。**
+
+**表 10：暗黙のデータムターゲットの種類のインスタンス化**
+
+**図 43：データムターゲットのインスタンス化**
+
+データムターゲットの識別は、placed_datum_target_feature.target_id の属性に格納する。
+
+注記：混乱と重複を避けるために、ここには識別の数の部分だけを格納する。例えば、データムターゲット “A1” には、文字列 “1” を格納する。データムターゲットの文字の部分、つまり “A” は、datum.identification の属性に格納する。注記：placed_datum_target_feature に定めた規則のために、geometric_item_specific_usage で shape_aspect と形状の間のリンクを更新するのは不可能である。この規則は、関数 get_shape_aspect_property_definition_representations を使う。注記：placed_datum_target_feature のエンティティーから shape_representation_with_parameters のエンティティーへの経路は、解決が可能でなければならないとされている。つまり、これらのエンティティーの間には 一対一の関係があり、この関係が、ポストプロセスのときの曖昧さを防ぐ。注記：shape_representation_with_parameters のエンティティーが持つ context_of_items の属性は、製品定義に関連付けた shape_representation と同じコンテクストを参照しなければならないとされている。**Part 21 の例**
+
+`#277=DATUM('',$,#252,.F.,'A');`
+
+`#278=PLACED_DATUM_TARGET_FEATURE('','circle',#252,.T.,'1');`
+
+`#279=SHAPE_ASPECT_RELATIONSHIP('','datum target',#278,#277);`
+
+`#280=PROPERTY_DEFINITION('',$,#278);`
+
+`#281=CARTESIAN_POINT('',(1.0,2.0,0.5));`
+
+`#282=DIRECTION('',(1.0,0.0,0.0));`
+
+`#283=DIRECTION('',(0.0,0.0,1.0));`
+
+`#284=AXIS2_PLACEMENT_3D('',#281,#283,#282);`
+
+`#285=(LENGTH_MEASURE_WITH_UNIT()MEASURE_REPRESENTATION_ITEM()`
+
+`REPRESENTATION_ITEM('target diameter')`
+
+`MEASURE_WITH_UNIT(LENGTH_MEASURE(0.75), #6));`
+
+`#286=SHAPE_REPRESENTATION_WITH_PARAMETERS('',(#284,#285),#246);`
+
+`#287=SHAPE_DEFINITION_REPRESENTATION(#280,#286);`
+
+#### 6.6.2 明示的なデータムターゲットの種類
+
+種類が “area” と “curve” のデータムターゲットは、配置した形体ではない。これらは、明示的な形状を必要とする。対応するインスタンス化を、次の図 44 に示す。表 11 は、全ての明示的なデータムターゲットの種類と、それぞれのインスタンス化の概要を示す。
+
+**ターゲットの種類**
+
+**表現のエンティティー**
+
+**領域**
+
+**図 44 を参照する。geometric_representation_item は、advanced_face で領域を定める必要がある。**
+
+**曲線**
+
+**図 44 を参照する。ただし、明らかな違いとして、datum_target.description は “curve” でなければならない。また、geometric_representation_item は曲線の型でなければならない。**
+
+**表 11：明示的なデータムターゲットの種類のインスタンス化**
+
+**図 44：領域のデータムターゲット**
+
+#### 6.6.3 データムターゲットと形体の関係付け
+
+配置したデータムターゲットを形体に関係付けるには、図 45 に示す構造を使うことが望ましい。なお、一つの placed_datum_target_feature のエンティティーを参照する feature_for_datum_target_relationship のエンティティーは、多くても一つにすることが望ましい。
+
+**図 45：データムターゲットと形体の関係付け**
+
+#### 6.6.4 可動データムターゲット
+
+可動データムターゲットの例を、次に示す。
+
+**図 46：可動データムターゲットの例**
+
+データムターゲットが可動であることを示すには、direction のエンティティーを使い、direction.name の属性を文字列の値 “movable direction” にする。この direction のエンティティーは、shape_representation_with_parameters のエンティティーが持つ items の集合に入れる。

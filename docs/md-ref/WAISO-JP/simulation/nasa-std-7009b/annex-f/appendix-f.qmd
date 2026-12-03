@@ -1,0 +1,9 @@
+---
+pagetitle: "NASA-STD-7009B 附属書 F：M&S のライフサイクル"
+---
+
+<!-- id: appendix-f | standard: NASA-STD-7009B | kind: body | words: 5 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 2164–2164 -->
+
+### 附属書 F：M&S のライフサイクル
+
+

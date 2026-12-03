@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (10) 市場での提供"
+---
+
+<!-- id: article-3-10 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 42 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 24–24 -->
+
+- (10) 「市場での提供」とは、商業の活動の中で、AI システム又は汎用目的 AI モデルを、EU の市場で流通又は使用のために供給することをいう。有償か無償かを問わない。

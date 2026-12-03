@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 3.2 キーワード"
+---
+
+<!-- id: 3.2 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 99 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 97–102 -->
+
+### 3.2 キーワード
+
+GD&T のアノテーション、溶接と表面仕上げのキーワードは、次のとおりである。
+
+キーワードは、順に DIM FCF DTM TGT TXT AAS AOS WLD WLDR FLG SRF SRFAPA SRFMMR SRFNMR SRFMRRA SRFMRRN である。
+
+種類は、キーワードの順に次のとおりである。DIM は寸法である。FCF は公差記入枠（ASME の feature control frame、ISO の tolerance frame）である。DTM はデータム記号である。TGT はデータムターゲット記号である。TXT はテキストである。AAS は全周の記号である。AOS は全面の記号である。WLD は溶接（標準）である。WLDR は溶接（反転）である。FLG は旗の注記である。SRF は標準の表面仕上げである。SRFAPA は「表面仕上げ – 任意のプロセスを許す」である。SRFMMR は「表面仕上げ – 除去加工を要する」である。SRFNMR は「表面仕上げ – 除去加工をしない」である。SRFMRRA は「表面仕上げ – 除去加工を要する – 全周」である。SRFMRRN は「表面仕上げ – 除去加工を要する – 全周でない」である。

@@ -1,0 +1,212 @@
+[
+ {
+  "en": "Basic types",
+  "ja": "基本の種類",
+  "unit": "toc"
+ },
+ {
+  "en": "Line subtypes",
+  "ja": "線の下位の種類",
+  "unit": "toc"
+ },
+ {
+  "en": "Variations of the basic types of lines",
+  "ja": "線の基本の種類の変形",
+  "unit": "toc"
+ },
+ {
+  "en": "continuous line",
+  "ja": "連続線",
+  "unit": "toc"
+ },
+ {
+  "en": "Deviation in line width",
+  "ja": "線の太さの偏差",
+  "unit": "toc"
+ },
+ {
+  "en": "Configuration of lines",
+  "ja": "線の構成",
+  "unit": "toc"
+ },
+ {
+  "en": "Draughting of lines",
+  "ja": "線の描き方",
+  "unit": "toc"
+ },
+ {
+  "en": "Spacing",
+  "ja": "間隔",
+  "unit": "toc"
+ },
+ {
+  "en": "Junctions",
+  "ja": "線の交わり",
+  "unit": "toc"
+ },
+ {
+  "en": "Representation",
+  "ja": "表し方",
+  "unit": "toc"
+ },
+ {
+  "en": "Colours",
+  "ja": "色",
+  "unit": "toc"
+ },
+ {
+  "en": "Designation（線の呼び方）",
+  "ja": "呼び方",
+  "unit": "toc"
+ },
+ {
+  "en": "Basic conventions",
+  "ja": "基本の約束事",
+  "unit": "toc"
+ },
+ {
+  "en": "Indication of instructions",
+  "ja": "指示の記入",
+  "unit": "toc"
+ },
+ {
+  "en": "dashed line",
+  "ja": "破線",
+  "unit": "toc"
+ },
+ {
+  "en": "long-dashed dotted line",
+  "ja": "一点長鎖線",
+  "unit": "toc"
+ },
+ {
+  "en": "long-dashed double-dotted line",
+  "ja": "二点長鎖線",
+  "unit": "toc"
+ },
+ {
+  "en": "dotted line",
+  "ja": "点線",
+  "unit": "toc"
+ },
+ {
+  "en": "long-dashed short-dashed line",
+  "ja": "長短鎖線",
+  "unit": "toc"
+ },
+ {
+  "en": "long-dashed double-short-dashed line",
+  "ja": "長二短鎖線",
+  "unit": "toc"
+ },
+ {
+  "en": "Line with zigzags",
+  "ja": "ジグザグを含む線",
+  "unit": "toc"
+ },
+ {
+  "en": "Field of application",
+  "ja": "適用分野",
+  "unit": "toc"
+ },
+ {
+  "en": "line groups",
+  "ja": "線のグループ",
+  "unit": "toc"
+ },
+ {
+  "en": "plans",
+  "ja": "平面図",
+  "unit": "1"
+ },
+ {
+  "en": "maps",
+  "ja": "地図",
+  "unit": "1"
+ },
+ {
+  "en": "line element",
+  "ja": "線要素",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "minor revision",
+  "ja": "小さく改訂した",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "minor editorial changes",
+  "ja": "編集上の小さな変更",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "plan",
+  "ja": "平面図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「計画」で訳さない。原文の plans（建築の平面図）と plane に当たった。用語集の plan（計画）とは別の意味である"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "list",
+  "ja": "一覧",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「リスト」で訳さない。ISO のウェブサイトの部の一覧（A list of all parts）や GPS 規格の一覧を指し、ドキュメントの種類の list（リスト）とは別の意味である"
+ },
+ {
+  "en": "revision",
+  "ja": "改訂",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「改訂版」で訳さない。改訂する行為を指す。用語集の revision（改訂版）は、版そのものを指す"
+ },
+ {
+  "en": "consistent",
+  "ja": "そろえる",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「一貫した」で訳さない。ほかの表と見出しをそろえることを指し、用語集の consistent（内部に矛盾がない）とは別の意味である"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ }
+]

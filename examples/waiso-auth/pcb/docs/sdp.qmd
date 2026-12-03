@@ -1,0 +1,180 @@
+---
+title: LED の表示灯の開発の計画
+legal_owner: WASo-JP
+identification_number: LED-IND-SDP
+revision_index: C
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-3
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）を SRR から CDR まで開発する計画を定める。書く内容は、次のとおりである。
+
+- 工程と、各工程の成果物
+- 使う道具
+- 設計の規則
+- 日程、資源、責任、リスク
+
+このドキュメントは、CDR に Updated の成熟度で出す開発の計画（成果物 SDP）の版 C である。版 A は SRR に Baseline の成熟度で、版 B は PDR に Updated の成熟度で出した。前の版からの変更は、「変更の履歴」の節にある。
+
+このケーススタディーが扱うのは、SRR から CDR までの工程である。CDR の後の工程は、範囲の外である。範囲の外の工程は、次のとおりである。
+
+- 製造のデータの書き出し
+- 基板の試作
+- QR、AR、ORR
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SYRS | LED の表示灯の要求仕様 | 開発する表示灯の要求 |
+| LED-IND-CR | 変更の要求の記録（LED の表示灯） | 変更の要求 CR-10 |
+| LED-IND-REVP | LED の表示灯のレビューの計画 | 各レビューの入力と判定 |
+| LED-IND-VERP | LED の表示灯の検証の計画 | 要求ごとの検証の方法 |
+| docs/waiso-auth/pcb/process.md | WAISO の工程と成果物の表 | 工程、成果物、成熟度 |
+| .claude/skills/waiso/SKILL.md | WAISO で電子回路を規格に沿って設計する手順 | 工程の進め方と道具 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 表 A-1 のレビューの列 |
+| NASA SP-2016-6105 Rev2 | NASA Systems Engineering Handbook | 表 3.0-1 の成熟度の名前 |
+| IEC 81346-2 | Industrial systems, installations and equipment and industrial products — Structuring principles and reference designations — Part 2 | 参照指定のクラスのコード |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | 規則 WE-21 |
+| docs/waiso/rules/document-requirements.md | document の規則（要求仕様） | 本文を買った後に確かめる点（RK-3） |
+| LED-IND-ARCH | システムの構造と参照指定の表（LED の表示灯） | 表示灯で使うクラスのコード |
+| LED-IND-FAB | 製造の指示と書き出しの計画（LED の表示灯） | 製造のデータの書き出しの計画 |
+| docs/waiso/decisions.md | WAISO の設計で決まった点 | 決定 11（人間が承認する操作） |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/pcb/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| NASA | 米国航空宇宙局（National Aeronautics and Space Administration） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| AR | 受入れレビュー（Acceptance Review） |
+| ORR | 運用準備レビュー（Operational Readiness Review） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface）。管理 GUI は、WAISO の管理システムの画面を指す |
+| WAISO | 電子回路を規格に沿って設計するハーネス（エージェントに作業の手順と道具を与える仕組み）の名前（docs/waiso/README.md） |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| HTML | ウェブページを書く言語（HyperText Markup Language） |
+| REQ | 要求（requirement）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| AS | 前提（assumption）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| RK | このドキュメントのリスク（risk）の記号に付ける接頭辞 |
+| CR | 変更の要求（change request）の記号に付ける接頭辞。変更の要求の記録（LED-IND-CR）で定めた |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 工程と成果物
+
+工程は、三つのレビューで区切る。各レビューに出す成果物と、求める成熟度は、docs/waiso-auth/pcb/process.md の成果物の表から取った。「—」は、そのレビューで新しい成熟度を求めないことを表す。「—」の意味は、その成果物に前のレビューで成熟度を求めたかどうかで、次のように分かれる。
+
+- 前のレビューで成熟度を求めた成果物は、その後の「—」のレビューにも出す。求める成熟度は、直前に求めた成熟度と同じである。例えば、REVP は CDR に Updated の成熟度で出す。
+- そのレビューまでの列が全て「—」の成果物は、そのレビューに出さない。例えば、ARCH は SRR に出さない。
+
+| 記号 | 成果物 | ファイル | SRR | PDR | CDR |
+|---|---|---|---|---|---|
+| SYRS | 要求仕様 | docs/syrs.qmd | Baseline | Updated | Updated |
+| SDP | 開発の計画 | docs/sdp.qmd | Baseline | Updated | Updated |
+| REVP | レビューの計画 | docs/revp.qmd | Baseline | Updated | — |
+| VERP | 検証の計画 | docs/verp.qmd | Preliminary | Baseline | Updated |
+| VERR | 検証の報告 | docs/verr.qmd | Initial | Preliminary | Preliminary |
+| DOCL | ドキュメントの一覧 | docs/docl.qmd | Baseline | Updated | Updated |
+| HDR | 各ドキュメントのヘッダー | 各 qmd の YAML のヘッダー（一覧は docs/docl.qmd） | Baseline | Updated | Updated |
+| ARCH | システムの構造と参照指定の表 | docs/arch.qmd | — | Baseline | Updated |
+| SCH | 回路図 | circuit/led_indicator.py と kicad/led-indicator.kicad_sch（ネットリストは kicad/led-indicator.net） | — | Preliminary | Baseline |
+| BOM | 部品表 | docs/bom.qmd | — | Preliminary | Baseline |
+| LAND | ランドパターンの選定 | docs/land.qmd | — | Preliminary | Baseline |
+| PCB | 基板の設計データ | circuit/led_indicator_pcb.py と kicad/led-indicator.kicad_pcb（ネットクラスは kicad/led-indicator.kicad_pro） | — | Preliminary | Baseline |
+| ERC | ERC と DRC の結果の記録 | レビューごとの新しい版（PDR は docs/erc-pdr.qmd、CDR は docs/erc-cdr.qmd） | — | Preliminary | Baseline |
+| FAB | 製造のデータ | docs/fab.qmd（製造の指示と書き出しの計画。書き出したファイルは fab/ に置く。） | — | — | Preliminary |
+| ASM | 組立てと受入れの基準の記録 | docs/asm.qmd | — | — | Preliminary |
+| USRD | 取扱説明書 | docs/usrd.qmd | — | — | Preliminary |
+
+各工程で行うことは、次のとおりである。
+
+| 工程 | 行うこと |
+|---|---|
+| SRR まで | 要求仕様を書き、部品の値を式で決める。開発、レビュー、検証の計画と、ドキュメントの一覧を書く |
+| PDR まで | XD1、RA1、PF1 の型番を選び、要求仕様の前提（AS-2〜AS-4）を確かめる。回路を SKiDL で書き、回路図とネットリストを作る。参照指定の表と、基板の配置の案を作る |
+| CDR まで | 回路図、部品表、ランドパターン、基板の設計データを固定する。ERC と DRC の結果を記録する。製造のデータの案を作る |
+
+製造のデータの書き出しは、取り消せない操作である（docs/waiso/decisions.md の決定 11）。そのため、CDR では書き出さず、書き出しの計画だけを製造のデータ（LED-IND-FAB）に書く。CDR の後に、メインエージェントが `waiso_request` で人間に承認を依頼する。人間は、管理 GUI にある「承認リクエスト」のタブで承認する。ライターは、人間が承認した後に、LED-IND-FAB の計画に従って製造のデータを書き出す。
+
+# 使う道具
+
+| 道具 | 版 | 使い方 |
+|---|---|---|
+| SKiDL | 3.0.0 | 回路を Python で書き、KiCad の回路図とネットリストを作る |
+| KiCad | 9.0.1 | 回路図と基板を作る。kicad-cli で ERC と DRC をかける。KiCad に入っている Python の pcbnew で、基板の設計データを作る。CDR の後に、kicad-cli で製造のデータを書き出す（LED-IND-FAB） |
+| Quarto | 1.11.9 | qmd のドキュメントを HTML に描画する |
+| WAISO | WASo-JP のリポジトリーと同じ版 | 工程の管理（waso_organize_*）と、承認した規則による検査（waiso_check）。実装は src/WAISO-harness にある |
+| lint.py | WASo-JP のリポジトリーと同じ版 | ドキュメントの日本語を確かめる。実装は tools/check/lint.py にある |
+
+SKiDL の版は、PDR で回路を初めて動かしたときに記録した。Quarto の版は、計算機に入っている Quarto で確かめた。PDR と CDR では、Quarto での描画をまだしていない（2026-11-21）。
+
+# 設計の規則
+
+| 規則 | 根拠 |
+|---|---|
+| 参照指定は、IEC 81346-2 のクラスのコードで付ける。観点は、製品の観点（前置記号「-」）を使う | docs/waiso-auth/pcb/process.md の ARCH の根拠、規則 WE-21 |
+| 成果物は、人間が承認した WAISO の規則で検査する | .claude/skills/waiso/SKILL.md の「設計と検査」 |
+
+表示灯で使うクラスのコードと、コードを選んだ理由は、システムの構造と参照指定の表（LED-IND-ARCH）にある。LED の参照指定は、版 A の PG1 から PF1 に変えた（メインエージェントの決定）。
+
+# 日程
+
+| レビュー | 予定の日 | 実際の日 | 前提 |
+|---|---|---|---|
+| SRR | 2026-11-24 | 2026-11-21 に通った | SRR に出す成果物がレビュー中になっている |
+| PDR | 2026-12-01 | 2026-11-21 に通った | SRR を通っている |
+| CDR | 2026-12-08 | 2026-11-21 に成果物を出した | PDR を通っている |
+
+予定の日は、版 A で決めたこのケーススタディーの目安である。メインエージェントが、前のレビューの結果を見て日を決め直す。SRR と PDR は、予定の日より早く通った。そのため、CDR の成果物も、予定の日より早く出した。
+
+# 資源
+
+| 資源 | 内容 |
+|---|---|
+| エージェント | ライター 1 体（成果物を書く）、レビューエージェント（成果物ごとに起動する）、メインエージェント 1 体 |
+| 計算機 | WASo-JP のリポジトリーがある Windows 11 の計算機。KiCad 9 は %ProgramFiles%\KiCad\9.0 に入れる |
+| 規格 | WAISO が入手した目次とプレビュー（docs/sources/standards/）。本文は買っていない |
+| 費用 | 基板の試作の費用は、CDR の後に人間が決める。SRR から CDR までは費用がかからない |
+
+# 責任
+
+| 役割 | 担当 | 責任 |
+|---|---|---|
+| ライター | 事例-1（SRR まで）、事例-2（PDR）、事例-3（CDR） | 成果物を書き、検査とレビューを受け、状態を「レビュー中」まで進める。人間が承認した後に、製造のデータを書き出す |
+| メインエージェント | o（管理システムが付けた名前） | 成果物を承認し、承認したときの成熟度を付ける。レビューを開く。変更の要求を承認する。取り消せない操作の承認を、人間に依頼する |
+| 人間 | WASo-JP の管理者 | 管理 GUI で規則を承認する。取り消せない操作を承認する |
+
+# リスク
+
+| 記号 | リスク | 影響 | 対策 |
+|---|---|---|---|
+| RK-1 | 成果物の種類（waiso_check の target）によっては、承認された規則がなく、waiso_check がその成果物を検査しない | 規則の違反を見逃す | 検査に使った規則の数を検証の報告に書き、人間に規則の承認を頼む。lint とレビューで補う |
+| RK-2 | PDR で選ぶ PF1 の順電圧が、要求仕様の前提 AS-2 から外れる | 順電流が REQ-4 の範囲から外れる | 要求仕様の式で RA1 の値を出し直し、要求仕様を改訂する。経過：PDR で、RK-2 のリスクが起きた。PF1 の順電圧の最大の値は、データシートで 2.4 V であり、AS-2 の上限 2.2 V を超えた。要求仕様の版 B で、AS-2 と REQ-4 を改訂した |
+| RK-3 | 規格の本文を読んでおらず、規則の水準（docs/waiso-auth/pcb/process.md の「根拠の水準」）が「無料」か「知識」にとどまる | 規格の要求を取り違える | 水準が「知識」の規則の違反は注意として扱う。本文を買った後に、docs/waiso/rules/document-requirements.md の「本文を買った後に確かめる点」を確かめる |
+| RK-4 | KiCad 9 か SKiDL が計算機に入っていない | PDR の成果物を作れない | PDR の前に、道具が動くかを確かめる。PDR で、使う道具の全てが動くことを確かめた |
+| RK-5 | 書き出した製造のデータが、製造の指示や基板の設計データと合わない | 誤った基板を注文する | 書き出しの後に、LED-IND-FAB の「書き出しの後に確かめること」を確かめてから注文する。製造のデータには、承認した規則のうちプログラムで判定するもの（規則の表の「範囲」の列が S の規則）がないので、レビューで補う |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。SRR に出す | 事例-1 |
+| B | 2026-11-21 | PDR に出す。LED の参照指定を PG1 から PF1 に変えた（メインエージェントの決定）。成果物のファイルを、PDR で作ったファイルに合わせた。SKiDL、KiCad、Quarto の版を記録した。RK-2 と RK-4 の結果を足した | 事例-2 |
+| C | 2026-11-21 | CDR に出す。ERC と FAB のファイルを、CDR で作ったファイルに合わせた。製造のデータの書き出しの承認を人間に依頼する役割を、メインエージェントに割り当てた。CDR のライターと RK-5 を足した。変更の要求は、変更の要求の記録（LED-IND-CR）の CR-10 である | 事例-3 |

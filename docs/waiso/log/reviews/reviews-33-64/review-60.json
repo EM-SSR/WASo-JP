@@ -1,0 +1,256 @@
+{
+ "review": 60,
+ "owner": "和訳-14",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ipc-2152/toc-01.qmd",
+  "docs/md-ref/WAISO-JP/ipc-2152/toc-02.qmd",
+  "docs/md-ref/WAISO-JP/ipc-2221/1.3.qmd",
+  "docs/md-ref/WAISO-JP/ipc-2221/toc-01.qmd",
+  "docs/md-ref/WAISO-JP/ipc-2611/toc.qmd",
+  "docs/md-ref/WAISO-JP/ipc-2612/toc.qmd",
+  "docs/md-ref/WAISO-JP/ipc-6012/1.2.1.qmd",
+  "docs/md-ref/WAISO-JP/ipc-6012/toc-01.qmd",
+  "docs/md-ref/WAISO-JP/ipc-7351/toc-01.qmd",
+  "docs/md-ref/WAISO-JP/ipc-7351/toc-02.qmd",
+  "docs/md-ref/WAISO-JP/ipc-7352/toc.qmd",
+  "docs/md-ref/WAISO-JP/ipc-a-610/toc-01.qmd",
+  "docs/md-ref/WAISO-JP/ipc-a-610/toc-02.qmd",
+  "docs/md-ref/WAISO-JP/ipc-a-610/toc-03.qmd",
+  "docs/md-ref/WAISO-JP/ipc-j-std-001/toc-01.qmd",
+  "docs/md-ref/WAISO-JP/ipc-j-std-001/toc-02.qmd",
+  "docs/md-ref/WAISO-JP/iso-29845/3.1.4.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-15288/3.11.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-15288/3.5.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-15288/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-15288/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-15289/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-29148/3.1.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-29148/3.1.7.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-29148/3.1.8.qmd",
+  "docs/md-ref/WAISO-JP/iso-iec-ieee-29148/toc.qmd"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "4.4.10.1.2 Pb フリーの HASL",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。用語集は Pb-free を「鉛フリー」と定めていて、IPC-6012 の訳文も「鉛フリー」と書いているので、「Pb フリー」は揺れである。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "4.4.1 Pb はんだと Pb フリーはんだのプロセスでの穴の公称径",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。用語集は Pb-free を「鉛フリー」と定めているので、「Pb フリー」は揺れである。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1.4 用語と定義",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。IPC-6012 の目次のこの見出しは、用語集の terms and definitions の訳語「用語及び定義」と違う。ほかの訳文（IPC-A-610、IPC-7351 など）は「用語及び定義」と書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1.8 用語と定義",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。IPC J-STD-001 の目次のこの見出しは、用語集の terms and definitions の訳語「用語及び定義」と違う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1.6 表し方",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。IPC-6012 の目次のこの見出しは、用語集の presentation の訳語「表記」と違う。IPC-2221 と IPC-2611 の訳文は「表記」と書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "表 8-2A 寸法の基準－中央／側方の端子（ある場合）",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。用語集は lateral を「側面」と訳すと定めていて、同じ IPC-A-610 の訳文のほかの箇所は「側面の端子」と書いているので、「側方」は揺れである。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "IEEE の注意事項と要約",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。ISO/IEC/IEEE 15288 の目次のこの見出しは、用語集の訳語「IEEE の注意事項及び要約」と違う。15289 と 29148 の訳文は「及び」と書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "A.2.10 付録",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。ISO/IEC/IEEE 29148 の目次のこの見出しは、用語集の appendix、appendices の訳語「附属書」と違う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "図 3-3 ガルウィングリードの SOIC のプロファイル寸法記入",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。IPC-7352 の同じ目次の図 3-1 は profile を「輪郭」と訳しているので、ここの「プロファイル」は文書の中での揺れである。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2.4.5 AMS",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は「AMS³」と「SAE³」で脚注の番号を付けているが、訳文の 2.4.5 と 2.4.7 は番号を落とした。IPC-7352 の訳文は脚注の番号を ^2^ で残している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "8.7 テープオートメイテッドボンディング",
+     "rule": "Ⅰ-3",
+     "basis": "長音は、原則として長音符号を使って書く。「メイ」で書く慣用の例外（ペイント、レイアウトなど）に当たらないので、automated の -mated は長音符号で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "2.4.5 AMS",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文は「2.4.5 AMS³」で脚注の番号を持つが、訳文はこの番号を落としている。同じ形の番号は IPC-7352 の訳文では「^2^」として残している。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2.4.7 SAE",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文は「2.4.7 SAE³」で脚注の番号を持つが、訳文はこの番号を落としている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- 2.4.5 AMS",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の「2.4.5 AMS³」と「2.4.7 SAE³」にある注の番号 3 が、訳文から抜けている（IPC-7352 の訳文では「^2^」のように注の番号を残している）。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3,050 m [10,007 feet]",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "単位を表す符号を用いる場合は、文書内で用法を統一して使う。同じ見出しの中で、メートルは記号「m」で書き、フィートは英単語「feet」のまま書いていて、単位の書き方がそろっていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "実現及び進化を律する原則",
+     "rule": "Ⅱ-8-イ",
+     "basis": "「漢字１字＋する」型の動詞を多用しない。「律する」は漢字1字の漢語の動詞で、文語に基づく堅苦しい語感を持つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "目で見て把握する助けになり得る、図、イラスト及び写真を含む",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。読点の後に並べたため、「助けになり得る」が「図」だけに掛かるのか、「図、イラスト及び写真」の全てに掛かるのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IPC-A-600 は、図、イラスト及び写真を含む。これらの図、イラスト及び写真は、",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。強調したい言葉であってもむやみに繰り返さない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

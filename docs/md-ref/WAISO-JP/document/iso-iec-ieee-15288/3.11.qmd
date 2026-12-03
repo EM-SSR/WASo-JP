@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.11 構成品目"
+---
+
+<!-- id: 3.11 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 29 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 70–72 -->
+
+### 3.11
+
+**構成品目**
+
+ハードウェア、ソフトウェア又はその両方の品目又は品目の集まりであって、構成管理の対象に指定し、構成管理プロセス（3.27）で一つのエンティティーとして扱うもの。

@@ -1,0 +1,26 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+      "quote": "GAIA（ファイルや画像を添えた 465 問の質問応答）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/フックのイベントと出力",
+      "quote": "| MessageDisplay | 効かない | 表示の文だけ（`displayContent`） | なし | なし |、| PermissionRequest | `decision.behavior` で拒む | `updatedInput` | なし | `allow`、`deny` |、| TaskCreated、TaskCompleted | 終了コード 2 | なし | なし | なし |、| ConfigChange | 設定の変更を止める（`policy_settings` を除く） | なし | なし | なし |（「コンテクストの追加」の列の「なし」）",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/通信と設定の保護",
+      "quote": "| ConfigChange | 設定とスキルのファイルの変更を、動いているセッションに反映させない |",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    }
+  ]
+}

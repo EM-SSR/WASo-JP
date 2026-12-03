@@ -1,0 +1,126 @@
+---
+title: 部品の良否判定モデルのソフトウェア設計ドキュメント
+legal_owner: WASo-JP
+identification_number: PCHK-SDD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Technical specification
+document_status: レビュー中
+maturity: Baseline
+type: 設計ドキュメント、ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、Python のパッケージ partcheck の設計（成果物 SDD）である。partcheck は、部品の良否判定モデル（以下、PCHK）を作り、動かすパッケージである。このドキュメントは、次のものを定める。
+
+- 設計の要素 D-1〜D-5
+- モデルの式
+- 学習の設定
+- ONNX のモデルの構造
+- 評価の計算
+- 型の検査の設定
+- 設計の判断
+
+この版 A は、CDR に Baseline の成熟度で出す。PDR には、同じ版を Preliminary として出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-SRS | 部品の良否判定モデルのソフトウェア要求仕様 | SR-1〜SR-7 |
+| PCHK-ICD | ソフトウェアのインターフェース管理ドキュメント | 入力、出力、ファイルの形 |
+| Kingma と Ba 2015 | Adam: A Method for Stochastic Optimization | 最適化の式 |
+| He ら 2015 | Delving Deep into Rectifiers | 重みの初期化の方法 |
+| ONNX 1.23.2 | Open Neural Network Exchange の仕様 | Gemm、Relu、Sigmoid、Cast、Sub、Div の演算子 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| IR | ONNX の中間表現（Intermediate Representation） |
+| ReLU | 正の部分を通す活性化関数（Rectified Linear Unit） |
+| FP32、FP16 | 32 ビットと 16 ビットの浮動小数点数 |
+| JSON、CSV | データを書く形式の名前、値をコンマで区切ったテキストの形式 |
+| PDR、CDR | 基本設計レビュー、詳細設計レビュー |
+| D | 設計の要素（design element）の記号に付ける接頭辞 |
+| SR | ソフトウェアの要求（software requirement）の記号に付ける接頭辞 |
+| REQ | システムの要求（requirement）の記号に付ける接頭辞 |
+| IT | 結合試験（integration test）の記号に付ける接頭辞 |
+| PCHK と、SRS ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 設計の要素
+
+| 記号 | 要素 | ファイル | 満たすソフトウェアの要求 |
+|---|---|---|---|
+| D-1 | 定数 | partcheck/__init__.py | SR-1、SR-6 |
+| D-2 | 合成データの生成 | partcheck/data.py | SR-6 |
+| D-3 | モデルと学習 | partcheck/mlp.py、partcheck/train.py | SR-5、SR-6 |
+| D-4 | ONNX のモデル | partcheck/onnx_model.py、partcheck/export.py | SR-1、SR-4 |
+| D-5 | 評価 | partcheck/evaluate.py、partcheck/scores.py、partcheck/records.py | SR-2、SR-3、SR-4、SR-7 |
+
+パスは、examples/waiso-auth/neuralware/src/ からの相対パスである。
+
+# モデル
+
+入力 $x \in \mathbb{R}^4$ は、4 個の測定値である。$\mu$ は呼びの値、$s$ は標準化の尺度で、$\mu = (20.0, 3.0, 0, 1.2)$、$s = (0.05, 0.03, 0.06, 0.03)$ である。
+
+```math
+x' = (x - \mu) \oslash s, \qquad h = \max(0,\ W_1 x' + b_1), \qquad p = \sigma(W_2 h + b_2) = \frac{1}{1 + e^{-(W_2 h + b_2)}}
+```
+
+形は、$W_1$ が 12 × 4、$b_1$ が 12、$W_2$ が 1 × 12 である。$b_2$ は 1 個の値である。$\oslash$ は要素ごとの割り算である。部品は、$p \ge 0.5$ のときに不良と判定する。
+
+# 学習
+
+損失は、二値交差エントロピー $L = -\bigl(y \log p + (1 - y) \log(1 - p)\bigr)$ の平均である。ロジット $z$ に対する勾配は $\partial L / \partial z = p - y$ である。勾配は、誤差逆伝搬法で計算する。計算には、標準ライブラリーだけを使う。
+
+| 設定 | 値 | 選んだ理由 |
+|---|---|---|
+| 隠れ層の幅 | 12 | 公差の外の 5 個の向き（直径の上と下、厚さの上と下、反りの上）を表すのに、5 個以上の ReLU が必要である。余裕を見て 12 にした |
+| 重みの初期化 | He の方法、乱数の種 3 | ReLU の層の分散を保つ |
+| 最適化 | Adam、学習率 0.01 | 標準の設定。訓練データの損失が 60 エポックで下がりきった |
+| ミニバッチ | 32 | 2,000 件を 63 個のバッチに分ける |
+| エポック | 60 | 学習は約 3 秒で終わり、REQ-15 の 5 分を満たす |
+
+# ONNX のモデル
+
+モデルのグラフは、次のとおりである。
+
+```
+measurements → Sub(MEAN) → Div(SCALE) → Gemm(W1, B1, transB=1) → Relu → hidden → Gemm(W2, B2, transB=1) → Sigmoid → p_defect
+```
+
+FP16 のモデルでは、Div の後の Cast が値を float16 にする。Sigmoid の後の Cast は、値を float32 に戻す。W1、B1、W2、B2 は float16、MEAN と SCALE は float32 で持つ。モデルは、IR の版 10 と、演算子の集合の版 21 で書き、onnx.checker.check_model の full_check で検査してから保存する。
+
+# 評価
+
+partcheck.evaluate は、onnx.reference.ReferenceEvaluator で 2 個のモデルを動かす。評価の量の式は、docs/waiso-auth/neuralware/metrics.md の式と同じで、partcheck.scores が計算する。評価の記録は、partcheck.records が書く。既にあるファイルには書かず、例外 FileExistsError を送る（SR-7）。
+
+# 型の検査
+
+Software のアダプターが mypy を動かす環境には、次の 3 個のパッケージがない。
+
+- onnx
+- NumPy
+- pytest
+そこで、src/mypy.ini で、この 3 個のパッケージの型の情報を探さないようにした。
+
+# 設計の判断
+
+| 判断 | 選んだ案 | 比べた案 | 選んだ理由 |
+|---|---|---|---|
+| 標準化を計算する場所 | ONNX のグラフの Sub と Div で、float32 で計算する | 標準化を 1 層目の重みと加算の定数項（バイアス）に畳み込む | 畳み込むと、1 層目のバイアスの絶対値が 130〜850 になり、FP16 で桁落ちした。結合試験 IT-2 で、FP32 と FP16 の出力の差が 0.02 に達した。Sub と Div にすると、差は 0.002 以下になった |
+| 学習の実装 | 標準ライブラリーで書く | PyTorch か NumPy で書く | Software のアダプターの試験の環境には、pytest と coverage.py だけが入る。標準ライブラリーで書くと、学習のコードの試験と網羅率を、アダプターで測れる |
+| ONNX の実行 | onnx の参照の実装 ReferenceEvaluator | onnxruntime | onnx は、モデルの書き出しと形式の検査にも使う。パッケージを 1 個に減らせる |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PDR と CDR に出す | 例-3 |

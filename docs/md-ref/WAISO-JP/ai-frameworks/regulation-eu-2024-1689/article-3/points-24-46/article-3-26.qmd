@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (26) 市場監視当局"
+---
+
+<!-- id: article-3-26 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 21 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 40–40 -->
+
+- (26) 「市場監視当局」とは、規則 (EU) 2019/1020 に従って活動し、措置をとる国の当局をいう。

@@ -1,0 +1,218 @@
+{
+ "review": 290,
+ "owner": "一般化と質問-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/profiles-docs-management-math/generalization.md",
+  "docs/waiso-auth/profiles-docs-management-math/judgment.md",
+  "docs/waiso-auth/profiles-docs-management-math/operator-gui.md",
+  "docs/waiso-auth/profiles-docs-management-math/questions.md",
+  "docs/waiso-auth/profiles-docs-management-math/README.md",
+  "docs/waiso-auth/profiles/README.md",
+  "docs/waiso-auth/README.md"
+ ],
+ "state": "対応中",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 個の分野は、PCB、CAD、Design、SW、NW と同じ式 $\\Pi_d$ に入れる入力である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。（$\\Pi_d$ は、次の節で tree.md「プロファイルが出すデータ」の組とされ、式ではない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分解を止める条件 $\\mathrm{split}(w)$ も同じ節にある。$\\mathrm{split}(w)$ は、ECSS-M-ST-10C の附属書 H の 11 個の質問のうち、大半に「はい」と答えた作業を分解する規則である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（同じ $\\mathrm{split}(w)$ を、分解を止める条件と、分解する規則の両方で説明している。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個のプロファイル（waiso-for-design、waiso-for-software、waiso-for-neuralware）を足すときの一般化と質問。次のファイルを置く。<br>・3 個のプロファイルを足すときの一般化（[generalization.md](profiles/generalization.md)）<br>・ユーザーに決めてもらう質問 16〜30（[questions.md](profiles/questions.md)）",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（profiles/README.md の題名とファイルの表には計画の bootstrap.md があるが、この行の種類と中身に入っていない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このドキュメントは、$\\Pi_d$ の候補、型の分離、プロファイルの間の依存、工程の列を書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分野は、ドキュメント（Docs）、マネジメント（Management、略して MG）、数学（Math）である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "**B：$Y_0$ を Docs に移す。** $Y_0$ と、$K_0$ の表題欄、ドキュメントの種類、要求の文の検査を、Docs に移す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この $E_\\Pi$ で、tree.md の $Q(\\delta)$ は、Math の .lean のファイルに、分野 0、Math、SW、Docs の規則を当てる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "記号、略語、$\\Pi_d$ の候補は [generalization.md](generalization.md) にある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理システムのタスクの状態は、未着手、作業中、完了、取下げの 4 個である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "作業の間の辺 $E_{\\mathcal{P}}$、$d$ の見積り、$\\rho$、$b$ は、今の記録にない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個の分野では、ECSS、NASA、GAO、BIPM、W3C、OpenMath、NIST、ASD の資料がこれに当たる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロファイルは、ドキュメント（Docs）、マネジメント（MG）、数学（Math）である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "MG の成果物は計画で、Math の成果物には美しさの評定が付く（judgment.md）。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この式を 3 個の分野に広げるかと、条件が付く値を $\\Theta^{0}_d$ と $\\Theta^{\\varnothing}_d$ のどちらに入れるかは、質問 39 で決める。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の 6 回のレビューの列と、ECSS-M-ST-10C の 4.4 の 13 回のレビューの列",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15289 の箇条 10 の 70 個の情報項目",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "review.md の $\\mathrm{hum}(\\delta)$ の量化の範囲からも、$Q_{\\mathrm{aes}} \\cap Q_{\\text{Math}}$ を外す（仮説）。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO 以外の発行元の資料の許諾",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになる。範囲とファイルの一覧は「ISO 以外の発行元の資料の許諾」と書くが、本文の見出しは「ISO 以外の発行元の資料」で、見出しと一致しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 管理 GUI の操作しやすさの合否の条件",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は合否の条件だけを示すが、本文には合否の条件ではない「足す操作」「状態の表示の遅れ」の節がある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "・ユーザーに決めてもらう質問 16〜30（[questions.md](profiles/questions.md)）",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼される文書を作成する。profiles/ の行は「次のファイルを置く」として 2 個のファイルだけを挙げ、profiles/README.md が載せる bootstrap.md（計画）がない。題名にある「計画」と行の中身が合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "log/reviews/review-{ID}.json",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/log/reviews は、docs の下で 3 階層になる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "3 個目の依頼が足す 3 個のプロファイル（waiso-for-docs、waiso-for-management、waiso-for-math）のファイルは、[../profiles-docs-management-math/](../profiles-docs-management-math/README.md) に置く。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。profiles と profiles-docs-management-math は、どちらもプロファイルの一般化と質問という同じ主題を持つ。主題ではなく、どの依頼で足したかによって分かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

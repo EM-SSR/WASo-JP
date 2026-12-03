@@ -1,0 +1,9 @@
+---
+pagetitle: "NASA-STD-7009B C.1 目的"
+---
+
+<!-- id: C.1 | standard: NASA-STD-7009B | kind: body | words: 25 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 947–949 -->
+
+### C.1 目的
+
+この附属書は、次の参考ドキュメントで手引を示す。注記：引用したドキュメントは、特定のバージョンを指定していない限り、最新の発行版を適用する。

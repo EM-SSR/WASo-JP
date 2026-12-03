@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- 通知のアイコン（識別番号 NTF-SET-VEC）。地の色は color.surface、線の色は color.icon である -->
+  <rect x="0" y="0" width="24" height="24" fill="#f3f4f6"/>
+  <g role="img" aria-labelledby="bell-title" fill="none" stroke="#454a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <title id="bell-title">通知</title>
+    <path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/>
+    <path d="M10 21a2 2 0 0 0 4 0"/>
+  </g>
+</svg>

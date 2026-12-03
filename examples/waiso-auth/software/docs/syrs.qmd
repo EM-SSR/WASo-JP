@@ -1,0 +1,202 @@
+---
+title: unitconv の要求仕様
+type: 要求仕様
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-SYRS
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Requirement specification
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、長さの単位を換算するソフトウェア unitconv の要求を定める。unitconv は、Python のパッケージである。ほかのプログラムが、unitconv を呼び出して使う。このドキュメントは、CDR に Updated の成熟度で出す要求仕様（成果物 SYRS）の版 A である。
+
+節の番号と見出しは、ISO/IEC/IEEE 29148 の 9.5 の項目に合わせた。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ISO/IEC/IEEE 29148 | Systems and software engineering — Life cycle processes — Requirements engineering | 9.5 の項目と節の順 |
+| ISO 29845 | Technical product documentation — Document types | ヘッダーの document_type の値 |
+| ISO 80000-3 | Quantities and units — Part 3: Space and time | 長さの単位 m と、その接頭語 |
+| UNITCONV-SRS | unitconv のソフトウェア要求仕様 | この要求仕様の要求を、ソフトウェアの要求に分けた結果 |
+| UNITCONV-VERP | unitconv の検証の計画 | 要求ごとの検証の方法 |
+| UNITCONV-ICD | unitconv のインターフェース管理ドキュメント | 呼出し側とのインターフェースと、実行の環境 |
+| IEEE 754-2019 | IEEE Standard for Floating-Point Arithmetic | 倍精度の浮動小数点数の丸め |
+| The Python Language Reference（Python 3.12） | 3. Data model | float が倍精度の浮動小数点数であること、bool が int の部分型であること |
+| The Python Standard Library（Python 3.12） | sys.float_info | 仮数の桁数 mant_dig |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 定義
+
+| 用語 | 意味 |
+|---|---|
+| 呼出し側 | unitconv の関数を呼ぶプログラム |
+| 単位の記号 | 長さの単位を表す文字列。mm、cm、m、km、in、ft の 6 個である |
+| 相対誤差 | 換算した値と正しい値の差の絶対値を、正しい値の絶対値で割った値。正しい値が 0 のときは、換算した値の絶対値とする |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC、IEEE | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission）、米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+| SRR、PDR、CDR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review） |
+| T、A、I | 検証の方法。試験（Test）、解析（Analysis）、検査（Inspection） |
+| NaN | 数でない値を表す浮動小数点数（Not a Number） |
+| SN | 利害関係者の要求（Stakeholder Need）の ID の接頭辞 |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| AS | 前提（Assumption）の ID の接頭辞 |
+| SYRS | 成果物の記号。要求仕様を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 9.5.2 システムの目的
+
+機械の設計を補助するツールは、図面の寸法を、メートル法の単位とヤード・ポンド法の単位の間で換算する。unitconv は、この換算を一つの関数で行い、誤った入力を拒む。
+
+この例では、設計を補助するツールの開発者を利害関係者と想定した。利害関係者の要求は、次の 2 個である。9.5.18 の表は、REQ-1〜REQ-6 の出典として、この表の ID を示す。
+
+| ID | 利害関係者の要求 |
+|---|---|
+| SN-1 | 図面の寸法を、mm、cm、m、km、in、ft の間で換算し、相対誤差が 1 × 10^−12^ 以下の値を受け取りたい |
+| SN-2 | 誤った寸法の値や単位で換算を求めたときに、換算の値でなく、誤りの知らせを受け取りたい |
+
+# 9.5.3 システムの範囲
+
+unitconv は、長さの単位だけを換算する。質量や温度などのほかの量は、範囲の外である。
+
+# 9.5.4 システムの概要
+
+## 9.5.4.1 システムのコンテクスト
+
+呼出し側は、同じプロセスで unitconv の関数を呼ぶ。unitconv は、次のものを使わない。
+
+- ファイル
+- ネットワーク
+- ほかのプロセス
+
+## 9.5.4.2 システムの機能
+
+unitconv の機能は、次の二つである。
+
+- 長さの値を換算する
+- 換算の入力を検証する
+
+## 9.5.4.3 ユーザーの特性
+
+ユーザーは、Python でプログラムを書く技術者である。
+
+# 9.5.5 機能要件
+
+- REQ-1：unitconv は、どの二つの単位の記号の間でも、長さの値を換算しなければならない。
+- REQ-3：入力の値が int でも float でもないとき、unitconv は、例外 TypeError を送出しなければならない。
+- REQ-4：入力の値が負のとき、unitconv は、例外 ValueError を送出しなければならない。
+- REQ-5：入力の値が有限でないとき、unitconv は、例外 ValueError を送出しなければならない。
+- REQ-6：単位の記号が 6 個の記号のどれとも一致しないとき、unitconv は、例外 ValueError を送出しなければならない。
+
+REQ-3 の int は、bool を含まない。Python では bool が int の部分型なので、この点を明記した。
+
+# 9.5.6 ユーザビリティー要件
+
+この節には、要求を置かない。unitconv は、画面を持たないからである。
+
+# 9.5.7 性能要件
+
+- REQ-2：unitconv は、相対誤差が 1 × 10^−12^ 以下の値を、換算の結果として返さなければならない。
+
+REQ-2 の値 1 × 10^−12^ は、倍精度の浮動小数点数で換算したときの丸めの誤差より大きい。丸めの誤差は、9.5.19.1 で、約 5.6 × 10^−16^ 以下と見積もった。
+
+# 9.5.8 システムのインターフェース要件
+
+呼出し側とのインターフェースは、UNITCONV-ICD に書く。この節には、要求を置かない。
+
+# 9.5.9 システムの運用
+
+## 9.5.9.1 ヒューマンシステムインテグレーションの要件
+
+ヒューマンシステムインテグレーションは、人とシステムのやり取りを、システムの設計に組み込むことを指す。unitconv は、人と直接やり取りしないので、この節には要求を置かない。
+
+## 9.5.9.2 保守性の要件
+
+この節には、要求を置かない。保守は、CDR の後の工程で扱う。
+
+## 9.5.9.3 信頼性の要件
+
+この節に当たる要求は、REQ-3〜REQ-6 である。誤った入力に対して換算の値を返さないことが、unitconv の信頼性の要件である。
+
+## 9.5.9.4 そのほかの品質要件
+
+この節には、要求を置かない。
+
+# 9.5.10 システムのモード及び状態
+
+unitconv は、状態を持たない。同じ入力には、同じ値を返す。
+
+# 9.5.11 物理的な特性
+
+unitconv はソフトウェアなので、物理的な特性を持たない。
+
+# 9.5.12 環境条件
+
+unitconv は、Python 3.12 以上で動く。この条件は、UNITCONV-ICD の「実行の環境」に書く。
+
+# 9.5.13 システムのセキュリティー要件
+
+この節には、要求を置かない。unitconv が受け取る入力は、呼出し側が関数の引数に与える値だけである。unitconv は、ネットワークやファイルから入力を受け取らない。そのため、unitconv は、外部からの攻撃を直接受ける経路を持たない。
+
+# 9.5.14 情報管理の要件
+
+この節には、要求を置かない。unitconv は、情報を保存しない。
+
+# 9.5.15 方針及び規制の要件
+
+この節には、要求を置かない。
+
+# 9.5.16 システムのライフサイクルにわたる維持の要件
+
+この節には、要求を置かない。
+
+# 9.5.17 包装、取扱い、出荷及び輸送の要件
+
+この節には、要求を置かない。unitconv は、ソースコードのまま提供する。
+
+# 9.5.18 検証
+
+各要求の出典と検証の方法は、次の表のとおりである。出典は、9.5.2 の利害関係者の要求の ID である。合否の基準は、UNITCONV-VERP にある。
+
+| 要求 | 出典 | 方法 | 確認すること |
+|---|---|---|---|
+| REQ-1 | SN-1 | I、T、A | 単位の表の 6 個の値が定義の値と一致し、試験した単位の組の換算が正しい値と一致する。ほかの単位の組の換算も m を経由する同じ式で計算することを、設計で確認する |
+| REQ-2 | SN-1 | A、T | 換算の式の誤差の解析と、試験で比べた値の相対誤差 |
+| REQ-3 | SN-2 | T | 文字列、None、bool の値で、TypeError を送出する |
+| REQ-4 | SN-2 | T | 負の値で、ValueError を送出する |
+| REQ-5 | SN-2 | T | 無限大と NaN で、ValueError を送出する |
+| REQ-6 | SN-2 | T | 表にない記号で、ValueError を送出する |
+
+# 9.5.19 前提及び依存関係
+
+## 9.5.19.1 前提
+
+| ID | 前提 | 確認する方法 |
+|---|---|---|
+| AS-1 | Python の float は、IEEE 754 の倍精度の浮動小数点数である | Python の言語の仕様。sys.float_info.mant_dig が 53 である |
+
+IEEE 754 では、倍精度で乗算か除算をすると、結果の相対誤差は 2^−53^（約 1.1 × 10^−16^）以下になる。単位の表の値も、倍精度で表すと、同じ大きさ以下の誤差を持つ。換算では、入力の値を float に直す。入力が int のときは、ここで 1 回丸める。そして、表の値を 2 個読み、乗算と除算を 1 回ずつ行う。丸めは最大 5 回なので、誤差の合計は約 5 × 2^−53^（約 5.6 × 10^−16^）以下で、REQ-2 の 1 × 10^−12^ より小さい。
+
+## 9.5.19.2 依存関係
+
+unitconv は、Python の標準ライブラリーの math だけを使う。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、SRR と PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

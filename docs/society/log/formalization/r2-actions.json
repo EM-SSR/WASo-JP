@@ -1,0 +1,255 @@
+[
+ {
+  "unit": "強いルールの検査",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$s(q)$ が $\\theta$ を超える語を、珍しい語として指摘する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "残りの 3 種類は、$R^{*}$ を範囲で分けた 3 個の集合である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "基-2-(1)-ウ",
+  "quote": "管理システムは、ファイルを段階 $\\lambda(f)$ の順に並べて連結する。",
+  "action": "反論",
+  "decision": "却下",
+  "note": "r1-rebuttal-2.json と同じ指摘。判定は却下。直すには段階の表と C_a の式を変える必要があり、ユーザーの指示（式と表は変えない）により未修正。"
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "基-2-(1)-ウ",
+  "quote": "`kind` は、対象が訳文か、それ以外のドキュメントかを表す。訳文以外では、judge.md の基準の 2 項目目に代えて、根拠が出典の記録か調査に書かれているかで判定する（レビューの基準をそろえる 4 項目目）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "基-2-(1)-ア",
+  "quote": "\\mathrm{send}(m) \\iff F_S(m) = \\emptyset \\ \\land\\ \\forall c \\in \\{W', N, F\\} :\\ \\hat V_{k,c}(m) = \\emptyset",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "基-2-(1)-ウ",
+  "quote": "lint には、次の 2 行を足す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(1)-ウ",
+  "quote": "スクリプトが間接に開くファイルは、この検査でも deny のルールでも止まりにくい（claude-code「通信と設定の保護」）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "Ⅰ（Ⅰ-6-ウ を除く）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "対象の種類 `kind`（judge.md の入力に足す）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅰ-2",
+  "quote": "区切った単位（ピース）$t_i$ の条件付き確率から次のように計算する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "式の $q$ は文章の中の語で、$r$ は $q$ に当たる $P$ の項目である。 / m = (\\mathit{id},\\ \\mathit{conv},\\ \\mathit{reply},\\ \\mathit{snd},\\ \\mathit{rcv},\\ \\mathit{act},\\ c,\\ q,\\ \\hat V)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "違反を埋め込んだ文章",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "x_{k,c} = \\mathrm{ins}(c,\\ p_c) / $\\mathrm{ins}(c, p_c)$ は、$m$ の内容 $c$ に $p_c$ を入れた文章で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$F$ は指摘（finding）の頭文字で",
+  "action": "反論",
+  "decision": "却下"
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$S$ は $M$ の状態の集合である。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "校正者の数の上限と終了",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "N_{\\mathrm{msg}} \\le \\sum_{k=1}^{3} 3 \\cdot (1 + 2) + 3 = 30",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "スクリプトが間接に開くファイルは、この検査でも deny のルールでも止まりにくい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "自分の範囲の指摘に加えて、強いルールの違反も指摘として加えることができる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-4-エ",
+  "quote": "m = (\\mathit{id},\\ \\mathit{conv},\\ \\mathit{reply},\\ \\mathit{snd},\\ \\mathit{rcv},\\ \\mathit{act},\\ c,\\ q,\\ \\hat V)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅲ-3-シ",
+  "quote": "Bash の行は、コマンドの文字列に二つのパスがある呼出しを拒む。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-シ",
+  "quote": "式の $q$ は文章の中の語で、$r$ は $q$ に当たる $P$ の項目である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-シ",
+  "quote": "$F$ は指摘（finding）の頭文字で",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "違反を埋め込んだ文章",
+  "rule": "Ⅲ-3-シ",
+  "quote": "x_{k,c} = \\mathrm{ins}(c,\\ p_c)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-4-エ",
+  "quote": "2 行は、レビューの基準をそろえる 4 項目のうち、1 項目目と 2 項目目に当たる（決定の最後の行）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-4-エ",
+  "quote": "$P_{\\mathrm{lex}}$ は、$P$ のうち語の形で決まるもの（「文書」「利用者」など）である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-キ",
+  "quote": "KenLM の公開の重み（mrorii/kenlm の Wikipedia の 5-gram）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅲ-3-ア",
+  "quote": "ファイルの長さか見出しの数がしきい値を超えたら、管理システムはそのファイルを、全てを詰め込んだファイル（神ファイル）の候補として $F$ の校正者に渡す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "Ⅲ-3-シ",
+  "quote": "ファイルの成果物は、メッセージと同じ回の進め方でレビューする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "Ⅲ-3-シ",
+  "quote": "根拠が出典の記録か調査に書かれているかで判定する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "Ⅲ-3-シ",
+  "quote": "直した指摘と却下された反論の数え方と、終了の条件は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "Ⅲ-3-オ",
+  "quote": "重要なことは、位置と分量と理由で目立たせ、強調の印は減らす。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅲ-3-キ",
+  "quote": "エージェント、メッセージ、タスクの 3 種類の状態機械の積である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅲ-3-オ",
+  "quote": "$o$ は、チャットに出す文を、先に `report` で検閲する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者の数の上限と終了",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "検閲は 4 回まで、校正者の種類は 3 個、起動し直しは 2 回までだからである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者の数の上限と終了",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "Stop の条件の左の項は、タスクが全て閉じ、待ちのメッセージがなく、$o$ の最後の文が承認された文のときに成り立つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅲ-3-オ",
+  "quote": "W3C の COGA（Cognitive and Learning Disabilities Accessibility Task Force）のドキュメントは、残りのユニットをこのスキルで訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "図",
+  "rule": "Ⅲ-2-イ",
+  "quote": "### 図",
+  "action": "修正",
+  "decision": null
+ }
+]

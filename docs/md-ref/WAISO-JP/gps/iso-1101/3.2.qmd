@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 1101 3.2 交差平面"
+---
+
+<!-- id: 3.2 | standard: ISO 1101 | kind: terms | words: 74 | source: docs/sources/standards/mechanical/gps/iso-2017-1101-geometrical-tolerancing-preview-2.md 行 45–53 -->
+
+### 3.2
+
+**交差平面**
+
+加工物の抽出形体から設定した平面であって、抽出した表面（外殻又は中心）上の線、又は抽出した線上の点を特定するもの。
+
+注記 1：交差平面を使うと、投影図に依存しない公差付き形体の定義が可能である。
+
+注記 2：三次元の表面性状では、交差平面を評価領域の姿勢の定義に使う場合がある。ISO 25178-1 を参照する。

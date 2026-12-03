@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.13 設計（名詞）"
+---
+
+<!-- id: 3.13 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 44 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 80–83 -->
+
+### 3.13
+
+**設計（名詞）**
+
+システム要素（3.47）とその関係の仕様であって、アーキテクチャー（3.5）に準拠した実装を支えるのに十分に完全なもの。
+
+注記 1：設計は、システム要素の、実装レベルの詳細な物理構造、振る舞い、時間の関係及びその他の属性を示す。

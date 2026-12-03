@@ -1,0 +1,1283 @@
+{
+ "review": 325,
+ "owner": "ログの名前の修正-1-1",
+ "kind": "document",
+ "paths": [
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/bootstrap-docs-management-math-code.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/bootstrap-docs-management-math-design.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/bootstrap.md",
+  "D:/work/WASo-JP/docs/waiso-auth/log/reviews/README.md",
+  "D:/work/WASo-JP/docs/waiso-auth/README.md",
+  "D:/work/WASo-JP/docs/waiso/log/README.md",
+  "D:/work/WASo-JP/docs/waiso/translation.md",
+  "D:/work/WASo-JP/docs/waiso/log/checks/README.md",
+  "D:/work/WASo-JP/docs/waiso/log/checks/file-mapping.md",
+  "D:/work/WASo-JP/docs/waiso/log/checks/terms.md",
+  "D:/work/WASo-JP/docs/waiso/log/checks/v2-revision.md",
+  "D:/work/WASo-JP/docs/waiso/log/checks/review.md",
+  "D:/work/WASo-JP/docs/waiso/log/fixes-v2.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Neuralware の Python のソースに、SW の規則が当たる",
+     "rule": "基-2-(2)-エ",
+     "basis": "当たる（基-2-(2)-エ、「該当する」「適用される」と書く。「1 人当たり」の用法は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての .qmd が、units.jsonl のどれかのユニットに当たる。",
+     "rule": "基-2-(2)-エ",
+     "basis": "当たる（基-2-(2)-エ、「該当する」「適用される」と書く。「1 人当たり」の用法は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "版 2 に合わせて訳文を直し、項目 3 と項目 4 の検査をやり直した。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "訳文を直した後も結果が変わらないことを確認した。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "直した訳文のレビューの結果を加えた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "訳文を直した記録は、",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "90 件とも、訳文を直さない箇所である",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "review-60 で、4 回目に直すべきものとされた指摘（E4）は 1 件で、訳文は直してある。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "3 件：terms/ のログに書いた例外。訳文を直さない",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "87 件：用語集の語と字が同じで、別の意味に使った箇所など。訳文を直さない",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "4 回目に直すべきものとされた指摘（E4）の 57 件を、メインエージェントが確認した。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "版 2 に合わせた直しのレビュー：",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "版 2 に合わせた直しでは、ファイルの追加と削除はしていない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "版 2 に合わせた直しで追加した YAML のヘッダーの直後にある。",
+     "rule": "基-2-(2)-エ",
+     "basis": "直す（基-2-(2)-エ、「修正する」と書く。「見直す」は使える）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "glossary-subset.md は、和訳のライターに渡した用語集の一部で、ユニットではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではない（基-2-(2)-ウ、否定で説明する文。何であるかを肯定の文で書く）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "87 件は用語集の語と字が同じで別の意味に使った箇所などである",
+     "rule": "Ⅱ-5-イ-(ウ)",
+     "basis": "これらの語を用いるときには、具体的に挙げるべき内容を想定しておき、「等」「など」の前には、代表的・典型的なものを挙げる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "作業ごとの ES、EF、TF",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ICD | 除外 | インターフェースは、SDD の「既にあるコードとの接続」の節に書いた",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "今の群の数は 14 個で、D-2 の 32 個以下である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "translation.md「18 本の規格で発行元ごとに訳す範囲」に追加する",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "init(store) を追加し、waiso_auth/plugin.py の init が呼ぶ",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "tasks の task が Σ の tasks の表にないとき、拒否する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「テーラリングの表」は、成果物の行と 13 個のレビューの列の表で、各セルの $x$ を変える。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "TPL を読み込むと、$E_{\\mathcal{P}}$ が非巡回のときだけ記録に入る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "除外の行は、理由を P-2 の理由に書く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "その後に和訳した版の規則を、既にある規則の表と統合する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファイルは規格ごとに 1 本で、{群} は、規格の standards.tsv の group の値である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "項目 5 はメインエージェントの確認を待ち、項目 6 は PDF の画像との照合が残っている。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "review.md「しきい値と記録による判定」",
+     "rule": "WD-36",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4、無料：要求仕様が引く規格とドキュメントは、参照の節に載っている。code.md は SRS（design.md の SW の工程の表）だが、review.md、bootstrap-docs-management-math.md、schedule.md、generalization-docs-management-math.md、translation.md が参照するドキュメントの表にない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "NUREG-0700 の表 2.4",
+     "rule": "WD-36",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4、無料：要求仕様が引く規格とドキュメントは、参照の節に載っている。合格基準が引く NUREG-0700 と ECSS の規格が、参照するドキュメントの表にない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "# Docs、MG、Math の計画：ハーネスのコードと、管理システムと管理 GUI のフェーズ",
+     "rule": "WD-33",
+     "basis": "ISO/IEC/IEEE 29148 9.5、無料：要求仕様は、箇条 9.5.2〜9.5.19 の各項目について、その項目の節か、項目を除いた理由を持つ。SRS とされたこのファイルには、範囲と参照のほかの項目の節も、除いた理由もない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "ECSS の手続",
+     "rule": "WD-35",
+     "basis": "ISO/IEC/IEEE 29148 9.2.5、無料：要求仕様で使う略語は、略語の節に載っている。ECSS は、このファイルの略語の表になく、design.md が新しく追加する略語として載せている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# log：WAISO の作業の記録の種類と保存先",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO の規格の和訳の手順",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO の規格の和訳を検査した結果",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 検査 7「ファイルの対応」の結果",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 検査 3「訳語がそろう」の結果",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 用語集と対応表の版 2 に合わせて訳文を修正し、YAML のヘッダーを追加した記録",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 検査 5「レビューが済んでいる」の結果",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 用語集と対応表の版 2 に合わせた訳文の修正の一覧",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "禁止の語を「確認」に置き換えた",
+     "rule": "WD-17",
+     "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。2026-11-21 の検査の結果の記録の文とパスを、2026-11-29 に書き換えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "禁止の語を「確認」と「追加した」に置き換えた",
+     "rule": "WD-17",
+     "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。検査 7 の結果の記録の文を、後から書き換えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした",
+     "rule": "WD-17",
+     "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。2026-11-21 の作業の記録を、2026-11-29 に書き換えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "この 18 本の記録は、今は範囲のディレクトリー（reviews-1-32、reviews-33-64 など）にある。",
+     "rule": "WD-17",
+     "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。1 回目の検査の記録に、後の状態を書き加えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "tools/check/lint.py の指摘は、158 個の訳文で 0 件であった。",
+     "rule": "WD-16",
+     "basis": "ISO/IEC/IEEE 15289 9.2、知識：記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。structure.py、lint.py、Quarto の版と、訳文の改訂の記号がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "python tools/check/terms.py .work/units/waiso/{規格} docs/md-ref/WAISO-JP/{群}/{規格} --glossary docs/md-ref/WAISO-JP/glossary.md",
+     "rule": "WD-16",
+     "basis": "ISO/IEC/IEEE 15289 9.2、知識：記録の型の成果物は、使ったツールとその版を持つ。terms.py と Python の版と、対象の訳文の改訂の記号がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 結果の一覧",
+     "rule": "WD-15",
+     "basis": "ISO/IEC/IEEE 15289 7.6、知識：報告の型の成果物は、結論の節を持つ。結論は冒頭の段落にあるだけで、結論の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| ディレクトリー | ファイル | 内容 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2、知識：ドキュメントの一覧は、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。log の一覧に、識別番号、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "接頭辞 docs- と mg- を付ける",
+     "rule": "WD-22",
+     "basis": "ISO/IEC/IEEE 15288 6.3.3、知識：設計の判断の記録は、選んだ案、比べた案、選んだ理由を持つ。決めた点の表に、比べた案と選んだ理由の欄がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルと、上の 3 本のファイルは、そのプロジェクトの SDD である。",
+     "rule": "WD-20",
+     "basis": "ISO/IEC/IEEE 15288 6.4.4、知識：システムの構造を記述した成果物では、各システム要素が、割り当てた要求の ID を持つ。SDD の各要素（HARNESSES、型の条件、tasks、画面、ログの出力先）に、code.md の要求の ID がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "レビューの記録は、ID の範囲のディレクトリーに入れる。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。範囲のディレクトリーは、主題ではなく番号の範囲で記録を分ける。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "既にある 6 本も、各バッチのディレクトリーの下の範囲のディレクトリーに移す。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/translation/log/W3C-COGA-JP/{バッチ}/{範囲}/ は、基準の深さを大きく超える。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "review-60 で、4 回目に修正するべきものとされた指摘（E4）は 1 件で",
+     "rule": "Ⅲ-1-オ",
+     "basis": "「べき」がサ行変格活用の動詞（「する」「～する」）に続くときは、「～するべき…」としないで「～すべき…」とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "4 回目に修正するべきものとされた指摘（E4）の 57 件を、メインエージェントが確認した。",
+     "rule": "Ⅲ-1-オ",
+     "basis": "「べき」がサ行変格活用の動詞（「する」「～する」）に続くときは、「～するべき…」としないで「～すべき…」とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "task INTEGER PRIMARY KEY、d_lo REAL、d_ml REAL、d_hi REAL、written TEXT",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "task INTEGER、resource TEXT、lo REAL、ml REAL、hi REAL",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "pred INTEGER、succ INTEGER、kind TEXT、lag REAL",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 件は terms/ のログに例外として書いた箇所で、87 件は、用語集の語と字が同じで別の意味に使った箇所、決まった語や固有の名前の一部、活用した形の語などである。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "項目 87 件の種類を具体的に書いた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "reviews：設計のファイルのレビューの記録の一覧",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "[WAISO の規格の和訳の手順](../../translation.md)の「検査」の 7 項目を確認した",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "メインエージェントが、記録を src/WAISO-harness/criticality.qmd に置き、承認の状態、承認者、日付を書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| SRS | 既にある | docs/waiso-auth/profiles/bootstrap-docs-management-math-code.md |",
+     "rule": "WD-33",
+     "basis": "ISO/IEC/IEEE 29148 9.5、無料：要求仕様は、箇条 9.5.2〜9.5.19 の各項目について、その項目の節か、項目を除いた理由を持つ。code.md はこれらの節も除いた理由も持たない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "・MG の qmd を審査すると、$\\mathrm{type}(\\delta)$ が 15289 の型を含む",
+     "rule": "WD-36",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4、無料：要求仕様が引く規格とドキュメントは、参照の節に載っている。ISO/IEC/IEEE 15289 が参照するドキュメントの表にない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "次の九つが全て成り立つ。",
+     "rule": "WD-34",
+     "basis": "ISO/IEC/IEEE 29148 9.5.18、知識：要求仕様の検証の節は、各要求を検証する方法を書く。code.md には検証の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 1〜3 | WASo-organize-harness、WAISO-harness | organize、waiso、waiso_auth |",
+     "rule": "WD-20",
+     "basis": "ISO/IEC/IEEE 15288 6.4.4、知識：システムの構造を記述した成果物では、各システム要素が、割り当てた要求の ID を持つ。SDD の各要素に要求の ID がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "次の表は、設計の点を、決めた内容と、決めた者と共に並べる。",
+     "rule": "WD-22",
+     "basis": "ISO/IEC/IEEE 15288 6.3.3、知識：設計の判断の記録は、選んだ案、比べた案、選んだ理由を持つ。決めた点の表に比べた案と選んだ理由がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 検査 7「ファイルの対応」の結果",
+     "rule": "WD-15",
+     "basis": "ISO/IEC/IEEE 29148 ではなく ISO/IEC/IEEE 15289 7.6、知識：報告の型の成果物は、結論の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 検査 3「訳語がそろう」の結果",
+     "rule": "WD-15",
+     "basis": "ISO/IEC/IEEE 15289 7.6、知識：報告の型の成果物は、結論の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 検査 5「レビューが済んでいる」の結果",
+     "rule": "WD-15",
+     "basis": "ISO/IEC/IEEE 15289 7.6、知識：報告の型の成果物は、結論の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "規格ごとに、次を実行した。terms.py は、索引を渡すと glossary/ の 4 本の表も読む。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。「範囲」の見出しの下に、結果と検査の方法が入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "項目 7 は成り立つ。全てのユニットに訳文のファイルがあり、ユニットと訳文のファイルは 1 対 1 に対応する。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。「範囲」の見出しの下に検査の結果が書かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-21 の作業では、使ったツール（structure.py、lint.py、Quarto）の版と、訳文の改訂の記号を記録していない。",
+     "rule": "WD-16",
+     "basis": "ISO/IEC/IEEE 15289 9.2、知識：記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした。",
+     "rule": "WD-17",
+     "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [checks/README.md](checks/README.md) と、checks/ の項目ごとのファイル",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2、知識：ドキュメントの一覧は、WAISO の全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。9 本のファイルを 1 行にまとめ、題名、改訂、種類（v2-revision.md は記録）を個別に載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "\\mathrm{path}_{\\mathrm{term}}(s) = \\texttt{docs/waiso/log/terms/}\\,g(s)\\,/\\,\\texttt{terms-}s\\texttt{.json}",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。群のディレクトリーを加えて、docs/ の下が 4 階層になる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "2026-11-21 の作業では、terms.py と Python の版と、訳文の改訂の記号を記録していない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# Docs、MG、Math の計画：ハーネスのコードと、管理システムと管理 GUI のフェーズ",
+     "rule": "WD-33",
+     "basis": "規格 ISO/IEC/IEEE 29148、箇条 9.5、水準は無料。要求仕様は、箇条 9.5.2〜9.5.19 の各項目について、その項目の節か、項目を除いた理由を持つ。design.md の SW の工程の表は code.md を SRS としているが、code.md には 9.5.2〜9.5.19 の項目の節も、除いた理由もない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "# Docs、MG、Math の計画：ハーネスのコードと、管理システムと管理 GUI のフェーズ",
+     "rule": "WD-34",
+     "basis": "規格 ISO/IEC/IEEE 29148、箇条 9.5.18、水準は知識。要求仕様の検証の節は、各要求を検証する方法を書く。SRS とされる code.md には、検証の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 点 | 決めた内容 | 決めた者 |",
+     "rule": "WD-22",
+     "basis": "規格 ISO/IEC/IEEE 15288、箇条 6.3.3、水準は知識。設計の判断の記録は、選んだ案、比べた案、選んだ理由を持つ。「決めた点」の表には、比べた案と選んだ理由の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-21 の作業では、使ったツール（structure.py、lint.py、Quarto）の版と、訳文の改訂の記号を記録していない。",
+     "rule": "WD-16",
+     "basis": "規格 ISO/IEC/IEEE 15289、箇条 9.2、水準は知識。記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。種類が「記録」の v2-revision.md に、ツールの版と対象の改訂の記号がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした。",
+     "rule": "WD-17",
+     "basis": "規格 ISO/IEC/IEEE 15289、箇条 6.2、水準は知識。記録の型の成果物は、作った後に内容を変えない。種類が「記録」の v2-revision.md の内容を、2026-11-29 に変えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "既にある 6 本も、各バッチのディレクトリーの下の範囲のディレクトリーに移す。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。1 本の記録しかないバッチのディレクトリーの下に範囲のディレクトリーを作るので、docs/translation/log/W3C-COGA-JP/{バッチ}/{範囲}/ と、さらに 1 階層深くなる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "task_edges | pred INTEGER、succ INTEGER、kind TEXT、lag REAL",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ループの添え字のように使う範囲の短い変数は、短い名前にしてよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "task_estimates | task INTEGER PRIMARY KEY、d_lo REAL、d_ml REAL、d_hi REAL、written TEXT",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ループの添え字のように使う範囲の短い変数は、短い名前にしてよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "task_resources | task INTEGER、resource TEXT、lo REAL、ml REAL、hi REAL",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ループの添え字のように使う範囲の短い変数は、短い名前にしてよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "{範囲} は、レビューの番号の 32 個ずつの範囲のディレクトリーの名前（reviews-1-32 など）である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "# reviews：設計のファイルのレビューの記録の一覧",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "{範囲} は、レビューの番号 {ID} を含む、32 個ずつの番号の範囲のディレクトリーの名前（reviews-1-32、reviews-33-64 など）である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "5. SW の工程の表の除外の 11 行",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個のパッケージの検査の試験は、各パッケージの設計の「試験の設計」にある。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "parameters と thresholds は、最後の tpl_loaded の TPL の値を写す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2. cpm.order が閉路を返すとき、拒否して閉路の作業を返す。記録は変えない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$g(s)$ は、ID からこの名前を作ると $s$ になる行の、standards.tsv の group の値である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザーは、決定 69 でこの変更を承認した。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 2 個の値は、訳文のディレクトリーの名前の {群} と {規格} に等しい。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "documentation/checks.md、rule-candidates.md と、management/checks.md、rules.md の名前を修正した",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・society/plugins.py の HARNESSES：tree.md「読み込みの順序」の 11 個の列",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "87 件は、用語集の語と字が同じで別の意味に使った箇所、決まった語や固有の名前の一部、活用した形の語などである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "87 件：用語集の語と字が同じで別の意味に使った箇所、決まった語や固有の名前の一部、活用した形の語など。訳文を修正しない",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GET /api/waiso-for-management/plan?session=：TPL のパス、所見、作業ごとの最も早い開始時刻（ES、Early Start）、最も早い終了時刻（EF、Early Finish）、総余裕（TF、Total Float）、$\\mathrm{replan}(\\tau)$ の値",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 分野の規格で、全文が無料の資料のうち箇条の番号を持たない部分の ID（WCAG 2.2 の abstract、EBU R 128 の definitions など）は、[tools/segment/profile-standards.md](../../tools/segment/profile-standards.md) の表にある。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各フェーズは、前のフェーズの成果物を入力にする。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・HARNESSES の列が、tree.md「読み込みの順序」にある 8 個の部分の列に一致する",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査の項目ごとの、規格ごとの表と、一致しない箇所の理由",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| SRS | 既にある | docs/waiso-auth/profiles/bootstrap-docs-management-math-code.md |",
+     "rule": "WD-33",
+     "severity": "Major",
+     "basis": "ISO/IEC/IEEE 29148 5.1.4 ではなく 9.5、水準は無料。要求仕様は、箇条 9.5.2〜9.5.19 の各項目について、その項目の節か、項目を除いた理由を持つ。SRS とされた code.md には、範囲、参照、フェーズの表、日程などの節しかない。9.5.2〜9.5.19 の項目の節も、項目を除いた理由もない。",
+     "censor": "F"
+    },
+    {
+     "quote": "| SRS | 既にある | docs/waiso-auth/profiles/bootstrap-docs-management-math-code.md |",
+     "rule": "WD-34",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 29148 9.5.18、水準は知識。要求仕様の検証の節は、各要求を検証する方法を書く。SRS の code.md には、検証の節がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "| [../survey/operator-gui.md](../survey/operator-gui.md) | NUREG-0700 の要求と表 2.4、SUS の基準 |",
+     "rule": "WD-36",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4、水準は無料。要求仕様が引く規格とドキュメントは、参照の節に載っている。code.md は合格基準で NUREG-0700 の表 2.4 を引くが、参照の表に NUREG-0700 そのものの行はない。調査のファイルの行があるだけである。",
+     "censor": "F"
+    },
+    {
+     "quote": "範囲のディレクトリーの名前は、規則 D-5 に合わせて、内容を表す語 reviews で始める。",
+     "rule": "WD-35",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 29148 9.2.5、水準は無料。要求仕様で使う略語は、略語の節に載っている。code.md は略語の表で D-2 を規則の番号として説明するが、本文で使う D-5 は略語の表に載っていない。",
+     "censor": "F"
+    },
+    {
+     "quote": "| [docs/organize/rules.md](../../organize/rules.md) | D-2 |",
+     "rule": "WD-36",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4、水準は無料。要求仕様が引く規格とドキュメントは、参照の節に載っている。code.md は規則 D-5 も引くが、参照の表の内容の列には D-2 だけが書いてある。",
+     "censor": "F"
+    },
+    {
+     "quote": "| ファイル | 変更 | 使う検査 |",
+     "rule": "WD-20",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15288 6.4.4、水準は知識。システムの構造を記述した成果物では、各システム要素が、割り当てた要求の ID を持つ。SDD の design.md では、変更するファイルや関数、画面などの要素に、割り当てた要求の ID がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-21 の作業では、使ったツール（structure.py、lint.py、Quarto）の版と、訳文の改訂の記号を記録していない。",
+     "rule": "WD-16",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15289 9.2、水準は知識。記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。種類が記録の v2-revision.md に、ツールの版と改訂の記号がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "| 2026-11-29 | レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした。変更の履歴の節を追加した。範囲と参照するドキュメントの節を追加した。ツールの版を記録していないことを書いた |",
+     "rule": "WD-17",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15289 6.2、水準は知識。記録の型の成果物は、作った後に内容を変えない。種類が記録の v2-revision.md を、2026-11-21 の作成の後の 2026-11-29 に書き換えている。",
+     "censor": "F"
+    },
+    {
+     "quote": "| README.md | log：WAISO の作業の記録の種類と保存先 | 1 | 一覧 | このディレクトリーの記録の種類と保存先 |",
+     "rule": "WD-12",
+     "severity": "Major",
+     "basis": "ISO/IEC/IEEE 15289 3.1.10、水準は無料。WAISO の二つのドキュメントが、同じ identification_number を持たない。docs/waiso/log/README.md の識別番号は README.md である。docs/waiso-auth/README.md の識別番号（README.md）と同じになる。",
+     "censor": "F"
+    },
+    {
+     "quote": "| terms/{群}/terms-{規格}.json | 規格 {規格} の用語の記録 | — | 記録 |",
+     "rule": "WD-4",
+     "severity": "Minor",
+     "basis": "ISO 29845 4.7.2、水準は知識。ドキュメントの一覧は、WAISO の全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。用語の記録の行では、改訂の記号が「—」で欠けている。",
+     "censor": "F"
+    },
+    {
+     "quote": "レビューの記録は、ID の範囲のディレクトリーに入れる。",
+     "rule": "D-6",
+     "severity": "Minor",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。reviews-1-32 などの範囲のディレクトリーは、主題でなく番号の範囲で記録を分けている。",
+     "censor": "F"
+    },
+    {
+     "quote": "新しい dump_review は、この形のディレクトリーにも範囲のディレクトリーを作る。",
+     "rule": "G-3",
+     "severity": "Minor",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/translation/log/W3C-COGA-JP/{バッチ}/ の下に、記録が 1 本だけの範囲のディレクトリーを作る。そのため、階層がさらに深くなる。",
+     "censor": "F"
+    },
+    {
+     "quote": "- terms.py は glossary-subset.md を原文として読み、「訳文のファイルがない」と出す。これは検査から外した。そのほかの組では、全て訳文のファイルがあった。",
+     "rule": "Ⅰ-6-ウ",
+     "severity": "Minor",
+     "basis": "項目の細別と階層を適切に示す。「次の三つを記録していない」の箇条書の直後に、空行だけを挟んで同じ記号の別の箇条書が続く。markdown では二つが一つの箇条書になり、三つと示した項目に性格の違う項目が混ざる。",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "translation.md「18 本の規格で発行元ごとに訳す範囲」に追加する",
+    "rule": "基-2-(1)-ア",
+    "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+    "severity": "Major",
+    "censor": "N",
+    "fid": "1-20"
+   },
+   "reason": "メインエージェントの指示は、bootstrap.md の表が引く translation.md の節の名前を、今の見出し「18 本の規格で発行元ごとに訳す範囲」にすることである。2026-11-25 の計画では、フェーズ 1 のライターは、3 個の分野の根拠の節の一覧をこの節に追加する。この修正は、計画の内容を変えずに、存在しない見出しの名前を実在の見出しに合わせたものである。3 個の分野の範囲を後で別の節に書いた経緯は、計画の改訂としてメインエージェントに報告する。",
+   "decision": "却下",
+   "judge_reason": "translation.md では、3 分野の規格の訳す範囲と「検査と規則が根拠にする節」は節「機械の規格と 3 分野の規格の訳す範囲」に書いてあり、節「18 本の規格で発行元ごとに訳す範囲」は 18 本の規格だけを扱うので、3 分野の根拠の節の一覧の追加先として 18 本の節を引く bootstrap.md の記述は読み手を誤らせ、メインエージェントの指示や計画の経緯は対象のファイルからは確かめられないため、基-2-(1)-ア による指摘は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "review.md「しきい値と記録による判定」",
+    "rule": "WD-36",
+    "basis": "ISO/IEC/IEEE 29148 9.2.4、無料：要求仕様が引く規格とドキュメントは、参照の節に載っている。code.md は SRS（design.md の SW の工程の表）だが、review.md、bootstrap-docs-management-math.md、schedule.md、generalization-docs-management-math.md、translation.md が参照するドキュメントの表にない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "1-29"
+   },
+   "reason": "この依頼の修正は、レビューの記録の範囲のディレクトリーの名前を reviews-1-32 の形にし、訳文のパスと節の名前を合わせ、変更の履歴の節を追加することである。指摘の参照の表の不足は、code.md の既存の記述で、この修正では変えていない。参照の節の構成は、code.md の次の改訂でメインエージェントが扱う。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "design.md の SW の工程の表は code.md を SRS としており、code.md の本文は review.md、bootstrap-docs-management-math.md、schedule.md、generalization-docs-management-math.md、translation.md を引くが参照するドキュメントの表にこれらがないので、指摘は WD-36 に照らして正しく、今回の修正の範囲の外の既存の記述であることは、指摘を退ける根拠にならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "NUREG-0700 の表 2.4",
+    "rule": "WD-36",
+    "basis": "ISO/IEC/IEEE 29148 9.2.4、無料：要求仕様が引く規格とドキュメントは、参照の節に載っている。合格基準が引く NUREG-0700 と ECSS の規格が、参照するドキュメントの表にない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "1-30"
+   },
+   "reason": "この依頼の修正は、レビューの記録の範囲のディレクトリーの名前を reviews-1-32 の形にし、訳文のパスと節の名前を合わせ、変更の履歴の節を追加することである。NUREG-0700 と ECSS の規格を参照の表に追加するには、規格の版と題名を standards.tsv と照合する必要があり、この修正の範囲の外である。フェーズ 4 の合格基準の文は、この修正で変えていない。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "code.md はフェーズ 4 の合格基準で NUREG-0700 の表 2.4 を引き、作るものの列で ECSS の手続を引くが、参照するドキュメントの表にはどちらもないので、指摘は WD-36 に照らして正しく、修正の範囲の外という反論は指摘が誤りである根拠にならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# Docs、MG、Math の計画：ハーネスのコードと、管理システムと管理 GUI のフェーズ",
+    "rule": "WD-33",
+    "basis": "ISO/IEC/IEEE 29148 9.5、無料：要求仕様は、箇条 9.5.2〜9.5.19 の各項目について、その項目の節か、項目を除いた理由を持つ。SRS とされたこのファイルには、範囲と参照のほかの項目の節も、除いた理由もない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "1-31"
+   },
+   "reason": "この依頼の修正は、レビューの記録の範囲のディレクトリーの名前を reviews-1-32 の形にし、訳文のパスと節の名前を合わせ、変更の履歴の節を追加することである。29148 の 9.5 の項目の節を code.md に追加することは、ファイルの構成の改訂で、この修正の範囲の外である。この修正では、ログの出力先の節の式と例と、略語の表だけを変えた。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "design.md の SW の工程の表は code.md を SRS としているが、code.md には 29148 の箇条 9.5.2〜9.5.19 の項目の節も、項目を除いた理由もないので WD-33 の指摘は対象のファイルを根拠に正しく、反論は修正の範囲を述べるだけで指摘の誤りを示していない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# log：WAISO の作業の記録の種類と保存先",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-33"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を、日付 2026-11-29 の 1 行で追加することである。範囲と参照するドキュメントの節は、指示に含まれていない。この 2 個の節を書くには、ファイルごとに対象と参照先を決める必要があり、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は各ドキュメントに範囲、参照するドキュメント、変更の履歴の節を求めるが、docs/waiso/log/README.md には範囲と参照するドキュメントの節がないので指摘は正しく、反論はメインエージェントの指示の範囲を述べるだけで指摘の誤りを示していない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# WAISO の規格の和訳の手順",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-34"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を、日付 2026-11-29 の 1 行で追加することである。範囲と参照するドキュメントの節は、指示に含まれていない。translation.md の冒頭の段落は手順の対象を書いているが、節の構成を変えるには、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は各ドキュメントに範囲と参照するドキュメントの節も求めており、translation.md に両方の節がないことは対象のファイルから確かめられるので、指示の範囲を理由にする反論では指摘の正しさを覆せない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# WAISO の規格の和訳を検査した結果",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-35"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を追加することである（このファイルは、同じ修正を受けた checks/ のファイルなので、そろえて追加した）。範囲と参照するドキュメントの節は、指示に含まれていない。記録の型のファイルに節を追加すると、規則 WD-17 との関係も決める必要があり、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は各ドキュメントに範囲、参照するドキュメント、変更の履歴の節を求めており、docs/waiso/log/checks/README.md には変更の履歴の節しかないので指摘はルールの本文に照らして正しく、反論は指示の範囲と WD-17 との関係を挙げるだけで、記録の型を WD-13 から外す根拠を対象のファイルにも参照された資料にも示していない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 検査 7「ファイルの対応」の結果",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-36"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を追加することである（このファイルは、同じ修正を受けた checks/ のファイルなので、そろえて追加した）。範囲と参照するドキュメントの節は、指示に含まれていない。記録の型のファイルに節を追加すると、規則 WD-17 との関係も決める必要があり、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-13 の本文は各ドキュメントに範囲と参照するドキュメントの節を求めており、file-mapping.md にはこの 2 節がないので指摘は正しく、反論が挙げるメインエージェントの指示の範囲や WD-17 との関係は対象のファイルにも参照された資料にも書かれていないため、指摘を退ける根拠にならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 検査 3「訳語がそろう」の結果",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-37"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を、日付 2026-11-29 の 1 行で追加することである。範囲と参照するドキュメントの節は、指示に含まれていない。記録の型のファイルに節を追加すると、規則 WD-17 との関係も決める必要があり、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は各ドキュメントに範囲と参照するドキュメントの節を求めており、terms.md にはこの 2 節がないので指摘は正しく、反論が根拠にするメインエージェントの指示の範囲と WD-17 との関係は、対象のファイルにも、そこで参照された資料にも書かれていない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 用語集と対応表の版 2 に合わせて訳文を修正し、YAML のヘッダーを追加した記録",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-38"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を、日付 2026-11-29 の 1 行で追加することである。範囲と参照するドキュメントの節は、指示に含まれていない。記録の型のファイルに節を追加すると、規則 WD-17 との関係も決める必要があり、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-13 の本文は各ドキュメントに範囲と参照するドキュメントの節を求めており、v2-revision.md にはこの 2 節がないので指摘は正しく、反論の根拠である指示の範囲と WD-17 との関係は、対象のファイルにも参照された資料にも書かれていない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 検査 5「レビューが済んでいる」の結果",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-39"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を、日付 2026-11-29 の 1 行で追加することである。範囲と参照するドキュメントの節は、指示に含まれていない。記録の型のファイルに節を追加すると、規則 WD-17 との関係も決める必要があり、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "対象のファイル docs/waiso/log/checks/review.md には変更の履歴の節しかなく、範囲と参照するドキュメントの節がないので、指摘は WD-13 の本文に照らして正しい。指示の範囲の外だという反論の理由は、指摘が誤りであることを示していない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 用語集と対応表の版 2 に合わせた訳文の修正の一覧",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。範囲と参照するドキュメントの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-40"
+   },
+   "reason": "メインエージェントの指示は、規則 WD-13 のうち変更の履歴の節を、日付 2026-11-29 の 1 行で追加することである。範囲と参照するドキュメントの節は、指示に含まれていない。fixes-v2.md の冒頭の段落は対象のファイルと行を書いているが、節の構成を変えるには、メインエージェントの判断が必要である。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "fixes-v2.md には変更の履歴の節しかなく、WD-13 が求める範囲と参照するドキュメントの節がないので指摘はルールの本文に照らして正しく、反論はメインエージェントの指示の範囲を理由にするだけで指摘の正しさを否定していない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "禁止の語を「確認」に置き換えた",
+    "rule": "WD-17",
+    "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。2026-11-21 の検査の結果の記録の文とパスを、2026-11-29 に書き換えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-41"
+   },
+   "reason": "記録の判定と件数は変えていない。メインエージェントの指示で、記録が書く訳文のパスを、実在のパス docs/md-ref/WAISO-JP/{群}/{規格}/ に合わせた。禁止の語の置き換えは、強いルールの指摘で必須である。変えた内容は、変更の履歴の行に日付と共に書いたので、元の記録との違いを追跡できる。",
+   "decision": "却下",
+   "judge_reason": "WD-17 は記録の型の成果物について作った後に内容を変えないことを求めており、反論自身が 2026-11-21 の検査の記録の文とパスを 2026-11-29 に書き換えたことを認めているうえ、判定と件数を変えていないことも変更の履歴に書いたことも内容を変えてよい根拠にはならず、メインエージェントの指示とほかのルールの必須性も対象のファイルと参照された資料に WD-17 の例外として書かれていないので、指摘は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "禁止の語を「確認」と「追加した」に置き換えた",
+    "rule": "WD-17",
+    "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。検査 7 の結果の記録の文を、後から書き換えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-42"
+   },
+   "reason": "記録の判定と件数は変えていない。メインエージェントの指示で、記録が書く訳文のパスを、実在のパス docs/md-ref/WAISO-JP/{群}/{規格}/ に合わせた。禁止の語の置き換えは、強いルールの指摘で必須である。変えた内容は、変更の履歴の行に日付と共に書いたので、元の記録との違いを追跡できる。",
+   "decision": "認める",
+   "judge_reason": "docs/waiso/log/README.md の一覧は checks/ の検査の結果のファイルの種類を「記録」でなく「報告」にしており、file-mapping.md を記録の型とする指摘の前提は対象のファイルに根拠がなく、変えたのも判定と件数でなく、code.md が定めた移動に合わせたパスと語で、その内容は変更の履歴に書いてある。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした",
+    "rule": "WD-17",
+    "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。2026-11-21 の作業の記録を、2026-11-29 に書き換えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-43"
+   },
+   "reason": "メインエージェントが、レビューの記録を docs/waiso/log/reviews/reviews-33-64/ に移した。移す前と後で、ファイルの SHA-256 の多重集合は同じである。記録が引くログのパスを、実在のディレクトリーに合わせなければ、読み手はログを開けない。作業の内容と結果は変えておらず、パスの変更は変更の履歴の行に日付と共に書いた。",
+   "decision": "認める",
+   "judge_reason": "code.md「ログの出力先」は、既にある記録を新しいパスに移すことと、SHA-256 の多重集合が一致することを定めており、v2-revision.md の変更は、移したログの所在を示す1文を実在のディレクトリーに合わせ、変更の履歴に書いただけで、2026-11-21 の作業の内容と結果は変えていないので、WD-17 が禁じる記録の内容の変更に当たらない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "この 18 本の記録は、今は範囲のディレクトリー（reviews-1-32、reviews-33-64 など）にある。",
+    "rule": "WD-17",
+    "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。1 回目の検査の記録に、後の状態を書き加えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-44"
+   },
+   "reason": "この文は、2026-11-28 の改訂で、記録を範囲のディレクトリーに移したときに既に書かれていた。今回の修正は、ディレクトリーの名前の例を、実在の名前 reviews-1-32、reviews-33-64 に合わせただけである。1 回目の検査の判定と件数は変えていない。変更は変更の履歴の行に日付と共に書いた。",
+   "decision": "却下",
+   "judge_reason": "review.md は 2026-11-21 の 1 回目の検査の記録であると自ら書いており、変更の履歴には 2026-11-29 の行しかなく 2026-11-28 にこの文があったという根拠が対象のファイルにないうえ、いつ加えたかによらず記録の作成後に後の状態を書き加えたことは WD-17 の「作った後に内容を変えない」に反するので、指摘は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "tools/check/lint.py の指摘は、158 個の訳文で 0 件であった。",
+    "rule": "WD-16",
+    "basis": "ISO/IEC/IEEE 15289 9.2、知識：記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。structure.py、lint.py、Quarto の版と、訳文の改訂の記号がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-45"
+   },
+   "reason": "この依頼の修正は、レビューの記録の範囲のディレクトリーの名前とパスを合わせ、変更の履歴の節を追加することである。ツールの版と訳文の改訂の記号は、2026-11-21 の作業の時点の値で、今から追加すると記録した日の事実と合わない値を書くおそれがある。指摘の文は、この修正で変えていない。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "v2-revision.md は記録の型の成果物なのに、「ツールで確認した結果」の節には structure.py、lint.py、Quarto の版も訳文の改訂の記号もなく、WD-16 に照らして指摘は正しいので、依頼の範囲の外であることや後から値を書きにくいことは、指摘を退ける根拠にならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "python tools/check/terms.py .work/units/waiso/{規格} docs/md-ref/WAISO-JP/{群}/{規格} --glossary docs/md-ref/WAISO-JP/glossary.md",
+    "rule": "WD-16",
+    "basis": "ISO/IEC/IEEE 15289 9.2、知識：記録の型の成果物は、使ったツールとその版を持つ。terms.py と Python の版と、対象の訳文の改訂の記号がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-46"
+   },
+   "reason": "この依頼の修正は、レビューの記録の範囲のディレクトリーの名前とパスを合わせ、変更の履歴の節を追加することである。terms.py と Python の版は、2026-11-21 の作業の時点の値で、今から追加すると記録した日の事実と合わない値を書くおそれがある。指摘のコマンドの行は、この修正で変えていない。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "WD-16 は記録の型の成果物に使ったツールとその版、対象の改訂の記号を求めているが、terms.md のその記録には terms.py と Python の版も訳文の改訂の記号もないので指摘はルールに照らして正しく、修正の範囲の外であることや、今から値を書くと事実と合わないおそれがあることは指摘を退ける根拠にならない（版を記録していなかったことをそう書いて直すこともできる）。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "## 結果の一覧",
+    "rule": "WD-15",
+    "basis": "ISO/IEC/IEEE 15289 7.6、知識：報告の型の成果物は、結論の節を持つ。結論は冒頭の段落にあるだけで、結論の節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-47"
+   },
+   "reason": "この依頼の修正は、訳文のパスを docs/md-ref/WAISO-JP/{群}/{規格}/ に合わせ、変更の履歴の節を追加することである。結論の節を設けることは、報告の構成の改訂で、この修正の範囲の外である。結論は、冒頭の段落に既に書いてある。この指摘はメインエージェントへの報告に書く。",
+   "decision": "認める",
+   "judge_reason": "対象の docs/waiso/log/checks/README.md には「## 結果の一覧」の前に「## 結論」の節が既にあり（変更の履歴にも冒頭の結論の段落を結論の節に移したとある）、結論の節がないとする指摘は WD-15 に照らして当たらない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "| ディレクトリー | ファイル | 内容 |",
+    "rule": "WD-4",
+    "basis": "ISO 29845 4.7.2、知識：ドキュメントの一覧は、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。log の一覧に、識別番号、題名、改訂、種類の列がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-48"
+   },
+   "reason": "この依頼の修正は、範囲のディレクトリーの名前の例を reviews-1-32 の形にし、変更の履歴の節を追加することである。一覧の列の構成を変えることは、この修正の範囲の外である。表の列は、この修正で変えていない。この指摘はメインエージェントへの報告に書く。",
+   "decision": "却下",
+   "judge_reason": "docs/waiso/log/README.md の表はこのディレクトリーのファイルの一覧で、WD-4 が求める識別番号、題名、改訂、種類の列がないので、指摘はルールの本文に照らして正しく、修正の範囲の外であることは判定の基準の根拠にならない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "2026-11-21 の作業では、使ったツール（structure.py、lint.py、Quarto）の版と、訳文の改訂の記号を記録していない。",
+    "rule": "WD-16",
+    "basis": "ISO/IEC/IEEE 15289 9.2、知識：記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-21"
+   },
+   "reason": "1 回目の判定 1-46 は、版を記録していなかったなら、そう書いて修正できると示した。2026-11-21 の作業では、ツールの版と訳文の改訂の記号を記録していない。後から今の版を書くと、記録した日の事実と違う値になる。そのため、記録していないことを、この文で明示した。WD-16 の項目のうち、記録した日（2026-11-21）、ツールの名前、結果は、この節にある。",
+   "decision": "認める",
+   "judge_reason": "指摘が引いた文は、2026-11-21 にツールの版と訳文の改訂の記号を記録しなかったことを、1 回目の判定 1-46 が示した修正の形で書いた文であり、後から今の値を書くと記録した日の事実と違う値になるので、この文を WD-16 の違反として再び修正させることはできない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした。",
+    "rule": "WD-17",
+    "basis": "ISO/IEC/IEEE 15289 6.2、知識：記録の型の成果物は、作った後に内容を変えない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-22"
+   },
+   "reason": "この文は、1 回目の指摘 1-43 と同じ変更を書いた変更の履歴の行である。判定 1-43 は、code.md「ログの出力先」が記録の移動を定めており、移したログの所在を示す 1 文を実在のディレクトリーに合わせ、変更の履歴に書いた変更は WD-17 が禁じる記録の内容の変更に当たらない、として反論を認めた。2026-11-21 の作業の内容と結果は変えていない。",
+   "decision": "認める",
+   "judge_reason": "code.md「ログの出力先」がレビューの記録を範囲のディレクトリーに移すと定めており、v2-revision.md のこの行は移した後のログの所在を実在の reviews-33-64/ に合わせた変更を履歴に書いたもので、2026-11-21 の作業の内容と結果は変えていないので、WD-17 が禁じる記録の内容の変更に当たらず、同じ変更への判定 1-43 とも一致する。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "2026-11-21 の作業では、使ったツール（structure.py、lint.py、Quarto）の版と、訳文の改訂の記号を記録していない。",
+    "rule": "WD-16",
+    "basis": "規格 ISO/IEC/IEEE 15289、箇条 9.2、水準は知識。記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。種類が「記録」の v2-revision.md に、ツールの版と対象の改訂の記号がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-5"
+   },
+   "reason": "2 回目の判定 2-21 は、同じ文を認めた。欠けた値は 2026-11-21 にしか取れず、今の版を書くと記録が事実と違う値になる。記録しなかったことを明示する形は、1 回目の判定 1-46 が示した修正の形である。文は 2 回目から変えていない。",
+   "decision": "認める",
+   "judge_reason": "v2-revision.md は 2026-11-21 に済んだ作業の記録であり、その日のツールの版と訳文の改訂の記号は今から正しく取れないので、記録していないことを本文に書いた今の形が WD-16 に照らして取れる修正であり、1 回目に示した形に従っていて 2 回目からも変わっていないから、反論を認める。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "レビューのログのパスを docs/waiso/log/reviews/reviews-33-64/ にした。",
+    "rule": "WD-17",
+    "basis": "規格 ISO/IEC/IEEE 15289、箇条 6.2、水準は知識。記録の型の成果物は、作った後に内容を変えない。種類が「記録」の v2-revision.md の内容を、2026-11-29 に変えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-6"
+   },
+   "reason": "1 回目の判定 1-43 と 2 回目の判定 2-22 は、同じ変更を認めた。code.md「ログの出力先」が記録の移動を定めており、移したログの所在を示す 1 文を実在のディレクトリーに合わせ、変更の履歴に書いただけである。2026-11-21 の作業の内容と結果は変えていない。",
+   "decision": "却下",
+   "judge_reason": "log/README.md は v2-revision.md の種類を「記録」と書いており、2026-11-29 にその本文のログのパスを書き換えたことは WD-17 に反する。code.md「ログの出力先」がパスの記述を直すファイルとして挙げるのは translation.md と 2 本の README.md だけで v2-revision.md は入っておらず、反論が引く判定 1-43 と 2-22 は対象のファイルにも参照された資料にも書かれていない。"
+  }
+ ]
+}

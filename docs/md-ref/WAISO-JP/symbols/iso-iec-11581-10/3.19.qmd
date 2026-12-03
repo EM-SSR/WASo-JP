@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.19 表し分け"
+---
+
+<!-- id: 3.19 | standard: ISO/IEC 11581-10 | kind: terms | words: 42 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 312–318 -->
+
+**3.19**
+
+**表し分け**
+
+アイコンのテキスト形式でない表現の、許された変更で、弁別性を含む、アイコンの知覚の上の本質的な特性を保つもの。
+
+注記 1：この規格が扱う表し分けは、状態の表し分けとスタイルの表し分けの 2 種類である。

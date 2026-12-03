@@ -1,0 +1,7 @@
+---
+pagetitle: "IPC-6012 1.3 性能の分類とタイプ"
+---
+
+<!-- id: 1.3 | standard: IPC-6012 | kind: scope | words: 5 | source: docs/sources/standards/electronics/pcb/ipc-2023-ipc-6012f-toc.txt 行 709–709 -->
+
+### 1.3 性能の分類とタイプ

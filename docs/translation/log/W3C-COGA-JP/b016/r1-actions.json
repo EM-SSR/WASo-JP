@@ -1,0 +1,212 @@
+[
+  {
+    "unit": "glossary",
+    "rule": "基-2-(1)-ウ",
+    "quote": "例として、うつ病、不安障害、心的外傷後ストレス障害がある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "基-2-(2)-エ",
+    "quote": "流動性推論",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "新しいことを覚えるのに時間がかかったり、何かを忘れても後で思い出したり、ときどき特定の言葉を忘れたりすることがある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ア",
+    "quote": "話し言葉を使えず、追加のサポートを必要とする人を、シンボル、画像、テキストの一つ以上を使って助ける方法、機器、アプリケーションの全てを指す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-オ",
+    "quote": "注意欠陥（多動性）障害（AD(H)D）では、一つのタスクに集中すること、長い時間集中し続けることが難しいか、気が散りやすい。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-オ",
+    "quote": "自閉症、学習障害及び認知障害を別の観点から捉える考え方は、「ニューロダイバーシティー（脳の働き方や情報の解釈の仕方が、人によって違うこと）」の項を参照のこと。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ア",
+    "quote": "自閉症、学習障害及び認知障害を別の観点から捉える考え方は、「ニューロダイバーシティー（脳の働き方や情報の解釈の仕方が、人によって違うこと）」の項を参照のこと。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-イ",
+    "quote": "脳損傷は、外傷性脳損傷（TBI）と後天性脳損傷（ABI）を含み、脳が損傷を受けることで起きる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "脳損傷は、実行機能、記憶、学習、協調運動、発話、感情の長期の障害や、ほかの身体や感覚の障害につながることがある。",
+    "action": "反論",
+    "decision": "却下"
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-オ",
+    "quote": "脳損傷の原因は、脳しんとうや脳卒中など様々で、人生のどの段階でも起こり得る。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-オ",
+    "quote": "なお、全般的な知能は影響を受けていないことが多く、学習のほかの領域では、どの水準の力も発揮し得る。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "初期の認知症では、物忘れ、集中の難しさ、会話についていく難しさ、適切な言葉を見つける難しさがよく見られる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "作業記憶と細部の記憶、衝動の抑制、タスクの整理、時間の管理、流動性推論、問題の解決が含まれる。",
+    "action": "反論",
+    "decision": "却下"
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-シ",
+    "quote": "長期記憶：個人的な出来事、言葉、情報など、情報を長く保っておく記憶。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ア",
+    "quote": "メンタルヘルスの不調や疾患では、一般に、思考の乱れ、感情の乱れ、他人と関わる能力の乱れがいくつか重なって、日常の生活の機能が損なわれる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ア",
+    "quote": "これらの状態によって、情報に集中しにくい、情報を処理しにくい、理解しにくいといった、情報を利用するうえでの問題が、一時的に又は長く続くことがある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-シ",
+    "quote": "一時的に又は長く続くことがある",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "自閉スペクトラムの人、注意欠陥（多動性）障害（AD(H)D）の人、ディスレクシアの人、ほかの診断名や呼び名を付けられた人は、「ニューロダイバース（neurodiverse）」という語を好むことがある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-1-ウ",
+    "quote": "自然なことだという点を強調する",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "**拡大・代替コミュニケーション手段**\n: 「AAC」と呼ぶこともある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "「自閉スペクトラム症」、「自閉スペクトラム症（ASD）」、「自閉症」",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "物忘れ、集中の難しさ、会話についていく難しさ、適切な言葉を見つける難しさがよく見られる",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-2-イ",
+    "quote": "時間の管理、流動性推論、問題の解決が含まれる",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-5-イ-(ウ)",
+    "quote": "長期記憶：個人的な出来事、言葉、情報など、情報を長く保っておく記憶。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "思考の乱れ、感情の乱れ、他人と関わる能力の乱れがいくつか重なって",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "情報に集中しにくい、情報を処理しにくい、理解しにくいといった、情報を利用するうえでの問題",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅰ-1",
+    "quote": "脳しんとうや脳卒中など様々で",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅰ-1",
+    "quote": "ときどき特定の言葉を忘れたりすることがある（同じ語が「ときどき心配になる」にもある）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅰ-1",
+    "quote": "新しいことを覚えるのに時間がかかったり",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅰ-1",
+    "quote": "情報を利用するうえでの問題",
+    "action": "修正",
+    "decision": null
+  }
+]

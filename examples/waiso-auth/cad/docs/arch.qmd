@@ -1,0 +1,90 @@
+---
+title: システムの構造と参照指定の表（穴付きの板）
+legal_owner: WASo-JP
+identification_number: PLATE-ARCH
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Structure diagram
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）のシステムの構造と、参照指定の表（成果物 ARCH）である。板は 1 個の部品から成るので、構造は、板と、板の外にあるピンと荷重の関係だけである。この版 A は、CDR に Updated の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| IEC 81346-1 | Industrial systems, installations and equipment and industrial products — Structuring principles and reference designations — Part 1 | 参照指定の形 |
+| IEC 81346-2 | 同 — Part 2: Classification of objects and codes for classes | クラスのコード |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | WE-22 のクラスのコードの一覧 |
+| PLATE-SYRS | 穴付きの板の要求仕様 | 要求の割当て |
+| PLATE-MDL | 穴付きの板の 3D モデル（../model/plate.step） | 板の形状 |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+| CDR、QR | 詳細設計レビュー、適格性確認レビュー |
+| REQ | 要求の記号に付ける接頭辞 |
+| SYRS、MDL、ARCH | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 根拠の水準
+
+WAISO は、IEC 81346-1 と IEC 81346-2 の本文を買っていない。クラスのコードと、その名前は、知識で書いた（docs/waiso/rules/electrotechnical.md の「WE-22 の classes」）。
+
+# 構造
+
+| 要素 | 範囲 | 役割 |
+|---|---|---|
+| 板 | 範囲の中 | 穴でピンに支えられ、自由端の面で荷重を受ける |
+| ピン | 範囲の外 | 板の穴を通り、板を台に保つ |
+| 荷重 | 範囲の外 | 自由端の面に、データム A に垂直な向きに 100 N を加える |
+
+板と外の要素の境界は、次の 2 個の面である。
+
+| 境界 | 板の面 | 3D モデルの面 |
+|---|---|---|
+| ピンとの境界 | 穴の円筒の面（⌀10 H7） | Face7 |
+| 荷重との境界 | 自由端の面 | Face6 |
+
+# 参照指定の表
+
+| 参照指定 | クラスのコード | クラスの名前（知識） | 要素 | 識別 |
+|---|---|---|---|---|
+| -U1 | U | 物を決まった位置に保つ | 板 | PLATE-MDL |
+
+板は、ピンに対して、荷重を受ける位置を保つ。そのため、IEC 81346-2 の一つ目のレベルのクラス U を選んだ。
+
+# 参照指定の規則の適用
+
+- 観点は製品の面（前置記号 -）だけを使う。
+- 板が 1 個の部品なので、参照指定のレベルは一つである。
+- 部品表（PLATE-BOM）の照合番号 1 は、参照指定 -U1 の板に当たる。
+
+# 要求の割当て
+
+| 要素 | 割り当てた要求 |
+|---|---|
+| -U1（板） | REQ-1、REQ-2、REQ-3、REQ-4、REQ-5、REQ-6、REQ-7 |
+
+# 本文を買った後に確かめる点
+
+- IEC 81346-2 の表 1 で、クラス U の定義が、板の役割に当てはまるか。
+- IEC 81346-1 の 6.2.3 が、一つ目のレベルのコードだけの参照指定を許すか。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。PDR と CDR に出す | 例の作成-2 |

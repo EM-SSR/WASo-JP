@@ -1,0 +1,63 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.9 例"
+---
+
+<!-- id: 8.9 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 67 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 862–911 -->
+
+### 8.9 例
+
+次の例は、Siemens PLM が提供した。
+
+溶接記号。
+
+Unicode 文字列。
+
+1 WLDNNN\w\w\u1°\n◞◟\u\w‖
+
+2 WLDNNN\w\w\u2°\n⌄\u\wY
+
+3 WLDNNN\w\w\u3°\n⩗\u\w↾
+
+4 WLDNNN\w\w\u4°\n⑂\u\w⑁
+
+5 WLDNNN\w\w\u5°\n◝◜\u\w|◜
+
+6 WLDNNN\w\w\u6°\n◺\u\w▭
+
+7 WLDNNN\w\w\u7°\n⦀\u
+
+8 WLDNNN\w\w\w\u◯\n8°\u
+
+9 WLDNNN\w\w\u9°\n⧃\u
+
+溶接記号 10。
+
+11
+
+12
+
+13
+
+15
+
+16
+
+17 18
+
+19
+
+20
+
+Unicode 文字列の列の値は、WLDNNN\w\w\uG\n◠\n10°\n5\n\_/\u\w\u|\\n―\u と、続く段落の値である。
+
+WLDNNN\w\w\u◡\n11°\n◒\u\w\u=\n⋏\u WLDNNN\w\wa4\u12°\n⌯\u WLDNNN\w\w\u13°\n⫽\u\w₪ WLDNNN\w\w\u15°\n▭\u\w[M] WLDNNN\w\w\u16°n◯\u\w[MR] WLDNNN\w\w\u17°\n/\u⍜\w◠◠ WLDNNN\w\w\w\u◯\n18°u◡◡ WLDNNN\w\w\u19°\n▭\u\w19.1 WLDNNN\w\w\u20°\n|◟\u
+
+溶接記号。
+
+21
+
+Unicode 文字列。
+
+WLDFNN\w\w\ua4\nc7\u\uC\n23.1°\n6\n◡\n◣\n|◜\uAA A\w\ud8\ns2\u\u\n◣\n⋏\n23.2\n5°\nR\uBBB\w\uline1\nl ine2\u
+
+22 WLDFAN\w\wc1\u―\n14°\nⓍ\u\w◠◠\wtext

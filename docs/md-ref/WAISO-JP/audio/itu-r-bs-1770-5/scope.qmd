@@ -1,0 +1,9 @@
+---
+pagetitle: "ITU-R BS.1770-5 適用範囲"
+---
+
+<!-- id: scope | standard: ITU-R BS.1770-5 | kind: scope | words: 19 | source: docs/sources/standards/design/audio/itu-r-2023-bs-1770-5-loudness-true-peak-1.md 行 18–20 -->
+
+### 適用範囲
+
+この勧告は、トゥルーピーク信号レベルと主観的な番組ラウドネスを決めることを目的とした、音声の測定のアルゴリズムを規定する。

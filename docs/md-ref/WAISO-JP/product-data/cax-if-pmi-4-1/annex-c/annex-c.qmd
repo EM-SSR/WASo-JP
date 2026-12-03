@@ -1,0 +1,7 @@
+---
+pagetitle: "CAx-IF PMI 4.1 附属書 C 実装のスキーマの入手"
+---
+
+<!-- id: annex-c | standard: CAx-IF PMI 4.1 | kind: body | words: 6 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 4248–4248 -->
+
+### 附属書 C 実装のスキーマの入手

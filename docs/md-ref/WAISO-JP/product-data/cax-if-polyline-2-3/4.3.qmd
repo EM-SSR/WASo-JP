@@ -1,0 +1,27 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 4.3 表示する PMI の型の指示"
+---
+
+<!-- id: 4.3 | standard: CAx-IF Polyline 2.3 | kind: body | words: 151 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 217–242 -->
+
+### 4.3 表示する PMI の型の指示
+
+STEP のファイルに入れる geometric_curve_set か annotation_fill_area の名前は、下に示すリストから取ることが望ましい。geometric_curve_set は基本のポリラインのとき、annotation_fill_area は塗り潰したポリラインのときに使う。このリストは、ANSI／ISO の規格 NF EN ISO 1101 に基づく。このリストの目的は、フィーチャーツリーに表示するか、プロパティーとして表示するための、調和した名前のリストをユーザーに提供することである。
+
+…
+
+なお、geometric_curve_set／annotation_fill_area の名前は、知的な（意味を持つ）PMI の情報を伝えるためのものではない。
+
+**公差の種類**
+**angularity、circular runout、circularity、coaxiality、concentricity、cylindricity、flatness、parallelism、perpendicularity、position、profile of line、profile of surface、roundness、straightness、symmetry、total runout、general tolerance**
+
+**寸法の種類**
+**linear dimension、radial dimension、diameter dimension、angular dimension、ordinate dimension、curve dimension、general dimension**
+
+**データムの種類**
+**datum、datum target**
+
+**その他**
+**note、label、surface roughness、weld symbol**
+
+**表 1：推奨する名前のリスト**

@@ -1,0 +1,153 @@
+{
+ "review": 225,
+ "owner": "和訳-5",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-58.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-59.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-60.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-61.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-62.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-63.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-64.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-65.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-66.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-67.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-68.qmd"
+ ],
+ "state": "完了",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "共通の特徴には、同じ違法な行為と、侵害された同じ利益を含む。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "共通の特徴には、同じ違法な行為と、侵害された同じ利益を含む。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "実在の人、物、場所、エンティティー又は事象に似ており",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "公衆衛生、安全、公の安全、基本権又は社会全体への、実際の又は合理的に予見可能な悪い影響である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "固定の基数の整数の指数でスケールして表す",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"Regulation (EU) 2024/1689 第 3 条 (58) 被験者\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。（標題は被験者の定義だが、見出しは「検閲について」「検閲の回」「差戻し」で、標題と呼応しない。）",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "実在の人、物、場所、エンティティー又は事象に似ており",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-3"
+   },
+   "reason": "並べたのは、ディープフェイクが似せる対象を表す 5 個の短い名詞（人、物、場所、エンティティー、事象）である。原文の第 3 条 (60) は 1 個の箇条で、入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。短い名詞を読点と「又は」で区切ったので、項目を区別できる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。同じ理由の反論 2326、2343、2344、2347、2348 は認められた。",
+   "decision": "認める",
+   "judge_reason": "原文で 1 個の箇条である定義の中に、似せる対象の短い名詞を 5 個並べた和訳で、入れ子の箇条書にすると原文の形が変わり（基-2-(1)-ウ）、解説も「箇条書を利用するなどして」とほかの示し方を許すので、読点と「又は」で区切ったこの書き方で足り、同じ理由で認めた反論とも判定がそろう。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "公衆衛生、安全、公の安全、基本権又は社会全体への、実際の又は合理的に予見可能な悪い影響である。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-4"
+   },
+   "reason": "並べたのは、悪い影響を受ける対象を表す 5 個の短い名詞（公衆衛生、安全、公の安全、基本権、社会全体）である。原文の第 3 条 (65) は 1 個の箇条で、入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。訳文は、大きな影響の原因を別の文に分けて示し、短い名詞を読点と「又は」で区切ったので、項目を区別できる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。同じ理由の反論 2326、2343、2344、2347、2348 は認められた。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、箇条書以外の示し方も許しており、訳文は原因を別の文に分けたうえで 5 個の短い名詞を読点と「又は」で区切って区別できるように示し、原文の 1 個の箇条の形も保っているので、指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"Regulation (EU) 2024/1689 第 3 条 (58) 被験者\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。（標題は被験者の定義だが、見出しは「検閲について」「検閲の回」「差戻し」で、標題と呼応しない。）",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "2-1"
+   },
+   "reason": "article-3-58.qmd には、「検閲について」「検閲の回」「差戻し」の見出しはない。このファイルは、pagetitle の YAML のヘッダー、ユニットの ID を書いた HTML コメント、第 3 条 (58) の定義の 1 個の箇条だけでできている。見出しを持たないので、標題と見出しが呼応しない箇所はない。標題「第 3 条 (58) 被験者」は、ファイルの内容である被験者の定義と一致している。同じ形の指摘への反論 2307（(1)）、2317（(24)）、2327（(36)）は認められた。",
+   "decision": "認める",
+   "judge_reason": "article-3-58.qmd は pagetitle、ID のコメント、(58) の定義の箇条だけでできていて、指摘が挙げる「検閲について」「検閲の回」「差戻し」の見出しはないので、標題と見出しが呼応しないとする Ⅲ-2-オ の指摘は対象と合わない。"
+  }
+ ]
+}

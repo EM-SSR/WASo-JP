@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-1 3.3 防火標識"
+---
+
+<!-- id: 3.3 | standard: ISO 3864-1 | kind: terms | words: 15 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 81–85 -->
+
+**3.3**
+
+**防火標識**
+
+消防用の装置の位置又は識別を示す安全標識。

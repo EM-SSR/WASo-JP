@@ -1,0 +1,61 @@
+[
+ {
+  "en": "Committee Roster",
+  "ja": "委員会の名簿",
+  "unit": "toc"
+ },
+ {
+  "en": "hierarchical models",
+  "ja": "階層モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "tapered cantilever beam",
+  "ja": "テーパーの付いた片持ちはり",
+  "unit": "toc"
+ },
+ {
+  "en": "standard residual error",
+  "ja": "標準残差誤差",
+  "unit": "toc"
+ },
+ {
+  "en": "empirical model",
+  "ja": "経験モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "random variable",
+  "ja": "確率変数",
+  "unit": "toc"
+ },
+ {
+  "en": "uncertainty propagation",
+  "ja": "不確かさの伝搬",
+  "unit": "toc"
+ },
+ {
+  "en": "error metric",
+  "ja": "誤差の指標",
+  "unit": "toc"
+ },
+ {
+  "en": "model hierarchy",
+  "ja": "モデルの階層",
+  "unit": "toc"
+ },
+ {
+  "en": "revision",
+  "ja": "改訂",
+  "unit": "toc",
+  "exception": true,
+  "reason": "モデルと実験を改めること（Revisions to Model and Experiment）を指す。規格の版を指す「改訂版」の行とは別の概念である"
+ },
+ {
+  "en": "source",
+  "ja": "要因",
+  "unit": "toc",
+  "exception": true,
+  "reason": "誤差と不確かさの要因（Sources of Error and Uncertainty）を指す。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ }
+]

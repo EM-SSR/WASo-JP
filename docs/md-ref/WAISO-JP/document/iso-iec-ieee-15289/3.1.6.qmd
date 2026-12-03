@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.6 基準"
+---
+
+<!-- id: 3.1.6 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 25 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 43–45 -->
+
+### 3.1.6
+
+**基準**
+
+判断若しくは決定の根拠にできる規則、又は製品、サービス、結果若しくはプロセス（3.1.20）の評価に使える規則。

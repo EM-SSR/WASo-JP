@@ -1,0 +1,1 @@
+{ "decision": "認める", "reason": "Ⅱ-5-ア-(ア) は同音異義語（干渉／勧奨など）や字形の似た漢字の取り違えを避ける語の選び方を扱うルールで、式の記号 $S$ の使い方は別の場面であり、状態の集合を $S$ と書くことは根拠の記録の generalization.md の $M = \\langle S, s_0, F, \\delta, \\Gamma, \\Omega \\rangle$、$\\delta : S \\times \\Gamma^{*} \\to S$ に書かれていて、定式化も式の直後の文で $S$ を定めている。" }

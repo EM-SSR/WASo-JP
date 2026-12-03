@@ -1,0 +1,302 @@
+[
+ {
+  "en": "Applicable Documents",
+  "ja": "適用するドキュメント",
+  "unit": "toc"
+ },
+ {
+  "en": "Requirements",
+  "ja": "要件",
+  "unit": "toc"
+ },
+ {
+  "en": "Terms and Definitions",
+  "ja": "用語と定義",
+  "unit": "toc"
+ },
+ {
+  "en": "Diagramming Rules",
+  "ja": "線図の書き方のルール",
+  "unit": "toc"
+ },
+ {
+  "en": "Format",
+  "ja": "様式",
+  "unit": "toc"
+ },
+ {
+  "en": "Line Styles and Lettering",
+  "ja": "線の種類と文字",
+  "unit": "toc"
+ },
+ {
+  "en": "Graphic Symbol Libraries",
+  "ja": "図記号のライブラリー",
+  "unit": "toc"
+ },
+ {
+  "en": "Abbreviations and Acronyms",
+  "ja": "略語と頭字語",
+  "unit": "toc"
+ },
+ {
+  "en": "schematic",
+  "ja": "回路図",
+  "unit": "toc"
+ },
+ {
+  "en": "guidelines",
+  "ja": "ガイドライン",
+  "unit": "toc"
+ },
+ {
+  "en": "Legibility",
+  "ja": "読みやすさ",
+  "unit": "toc"
+ },
+ {
+  "en": "Off Page or Off Screen References",
+  "ja": "ほかのページ又はほかの画面への参照",
+  "unit": "toc"
+ },
+ {
+  "en": "Terminating Resistors",
+  "ja": "終端抵抗",
+  "unit": "toc"
+ },
+ {
+  "en": "Bypass Capacitors",
+  "ja": "バイパスコンデンサー",
+  "unit": "toc"
+ },
+ {
+  "en": "Component Symbols",
+  "ja": "部品の図記号",
+  "unit": "toc"
+ },
+ {
+  "en": "Common Voltage",
+  "ja": "共通の電圧",
+  "unit": "toc"
+ },
+ {
+  "en": "Adjustable Voltage",
+  "ja": "可変の電圧",
+  "unit": "toc"
+ },
+ {
+  "en": "Switching Devices",
+  "ja": "スイッチングデバイス",
+  "unit": "toc"
+ },
+ {
+  "en": "Layout",
+  "ja": "レイアウト",
+  "unit": "toc"
+ },
+ {
+  "en": "Connecting Lines",
+  "ja": "接続線",
+  "unit": "toc"
+ },
+ {
+  "en": "Junctions",
+  "ja": "接続点",
+  "unit": "toc"
+ },
+ {
+  "en": "Wire Leads",
+  "ja": "ワイヤーリード",
+  "unit": "toc"
+ },
+ {
+  "en": "Power and Ground",
+  "ja": "電源とグラウンド",
+  "unit": "toc"
+ },
+ {
+  "en": "Shielding",
+  "ja": "シールド",
+  "unit": "toc"
+ },
+ {
+  "en": "Net Naming Conventions",
+  "ja": "ネットの命名規則",
+  "unit": "toc"
+ },
+ {
+  "en": "Signal Descriptors",
+  "ja": "信号の記述子",
+  "unit": "toc"
+ },
+ {
+  "en": "Signal Alternate",
+  "ja": "信号の代替",
+  "unit": "toc"
+ },
+ {
+  "en": "Low Level Signals",
+  "ja": "ローレベルの信号",
+  "unit": "toc"
+ },
+ {
+  "en": "Signal Pairs",
+  "ja": "信号のペア",
+  "unit": "toc"
+ },
+ {
+  "en": "Reserved Characters",
+  "ja": "予約文字",
+  "unit": "toc"
+ },
+ {
+  "en": "Reference Designations",
+  "ja": "参照指定",
+  "unit": "toc"
+ },
+ {
+  "en": "Unused Pins",
+  "ja": "未使用のピン",
+  "unit": "toc"
+ },
+ {
+  "en": "Spares",
+  "ja": "予備",
+  "unit": "toc"
+ },
+ {
+  "en": "Descriptive Text",
+  "ja": "説明のテキスト",
+  "unit": "toc"
+ },
+ {
+  "en": "Component Attributes",
+  "ja": "部品の属性",
+  "unit": "toc"
+ },
+ {
+  "en": "Variant Design",
+  "ja": "バリアントの設計",
+  "unit": "toc"
+ },
+ {
+  "en": "Appendix",
+  "ja": "附属書",
+  "unit": "toc"
+ },
+ {
+  "en": "logic diagram",
+  "ja": "論理線図",
+  "unit": "toc"
+ },
+ {
+  "en": "Busses",
+  "ja": "バス",
+  "unit": "toc"
+ },
+ {
+  "en": "Off Image/Page References",
+  "ja": "ほかのイメージ／ページへの参照",
+  "unit": "toc"
+ },
+ {
+  "en": "Functional Box",
+  "ja": "機能ボックス",
+  "unit": "toc"
+ },
+ {
+  "en": "Multi-element Symbol",
+  "ja": "複数エレメントの図記号",
+  "unit": "toc"
+ },
+ {
+  "en": "electronic diagrams",
+  "ja": "電子回路の線図",
+  "unit": "1"
+ },
+ {
+  "en": "interconnectivity",
+  "ja": "相互接続",
+  "unit": "1"
+ },
+ {
+  "en": "Boolean truth tables",
+  "ja": "ブール代数の真理値表",
+  "unit": "1"
+ },
+ {
+  "en": "methodology",
+  "ja": "方法論",
+  "unit": "1"
+ },
+ {
+  "en": "hard copy",
+  "ja": "ハードコピー",
+  "unit": "1"
+ },
+ {
+  "en": "electronic copy",
+  "ja": "電子コピー",
+  "unit": "1"
+ },
+ {
+  "en": "electronic data",
+  "ja": "電子データ",
+  "unit": "1"
+ },
+ {
+  "en": "naming conventions",
+  "ja": "命名規則",
+  "unit": "1.1"
+ },
+ {
+  "en": "documentation standards",
+  "ja": "ドキュメンテーションの標準",
+  "unit": "1.1"
+ },
+ {
+  "en": "hardware realization",
+  "ja": "ハードウェアの実現",
+  "unit": "1.1"
+ },
+ {
+  "en": "design reuse",
+  "ja": "設計の再利用",
+  "unit": "1.1"
+ },
+ {
+  "en": "assembly",
+  "ja": "アセンブリー",
+  "unit": "1.1"
+ },
+ {
+  "en": "test points",
+  "ja": "テストポイント",
+  "unit": "1.1"
+ },
+ {
+  "en": "grounding",
+  "ja": "接地",
+  "unit": "1.1"
+ },
+ {
+  "en": "grade",
+  "ja": "グレード",
+  "unit": "1.2"
+ },
+ {
+  "en": "completeness",
+  "ja": "完成度",
+  "unit": "1.2"
+ },
+ {
+  "en": "mode",
+  "ja": "モード",
+  "unit": "1.2"
+ },
+ {
+  "en": "documentation procurement package",
+  "ja": "ドキュメンテーションの調達パッケージ",
+  "unit": "1.2"
+ }
+]

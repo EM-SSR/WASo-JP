@@ -1,0 +1,184 @@
+[
+ {
+  "unit": "lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "基-2-(1)-ウ",
+  "quote": "著者らは、NTCIR-1 TMREC（情報処理の抄録 1,870 件、正解の用語 8,834 語）で三つのスコアを比べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "lexical-check/言語モデルの値と共起の強さ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "出典から導くと、LLM が書いたジャーゴンは、言語モデルから見て予測しやすい語として現れる。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "基-2-(1)-ウ",
+  "quote": "このスコアが表すのは分野の用語らしさで、読み手のなじみとは別の量である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "lexical-check/処理時間とメモリー",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Checkstyle+ の LLM の判定は、1 ファイル当たり 47.15 秒掛かった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "lexical-check/要件との対応",
+  "rule": "基-2-(1)-ウ",
+  "quote": "LLM の判定は 1 ファイル 47.15 秒",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "lexical-check/要件との対応",
+  "rule": "基-2-(2)-カ",
+  "quote": "辞書の情報に頼る冠詞の規則は 32 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "lexical-check/語のなじみの近似/頻度と親密度の表",
+  "rule": "基-2-(1)-ウ",
+  "quote": "語をどのくらい知っているかを人が評定した値",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/lexical-check",
+  "rule": "Ⅰ-1",
+  "quote": "`specs` の例を、読み込みのたびにテストとして確かめる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/lexical-check",
+  "rule": "Ⅰ-1",
+  "quote": "機能表現は、複数の語がひとかたまりで機能的な関係を表す表現である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#ルールベースのチェックと LLM の分担",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "類似度は、規則の違反に限ると 92.31 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "翻訳調の検出は、原文と翻訳を見分ける分類の課題として研究されてきた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一覧と品詞のパターンによる検出",
+  "rule": "Ⅱ-4-イ",
+  "quote": "機能表現は、複数の語がひとかたまりで機能的な関係を表す表現である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "MLSP は Multilingual Lexical Simplification Pipeline の課題である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#言語モデルの値と共起の強さ",
+  "rule": "Ⅱ-2-イ",
+  "quote": "$d_t$：Meister ら（2023）の local typicality の値",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#ルールベースのチェックと LLM の分担",
+  "rule": "Ⅱ-2-イ",
+  "quote": "文書単位のモデルは、文単位のモデルより F0.5 を上げた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅱ-2-イ",
+  "quote": "短単位と長単位の表がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一覧と品詞のパターンによる検出",
+  "rule": "Ⅱ-2-イ",
+  "quote": "JUMAN/KNP（用法を区別しない評価）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#処理時間とメモリー",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "1 件のメッセージのチェックに加わる時間はミリ秒の単位である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "提案は、理解する人が国民の 4 人に 3 人を超える段階の語を、定着した語とした。提案は、60 歳以上の理解度も別に示している。提案は、この年齢層への配慮から",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-3-シ",
+  "quote": "ほかの言語から訳した文では、60 % を下回ることもあった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-3-サ",
+  "quote": "このスコアが表すのは分野の用語らしさで、読み手のなじみとは別の量である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-2-エ",
+  "quote": "## 一般語が分野の語になる場合と翻訳調",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-シ",
+  "quote": "一致と代名詞の指す先と時制の誤りは",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-シ",
+  "quote": "文書単位のモデルは、文単位のモデルより F0.5 を上げた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-3-コ",
+  "quote": "新しい修正も元の指摘の消失も起きなかった文が 77 % あった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ジャーゴンと禁止語句の検出の先行研究",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "先行研究から導いた結論は次の三つである。なじみの判定の基準には、読み手の集団が書いた文章での頻度と、読み手の評定を使う。強いルールのチェックでは、形態素解析の結果に一覧を照合する。意味の理解が要る判定は、校正者の LLM に任せる。",
+  "action": "修正",
+  "decision": null
+ }
+]

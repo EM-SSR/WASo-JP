@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7200 3.1 分類"
+---
+
+<!-- id: 3.1 | standard: ISO 7200 | kind: terms | words: 22 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 37–39 -->
+
+### 3.1
+
+**分類**
+
+定めた種類の項目（オブジェクト又はドキュメント）を、その特性に従ってクラスとサブクラスに構造化する方法。

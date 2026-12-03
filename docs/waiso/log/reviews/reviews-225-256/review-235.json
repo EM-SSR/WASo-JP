@@ -1,0 +1,169 @@
+{
+ "review": 235,
+ "owner": "和訳-8",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.10.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.11.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.12.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.13.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/toc.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/3.1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/3.2.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-7010/README.md"
+ ],
+ "state": "対応中",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "文で書いた記述",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "事故の防止、防火、健康ハザードの情報提供及び緊急時の避難を目的とする安全標識を規定する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。この文は四つの目的を一文に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ただし、鉄道、道路、河川、海上及び航空の交通を誘導するために使う信号には適用しない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。この文は五つの交通の種類を一文に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "図記号又は安全標識の要素と、それらの相対的な配置を、言葉で表した記述。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文の written description の written（文で書いた）が「言葉で表した」になり、口頭の説明も含む意味に広がっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この規格は、次の四つを目的とする安全標識を規定する。四つは、事故の防止、防火、健康ハザードの情報提供及び緊急時の避難である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "5 種類は、鉄道、道路、河川、海上及び航空の交通である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "また、一般に、この規格と ISO 3864 シリーズの特定の点について異なることがある規制の対象となる分野にも適用しない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「この規格と」が「異なる」に係るのか「特定の点」に係るのかが分からず、長い修飾節が「分野」に掛かっている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "この規格は、次の四つを目的とする安全標識を規定する。四つは、事故の防止、防火、健康ハザードの情報提供及び緊急時の避難である。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-2"
+   },
+   "reason": "原文の ISO 7010 の 1 適用範囲の第 1 段落は、四つの目的を一つの文に並べた段落で、箇条はない。箇条書きにすると、訳文の箇条が 4 個増え、tools/check/structure.py が原文と訳文の箇条の数の外れ（原文 0、訳文 4）を出す。そのため、1 回目の指摘 1-2 に合わせて文を二つに分け、「次の四つ」と数を先に示して、段落の形のまま並べ方を分かりやすくした。レビュー 233 の同じ形の指摘 3-1 への反論も、この理由で認められた。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウの解説は「箇条書を利用するなどして分かりやすく示す」として箇条書以外の方法も認めており、原文に箇条がない段落で文を二つに分け「次の四つ」と数を先に示した訳文は、原文の構造を保ったまま並べ方を分かりやすくしているため、箇条書を求める指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "5 種類は、鉄道、道路、河川、海上及び航空の交通である。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-3"
+   },
+   "reason": "原文の ISO 7010 の 1 適用範囲の第 3 段落は、五つの交通を一つの文に並べた段落で、箇条はない。箇条書きにすると、訳文の箇条が 5 個増え、tools/check/structure.py が原文と訳文の箇条の数の外れ（原文 0、訳文 5）を出す。そのため、1 回目の指摘 1-3 に合わせて文を二つに分け、「次の 5 種類」と数を先に示して、段落の形のまま並べ方を分かりやすくした。レビュー 233 の同じ形の指摘 3-1 への反論も、この理由で認められた。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウの解説は「箇条書を利用するなどして分かりやすく示す」として箇条書き以外の方法も認めており、原文に箇条がない段落で、訳文はすでに「次の 5 種類」と数を先に示して文を分けているので、列挙は分かりやすく示されていて、指摘は当たらない。"
+  }
+ ]
+}

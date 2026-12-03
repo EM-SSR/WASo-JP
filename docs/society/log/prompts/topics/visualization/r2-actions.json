@@ -1,0 +1,79 @@
+[
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "基-2-(1)-ウ",
+  "quote": "先行研究から解釈の候補を集め、それぞれで作業の進捗をどう分けられるかを調べる。（原文：コンテクストの供給についての監視や編集・変更は、管理GUIから作業の進捗をグラフベースのコンパートメントに分けた上でグラフィカルに可能なものする。）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/監視の分担",
+  "rule": "基-2-(1)-ア",
+  "quote": "監督制御（supervisory control）は、人間が機械の動きを監視し、必要なときに介入する制御である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/管理 GUI",
+  "rule": "Ⅰ-1",
+  "quote": "人間による監視と LLM の相互監視には、チャットの機能ではいくらか不足する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/人間による利用",
+  "rule": "Ⅰ-6-ク",
+  "quote": "NASA-TLX（NASA Task Load Index。作業負荷の主観評価）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/監視の分担",
+  "rule": "Ⅱ-4-イ",
+  "quote": "オーケストレーターの操作を、管理 GUI 越しに部下が読める形で示した例はあるか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/監視の分担",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "管理 GUI 越しに部下が読める形で示した例はあるか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/管理 GUI",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "チャットの機能ではいくらか不足する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/標題",
+  "rule": "Ⅲ-3-シ",
+  "quote": "エージェントの状態とコンテクストの可視化と操作",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/標題",
+  "rule": "Ⅲ-2-オ",
+  "quote": "エージェントの状態とコンテクストの可視化と操作（調査の指示）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/コンテクストの表示と編集",
+  "rule": "Ⅲ-3-シ",
+  "quote": "人間がこの供給を管理 GUI でグラフィカルに監視する操作と、編集する操作も扱う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/監視の分担",
+  "rule": "Ⅲ-3-ア",
+  "quote": "依頼の文「管理UI越しに「部下からも監視される」状態をオーケストレーターに強要する」については、オーケストレーターの操作を、管理 GUI 越しに部下へ見せる形を扱う。",
+  "action": "修正",
+  "decision": null
+ }
+]

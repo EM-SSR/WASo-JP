@@ -1,0 +1,250 @@
+{
+ "review": 212,
+ "owner": "和訳-7",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/audio/iso-226/toc.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/1.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.1.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.2.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.3.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.4.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.5.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.6.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/3.7.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-226/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "C.2 式 (1) と式 (2) の導出",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。ほかの箇所は全角の（）を使っているが、ここだけ半角の () を使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "経歴は、過度の騒音にさらされた経歴、耳毒性のおそれがある薬剤にさらされた経歴、家族性の難聴の経歴である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "経歴は、過度の騒音にさらされた経歴、耳毒性のおそれがある薬剤にさらされた経歴、家族性の難聴の経歴である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "指定した条件の下で、繰り返しの試行で、人が 50 % の割合で正しく検出したと応答する音のレベル。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 226 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "過度の騒音にさらされた経歴",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "データは、ISO 266 に従う、20 Hz 以上 12,500 Hz 以下の 1/3 オクターブ系列の優先周波数について、附属書 A にグラフの形で、附属書 B に数値の形で示す。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 226 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 226 目次」であるが、ファイルの最初の見出しは「強いルールの検査の設計」で、標題と見出しが呼応していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "健康な状態にある人で、耳の病気の兆候と症状がなく、外耳道に詰まった耳あかがなく、次のどの経歴もない人。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人の聴取者が同じ大きさに知覚する、連続する純音の音圧レベルと周波数の組合せを規定する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "  - 4.1 ラウドネスレベルから音圧レベルを導く方法\n  - 4.2 音圧レベルからラウドネスレベルを導く方法",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文の見出しは「Deriving sound pressure level from loudness level」「Deriving loudness levels from sound pressure levels」で、「方法」に当たる語（method）は原文にない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "経歴は、過度の騒音にさらされた経歴、耳毒性のおそれがある薬剤にさらされた経歴、家族性の難聴の経歴である。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-2"
+   },
+   "reason": "原文の 3.1 は、用語の定義の 1 段落（1 文）で、箇条を持たない。和訳の検査「形が同じ」（docs/waiso/translation.md の「検査」）は、訳文の段落と箇条の数を原文と同じにすることを求める。箇条書にすると箇条の数が 0 から 3 に変わり、定義の形も原文から変わる（基-2-(1)-ウ）。並べた三つは、既に一文を分けて、独立の文「経歴は、…である。」にまとめてあり、読み手が並列の関係を取り違えるおそれはない。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書いており箇条書以外の示し方も認めていて、訳文は三つの経歴を独立の一文に分けて並列が分かるように示しているうえ、箇条のない原文の定義を箇条書にすると和訳で求める原文と同じ形が崩れるため、反論を認める。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "経歴は、過度の騒音にさらされた経歴、耳毒性のおそれがある薬剤にさらされた経歴、家族性の難聴の経歴である。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-1"
+   },
+   "reason": "1 回目の指摘 1-2 と同じ箇所、同じルールの指摘で、反論 2306 は「認める」と判定された。原文の 3.1 は箇条のない定義の 1 段落で、箇条書にすると和訳の検査「形が同じ」（段落と箇条の数を原文と同じにする）を満たさなくなる。Ⅲ-3-ウ は「箇条書を利用するなどして」と書き、訳文は三つの経歴を独立の一文に分けて並列を示している。",
+   "decision": "認める",
+   "judge_reason": "原文 3.1 は箇条のない定義の 1 段落で、和訳では箇条書にすると原文と形が変わるうえ、解説は「箇条書を利用するなどして」と箇条書以外の示し方も認めており、訳文は三つの経歴を独立した一文にまとめて並立を示しているので、指摘は当たらない（同じ箇所への反論 2306 の判定とも整合する）。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO 226 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-3"
+   },
+   "reason": "pagetitle は、docs/waiso/translation.md の「訳文のファイルの書き方」が「規格の名前 箇条の番号と見出し」と定める形で、目次のユニットは既訳の document/iso-7200/toc.qmd の「ISO 7200 目次」と同じ形にそろえた。本文は原文の目次の項目だけで、標題と本文の主題（ISO 226 の目次）は一致している。同じ指摘への反論（レビュー 207 の 2-1、ISO/CIE 11664-1 の目次）は認められた。",
+   "decision": "認める",
+   "judge_reason": "標題「ISO 226 目次」は本文の内容（ISO 226 の目次の項目だけ）と一致しており、本文の主題と食い違う見出しはないため、Ⅲ-2-オ の「標題が示す主題に応じた見出しとする」に反するところはない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "pagetitle: \"ISO 226 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 226 目次」であるが、ファイルの最初の見出しは「強いルールの検査の設計」で、標題と見出しが呼応していない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-3"
+   },
+   "reason": "toc.qmd に「強いルールの検査の設計」という見出しはない。ファイルは YAML のヘッダー、HTML のコメント、目次の箇条だけで、見出しを持たない。指摘は訳文にない文を引いている。標題「ISO 226 目次」と本文（ISO 226 の目次の項目）は一致しており、同じ箇所への反論 2311 も認められた。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には「強いルールの検査の設計」という見出しはなく、標題「ISO 226 目次」と本文の目次の項目は呼応しているので、Ⅲ-2-オ に反するという指摘は訳文にない文を根拠にしており正しくない。"
+  }
+ ]
+}

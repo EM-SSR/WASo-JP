@@ -1,0 +1,25 @@
+---
+pagetitle: "FDA-2021-D-0980 II. 背景"
+---
+
+<!-- id: II | standard: FDA-2021-D-0980 | kind: body | words: 941 | source: docs/sources/standards/mechanical/simulation/fda-2023-fda-2021-d-0980-credibility-cms.txt 行 40–55 -->
+
+### II. 背景
+
+CM&S（in silico の方法とも呼ぶ）を規制上の申請に使うことは、十分に確立しており、増えている^3^。医療機器の CM&S は、開発を効率化し、機器の市販前の評価に伴う負担を減らす可能性がある。また、CM&S は、従来の in vivo や in vitro の評価からは得られない重要な情報（例えば、研究の標本の中では検出できないが、意図した母集団の中では懸念になるほど頻繁に起こる、重大で予期しない有害事象）を明らかにする可能性もある。医療機器に関係する CM&S への関心が高まるにつれ、現在の使い方を見守ることと、公衆衛生を高めるために CM&S をより広く活用する余地のある分野を特定することが、どちらも重要になる。規制上の申請を支えるために CM&S を使うには、CM&S を行う方法とレビューする方法に一貫性と透明性をもたらすプロセスと方法を開発する必要がある。
+
+CM&S を規制上の申請の支援に使う可能性のある方法は幾つかあり、次を含むが、これらに限らない。
+
+\1. in silico の機器の試験。医療機器をシミュレーションする計算モデルは、機器の安全性及び／又は有効性を支える情報の生成に使うことが可能である（例えば、植込み型のステントの耐久性の in silico の評価）。機器の計算モデルを、計算による患者のモデルと連成させて、代表的な in vivo の条件での機器の性能のシミュレーションに使うことも可能である（例えば、金属の植込み物のエネルギー吸収を予測する計算電磁気学のモデル）。別の可能性として、物理的な機器そのものを in silico の患者のモデルで試験することがある。例えば、生理学的な閉ループ制御の機能を持つ機器を hardware-in-the-loop で試験する場合は、制御器が作動させる治療を患者のモデルの入力に変換する。そして、患者のモデルの応答を、信号として制御器へ戻す^4^。
+
+1 https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/search.cfm 2 https://www.fda.gov/regulatory-information/search-fda-guidance-documents/appropriate-use-voluntary-consensusstandards-premarket-submissions-medical-devices. 3 Morrison T, Pathmanathan P, Adwan M and Margerrison E. Advancing Regulatory Science With Computational Modeling for Medical Devices at the FDA's Office of Science and Engineering Laboratories. Frontiers in Medicine, vol. 5, p. 241, 2018.
+
+\2. 医療機器のソフトウェアの中で使う CM&S。計算によるモデル化は、機器のソフトウェア機能^5^として実装することがある。例えば、患者のデータを物理に基づく計算モデルの入力に使って冠血流予備量比などの臨床のバイオマーカーを推定する機器のソフトウェア機能や、術前計画のために手術中の患者の応答をシミュレーションする機器のソフトウェア機能である。3. in silico の臨床試験。in silico の臨床試験は、CM&S の新しく現れつつある用途である。この試験では、適応となる患者集団を表す解剖学的なばらつきと生理学的なばらつきを持つ、シミュレーションした患者の「仮想コホート」を使って、機器の安全性及び／又は有効性を評価する。in silico の臨床試験には、幅広い用途の可能性があり、その用途は、実際の臨床試験の規模を補うか小さくすること^6^、選択・除外の基準を改善すること、及び実際の臨床試験の実施が倫理に反するような、機器の安全性の懸念を調べることを含むが、これらに限らない。4. CM&S に基づく認定済みのツール。医療機器を開発又は評価するための CM&S に基づくツールは、FDA が検討する提案として、医療機器・放射線保健センター（CDRH）に提出が可能である。FDA は、提案されたツールを、機器の安全性、有効性又は性能を予測する非臨床の評価モデル（NAM）として、医療機器開発ツール（MDDT）プログラム^7^で検討する（FDA のガイダンス「医療機器開発ツールの認定（Qualification of Medical Device Development Tools）」^8^を参照する。）。
+
+いずれの場合も、CM&S が信頼できることを示す必要がある。in silico の機器の試験と in silico の臨床試験では、FDA がシミュレーションの最終結果の信頼性を評価できるように、その結果を、裏付けとなる信頼性の証拠と共に FDA に提出することが望ましい。医療機器のソフトウェアの中の CM&S と MDDT では、将来のシミュレーション（市販後か、ツールの認定後に行うもの）が信頼できると見込まれるかを FDA が評価できるように、シミュレーションの結果の例を、裏付けとなる信頼性の証拠と共に FDA に提出することが望ましい。
+
+モデルの信頼性を評価する方法論は、科学の文献で確立されており^9,10^、今も発展を続けている。モデルの信頼性を示すことには、検証、妥当性確認、不確かさの定量化、適用性の解析及び十分性の評価を含む、多様な活動が伴う（定義は IV 節を参照する。）。FDA が認知した規格である米国機械学会（ASME）の V&V 40「Assessing Credibility of Computational Modeling through Verification and Validation: Application to Medical Devices」は、医療機器の計算によるモデル化について、検証、妥当性確認と不確かさの定量化（VVUQ）の活動を評価するための、リスクを踏まえたフレームワークを示す。
+
+4 Parvinian B, Scully C, Wiyor H, Kumar A, and Weininger S. Regulatory Considerations for Physiological ClosedLoop Controlled Medical Devices Used for Automated Critical Care: Food and Drug Administration Workshop Discussion Topics. Anesth Analg., vol. 126(6), p. 1, 2018. 5 機器のソフトウェア機能は、連邦食品・医薬品・化粧品法の 201(h) の機器の定義を満たすソフトウェア機能である。https://www.fda.gov/medical-devices/digital-health-center-excellence/devicesoftware-functions-including-mobile-medical-applications も参照する。 6 Haddad T, Himes A, Thompson L, Irony T, Nair R, and MDIC Working Group Participants. Incorporation of stochastic engineering models as prior information in Bayesian medical device trials, J. Biopharm Stat, vol. 27(6),s pp. 1089-1103, 2017. 7 https://www.fda.gov/medical-devices/science-and-research-medical-devices/medical-device-development-toolsmddt 8 https://www.fda.gov/regulatory-information/search-fda-guidance-documents/qualification-medical-devicedevelopment-tools 9 Oberkampf WL and Roy CJ. Verification and Validation in Scientific Computing. Cambridge University Press, 2010. 10 Roache PJ, Fundamentals of Verification and Validation. Hermosa Publishers, 2009.
+
+しかし、ASME V&V 40 で定める妥当性確認の活動の大部分は、シミュレーションの結果を評価する基準となるデータを得るために、よく管理したベンチ試験を行えることを前提とする。以下では、このデータを「従来の妥当性確認の証拠」と呼ぶ。従来とは異なる、ほかの証拠のソース（例えば、臨床研究、頑健なモデルのキャリブレーションの結果、母集団に基づく妥当性確認の結果）は、管理の度合いが低く、モデルの使用の文脈により近い場合がある。こうしたソースを使う可能性は、ASME V&V 40-2018 では明示的に扱っていない。ただし、最近の研究は、ASME V&V 40 を患者固有の計算モデルに適用する方法を検討している^11^。このガイダンスは、ASME V&V 40-2018 の主要な概念を使うが、多様なカテゴリーの信頼性の証拠を取り入れた医療機器の規制上の申請で、CM&S の信頼性を示すための、より一般的なフレームワークを示す。

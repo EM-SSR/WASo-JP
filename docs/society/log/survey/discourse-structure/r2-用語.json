@@ -1,0 +1,125 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "survey/discourse-structure#実際の文章と、箇所の特定",
+      "quote": "ALBERT-xxLarge を Wikipedia で学習すると 71.5 %、CNN で学習すると 33.2 %",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major",
+      "note": "出典の記録では CNN→Wiki で、CNN はニュースの文章のデータである。技術者は「CNN で学習する」を畳み込みニューラルネットワークのモデルで学習したと読む。「CNN のニュース記事で学習すると」のように、データであることを示す必要がある。"
+    },
+    {
+      "unit": "survey/discourse-structure#理論とモデル",
+      "quote": "（偶然は 50 %）",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor",
+      "note": "日常の「偶然」は「たまたま」の意味で、無作為に答えたときの正解率（random prediction）とは読みにくい。同じドキュメントの後の節では、同じ意味に「無作為」を使っている。"
+    },
+    {
+      "unit": "survey/discourse-structure#理論とモデル",
+      "quote": "continuation、retaining、shifting に分けた",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+      "severity": "Minor",
+      "note": "英語のまま置かれ、それぞれがどんな移り方かの説明がない。技術者が普段使う語ではない。"
+    },
+    {
+      "unit": "survey/discourse-structure#理論とモデル",
+      "quote": "正解率は Earthquakes 87.2 %、Accidents 90.4 % であった",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor",
+      "note": "Earthquakes と Accidents がデータの名前であることが書かれていない。語は知られていても、ここで何を指すかが分からない。"
+    },
+    {
+      "unit": "survey/discourse-structure#結束性と一貫性",
+      "quote": "共参照の結束性は、文 $i$ と文 $j$ に共参照があれば",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor",
+      "note": "「共参照」は言語処理の専門用語で、ドキュメントの中で何度も使われるが、説明がない。"
+    },
+    {
+      "unit": "survey/discourse-structure#実際の文章と、箇所の特定",
+      "quote": "専門家同士の重み付き κ は 0.181〜0.386",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor",
+      "note": "κ が評価者の間の一致の度合いを表す係数であることが、初出で説明されていない。"
+    },
+    {
+      "unit": "survey/discourse-structure#実際の文章と、箇所の特定",
+      "quote": "3分野で多数派の基準を下回った",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor",
+      "note": "「多数派の基準」は majority class の基準（常に最も多い評価を答える方法）の訳であるが、説明がなく、日常の「多数派」「基準」の意味では内容がつかめない。"
+    },
+    {
+      "unit": "survey/discourse-structure#日本語",
+      "quote": "専門家3名の Krippendorff の α は 0.861 である",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor",
+      "note": "Krippendorff の α が評価者の間の一致を表す係数であることの説明がない。"
+    },
+    {
+      "unit": "survey/discourse-structure#まとまりと読み手の理解",
+      "quote": "予備知識の多い読み手は、結束性の隙間から得をする",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor",
+      "note": "「結束性の隙間」（cohesion gaps）が、つながりを読み手が自分で補う必要のある箇所を指すことが書かれていない。"
+    },
+    {
+      "unit": "survey/discourse-structure#まとまりと読み手の理解",
+      "quote": "Chroma の実験では",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor",
+      "note": "Chroma が何（実験をした組織）を指すかの説明がない。"
+    },
+    {
+      "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+      "quote": "核（nucleus）と衛星（satellite）の関係で区間をつなぐ",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor",
+      "note": "日常の「衛星」は天体や人工衛星を指す。出典の記録では、核は主張の区間、衛星は根拠の区間であり、その意味が添えられていない。"
+    },
+    {
+      "unit": "survey/discourse-structure#LLM による一貫性と構造の判定",
+      "quote": "要約の coherence を、文から文へ積み上げた、よく構造化された全体と定義",
+      "rule": "Ⅱ-3-イ",
+      "basis": "漢語や和語に置き換えた方が分かりやすいと判断される場合には、言い換えるとよい。",
+      "severity": "Minor",
+      "note": "ドキュメントの冒頭で coherence を「一貫性（coherence）」と訳しているのに、ここと次の行（SummEval の coherence）では英語のまま使っている。"
+    },
+    {
+      "unit": "survey/discourse-structure#要件との対応",
+      "quote": "近いルール（万有引力の例え）",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor",
+      "note": "「万有引力の例え」が何を例えたものか（関係の強さを距離の二乗で割ること）が、この行には書かれていない。"
+    },
+    {
+      "unit": "survey/discourse-structure#要件との対応",
+      "quote": "弱いルールは語と句、近いルールは文と文の関係を担当する",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor",
+      "note": "「弱いルール」は冒頭で挙げた要件の項目（近いルール、遠いルール、分担）にない語で、説明がない。"
+    },
+    {
+      "unit": "survey/discourse-structure#要件との対応",
+      "quote": "長さの上限のような遠いルールの一部は、強いルールと同じくフックで検出する",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor",
+      "note": "「強いルール」も冒頭で挙げた要件の項目になく、説明がない。"
+    }
+  ]
+}

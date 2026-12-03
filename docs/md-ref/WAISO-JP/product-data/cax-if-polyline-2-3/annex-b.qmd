@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 附属書 B CAx-IF／LOTAR の PMI の用語の定義"
+---
+
+<!-- id: annex-b | standard: CAx-IF Polyline 2.3 | kind: terms | words: 33 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 910–911 -->
+
+### 附属書 B CAx-IF／LOTAR の PMI の用語の定義
+
+次の箇条は、PMI に関係する用語について、CAx-IF と LOTAR のプロジェクトでの理解と使い方に沿った、調和した定義を示す。

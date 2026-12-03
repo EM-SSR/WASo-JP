@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-112 3.2 ユーザーインターフェース"
+---
+
+<!-- id: 3.2 | standard: ISO 9241-112 | kind: terms | words: 32 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 101–107 -->
+
+**3.2**
+
+**ユーザーインターフェース**
+
+ユーザー（3.1）がインタラクティブシステムで特定のタスクを達成するための情報とコントロールを提供する、インタラクティブシステムの全ての構成要素の集合。
+
+（出典：ISO 9241-110:2020 の 3.10）

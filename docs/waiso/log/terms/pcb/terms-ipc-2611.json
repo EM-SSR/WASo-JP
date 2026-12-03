@@ -1,0 +1,299 @@
+[
+  {
+    "en": "Interpretation",
+    "ja": "解釈",
+    "unit": "toc"
+  },
+  {
+    "en": "Presentation",
+    "ja": "表し方",
+    "unit": "toc"
+  },
+  {
+    "en": "Order of Precedence",
+    "ja": "優先順位",
+    "unit": "toc"
+  },
+  {
+    "en": "Documentation Package",
+    "ja": "ドキュメンテーションパッケージ",
+    "unit": "toc"
+  },
+  {
+    "en": "Applicable Documents",
+    "ja": "適用するドキュメント",
+    "unit": "toc"
+  },
+  {
+    "en": "American Society of Mechanical Engineers (ASME)",
+    "ja": "米国機械学会（ASME）",
+    "unit": "toc"
+  },
+  {
+    "en": "International Organization of Standardization (ISO)",
+    "ja": "国際標準化機構（ISO）",
+    "unit": "toc"
+  },
+  {
+    "en": "Requirements",
+    "ja": "要件",
+    "unit": "toc"
+  },
+  {
+    "en": "Terms and Definitions",
+    "ja": "用語と定義",
+    "unit": "toc"
+  },
+  {
+    "en": "Grade",
+    "ja": "グレード",
+    "unit": "toc"
+  },
+  {
+    "en": "Special Tooling",
+    "ja": "特殊なツーリング",
+    "unit": "toc"
+  },
+  {
+    "en": "Process Notes",
+    "ja": "プロセスの注記",
+    "unit": "toc"
+  },
+  {
+    "en": "Deviation Requirements",
+    "ja": "逸脱の要件",
+    "unit": "toc"
+  },
+  {
+    "en": "configuration management",
+    "ja": "構成管理",
+    "unit": "toc"
+  },
+  {
+    "en": "Format",
+    "ja": "様式",
+    "unit": "toc"
+  },
+  {
+    "en": "Title Block",
+    "ja": "表題欄",
+    "unit": "toc"
+  },
+  {
+    "en": "Approvals Block",
+    "ja": "承認欄",
+    "unit": "toc"
+  },
+  {
+    "en": "Subtitles",
+    "ja": "副題",
+    "unit": "toc"
+  },
+  {
+    "en": "data file",
+    "ja": "データファイル",
+    "unit": "toc"
+  },
+  {
+    "en": "Numbering System",
+    "ja": "番号付けのシステム",
+    "unit": "toc"
+  },
+  {
+    "en": "Unique Identifiers",
+    "ja": "一意の識別子",
+    "unit": "toc"
+  },
+  {
+    "en": "Aliases",
+    "ja": "別名",
+    "unit": "toc"
+  },
+  {
+    "en": "Alternate IDs",
+    "ja": "代替の ID",
+    "unit": "toc"
+  },
+  {
+    "en": "Substitution IDs",
+    "ja": "置換の ID",
+    "unit": "toc"
+  },
+  {
+    "en": "Preliminary Release",
+    "ja": "暫定リリース",
+    "unit": "toc"
+  },
+  {
+    "en": "Initial Release",
+    "ja": "初回リリース",
+    "unit": "toc"
+  },
+  {
+    "en": "Revision Status",
+    "ja": "改訂状態",
+    "unit": "toc"
+  },
+  {
+    "en": "Revision Control",
+    "ja": "改訂の管理",
+    "unit": "toc"
+  },
+  {
+    "en": "Ancillary Contractual Requirements",
+    "ja": "付随する契約上の要件",
+    "unit": "toc"
+  },
+  {
+    "en": "Completeness Mode",
+    "ja": "完成度のモード",
+    "unit": "toc"
+  },
+  {
+    "en": "Function Apportionment",
+    "ja": "機能の割り当て",
+    "unit": "toc"
+  },
+  {
+    "en": "Fabrication File",
+    "ja": "製造ファイル",
+    "unit": "toc"
+  },
+  {
+    "en": "Solder Mask",
+    "ja": "ソルダーマスク",
+    "unit": "toc"
+  },
+  {
+    "en": "Jisso",
+    "ja": "Jisso",
+    "unit": "toc"
+  },
+  {
+    "en": "Third Angle Projection",
+    "ja": "第三角法",
+    "unit": "toc"
+  },
+  {
+    "en": "First Angle Projection",
+    "ja": "第一角法",
+    "unit": "toc"
+  },
+  {
+    "en": "Continuation Sheet",
+    "ja": "続きのシート",
+    "unit": "toc"
+  },
+  {
+    "en": "Sign-off Column",
+    "ja": "署名の列",
+    "unit": "toc"
+  },
+  {
+    "en": "document set",
+    "ja": "ドキュメントのセット",
+    "unit": "1"
+  },
+  {
+    "en": "generic",
+    "ja": "一般的な",
+    "unit": "1"
+  },
+  {
+    "en": "methodology",
+    "ja": "方法論",
+    "unit": "1"
+  },
+  {
+    "en": "hard copy",
+    "ja": "ハードコピー",
+    "unit": "1"
+  },
+  {
+    "en": "electronic data",
+    "ja": "電子データ",
+    "unit": "1"
+  },
+  {
+    "en": "completeness",
+    "ja": "完成度",
+    "unit": "1.1"
+  },
+  {
+    "en": "packaging",
+    "ja": "パッケージング",
+    "unit": "1.1"
+  },
+  {
+    "en": "interconnection",
+    "ja": "相互接続",
+    "unit": "1.1"
+  },
+  {
+    "en": "electronic diagrams",
+    "ja": "電子回路の線図",
+    "unit": "1.1"
+  },
+  {
+    "en": "electronic assembly",
+    "ja": "電子アセンブリー",
+    "unit": "1.1"
+  },
+  {
+    "en": "fabrication data",
+    "ja": "製造データ",
+    "unit": "1.1"
+  },
+  {
+    "en": "master drawing",
+    "ja": "マスター図面",
+    "unit": "1.1"
+  },
+  {
+    "en": "wire cable harness",
+    "ja": "電線・ケーブルのハーネス",
+    "unit": "1.1"
+  },
+  {
+    "en": "specification performance control documents",
+    "ja": "仕様と性能の管理ドキュメント",
+    "unit": "1.1"
+  },
+  {
+    "en": "material identification descriptions (BOMs)",
+    "ja": "材料を識別する記述（BOM）",
+    "unit": "1.1"
+  },
+  {
+    "en": "intelligent",
+    "ja": "インテリジェント",
+    "unit": "1.1"
+  },
+  {
+    "en": "bitmap",
+    "ja": "ビットマップ",
+    "unit": "1.1"
+  },
+  {
+    "en": "non-intelligent",
+    "ja": "非インテリジェント",
+    "unit": "1.2"
+  },
+  {
+    "en": "supplier",
+    "ja": "供給者",
+    "unit": "1.2"
+  },
+  {
+    "en": "user",
+    "ja": "ユーザー",
+    "unit": "1.2"
+  },
+  {
+    "en": "organization",
+    "ja": "国際標準化機構",
+    "unit": "toc",
+    "exception": true,
+    "reason": "目次 2.3 の International Organization of Standardization (ISO) は機関の名前なので、用語集の訳語「組織」で訳さず、機関が使う日本語の名前で訳した。用語集の版 2 の organization の行の注記による"
+  }
+]

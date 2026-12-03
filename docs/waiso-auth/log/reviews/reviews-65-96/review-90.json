@@ -1,0 +1,482 @@
+{
+ "review": 90,
+ "owner": "原文の取得-2",
+ "kind": "document",
+ "paths": [
+  "docs/sources/standards/mechanical/README.md",
+  "docs/sources/standards/mechanical/simulation/README.md",
+  "docs/sources/standards/mechanical/product-data/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "2009（R2021）、100 ページ",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2019（R2025）、44 ページ",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ASME の販売ページの HTML は、安定保守の文を、製品のデータに安定保守の年があるときだけ表示する条件の中に置いている。",
+     "rule": "Ⅱ-4-イ",
+     "basis": "意味がよく知られていない語は、内容を明確にする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ドケット番号は FDA-2013-D-1530",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "一般になじみのない外来語の中には…そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2020-03-30 に発効し、QSS:2015 を置き換えた",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JSCES S-HQC001:2017 工学シミュレーションの品質マネジメント",
+     "rule": "Ⅰ-6-ク",
+     "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ASME（米国機械学会）、NAFEMS、日本計算工学会の規格は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "意味を持つ PMI と表示の PMI を AP242 で書く方法",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "学会標準の価格、CD-ROM 版、申し込み方法",
+     "rule": "Ⅰ-2",
+     "basis": "一つの文書の中で、同じ用語に幾つもの表記が混在することのないようにする（引用部分を除く。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この 3 団体の規格は、販売ページの説明と、無料で公開された目次を置く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 3 本は、全文の PDF とテキストを置く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": ".txt は xpdf の pdftotext 4.06 で抜き出した文字で、ページの区切りは改ページ文字（U+000C）である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "STEP（ISO 10303）で CAD のモデルを交換するときの書き方と検査。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NASA、FDA（米国食品医薬品局）、ASME（米国機械学会）、NAFEMS、日本計算工学会の資料がある",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "STEP（ISO 10303）で CAD のモデルを交換するときの書き方と検査を定めた",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "紹介のページの紹介と目次",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "解析の検証と妥当性確認、解析の報告書、解析のモデルの信頼性の評価、解析の業務の品質マネジメント。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA、FDA（米国食品医薬品局）、ASME（米国機械学会）、NAFEMS、日本計算工学会の資料がある",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "解析のモデルの信頼性の評価",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "文脈から、Ѩ（U+0468）は ∂ を、␦（U+2426）は δ を、␳（U+2433）は ρ を、Ϯ（U+03EE）は ± を表すと読める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "取得した HTML では、4 本とも、製品のデータにその年の値がなかった。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。（表と購入の表では ASME の規格は 5 本で、「4 本」がどの規格の販売ページを指すかが、近くに示されていない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "何を対象に定めているかで分けている。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/sources/standards/mechanical/simulation/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "推奨手順は、検証用のプロパティーと、PMI（Product and Manufacturing Information。3D モデルに付ける寸法、公差、注記）を扱う",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。（同じ箇条の前の文は「。」で終わっているのに、この文は句点がないまま終わる）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "次の 3 団体の規格は、本文が販売品である。この 3 団体の規格については",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "推奨手順は無料である。推奨手順は、MBx Interoperability Forum のサイト（mbx-if.org）に公開されている。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ASME の VVUQ の規格の一覧（11 本の版と価格）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（VVUQ が何の略かを本文で示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "AP242（ISO 10303-242。STEP の応用規格の一つ）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（AP の元になった用語 Application Protocol を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAD（Computer-Aided Design、コンピューターによる設計）のモデルを STEP（STandard for the Exchange of Product model data。製品データの交換の規格 ISO 10303）で交換するときの書き方と検査を定めた、CAx-IF（CAx Implementor Forum）の推奨手順の原文を置く。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "原文は、規格が定める対象で、次の二つのディレクトリーに分けている。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "二つのディレクトリーの深さは、docs/sources/standards から 2 段で、electronics/pcb/ と同じである。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "拡張子のないファイルは、.pdf と .txt の組である。.txt は、xpdf の pdftotext 4.06 で抜き出した文字である。ページの区切りは、改ページ文字（U+000C）である。抜き出した文字には、次の崩れがある。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ASME の販売ページには、規格が安定保守（stabilized maintenance。改訂を止め、今の版を有効のまま保つ状態）にあることを示す文がある。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "複数の論点があるとき、文書の分量が多いときには、内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAD（Computer-Aided Design、コンピューターによる設計）",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAD（Computer-Aided Design、コンピューターによる設計）",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "次の 3 団体の規格は、本文が販売品で、販売ページの説明と、無料で公開された目次だけを置く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の 3 団体の規格は、本文が販売品で",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（表では ASME VVUQ 1 の PDF の価格を 0 としており、3 団体の規格の本文を全て販売品とは言えない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "注文には ASME のアカウントが必要なので、取得していない",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。（取得していないのがアカウントか PDF か読み取れない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "# product-data — 製品データの交換の推奨手順の目次と入手範囲",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（表の 3 本はどれも全文を入手しており、目次を置いたものはない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 3 本は、取得の範囲（GVP と PMI の推奨手順と、cad-model-checking.md が引いた推奨手順）の外にあるので、取得していない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（3 本のうち PMI Polyline Presentation と PMI Unicode String Specification は PMI の推奨手順であり、取得の範囲の外とする理由と食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2020-04-30。2020-03-30 に発効し",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。（2020-04-30 が何の日付か書かれず、発効日より後の日付の意味が読み取れない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "推奨手順は無料で、MBx Interoperability Forum のサイト（mbx-if.org）に公開されている。",
+     "rule": "基-2-(2)-ア",
+     "basis": "発信者の視点からではなく、読み手の求めていることが何であるのかに配慮した内容とするよう努める。（CAx-IF の推奨手順が別の団体 MBx Interoperability Forum のサイトにある関係が説明されていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "## ASME の販売ページの安定保守の表示",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規格の説明の部分の文字を .md に写した",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ASME の規格の名前の VVUQ は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製品データの交換の推奨手順の目次と入手範囲",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "一覧の現行の版には、ほかに次の推奨手順がある。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「現行の版」が一覧に掛かるのか推奨手順に掛かるのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規格が定める対象は、解析と、CAD のモデルのデータの交換の二つである。原文は、この二つの対象ごとに、次の二つのディレクトリーに置く。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。ディレクトリーツリーでは mechanical/ の下に drawing/ と gps/ もあるが、分け方を示す README がこの二つを書いておらず、読み手がこの README を手掛かりに構成を知ることができない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "simulation/ の規格とガイダンスの発行元は、次のとおりである。",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。mechanical/README.md の主題はディレクトリーの分け方だが、simulation/ の中身である発行元の一覧を載せており、simulation/README.md の内容と重なる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "docs/sources/standards/mechanical/simulation/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-11"
+   },
+   "reason": "保存先の docs/sources/standards/mechanical/simulation/ は、メインエージェントがタスクの指示で決めた場所である。深さは、既にある docs/sources/standards/electronics/pcb/ と docs/sources/standards/process/iso-iec-ieee/ と同じである。rules.md の D-1 は、深さを「検査する範囲のルートから 2 段を基準」にする規則で、範囲 S（プログラムが判定する規則）である。docs/sources/standards を範囲のルートとすると、mechanical/simulation は 2 段で、基準に合う。",
+   "decision": "却下",
+   "judge_reason": "反論の根拠は、メインエージェントの指示、既にある electronics/pcb/ と process/iso-iec-ieee/ の深さ、rules.md の D-1 の範囲のルートの定め方の三つだが、どれも対象の 3 ファイルにもそこで参照された資料にも書かれていないので、document の判定の基準では認められない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "二つのディレクトリーの深さは、docs/sources/standards から 2 段で、electronics/pcb/ と同じである。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-8"
+   },
+   "reason": "対象の mechanical/README.md は、深さの基準の根拠として docs/organize/rules.md の D-1 を参照している。D-1 の本文は「ディレクトリーの深さは、検査する範囲のルートから 2 段を基準にする。」である。この README は、範囲のルートを docs/sources/standards とし、simulation/ と product-data/ がそこから 2 段（mechanical/simulation、mechanical/product-data）であると書いている。同じ範囲の既にある electronics/pcb/ も 2 段である。したがって、深さは基準に合う。",
+   "decision": "認める",
+   "judge_reason": "対象の README は深さの基準として rules.md の D-1 を参照し、範囲のルートを docs/sources/standards としていて、そこから mechanical/simulation と mechanical/product-data は実際のパスでも 2 段なので G-3 の 2 階層の基準に合い、指摘はどこが基準から外れるかを示していない。"
+  }
+ ]
+}

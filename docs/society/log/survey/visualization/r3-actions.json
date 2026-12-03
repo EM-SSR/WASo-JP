@@ -1,0 +1,212 @@
+[
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$\\Gamma^{*}$ はコンテクストの履歴で、状態はその抽象である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "エッジの一覧（adjacency）：19.8 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ノードごとの隣接（incident）：53.8 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "状態をチェックポイントに保存し、thread_id で再開する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$w_i$：15 通りの一対比較で、尺度 $i$ が選ばれた回数",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-1",
+  "quote": "activity：時間をかけて起こり、entity を使い、作るもの",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-1",
+  "quote": "関与はユーザーに高い認知負荷をかけた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-1",
+  "quote": "要求が多すぎると感じた参加者がいた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "密度 6 で 50 ノード以上、密度 2 で 100 ノード超になると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "支援エージェントの透明性を3段階で比べた",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "XES のトレースは、一つのケースのイベントをまとめる。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-2-ア",
+  "quote": "20 頂点を超えると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ア",
+  "quote": "ログから作る遷移の一覧は、観測した後続関係の範囲に収まる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "AgentOps（Dong ら 2024）は 17 個のツールを調べ、全てがトレースの機能を持つと報告した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "Langfuse は同じトレースを、手順の名前ごとのグラフ（ループは閉路）と、呼出しごとの DAG の二通りに描く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "1 問の平均時間は、ツリーマップと Windows Explorer が同じ水準だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "LLM の精度はグラフの書き方で大きく変わり",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "状態の図をいつも更新するとき",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "classDef の適用先は、開始と終了を除く、複合状態の外の状態",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-キ",
+  "quote": "このトピックは、スキルの要件の次の5項目に関わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "出力関数 $\\omega$ には、LLM、ツール、決まったプロンプトを返す関数の3種類がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-4-イ",
+  "quote": "$g$ の選び方で、精度は課題により 4.8〜61.8 % 上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "スパンの属性は次の7項目である。\n\n- 名前、開始時刻、所要時間\n- 属性（入出力、エラー、メトリクス）\n- イベント、Parent ID、Links",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "同じ記事の指示の書き方は、docs/translation/survey/split-translation.md の「Anthropic の2つの記事」にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "まとめると、入れ子の記録はスパンの親子関係にそろっている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-キ",
+  "quote": "依頼の語「グラフベースのコンパートメント」の解釈の候補",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "AGDebugger では、8 セッションでメッセージを計 24 回編集し、14 回が具体的な指示の追加だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ス",
+  "quote": "（6）自動の機能を直接起動し、止められる、（9）結果を共同で仕上げる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "最良のテキストの書式はモデルごとに違う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-キ",
+  "quote": "状況認識は作業を止めて問い合わせて測る。",
+  "action": "修正",
+  "decision": null
+ }
+]

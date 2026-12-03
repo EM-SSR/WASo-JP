@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-112 3.9 慣例"
+---
+
+<!-- id: 3.9 | standard: ISO 9241-112 | kind: terms | words: 28 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 177–185 -->
+
+**3.9**
+
+**慣例**
+
+ある文化の中で広く適用され、そのため一般に当てはまると期待される、特定の設計の解決策。
+
+例は、次のとおりである。
+
+西洋の言語は、通常、左から右に読む。

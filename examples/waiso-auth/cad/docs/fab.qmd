@@ -1,0 +1,92 @@
+---
+title: 製造の指示と書き出しの計画（穴付きの板）
+legal_owner: WASo-JP
+identification_number: PLATE-FAB
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Technical specification
+document_status: レビュー中
+maturity: Preliminary
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）の製造に出す STEP のデータ（成果物 FAB）の案である。CDR では、FAB は Preliminary の成熟度で、製造の指示と書き出しの計画だけを持つ。STEP のファイルは、まだ書き出していない。書き出しは取り消せない操作なので、人間が管理 GUI で承認してから行う。
+
+このドキュメントのパスは、examples/waiso-auth/cad/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PLATE-MDL | 穴付きの板の 3D モデル（model/plate.step） | 書き出す立体と PMI |
+| PLATE-DRW | 穴付きの板の 2D 図面（drawing/plate.pdf） | 製造の指示の公差と材料 |
+| src/FreeCAD-WAISO/README.md | FreeCAD-WAISO の説明書 | export_ap242 の使い方 |
+| .claude/skills/waiso-auth/SKILL.md | WAISO-Auth で成果物を審査する手順 | 取り消せない操作の承認 |
+
+src/ と .claude/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| STEP、AP242 | 製品データの交換の規格 ISO 10303、その応用規格 242 |
+| PMI | 製品と製造の情報（Product and Manufacturing Information） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface） |
+| CDR、QR | 詳細設計レビュー、適格性確認レビュー |
+| FAB、MDL、DRW | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 製造の指示
+
+| 項目 | 指示 |
+|---|---|
+| 材料 | EN AW-5754 の板材。厚さ 6 mm |
+| 外形 | 80 ± 0.3 mm × 30 ± 0.2 mm × 6 ± 0.1 mm |
+| 穴 | ⌀10 H7。中心は、左の端の面（データム B）から 15 ± 0.1 mm、前の側面（データム C）から 15 ± 0.1 mm |
+| 穴の直角度 | データム A（底の面）に対して ⌀0.05 |
+| 底の面の平面度 | 0.05 |
+| 普通公差 | ISO 2768-m |
+| 数量 | 試作品 1 個 |
+| 付けるもの | 製造に出す STEP のファイルと、2D 図面の PDF |
+
+# 書き出しの計画
+
+## 書き出すファイル
+
+| ファイル | 中身 |
+|---|---|
+| fab/plate-fab.step | 3D モデルの立体、意味の PMI、表示の PMI、保存したビュー、GVP（STEP AP242） |
+
+## 命令と引数
+
+FreeCAD 1.1.4 で freecad/plate.FCStd を開き、Python で次の命令を実行する。
+
+```python
+import FreeCAD
+import freecad_waiso.api as waiso
+document = FreeCAD.getDocument("plate")
+waiso.export_ap242(document, "D:/work/WASo-JP/examples/waiso-auth/cad/fab/plate-fab.step",
+                   solid_objects=[document.getObject("Plate")])
+```
+
+## 書き出しの前に確かめること
+
+- 人間が、管理 GUI の「承認リクエスト」のビューで、書き出しを承認した。
+- 3D モデル（MDL）と 2D 図面（DRW）が、CDR で承認されている。
+- freecad/plate.FCStd が、承認した版から変わっていない。
+
+## 書き出しの後に確かめること
+
+- `waiso_check(path="examples/waiso-auth/cad/fab/plate-fab.step", target="3D モデル")` で、差戻しの所見がない。
+- GVP の体積が 13928.76 mm³ である。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。CDR に Preliminary で出す | 例の作成-2 |

@@ -1,0 +1,718 @@
+{
+ "review": 61,
+ "owner": "事例-2",
+ "kind": "document",
+ "paths": [
+  "examples/led-indicator/README.md",
+  "examples/led-indicator/circuit/README.md",
+  "examples/led-indicator/kicad/README.md",
+  "examples/led-indicator/docs/README.md",
+  "examples/led-indicator/docs/records/README.md",
+  "examples/led-indicator/docs/syrs.qmd",
+  "examples/led-indicator/docs/sdp.qmd",
+  "examples/led-indicator/docs/revp.qmd",
+  "examples/led-indicator/docs/verp.qmd",
+  "examples/led-indicator/docs/verr.qmd",
+  "examples/led-indicator/docs/docl.qmd",
+  "examples/led-indicator/docs/arch.qmd",
+  "examples/led-indicator/docs/bom.qmd",
+  "examples/led-indicator/docs/land.qmd",
+  "examples/led-indicator/docs/erc-pdr.qmd"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LED の参照指定を PF1 から PF1 に変えた（メインエージェントの決定）。PF1 のデータシートから、AS-2 の上限を 2.4 V に変え",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "LED の参照指定を PF1 から PF1 に変えた（メインエージェントの決定）。REQ-4 と REQ-12 の値を要求仕様の版 B に合わせた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "下限の 1.8 V は、データシートに値がない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "今置いているのは、PDR に出す成果物である。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。（examples/led-indicator/ の直下に led_indicator.erc と led_indicator.log があるが、成果物の表にも各ディレクトリーの一覧にも載っておらず、どの主題にも分類されていない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "PDR に出す。LED の参照指定を PF1 から PF1 に変えた（メインエージェントの決定）。PF1 のデータシートから、AS-2 の上限を 2.4 V に変え、REQ-4 の下限を 7.5 mA に変えた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。（syrs.qmd の変更の履歴で、変更の前後が同じ PF1 になっていて、PG1 から PF1 への変更を正しく記録していない）",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "PDR に出し、検証の方法を固定する。LED の参照指定を PF1 から PF1 に変えた（メインエージェントの決定）。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。（verp.qmd の変更の履歴で、変更の前後が同じ PF1 になっていて、変更の中身を読み取れない）",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "このドキュメントは、次の二つの成果物を兼ねる。",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。（docl.qmd に、DOCL（ドキュメントの一覧）と HDR（ヘッダーの一覧）という二つの成果物を書いている）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| records/ | 記録の型の成果物の前の版 |",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。（examples/led-indicator/docs/records/ は、リポジトリーのルートから 4 階層である）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "DOCL と HDR は記録の型の成果物なので、前の版を変えない（規則 WD-17）。",
+     "rule": "WD-16",
+     "basis": "ISO/IEC/IEEE 15289 9.2、水準は知識。記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。（記録の型とする docl.qmd に、使ったツールとその版がない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "この変更は、メインエージェントの確認を受ける。",
+     "rule": "WD-18",
+     "basis": "ISO/IEC/IEEE 15289 10.6、水準は知識。Baseline 以上の成熟度で承認した後に成果物を変えたときは、変更ごとに、承認を受けた変更の要求がある。（SRR に Baseline で出した要求仕様の REQ-4 と AS-2 の変更に、承認を受けた変更の要求がなく、確認はまだ受けていない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| src/WAISO-harness/waiso/checks/README.md | WAISO の検査の一覧 | waiso_check の検査の名前と対象 |",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。（verp.qmd には、リポジトリーのルートからのパスと examples/led-indicator/ からのパス（docs/syrs.qmd）が混在しているが、パスの起点が書かれていない）",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "参照指定は一つのレベルだけなので、前置記号を省いても観点を取り違えない（規則 WE-19 は、複数のレベルから成る参照指定に前置記号を求める）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CDR で、さらに結果を足す。",
+     "rule": "Ⅰ-1",
+     "basis": "さらに（副詞の「更に」「更なる」は漢字で書く。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "十分に大きい",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉は、意味が曖昧になりがちである。数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "そのため、入力の電圧の変化で順電流が大きく変わる。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "RK-1",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "RR-1",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "RV-1",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IEC 81346-2 は、部品のクラスを、部品の固有の機能で選ぶ（規則 WE-23）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。クラスを選ぶのは規格でなく設計者であり、主語「IEC 81346-2 は」と述語「選ぶ」が対応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "版 B では、検証の計画（LED-IND-VERP）の PDR の時期の検証の結果を足した。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "REQ-3 と REQ-9 の距離は、基板の案のシルク印刷の文字の外形の箱と、ランドか部品の本体の外形の箱の間の距離である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が続き、どの語がどの語に係るかが読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "70 °C で 1/10 W（型番の 07 は、標準の電力の 7 インチのリール）",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「標準の電力の 7 インチのリール」は、「標準の電力」が何に係るのか判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表面実装の 2 個の部品のフットプリントは、KiCad のフットプリントの生成のプログラムが作ったものである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が 6 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "メインエージェントの承認を待っている。ライターは、2026-11-21 にメッセージ 201 で承認を求めた",
+     "rule": "WD-18",
+     "basis": "Baseline 以上の成熟度で承認した後に成果物を変えたときは、変更ごとに、承認を受けた変更の要求がある。SRR に Baseline で出した要求仕様の AS-2 と REQ-4 を、承認されていない CR-2 で変えている（ISO/IEC/IEEE 15289 10.6、水準は知識）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "PDR の基板の案（kicad/led-indicator.kicad_pcb）では、文字を置く場所を足して、外形を縦 13.0 mm、横 19.0 mm にした。",
+     "rule": "WD-36",
+     "basis": "要求仕様が引く規格とドキュメントは、参照の節に載っている。要求仕様が引いている基板の設計データ（LED-IND-PCB）が、「参照するドキュメント」の表にない（ISO/IEC/IEEE 29148 9.2.4、水準は無料）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このドキュメントは、PDR に Preliminary の成熟度で出すランドパターンの選定（成果物 LAND）の最初の版である。",
+     "rule": "WP-27",
+     "basis": "基板の設計のドキュメントは、ドキュメンテーションの等級（A、B、C）と完全さのモード（1、2、3）を書く。land.qmd にも、ほかの基板の設計のドキュメントにも、IPC-2611 の等級とモードが書かれていない（IPC-2611 1.2、水準は無料）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "12 個の規則のどれにも、違反はない。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "結論は早めに示し、続けて理由や詳細を説明する。erc-pdr.qmd では、検査の結論が範囲の節に書かれておらず、参照、略語、対象、道具の節の後の「結果」の節で初めて示される。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "データシートは、各メーカーのウェブサイトで公開されている。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。参照するデータシートの URL やリンク先が示されておらず、読み手が資料に行き着けない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このドキュメントは、PDR に出す LED の表示灯（以下、表示灯）の回路図、ネットリスト、基板の案に、ERC と DRC をかけた結果の記録である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（erc-pdr.qmd の略語の表に LED がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PF1 は、SRR の版の要求仕様では PG1 であった。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（arch.qmd の略語の表に SRR がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "結果は、ERC と DRC の結果の記録（docs/erc-pdr.qmd）と、検証の報告（LED-IND-VERR）にある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（arch.qmd の略語の表に ERC と DRC がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "結果は、ERC と DRC の結果の記録（docs/erc-pdr.qmd）にある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（land.qmd の略語の表に ERC がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "データシートの値と照らした結果を部品表と一緒に書くため、qmd にした。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（bom.qmd の略語の表に qmd がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要求仕様の式と、前提 AS-3 の温度係数",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（verp.qmd の略語の表に AS がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "そのため、AS-3 は前提のままにし、CDR の後の試験で確かめる（LED-IND-VERP の RV-2 の対策）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（syrs.qmd の略語の表に RV がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "このディレクトリーには、LED の表示灯の成果物のうち、qmd で書くドキュメントを置いている。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（docs/README.md は LED、qmd、ERC、DRC、PDR などを元の用語を示さずに使う）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "成果物 SCH の回路。SKiDL 3.0.0 で回路を書き、回路図（led-indicator.kicad_sch）とネットリスト（led-indicator.net）を作る",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（circuit/README.md は LED、SCH、PCB を元の用語を示さずに使う）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "このディレクトリーには、LED の表示灯の KiCad 9 のファイルを置いている。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（kicad/README.md は LED、SCH、PCB を元の用語を示さずに使う）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "このディレクトリーには、記録の型の成果物（DOCL と HDR）の前の版を置いている。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（docs/records/README.md は DOCL、HDR、SRR を元の用語を示さずに使う）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "各レビューは、そのレビューに出す全ての成果物が、求める成熟度以上で承認されているか、除外されているときに通る",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。（「承認されているか」が「除外されているとき」と並ぶのか、「通る」に係るのかが判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザーは、5 V の電源に 2 ピンのコネクターをつなげる技術者である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。（「つなげる」は「つなぐ」の可能の意味にも取れ、ほかの箇所の「つなぐ」とも合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PF1 のデータシートの順電圧の最大の値は 2.4 V で、AS-2 の上限 2.2 V を超えた",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。（「の」が 4 回続く）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ランドパターンは、KiCad 9 の標準のライブラリーのフットプリントから選んだ。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。（「の」が 3 回続く）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "S は略語でなく、規則の範囲を表す記号で、プログラムで合否を決める規則を表す",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用しない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "メインエージェントの承認を待っている。ライターは、2026-11-21 にメッセージ 201 で承認を求めた",
+     "rule": "WD-18",
+     "basis": "ISO/IEC/IEEE 15289 10.6、水準は知識。Baseline で出した要求仕様を版 B で変えた（AS-2 の上限と REQ-4 の下限）が、その変更の要求 CR-2 はまだ承認されていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "LED-IND-VERP の RV-2 の対策",
+     "rule": "WD-35",
+     "basis": "ISO/IEC/IEEE 29148 9.2.5、水準は無料。要求仕様で使う略語は略語の節に載っていなければならないが、syrs.qmd の略語の節に接頭辞 RV がない。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LED-IND-PCB",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/syrs.qmd の略語の表は成果物の記号を「SYRS、SDP、VERP、BOM」だけ挙げ、PCB の元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い、必要に応じて説明を添える。」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LED-IND-SYRS",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/arch.qmd の略語の表は成果物の記号を「ARCH、SCH」だけ挙げ、SYRS の元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LED-IND-SDP",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/arch.qmd の参照するドキュメントの表で、略語の表にない SDP を元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "型番を選んだ理由は、部品表（LED-IND-BOM）にある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/arch.qmd の略語の表に BOM がなく、元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "検証の報告（LED-IND-VERR）にある",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/arch.qmd の略語の表に VERR がなく、元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LED-IND-SCH",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/bom.qmd の略語の表は成果物の記号を「BOM、SYRS」だけ挙げ、SCH の元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LED-IND-ARCH",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/bom.qmd の略語の表に ARCH がなく、元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LED-IND-LAND",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/bom.qmd の略語の表に LAND がなく、元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "部品表（LED-IND-BOM）の「参照するドキュメント」の節にある",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/land.qmd の略語の表は成果物の記号を「LAND、PCB」だけ挙げ、BOM の元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LED-IND-VERP",
+     "rule": "Ⅰ-6-ク",
+     "basis": "docs/erc-pdr.qmd の略語の表は成果物の記号を「SCH、PCB」だけ挙げ、VERP の元の用語を示さずに用いている。Ⅰ-6-ク「略語は、元になった用語を示してから用い」",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "S は略語でない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "docs/verr.qmd で、記号 S が何でないかを否定の文で説明している。用法で判定する語の「ではない」は、否定で説明する文を対象とし、何であるかを肯定の文で書くとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "PDR で、このリスクが起きた。PF1 のデータシートには、順電圧の温度係数がない。主波長は、標準の値だけがある。そのため、REQ-12 に試験を足した",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "レビューを開き、通ったかを決めるのは、メインエージェントである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SKiDL と Quarto の版は、PDR で回路と描画を初めて動かすときに記録した（2026-11-21）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2026-11-21 に、README.md、circuit/README.md、kicad/README.md、docs/README.md、docs/records/README.md、docs/ の全ての qmd に、python tools/check/lint.py をかけた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表題欄の値は、題名「LED の表示灯の回路図」、改訂の記号 A、発行日 2026-11-21、法的所有者 WASo-JP、識別番号 LED-IND-SCH（KiCad の comment 1）である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PF1 のデータシートの順電圧の最大の値が、版 A の前提を超えたからである",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "フットプリントのパッドの外側の端の間隔は 2.45 mm で",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "基板の設計のドキュメント（このドキュメントと、基板の設計データ LED-IND-PCB）のドキュメンテーションの等級と完全さのモードは、次のとおりである（規則 WP-27）。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このドキュメントは、PDR に出す LED の表示灯（以下、表示灯）の回路図、ネットリスト、基板の案に、ERC と DRC をかけた結果の記録である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "REQ-3 と REQ-9 の距離は、シルク印刷の文字を囲む長方形と、ランドか部品の本体を囲む長方形の間の距離である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "受け持つ規則がない違反の種類は、出なかった。",
+     "rule": "Ⅲ-3-コ",
+     "basis": "二重否定やそれに類する表現を用いると、否定しているのか肯定しているのか分かりにくくなることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検証の計画の時期に、次のことを検証する。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このドキュメントは、次の二つの成果物を兼ねる。",
+     "rule": "G-1",
+     "basis": "G-1 は「1 ファイルに一つの主題を書く」とする。docs/docl.qmd は DOCL（ドキュメントの一覧）と HDR（各ドキュメントのヘッダー）という二つの成果物を一つのファイルに書いており、題名も「ドキュメントとヘッダーの一覧」と二つの主題を並べている（F-3 にも当たる）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "表示灯で使うクラスのコードは、次のとおりである。参照指定は、メインエージェントの依頼で付けたものである。",
+     "rule": "G-1",
+     "basis": "G-1 は「1 ファイルに一つの主題を書く」とする。docs/sdp.qmd（開発の計画）の「設計の規則」の節に、クラスのコードの表、選んだ理由、PF と PG の区別が書かれている。これは同じ節が「LED-IND-ARCH に各コードを固定した」とする docs/arch.qmd の主題であり、開発の計画の主題から外れている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| WAISO の検査（src/WAISO-harness/waiso/verify.py） | WASo-JP のリポジトリーと同じ版 |",
+     "rule": "WD-16",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、水準は知識）は、記録の型の成果物が「使ったツールとその版」を持つことを求める。docs/erc-pdr.qmd（記録の型）の「使った道具」の表は、版の欄に「WASo-JP のリポジトリーと同じ版」と書くだけである。リポジトリーは後から変わるので、記録した時点の版が特定できない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| WAISO の検査（src/WAISO-harness/waiso/verify.py、target「ドキュメント」） | WASo-JP のリポジトリーと同じ版",
+     "rule": "WD-16",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、水準は知識）は、記録の型の成果物が「使ったツールとその版」を持つことを求める。docs/docl.qmd（記録の型の DOCL と HDR）の「記録した日と使った道具」の表は、waso_organize_state と WAISO の検査の版を「WASo-JP のリポジトリーと同じ版」としか書いておらず、版が特定できない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ は「見出しを追えば全体の内容がつかめるようにする」とする。docs/syrs.qmd では、パスの読み方を決める段落が見出し「定義」の下にあり（ほかの qmd では見出し「参照するドキュメント」の下にある）、どちらの見出しもこの段落の内容を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "記録の型の成果物で、レビューごとに版を分けるもの（ERC）は、名前の後ろにレビューの略語を付けた。",
+     "rule": "D-6",
+     "basis": "D-6 は「ディレクトリーは、中身を主題で分類して分ける」とする。記録の型の成果物は、DOCL の前の版だけが docs/records/ に移され、記録の型である ERC の各版は docs/ に残る。そのため、docs/records/ という名前が示す主題（記録）と、実際の中身の分け方が一致していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "このドキュメントは、次の二つの成果物を兼ねる。",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。（docl.qmd に、DOCL（ドキュメントの一覧）と HDR（ヘッダーの一覧）という二つの成果物を書いている）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-7"
+   },
+   "reason": "docl.qmd の主題は、ドキュメントとそのヘッダーの一覧という一つである。HDR の実体は各 qmd の YAML のヘッダーで、docl.qmd はその値の一覧だけを持つ。docs/waiso/process.md の成果物の表と、SRR で承認した開発の計画（sdp.qmd の工程と成果物の表）は、HDR のファイルを「各 qmd の YAML のヘッダー（一覧は docs/docl.qmd）」と定めている。二つの成果物を一つのファイルに書く形は、SRR で決めた配置であり、PDR の版でこれを分けると、承認した計画と食い違う。",
+   "decision": "認める",
+   "judge_reason": "対象の sdp.qmd の工程と成果物の表は、HDR のファイルを「各 qmd の YAML のヘッダー（一覧は docs/docl.qmd）」と定めており、docl.qmd 自体も HDR の実体は各 qmd のヘッダーで、このファイルはその値の一覧だけを持つと書いているので、主題は「ドキュメントとそのヘッダーの一覧」という一つであり、G-1 の違反とは言えない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "| records/ | 記録の型の成果物の前の版 |",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。（examples/led-indicator/docs/records/ は、リポジトリーのルートから 4 階層である）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-8"
+   },
+   "reason": "G-3 は 2 階層を「基準」にする規則で、上限ではない。examples/led-indicator/ は、リポジトリーの中の一つのプロジェクトのルートであり、プロジェクトのルートからは docs/records/ の 2 階層である。また、前の版を docs/records/ に移すことは、メインエージェントの作業の指示（「前の版は P/docs/records/ に移し、ファイル名に版を付ける」）で決まっている。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とする規則であり、対象の README.md と各 qmd はパスを examples/led-indicator/ からの相対パスと定めているので、プロジェクトのルートからの docs/records/ は 2 階層で基準に合い、docl.qmd と docs/records/README.md も前の版を docs/records/ に移す決まりを書いているため、指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "メインエージェントの承認を待っている。ライターは、2026-11-21 にメッセージ 201 で承認を求めた",
+    "rule": "WD-18",
+    "basis": "Baseline 以上の成熟度で承認した後に成果物を変えたときは、変更ごとに、承認を受けた変更の要求がある。SRR に Baseline で出した要求仕様の AS-2 と REQ-4 を、承認されていない CR-2 で変えている（ISO/IEC/IEEE 15289 10.6、水準は知識）。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-13"
+   },
+   "reason": "WD-18 が求めるのは、Baseline 以上で承認した成果物を変えた後に、その変更に承認を受けた変更の要求があることである。要求仕様の版 B は、まだ承認されていない案で、PDR に出してメインエージェントの承認を受けるためのものである。CR-2 は、変更の要求として要求仕様に書き、2026-11-21 にメッセージ 201 でメインエージェントに出した。メインエージェントが PDR で版 B を承認することが、CR-2 の承認に当たる。承認されないときに版 A の値に戻すことも、要求仕様に書いた。ライターは、変更の要求を自分で承認できない。そのため、レビューの時点で要求の承認を文書に書くことはできず、文書は承認を待っている事実を正しく書いている。",
+   "decision": "認める",
+   "judge_reason": "syrs.qmd では、版 B はまだ承認されていない PDR 向けの案で、Baseline は版 A のままである。CR-2 は変更の要求として書かれ、メッセージ 201 でメインエージェントに出されている。メインエージェントが版 B を承認すれば CR-2 も承認され、承認されなければ版 A の値に戻すことも書かれているので、WD-18 の承認の手続きは対象のファイルの中で示されている。ライターは承認を自分では書けないので、承認待ちという記述は正しく、文書を直す対象ではない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "メインエージェントの承認を待っている。ライターは、2026-11-21 にメッセージ 201 で承認を求めた",
+    "rule": "WD-18",
+    "basis": "ISO/IEC/IEEE 15289 10.6、水準は知識。Baseline で出した要求仕様を版 B で変えた（AS-2 の上限と REQ-4 の下限）が、その変更の要求 CR-2 はまだ承認されていない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-17"
+   },
+   "reason": "同じ箇所への同じ指摘（2-13）への反論は、この回の前に判定で認められた（反論 469）。要求仕様の版 B は、まだ承認されていない PDR の案で、Baseline は版 A のままである。CR-2 は変更の要求として要求仕様に書き、メッセージ 201 でメインエージェントに出した。メインエージェントが PDR で版 B を承認することが CR-2 の承認に当たり、承認されないときに版 A の値に戻すことも書いた。ライターは変更の要求を自分で承認できないので、承認を待っているという記述が正しい。",
+   "decision": "認める",
+   "judge_reason": "syrs.qmd では版 B は PDR に出すレビュー中の案で、Baseline は版 A のままであり、変更の要求 CR-2 を書いてメインエージェントに承認を求め、承認されないときは版 A の値に戻すと書いているので、承認前の案に WD-18 の違反は認められず、同じ箇所への指摘 2-13 への反論 469 を認めた判定とも一致する。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "このドキュメントは、次の二つの成果物を兼ねる。",
+    "rule": "G-1",
+    "basis": "G-1 は「1 ファイルに一つの主題を書く」とする。docs/docl.qmd は DOCL（ドキュメントの一覧）と HDR（各ドキュメントのヘッダー）という二つの成果物を一つのファイルに書いており、題名も「ドキュメントとヘッダーの一覧」と二つの主題を並べている（F-3 にも当たる）。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-24"
+   },
+   "reason": "同じ箇所への同じ指摘（1-7）への反論は、判定で認められた（反論 467）。docl.qmd の主題は、ドキュメントとそのヘッダーの一覧という一つである。HDR の実体は各 qmd の YAML のヘッダーで、docl.qmd はその値の一覧だけを持つ。開発の計画（sdp.qmd）の工程と成果物の表は、HDR のファイルを「各 qmd の YAML のヘッダー（一覧は docs/docl.qmd）」と定めている。",
+   "decision": "認める",
+   "judge_reason": "docl.qmd 自身が「HDR は独立したファイルを持たない。HDR の実体は、各 qmd の YAML のヘッダーである」と書き、sdp.qmd の工程と成果物の表も HDR のファイルを「各 qmd の YAML のヘッダー（一覧は docs/docl.qmd）」と定めているので、docl.qmd が持つのは各ドキュメントとそのヘッダーの値の一覧という一つの主題であり、G-1 の違反とは言えない。"
+  }
+ ]
+}

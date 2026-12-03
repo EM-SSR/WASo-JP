@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.5 導体間隔"
+---
+
+<!-- id: 1.4.5 | standard: IPC-2152 | kind: terms | words: 21 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 533–535 -->
+
+### 1.4.5 導体間隔
+
+導体層の中で互いに絶縁した導体パターンについて、中心と中心の間ではなく、隣り合う端と端の間で観察できる距離。

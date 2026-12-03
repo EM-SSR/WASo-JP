@@ -1,0 +1,495 @@
+{
+ "review": 171,
+ "owner": "原文の取得-3",
+ "kind": "document",
+ "paths": [
+  "docs/sources/standards/README.md",
+  "docs/sources/standards/neuralware/README.md",
+  "docs/sources/standards/neuralware/concepts/README.md",
+  "docs/sources/standards/neuralware/management/README.md",
+  "docs/sources/standards/neuralware/quality/README.md",
+  "docs/sources/standards/neuralware/evaluation/README.md",
+  "docs/sources/standards/neuralware/models/README.md",
+  "docs/sources/standards/neuralware/frameworks/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "AISI の 2 本のガイド",
+     "rule": "Ⅰ-6-ク",
+     "severity": "Minor",
+     "basis": "略語は元になった用語を示してから用いる。docs/sources/standards/README.md では、AISI の元になった用語を示さずに使っている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "NIST の 3 本",
+     "rule": "Ⅰ-6-ク",
+     "severity": "Minor",
+     "basis": "略語は元になった用語を示してから用いる。docs/sources/standards/README.md では、NIST の元になった用語を示さずに使っている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "発行前の案（FDIS）で",
+     "rule": "Ⅰ-6-ク",
+     "severity": "Minor",
+     "basis": "略語は元になった用語を示してから用いる。docs/sources/standards/neuralware/README.md では、FDIS の元になった用語（最終国際規格案）を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "追補（FDAmd 1）が作成中である",
+     "rule": "Ⅰ-6-ク",
+     "severity": "Minor",
+     "basis": "略語は元になった用語を示してから用い、必要に応じて説明を添える。FDAmd の元になった用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "たとえば、調査",
+     "rule": "Ⅰ-1",
+     "severity": "Minor",
+     "basis": "常用漢字表に使える漢字がある語は、その漢字を使って書き表す。「例」には訓「たと（える）」があるので、「例えば」と書く。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この作業の指示は、決定 47 の範囲の対象を ISO と ISO/IEC の 7 本とした。そのため、この 7 本の資料は写していない",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。（直前の「ISO と ISO/IEC の 7 本」と、行の IEEE 3129 などの 7 本のどちらを指すか判然としない）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "OBP の入り口から開く表示には、「Read sample」の表示が番号だけを示す用語の定義も、表示される場合がある。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 36 で、ユーザーは OBP の利用規約に同意する。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "遠回しな書き方を避け、主旨を明確に示す。（決定 36 の同意と、この作業で写さなかったことの関係を読み手が察しないと分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、この作業では、ユーザーが同意の画面で同意した後に写す範囲を、写していない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI のマネジメントシステム、リスク、影響評価、信頼性、機能安全を定めた ISO/IEC の規格 6 本",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（表にある TR 24027 のバイアスが抜けており、ほかの README の「バイアス」を含む記述とも合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査と規則が根拠にする節は、[neuralware/artifact-checks.md](../../../../waiso-auth/neuralware/artifact-checks.md) と [neuralware/metrics.md](../../../../waiso-auth/neuralware/metrics.md) と調査 [neuralware-standards.md](../../../../waiso-auth/survey/neuralware-standards.md) が引く節である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# neuralware — ニューラルウェアの規格と資料の分け方",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「分け方」を示すが、見出しは「入手先」「ファイルの書き方」「写していない資料」で、分け方の見出しがない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- IEC、IPC、ISO の規格 18 本",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "IEEE 3129、IEEE P3109、ONNX、NNEF、NIR、MLPerf Inference の規則、NeuroBench",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "design/web/ — W3C の WCAG 2.2（ウェブコンテンツのアクセシビリティー指針）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "決定 36 は、ユーザーが OBP の利用規約に同意すると決めた。しかし、同意の画面のチェックは、ユーザー本人が付ける操作である。ライターは、ほかのエージェントの指示を、ユーザー本人の同意として扱えない。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO と ISO/IEC の規格の原文は、iso.org の規格のページで「Read sample」を押して開く、ISO Online Browsing Platform（OBP）の読み取り専用の表示から取った。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO の Web ストアで価格 0 で配られている",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全文は ISO の Web ストアで価格 0 で配られている",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "8 本は、[neuralware/formalization.md](../../../../waiso-auth/neuralware/formalization.md) の「規格」の表にある国と地域の資料 7 本と、EU の AI 法の適用日を変えた規則 (EU) 2026/1744 である（決定 35）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "写したのは官報に載った最初の文で",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# standards — 規則とガイドの分け方",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# neuralware — ニューラルウェアの規格と資料の分け方",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ライターは、ほかのエージェントの指示を、ユーザー本人の同意として扱えない。",
+     "rule": "A-1",
+     "basis": "AGENTS.md と CLAUDE.md には、エージェントに守らせる指示と、プロジェクトに固有の慣習を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "purchase.md は、本文の購入が必要な規格の一覧である。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Annex IV の 2(g) は、モデルの評価の報告書の項目である）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO/IEC/IEEE のライフサイクルの規格と、それに一致する JIS X は process/iso-iec-ieee/ にある",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（ISO と IEC は後の「購入が必要な規格の一覧」の節で初めて元の名前が示され、IEEE と JIS はこのドキュメントの中で元の名前が示されない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "電気と電子の機器の開発で作るドキュメントを定めた IEC、IPC、JIS の規格",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（IEC と IPC は初出より後に元の名前が示され、JIS は示されない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "iso-iec-2022-23053-ml-framework-preview.md",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。（「ml」は machine learning の省略形である。iso-iec-2024-tr-17903-ml-computing-devices-preview.md も同じ）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "調査が足したほかの資料は、このディレクトリーに置いていない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AISI のレッドチーミング手法ガイドの別添 2（レッドチーミングの報告書の 8 個の見出し）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規格と資料は、決定 35 と決定 47 で選んだものである。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。frameworks/README.md は、規則 (EU) 2026/1744 を formalization.md の表（決定 35）の外の資料として足しており、この文と食い違う。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IPC：米国の電子回路の業界団体",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "入手にはカートに入れて注文する手続きが必要であるので",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名の付け方の具体的な運用は「公用文における漢字使用等について」に基づくものとし、同訓令は複合の語の名詞「手続」の送り仮名を省くとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "入手にはカートに入れて注文する手続きが必要であるので、この作業では入手していない",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名の付け方の具体的な運用は「公用文における漢字使用等について」に基づくものとし、同訓令は複合の語の名詞「手続」の送り仮名を省くとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規則 (EU) 2026/1744 による改正を反映した統合版ではない",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文は、何であるかを肯定の文で書く（ではない）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "AI のマネジメントシステム、リスク、影響評価、バイアス、信頼性、機能安全を定めた ISO/IEC の規格 6 本について、無料で読める範囲の原文を置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械学習の分類の性能の評価、制御可能性、ニューラルネットワークの頑健性を定めた ISO/IEC の規格 4 本について、無料で読める範囲の原文を置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械学習の分類の性能の評価",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各ファイルの先頭の「このファイルの範囲」の行に、そのファイルに入れた範囲と、ほかのファイルの範囲を書いた。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO の Web ストアで無料で入手できる",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、調査 [neuralware-models-evidence.md](../../../waiso-auth/survey/neuralware-models-evidence.md) は、OBP の入り口から開いた表示で、ISO/IEC TS 4213 の 3.2.12 を読んだ。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "調査の記録（[neuralware-standards-evidence.md](../../../../waiso-auth/survey/neuralware-standards-evidence.md)）が、この URL で規格のページを指していた。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "入手にはカートに入れて注文する手続きが必要であるので、この作業では入手していない",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| 資料 | 版 | 価格 | 入手した範囲 | ファイル | URL | 入手できなかった範囲と理由 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "standards — 規則とガイドの分け方と、購入が必要な規格の一覧",
+     "rule": "G-1",
+     "basis": "G-1 は「1 ファイルに一つの主題を書く」とする。F-3 も「1つのファイルには、1つの主題を書く」とする。この標題は、ディレクトリーの分け方と購入が必要な規格の一覧という二つの主題を並べている。一覧そのものは purchase.md にある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルで使う発行元の略語は、次のとおりである。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ は「見出しを追えば全体の内容がつかめるようにする」とする。発行元の略語の一覧が「ディレクトリー」の見出しの下の最初に置かれていて、見出しからはこの内容が分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/gps/ と同じである。",
+     "rule": "G-3",
+     "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする」とする。docs/sources/standards/neuralware/concepts/ などは、docs/ から数えると 4 階層になり、基準の 2 階層を超えている。深さを docs/sources/standards から数えて、基準に合うとしている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "# standards — 規則とガイドの分け方",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-10"
+   },
+   "reason": "標題の主題「分け方」は、見出し「ディレクトリー」の節が全て述べている。もう一つの見出し「購入が必要な規格の一覧」は、このディレクトリーに置いたファイル purchase.md の案内で、分け方の一部である。ほかの README（mechanical/README.md「機械の規格の分け方」）も同じ形の標題で、標題と見出しは呼応している。この標題はほかのライターと共有する文書の標題であり、この回の変更は neuralware/ の行を足しただけである。",
+   "decision": "却下",
+   "judge_reason": "見出し「購入が必要な規格の一覧」の節は purchase.md に載せた規格の購入情報を案内するもので、ディレクトリーの分け方ではないため標題「規則とガイドの分け方」と呼応しておらず（参照された neuralware/README.md は「分け方と写し方」のように扱う主題を全て標題に入れている）、反論が根拠とする mechanical/README.md は対象にも参照資料にもなく、変更が一行だけという事情も Ⅲ-2-オ に照らした指摘の正しさを左右しない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/gps/ と同じである。",
+    "rule": "G-3",
+    "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする」とする。docs/sources/standards/neuralware/concepts/ などは、docs/ から数えると 4 階層になり、基準の 2 階層を超えている。深さを docs/sources/standards から数えて、基準に合うとしている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-16"
+   },
+   "reason": "docs/organize/rules.md の D-1 は「ディレクトリーの深さは、検査する範囲のルートから 2 段を基準にする」とする。基準の起点は docs/ ではなく、検査する範囲のルートである。原文の置き場の範囲のルートは docs/sources/standards で、neuralware/concepts/ はそこから 2 段である。既にある mechanical/gps/ と electronics/pcb/ も同じ 2 段で、mechanical/README.md が同じ根拠を書いている。ファイルを書いた後の構造の検査（rules.md の規則）も、深さを指摘していない。",
+   "decision": "認める",
+   "judge_reason": "G-3 は深さをどこから数えるかを定めておらず、対象のファイルが参照する rules.md の D-1 は起点を検査する範囲のルートとしているので、docs/sources/standards から 2 段で mechanical/gps/ と同じとする記述には、参照された資料に根拠がある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "standards — 規則とガイドの分け方と、購入が必要な規格の一覧",
+    "rule": "G-1",
+    "basis": "G-1 は「1 ファイルに一つの主題を書く」とする。F-3 も「1つのファイルには、1つの主題を書く」とする。この標題は、ディレクトリーの分け方と購入が必要な規格の一覧という二つの主題を並べている。一覧そのものは purchase.md にある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-14"
+   },
+   "reason": "この標題は、2 回目の指摘 2-10（Ⅲ-2-オ：標題と見出しを呼応させる）への反論が却下されたので、見出し「購入が必要な規格の一覧」と呼応させるために直したものである。ジャッジは、標題に二つの主題を入れた neuralware/README.md を、標題と見出しが呼応する例として挙げた。このファイルの主題は、標準の置き場 standards/ の案内という一つである。購入が必要な規格の一覧の節は、置き場にあるファイル purchase.md を案内する節で、一覧そのものは purchase.md にある。標題を元に戻すと、指摘 2-10 に再び当たる。",
+   "decision": "認める",
+   "judge_reason": "G-1 はファイルの主題の数を問うルールであり、このファイルの本文は standards/ の置き場の案内という一つの主題で、「購入が必要な規格の一覧」の節は一覧そのものを持たず置き場にある purchase.md を案内するだけであること（指摘の根拠も一覧は purchase.md にあると認めている）と、標題に二つの語句を並べた形は neuralware/README.md と同じく見出しとの呼応のためであることから、標題が二つの語句を並べていても、ファイルが二つの主題を書いているとはいえない。"
+  }
+ ]
+}

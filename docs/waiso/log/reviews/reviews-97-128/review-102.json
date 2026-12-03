@@ -1,0 +1,187 @@
+{
+ "review": 102,
+ "owner": "和訳-1",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/iso-128-1/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-1/3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-1/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-1/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-1/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/3.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/3.3.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/3.4.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-2/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/3.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/3.3.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-3/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-100/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-100/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-128-100/toc.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3.1 と 3.2 の定義に関わらず",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異字同訓の漢字を使い分ける。「関わる」は関係する意味の訓で、regardless of の意味の「かかわらず」には当たらない（ISO 128-3 3.1 の注記 1）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "3.1 と 3.2 の定義に関わらず",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異字同訓の漢字を使い分ける。「関わる」は関係する意味の訓で、regardless of の意味の「かかわらず」には当たらない（ISO 128-3 3.2 の注記 1）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "さらに、この規格は、技術ドキュメントでの引出線と参照線及びその構成要素の表し方と、引出線の上又は引出線の端に指示を配置するための一般的な規則を規定する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「一般的な規則」が「表し方」にも係るのかが分からない。また、原文の in technical documents は指示の配置にも係るが、訳文では「技術ドキュメントでの」が引出線と参照線にだけ係るように読める。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "さらに、この規格は、技術ドキュメントでの引出線と参照線及びその構成要素の表し方と、引出線の上又は引出線の端に指示を配置するための一般的な規則を規定する。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "50～60字ほどになってきたら読みにくくなっていないか意識するとよい。（約 80 字の一文で、二つの規定の対象を一つの文に詰めている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規格は、製図（例えば、線図、平面図、地図）で使う線の種類、その呼び方及び構成と、線を描くための一般的な規則を定める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（線の種類、呼び方、構成、規則の四つを一文に並べている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "端の形が丸又は角で、任意の形（例えば、直線、曲線）で表し、長さと幅を持つ、連続した図形のオブジェクト。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。（「角で」「表し」と中止法を続け、「表し」の主体も分からない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "長さが幅より長い、一つ以上の図形の基本要素（3.1）の集まり。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「長さが幅より長い」が「図形の基本要素」と「集まり」のどちらに係るかが分からない。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一般的な規則を二つ規定する",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（原文は specifies general rules for ... as well as for ... で、規則の数を定めていない。「二つ」は原文にない語句で、規則が 2 個だけと読める。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 128-1 1 適用範囲\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「適用範囲」なのに、ファイルに「翻訳の手順」「準備」「翻訳」という、標題と関係しない見出しがある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "技術ドキュメントでの引出線と参照線について、一般的な規則を二つ規定する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は二つの事柄についての規則（general rules for ... as well as for ...）を述べており、規則の数を「二つ」と限っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO 128-1 1 適用範囲\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「適用範囲」なのに、ファイルに「翻訳の手順」「準備」「翻訳」という、標題と関係しない見出しがある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-2"
+   },
+   "reason": "docs/md-ref/WAISO-JP/iso-128-1/1.qmd には、見出しが「### 1 適用範囲」の一つしかない。「翻訳の手順」「準備」「翻訳」という見出しは、このファイルにも、ほかの訳文のファイルにもない。指摘の箇所が訳文に存在しないので、直す対象がない。",
+   "decision": "認める",
+   "judge_reason": "対象の 1.qmd にある見出しは標題と合う「### 1 適用範囲」だけで、指摘が挙げた「翻訳の手順」「準備」「翻訳」という見出しはこのファイルにもほかの訳文にもないので、Ⅲ-2-オ に反する箇所はない。"
+  }
+ ]
+}

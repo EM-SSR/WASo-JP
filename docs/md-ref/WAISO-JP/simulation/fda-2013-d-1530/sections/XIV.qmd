@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2013-D-1530 XIV. 結論"
+---
+
+<!-- id: XIV | standard: FDA-2013-D-1530 | kind: body | words: 22 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 113–114 -->
+
+### XIV. 結論
+
+CM&S の研究の全体の結論と、規制上の目的を達成したかどうかを明記することが望ましい。

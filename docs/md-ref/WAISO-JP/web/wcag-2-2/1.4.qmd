@@ -1,0 +1,9 @@
+---
+pagetitle: "WCAG 2.2 1.4 判別可能"
+---
+
+<!-- id: 1.4 | standard: WCAG 2.2 | kind: body | words: 18 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-1.md 行 161–163 -->
+
+## ガイドライン 1.4 判別可能
+
+前景と背景を分けることなどにより、ユーザーがコンテンツを見やすく、聞きやすくする。

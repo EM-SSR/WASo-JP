@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-125 3.7 グループ"
+---
+
+<!-- id: 3.7 | standard: ISO 9241-125 | kind: terms | words: 21 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 157–163 -->
+
+**3.7**
+
+**グループ**
+
+意味的に関係し、知覚的に区別できる、情報項目又はユーザーインターフェース要素の集合。
+
+（出典：ISO 9241-112:2017 の 3.14）

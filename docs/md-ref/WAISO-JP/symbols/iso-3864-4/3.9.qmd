@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.9 非常時点灯形安全標識"
+---
+
+<!-- id: 3.9 | standard: ISO 3864-4 | kind: terms | words: 23 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 149–153 -->
+
+**3.9**
+
+**非常時点灯形安全標識**
+
+通常の照明への電源の供給が止まったときだけ、内蔵のランプが点灯する標識。

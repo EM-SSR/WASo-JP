@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (51) 非個人データ"
+---
+
+<!-- id: article-3-51 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 20 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 35–35 -->
+
+- (51) 「非個人データ」とは、規則 (EU) 2016/679 の第 4 条 (1) 号で定義する個人データ以外のデータをいう。

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.12 リスト"
+---
+
+<!-- id: 3.1.12 | standard: ISO 29845 | kind: terms | words: 13 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 101–103 -->
+
+### 3.1.12
+
+**リスト**
+
+情報を列と行で示すドキュメント。

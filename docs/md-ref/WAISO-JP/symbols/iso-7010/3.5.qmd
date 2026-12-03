@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7010 3.5 補助標識"
+---
+
+<!-- id: 3.5 | standard: ISO 7010 | kind: terms | words: 21 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 93–97 -->
+
+**3.5**
+
+**補助標識**
+
+ほかの標識を補助し、追加の説明を与えることを主な目的とする標識。

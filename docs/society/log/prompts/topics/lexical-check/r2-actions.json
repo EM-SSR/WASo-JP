@@ -1,0 +1,156 @@
+[
+ {
+  "unit": "prompts/topics/lexical-check",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ジャーゴンかどうかを数値で判定する方法を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check",
+  "rule": "基-2-(1)-ウ",
+  "quote": "語や文脈の珍しさを測る仕組み（関数か機械学習モデル）のうち、ローカルで動くものを探す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check",
+  "rule": "基-2-(1)-ウ",
+  "quote": "語の珍しさと難しさを測る次の三つの方法では",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "docs/society/prompts/topics/lexical-check.md#手掛かり",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "国立国語研究所の「外来語」言い換え提案と「病院の言葉」を分かりやすくする提案",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "docs/society/prompts/topics/lexical-check.md#手掛かり",
+  "rule": "Ⅰ-4-エ",
+  "quote": "（2024 年、日本語を含む10言語）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "docs/society/prompts/topics/lexical-check.md#調べる問い",
+  "rule": "Ⅰ-2",
+  "quote": "条件付きエントロピー",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "校正者が指摘に足す構成が当たる。この構成で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅱ-3-ア",
+  "quote": "Complex Word Identification（CWI、文中の難しい語を見付ける課題）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check",
+  "rule": "Ⅲ-2-ア",
+  "quote": "禁止する語と言い回し、ジャーゴンを検出する方法の調査",
+  "action": "反論",
+  "decision": "却下"
+ },
+ {
+  "unit": "prompts/topics/lexical-check/担当する要件",
+  "rule": "Ⅲ-3-キ",
+  "quote": "全体の指示書（docs/society/prompts/surveyor.md）の「スキルの要件」のうち",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/担当する要件",
+  "rule": "Ⅲ-3-シ",
+  "quote": "校正者が近くの語のつながりを読んで、ジャーゴンを指摘する方法を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-サ",
+  "quote": "外来語と、それを直訳した語との頻度の比は、この検出に使えるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-ア",
+  "quote": "禁止する語と言い回しを、一覧と置き換えの表で検出する方法（制御言語のチェッカー、textlint、prh）では、適合率と再現率はどの程度か。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "（制御言語のチェッカー、textlint、prh）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-オ",
+  "quote": "違反の指摘を加える読み方：ルールベースのチェックが見逃した違反を、校正者が指摘に足す構成が当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-イ",
+  "quote": "この構成で、再現率はどれだけ上がり、誤検出はどれだけ増えるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-オ",
+  "quote": "禁止する語を一覧に加える読み方：校正者が一覧に項目を足す運用が当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "頻度と親密度の表：現代日本語書き言葉均衡コーパス（BCCWJ）の語彙表、日本語教育語彙表、単語親密度（語にどの程度なじみがあるかを、人が評定した値）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-イ",
+  "quote": "$w_t$ は文の $t$ 番目の語、$w_{<t}$ はその前の語の列である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "検閲の対象（通信、管理システムへの記載、ユーザーのチャットへのメッセージ）の全てに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-オ",
+  "quote": "語の珍しさの値は、人の判定でジャーゴンとされた語に、どの程度一致するか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-シ",
+  "quote": "次の節で扱った研究は、ファイル名と節を示して参照する。",
+  "action": "修正",
+  "decision": null
+ }
+]

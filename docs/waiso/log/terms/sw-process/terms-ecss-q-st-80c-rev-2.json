@@ -1,0 +1,626 @@
+[
+ {
+  "en": "Change log",
+  "ja": "変更履歴",
+  "unit": "toc"
+ },
+ {
+  "en": "Nomenclature",
+  "ja": "用語の使い方",
+  "unit": "toc"
+ },
+ {
+  "en": "critical item",
+  "ja": "クリティカル品目",
+  "unit": "toc"
+ },
+ {
+  "en": "alert",
+  "ja": "アラート",
+  "unit": "toc"
+ },
+ {
+  "en": "nonconformance",
+  "ja": "不適合",
+  "unit": "toc"
+ },
+ {
+  "en": "exportability",
+  "ja": "輸出の可否",
+  "unit": "toc"
+ },
+ {
+  "en": "metrication",
+  "ja": "メトリクスの適用",
+  "unit": "toc"
+ },
+ {
+  "en": "software maturity",
+  "ja": "ソフトウェアの成熟度",
+  "unit": "toc"
+ },
+ {
+  "en": "programmable device",
+  "ja": "プログラム可能なデバイス",
+  "unit": "toc"
+ },
+ {
+  "en": "marking",
+  "ja": "表示",
+  "unit": "toc"
+ },
+ {
+  "en": "expected response",
+  "ja": "期待される応答",
+  "unit": "toc"
+ },
+ {
+  "en": "special remarks",
+  "ja": "特記事項",
+  "unit": "toc"
+ },
+ {
+  "en": "applicability matrix",
+  "ja": "適用性のマトリックス",
+  "unit": "toc"
+ },
+ {
+  "en": "document requirements list (DRL)",
+  "ja": "ドキュメント要件リスト（DRL）",
+  "unit": "toc"
+ },
+ {
+  "en": "Annex",
+  "ja": "附属書",
+  "unit": "toc"
+ },
+ {
+  "en": "informative",
+  "ja": "参考",
+  "unit": "toc"
+ },
+ {
+  "en": "normative",
+  "ja": "規定",
+  "unit": "toc"
+ },
+ {
+  "en": "process assurance",
+  "ja": "プロセスのアシュアランス",
+  "unit": "toc"
+ },
+ {
+  "en": "dependability",
+  "ja": "ディペンダビリティー",
+  "unit": "6.2.2"
+ },
+ {
+  "en": "software dependability and safety analysis",
+  "ja": "ソフトウェアのディペンダビリティーと安全性の解析",
+  "unit": "6.2.2.2"
+ },
+ {
+  "en": "criticality classification",
+  "ja": "重要度の分類",
+  "unit": "6.2.2.1"
+ },
+ {
+  "en": "severity",
+  "ja": "重大さ",
+  "unit": "6.2.2.1"
+ },
+ {
+  "en": "expected output",
+  "ja": "期待される出力",
+  "unit": "6.2.2.1"
+ },
+ {
+  "en": "failure mode",
+  "ja": "故障モード",
+  "unit": "6.2.2.7"
+ },
+ {
+  "en": "failure modes and effects analysis",
+  "ja": "故障モード影響解析",
+  "unit": "6.2.2.3"
+ },
+ {
+  "en": "fault tree analysis",
+  "ja": "フォールトツリー解析",
+  "unit": "6.2.2.3"
+ },
+ {
+  "en": "common cause failure analysis",
+  "ja": "共通原因故障解析",
+  "unit": "6.2.2.3"
+ },
+ {
+  "en": "hardware inhibit",
+  "ja": "ハードウェアのインヒビット",
+  "unit": "6.2.2.7"
+ },
+ {
+  "en": "hardware-software interaction analysis",
+  "ja": "ハードウェアとソフトウェアの相互作用解析",
+  "unit": "6.2.2.8"
+ },
+ {
+  "en": "failure propagation",
+  "ja": "故障の伝搬",
+  "unit": "6.2.2.10"
+ },
+ {
+  "en": "shared resources",
+  "ja": "共有の資源",
+  "unit": "6.2.2.10"
+ },
+ {
+  "en": "segregation and partitioning",
+  "ja": "セグリゲーションとパーティショニング",
+  "unit": "6.2.2.10"
+ },
+ {
+  "en": "compensating provision",
+  "ja": "補償手段",
+  "unit": "d-1"
+ },
+ {
+  "en": "category I functions",
+  "ja": "カテゴリー I の機能",
+  "unit": "d-1"
+ },
+ {
+  "en": "operational procedure",
+  "ja": "運用の手順",
+  "unit": "d-1"
+ },
+ {
+  "en": "space system",
+  "ja": "宇宙システム",
+  "unit": "1"
+ },
+ {
+  "en": "spacecraft",
+  "ja": "宇宙機",
+  "unit": "1"
+ },
+ {
+  "en": "launcher",
+  "ja": "打ち上げ機",
+  "unit": "1"
+ },
+ {
+  "en": "payload",
+  "ja": "ペイロード",
+  "unit": "1"
+ },
+ {
+  "en": "business agreement",
+  "ja": "業務の合意",
+  "unit": "1"
+ },
+ {
+  "en": "non-deliverable software",
+  "ja": "引き渡さないソフトウェア",
+  "unit": "1"
+ },
+ {
+  "en": "security sensitivity",
+  "ja": "セキュリティーの機微性",
+  "unit": "3.1"
+ },
+ {
+  "en": "defensive programming",
+  "ja": "防御的プログラミング",
+  "unit": "3.2.9"
+ },
+ {
+  "en": "process assessment",
+  "ja": "プロセスアセスメント",
+  "unit": "3.2.4"
+ },
+ {
+  "en": "evidence of use",
+  "ja": "使用の実績を示す証拠",
+  "unit": "3.2.7"
+ },
+ {
+  "en": "freeware",
+  "ja": "フリーウェア",
+  "unit": "3.2.10"
+ },
+ {
+  "en": "open source software",
+  "ja": "オープンソースソフトウェア",
+  "unit": "3.2.10"
+ },
+ {
+  "en": "processing core",
+  "ja": "処理コア",
+  "unit": "3.2.17"
+ },
+ {
+  "en": "virtual machine",
+  "ja": "仮想マシン",
+  "unit": "3.2.17"
+ },
+ {
+  "en": "interpreter",
+  "ja": "インタープリター",
+  "unit": "3.2.17"
+ },
+ {
+  "en": "emulator",
+  "ja": "エミュレーター",
+  "unit": "3.2.17"
+ },
+ {
+  "en": "sub-characteristic",
+  "ja": "副特性",
+  "unit": "3.2.18"
+ },
+ {
+  "en": "state machine",
+  "ja": "状態機械",
+  "unit": "3.2.23"
+ },
+ {
+  "en": "designer",
+  "ja": "設計者",
+  "unit": "3.2.39"
+ },
+ {
+  "en": "development standards",
+  "ja": "開発標準",
+  "unit": "3.2.39"
+ },
+ {
+  "en": "positive permission",
+  "ja": "肯定の許容",
+  "unit": "3.4"
+ },
+ {
+  "en": "negative permission",
+  "ja": "否定の許容",
+  "unit": "3.4"
+ },
+ {
+  "en": "descriptive text",
+  "ja": "記述の文",
+  "unit": "3.4"
+ },
+ {
+  "en": "acceptance review",
+  "ja": "受入れレビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "critical design review",
+  "ja": "クリティカル設計レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "detailed design review",
+  "ja": "詳細設計レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "preliminary design review",
+  "ja": "基本設計レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "preliminary requirement review",
+  "ja": "予備要件レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "qualification review",
+  "ja": "適格性確認レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "system requirements review",
+  "ja": "システム要件レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "operational readiness review",
+  "ja": "運用準備レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "test readiness review",
+  "ja": "テスト準備レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "software validation specification review",
+  "ja": "ソフトウェア妥当性確認仕様レビュー",
+  "unit": "3.3"
+ },
+ {
+  "en": "software review board",
+  "ja": "ソフトウェアレビュー委員会",
+  "unit": "3.3"
+ },
+ {
+  "en": "capability maturity model integration",
+  "ja": "能力成熟度モデル統合",
+  "unit": "3.3"
+ },
+ {
+  "en": "central processing unit",
+  "ja": "中央処理装置",
+  "unit": "3.3"
+ },
+ {
+  "en": "design definition file",
+  "ja": "設計定義ファイル",
+  "unit": "3.3"
+ },
+ {
+  "en": "design justification file",
+  "ja": "設計正当化ファイル",
+  "unit": "3.3"
+ },
+ {
+  "en": "document requirements definition",
+  "ja": "ドキュメント要件定義",
+  "unit": "3.3"
+ },
+ {
+  "en": "European Cooperation for Space Standardization",
+  "ja": "欧州宇宙標準化協力機構",
+  "unit": "3.3"
+ },
+ {
+  "en": "ground segment",
+  "ja": "地上セグメント",
+  "unit": "3.3"
+ },
+ {
+  "en": "human machine interface",
+  "ja": "ヒューマンマシンインターフェース",
+  "unit": "3.3"
+ },
+ {
+  "en": "interface control document",
+  "ja": "インターフェース管理ドキュメント",
+  "unit": "3.3"
+ },
+ {
+  "en": "interface requirements document",
+  "ja": "インターフェース要件ドキュメント",
+  "unit": "3.3"
+ },
+ {
+  "en": "independent software validation",
+  "ja": "独立したソフトウェアの妥当性確認",
+  "unit": "3.3"
+ },
+ {
+  "en": "independent software verification and validation",
+  "ja": "独立したソフトウェアの検証と妥当性確認",
+  "unit": "3.3"
+ },
+ {
+  "en": "management file",
+  "ja": "マネジメントファイル",
+  "unit": "3.3"
+ },
+ {
+  "en": "maintenance file",
+  "ja": "保守ファイル",
+  "unit": "3.3"
+ },
+ {
+  "en": "modified off-the-shelf",
+  "ja": "改修した市販品",
+  "unit": "3.3"
+ },
+ {
+  "en": "off-the-shelf",
+  "ja": "既製品",
+  "unit": "3.3"
+ },
+ {
+  "en": "on-board control procedure",
+  "ja": "搭載の制御手順",
+  "unit": "3.3"
+ },
+ {
+  "en": "operational plan",
+  "ja": "運用計画",
+  "unit": "3.3"
+ },
+ {
+  "en": "product assurance file",
+  "ja": "プロダクトアシュアランスファイル",
+  "unit": "3.3"
+ },
+ {
+  "en": "requirements baseline",
+  "ja": "要件ベースライン",
+  "unit": "3.3"
+ },
+ {
+  "en": "standard CMMI appraisal method for process improvement",
+  "ja": "プロセス改善のための標準 CMMI 評定手法",
+  "unit": "3.3"
+ },
+ {
+  "en": "software configuration management plan",
+  "ja": "ソフトウェア構成管理計画",
+  "unit": "3.3"
+ },
+ {
+  "en": "software design document",
+  "ja": "ソフトウェア設計ドキュメント",
+  "unit": "3.3"
+ },
+ {
+  "en": "software development environment",
+  "ja": "ソフトウェア開発環境",
+  "unit": "3.3"
+ },
+ {
+  "en": "security operations",
+  "ja": "セキュリティー運用",
+  "unit": "3.3"
+ },
+ {
+  "en": "security file",
+  "ja": "セキュリティーファイル",
+  "unit": "3.3"
+ },
+ {
+  "en": "software operation support",
+  "ja": "ソフトウェアの運用支援",
+  "unit": "3.3"
+ },
+ {
+  "en": "software product assurance milestone report",
+  "ja": "ソフトウェアプロダクトアシュアランスのマイルストーン報告",
+  "unit": "3.3"
+ },
+ {
+  "en": "software product assurance plan",
+  "ja": "ソフトウェアプロダクトアシュアランス計画",
+  "unit": "3.3"
+ },
+ {
+  "en": "software problem report",
+  "ja": "ソフトウェアの問題の報告",
+  "unit": "3.3"
+ },
+ {
+  "en": "software security management plan",
+  "ja": "ソフトウェアセキュリティーマネジメント計画",
+  "unit": "3.3"
+ },
+ {
+  "en": "technical specification",
+  "ja": "技術仕様",
+  "unit": "3.3"
+ },
+ {
+  "en": "conformance",
+  "ja": "従い",
+  "unit": "1",
+  "exception": true,
+  "reason": "in conformance with ECSS-S-ST-00 は、ECSS-S-ST-00 に従ってテーラリングすることを表す。性質としての「適合性」でなく、動詞の句で訳した"
+ },
+ {
+  "en": "software product",
+  "ja": "ソフトウェアプロダクトアシュアランス",
+  "unit": "1",
+  "exception": true,
+  "reason": "software product assurance の行の訳語「ソフトウェアプロダクトアシュアランス」で訳した。software product の行は、この複合語の一部に当たった"
+ },
+ {
+  "en": "sensitivity",
+  "ja": "機微性",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "security sensitivity（ECSS-E-ST-80 の用語）の一部に当たった。ソフトウェアがセキュリティーの面で守るべき度合いを指し、入力の変化に対する出力の変化を指す「感度」とは別の概念である"
+ },
+ {
+  "en": "sensitivity",
+  "ja": "機微性",
+  "unit": "toc",
+  "exception": true,
+  "reason": "目次 5.4.5 の Security sensitivity に当たった。3.1 と同じく、「感度」とは別の概念である"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "3.2.2",
+  "exception": true,
+  "reason": "source code（ソースコード）の一部に当たった。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "3.2.10",
+  "exception": true,
+  "reason": "open source software（オープンソースソフトウェア）の一部に当たった。「出典」の行とは別の概念である"
+ },
+ {
+  "en": "source",
+  "ja": "源",
+  "unit": "3.2.38",
+  "exception": true,
+  "reason": "threat source（脅威の源）に当たった。脅威を生むもとを指し、「出典」の行とは別の概念である"
+ },
+ {
+  "en": "product",
+  "ja": "作業成果物",
+  "unit": "3.2.22",
+  "exception": true,
+  "reason": "work product の行の訳語「作業成果物」で訳した。product の行は、この複合語の一部に当たった"
+ },
+ {
+  "en": "condition",
+  "ja": "状態",
+  "unit": "3.2.27",
+  "exception": true,
+  "reason": "condition of a software product は、ソフトウェア製品の状態を指す。要件に付ける「条件」やブール式の「条件」とは別の概念である。用語集の software problem の行の注記も「ソフトウェア製品の状態」と書く"
+ },
+ {
+  "en": "product",
+  "ja": "ソフトウェアプロダクトアシュアランス",
+  "unit": "3.2.28",
+  "exception": true,
+  "reason": "software product assurance の行の訳語「ソフトウェアプロダクトアシュアランス」で訳した。software product の行は、この複合語の一部に当たった"
+ },
+ {
+  "en": "software product",
+  "ja": "ソフトウェアプロダクトアシュアランス",
+  "unit": "3.2.28",
+  "exception": true,
+  "reason": "software product assurance の行の訳語「ソフトウェアプロダクトアシュアランス」で訳した。software product の行は、この複合語の一部に当たった"
+ },
+ {
+  "en": "conformance",
+  "ja": "適合する",
+  "unit": "3.2.4",
+  "exception": true,
+  "reason": "in conformance with ISO/IEC 15504 は、プロセスアセスメントが ISO/IEC 15504 に適合することを表す。性質としての「適合性」でなく、動詞の句で訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "国際標準化機構",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "International Organization for Standardization の一部に当たった。用語集の organization の行の注記のとおり、機関の日本語の名前で訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "throughout this document と in this document の this document は、この規格自体を指す。用語集の this document（規格）の行の訳語「この規格」で訳した"
+ },
+ {
+  "en": "product",
+  "ja": "ソフトウェアプロダクトアシュアランス",
+  "unit": "6.2.2.10",
+  "exception": true,
+  "reason": "software product assurance の行の訳語「ソフトウェアプロダクトアシュアランス」で訳した。software product の行は、この複合語の一部に当たった"
+ },
+ {
+  "en": "software product",
+  "ja": "ソフトウェアプロダクトアシュアランス",
+  "unit": "6.2.2.10",
+  "exception": true,
+  "reason": "software product assurance の行の訳語「ソフトウェアプロダクトアシュアランス」で訳した。software product の行は、この複合語の一部に当たった"
+ },
+ {
+  "en": "introduction",
+  "ja": "導入",
+  "unit": "6.2.2.7",
+  "exception": true,
+  "reason": "introduction of hardware inhibits は、ハードウェアのインヒビットを導入することを指す。規格の箇条の見出しの「序文」とは別の概念である"
+ }
+]

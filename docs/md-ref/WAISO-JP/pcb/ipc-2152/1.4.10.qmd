@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.10 許容電流"
+---
+
+<!-- id: 1.4.10 | standard: IPC-2152 | kind: terms | words: 29 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 548–550 -->
+
+### 1.4.10 許容電流
+
+製品の電気的特性又は機械的特性に許容できない劣化を起こさずに、導体に連続して流すことが可能な最大の電流。

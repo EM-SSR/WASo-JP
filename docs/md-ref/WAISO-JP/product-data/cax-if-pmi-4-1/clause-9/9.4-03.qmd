@@ -1,0 +1,111 @@
+---
+pagetitle: "CAx-IF PMI 4.1 9.4 保存ビュー（3）"
+---
+
+<!-- id: 9.4#03 | standard: CAx-IF PMI 4.1 | kind: body | words: 1144 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2847–2977 -->
+
+**9.4.2.3 保存ビューでのアセンブリーの構成部品の見た目の変更** 上の箇条は、単一の部品のシナリオと、アセンブリーの全体を表示するときのアセンブリーのシナリオを記述した。図 96 で draughting_model にマッピングした shape_representation が、アセンブリーのものであることがある。このときは、STEP の通常の規約に従い、下位のアセンブリーと構成部品を表す、それ以降の全ての shape_representation も draughting_model にマッピングする（つまり、表示する）。
+
+大きなアセンブリーでは、特定の保存ビューで、一部の構成部品だけを表示すること、又は一部の構成部品の見た目を変えることが、有意義な場合がある。例えば、ギアボックスのアセンブリーでは、ケースを隠し、一部のギアを半透明で表示したいことがある。これによって、文脈を示しながら、注目する部品をはっきり見せる。さらに、このビューでは、ギアの一つを通常と違う色で表示して、特に注意を引くことも可能である。
+
+これは、「モデルのスタイル設定と構成の推奨手順」の箇条 5 が記述する「アセンブリーの構成部品のインスタンスのスタイル設定」の方法で実現する。
+
+保存ビューでアセンブリーの特定の構成部品の見た目を変えるには、最初の段階として、図 96 に示すとおり、アセンブリーの全体を保存ビューにマッピングする。次に、隠す構成部品と、元の定義と違う方法でスタイルを設定する構成部品を選ぶ。その構成部品ごとに、context_dependent_over_riding_styled_item（CDORSI）のインスタンスを一つ作り、次のように設定する。
+
+**属性／name／styles／item／over_ridden_style／style_context**
+
+**値**
+
+**（推奨はない）**
+
+**NULL のスタイル（見えなくするとき）、又はこの保存ビューの文脈での新しいスタイル（違う色か半透明、又はその両方）。詳しくは、「モデルのスタイル設定と構成の推奨手順」を参照する。**
+
+**違う方法で表示する構成部品か要素。representation（又は shape_representation）の全体のことも、特定の representation_item のこともある。**
+
+**図 96 と図 97 に示した styled_item**
+
+**形状のアセンブリーの構造に沿った経路。なお、この経路は、それぞれの表現ではなく、表現の間の関係を挙げる。経路は、最上位の shape_representation を draughting_model にマッピングする mapped_item から始まり、representation_relationship をたどって、対象の構成部品まで下りる。**
+
+**表 19：CDORSI の属性の値**
+
+なお、CDORSI は、この特定の保存ビューを定める draughting_model に、その項目として含めなければならない。全体の draughting_model が CDORSI を含むと、定めたスタイルが全ての保存ビューに影響する。
+
+なお、この実装は、現在、CDORSI.WR1 に反している。CDORSI.WR1 は、「representation_item は一つだけでなければならない。又は、全ての style_context は mapped_item でなければならない。又は、全ての style_context は representation_relationship でなければならない」という制限を課す。これは、既知の問題である。
+
+**Part 21 の例**
+
+`#1289=(GEOMETRIC_REPRESENTATION_CONTEXT(3)GLOBAL_UNIT_ASSIGNED_CONT EXT((#1308,#1725,#1977))REPRESENTATION_CONTEXT('MASTER','3D'));`
+
+`#1939=(REPRESENTATION_RELATIONSHIP('#1149','l-bracket-assembly`
+
+`:`
+
+`nut-bolt-assembly',#1971,#1972)`
+
+`REPRESENTATION_RELATIONSHIP_WITH_TRANSFORMATION(#2346) SHAPE_REPRESENTATION_RELATIONSHIP());`
+
+`#1947=(REPRESENTATION_RELATIONSHIP('#2000','MASTER : assembly',#1972,#1976) REPRESENTATION_RELATIONSHIP_WITH_TRANSFORMATION(#2354) SHAPE_REPRESENTATION_RELATIONSHIP());`
+
+`l-bracket-`
+
+`#1971=SHAPE_REPRESENTATION('#1106',(#99,#89,#98),#1286);`
+
+`#1972=SHAPE_REPRESENTATION('#1147',(#103,#79,#100,#101,#102),#1287) ;`
+
+`#1976=SHAPE_REPRESENTATION('#1997',(#61,#104,#124,#125,#135,#2182), #1289);`
+
+`#2180=DRAUGHTING_MODEL('Styled Model 1',(#2184,#2181,#2186,#2189, #2192,#2195,#2211),#1289);`
+
+`#2181=MAPPED_ITEM('',#2342,#2182);`
+
+`#2182=AXIS2_PLACEMENT_3D('',#2183,$,$);`
+
+`#2183=CARTESIAN_POINT('',(0.0,0.0,0.0));`
+
+`#2184=STYLED_ITEM('',(#2185),#2181);`
+
+`#2185=PRESENTATION_STYLE_ASSIGNMENT((NULL_STYLE(.NULL.)));`
+
+`#2189=CONTEXT_DEPENDENT_OVER_RIDING_STYLED_ITEM('',(#2190),#1971, #2184,(#2181,#1947,#1939));`
+
+`#2190=PRESENTATION_STYLE_ASSIGNMENT((NULL_STYLE(.NULL.)));`
+
+`#2191=INVISIBILITY((#2189));`
+
+`#2195=CAMERA_MODEL_D3('Saved View 1',#2196,#2200);`
+
+**図 97：保存ビューで、アセンブリーにある構成部品一つについて表示スタイルを変える方法**
+
+**9.4.2.4 入れ子のアセンブリーの保存ビューでの構成部品の見た目の変更** この機能は、次の三つの方法を組み合わせる。一つ目は、アセンブリーの PMI（箇条 9.3.4 を参照）である。二つ目は、保存ビューでのアセンブリーの構成部品の見た目の変更（箇条 9.4.2.3 を参照）である。三つ目は、外部の要素の参照（External Element References、EER）である。外部の要素の参照の詳細は、「External Element References Document（Rev. 3.2、2012 年 10 月 12 日付け）」にある。このドキュメントは、CAx-IF の会員の領域の「Information on Round 31J of Testing」から入手が可能である。
+
+課題は、次の点にある。保存ビューは、上位のアセンブリーのノードの文脈で定めなければならない。一方、ビューで隠す構成部品の shape_representation（図 97 の下の端を参照）は、別のファイルにある。
+
+元の EER の方法は、製品のアセンブリーだけで働くように設計した。この方法は、外部のファイルで定めた部品を表すために product_definition_reference（PDR）を導入し、PDR を next_assembly_usage_occurrence（NAUO）のインスタンスでつないだ。最後に、multi_level_reference_designator（MLRD）を使って、相対的なルートノードから対象のリーフノードまでの経路を定めた。実際のアセンブリーの構造は、引き続き、アセンブリーを構成する個々のファイルで定める。相対的なルートノードのファイルに作る「並行した」構造は、「たどり方の指示」を与える目的だけに使う。
+
+AP242 の第 2 版の国際規格案（Draft International Standard、DIS）は、同じ原則に従って、この機能を形状のアセンブリーに広げる。新しいエンティティーの型 representation_reference と、その下位の型 shape_representation_reference が、PDR に当たる。これらは、representation_relationship（SRR）のインスタンスでつなぐ。なお、ここでは変換は必要ない。この構造も、たどる目的だけに使うからである。変換を繰り返すと冗長になり、その結果、不整合のリスクが生じる。図 97 に示すとおり、MLRD の役割は CDORSI が引き継ぐ。
+
+ここでの難点は、次のとおりである。構成部品の shape_representation と、中間のアセンブリーのノードは、外部のファイルにある。そのため、保存ビューの定義を持つルートのファイルでは、これらを SRR のインスタンスとして表す。CDORSI が style_context のリストに SRR を含められるよう、styled_item_target の SELECT 型を拡張する必要があった。
+
+下に含めた図は、入れ子のシナリオのために図 97 を拡張する。この図は、形状のアセンブリーの「たどるための構造」を、ルートのファイルにどう含めるかを示す。また、CDORSI がこの構造をどう使うかも示す。CDORSI は、この構造と、対象の shape_representation への最終的な EER を使って、この構成部品のインスタンスを見えないものとして宣言する。
+
+EER の一般的な設定は、EER のドキュメントの改訂版 3.2 の定義に従わなければならない。
+
+**図 98：入れ子のアセンブリーの構成部品の表示スタイルの変更**
+
+**9.4.2.5 表示するアノテーションの定義** 保存ビューを定める主な要素の二つ目は、どのアノテーション（PMI と「通常の」3D テキストの両方）を表示しなければならないかである。これは、表示したいアノテーションの要素、つまり次のものの対応するインスタンスを、draughting_model の項目の集合に含めることで行う。
+
+- draughting_callout（又はその下位の型）
+
+- annotation_plane
+
+なお、draughting_callout を含めると、個々のアノテーションを含めることになる。一方、annotation_plane を含めると、定義により（9.3.3.2 を参照）、その平面に関連付けた全てのアノテーションを含めることになる。
+
+なお、一部のシステムには、定めた集合に項目が属するかどうかを、レイヤーの割当てと、そのレイヤーの表示の切替えで管理する仕組みがある。この仕組みは、個々の要素を管理する代わりに使う。この推奨手順は、この方法を詳しくは記述しない（少なくとも、今のところは）。それでも、相互運用性を確保するために、次の推奨を示す。
+
+- 各レイヤーは、presentation_layer_assignment のインスタンスで表さなければならない。このインスタンスは、それぞれの名前を持ち、項目の集合で、割り当てたアノテーションを参照する。
+
+- 選んだ集合で、どのレイヤーを表示するかを管理する context_dependent_invisibility は、表示の文脈として draughting_model を参照する。
+
+- 実際に表示するアノテーションの集合は、全てのレイヤーの割当てと見え方の定義を組み合わせた結果である。上で述べたとおり、この集合も、draughting_model の項目の集合に含めなければならない。
+
+これによって、インポートする全てのシステムは、表示する情報への直接のアクセスが可能になる。同時に、STEP のファイルは、レイヤーの定義を使うシステムのために、その定義を保つ。

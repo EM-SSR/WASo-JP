@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 9241-11 3.1.12 有効さ"
+---
+
+<!-- id: 3.1.12 | standard: ISO 9241-11 | kind: terms | words: 11 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 129–133 -->
+
+**3.1.12**
+
+**有効さ**
+
+指定した目標をユーザーが達成する正確さと完全さ。

@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-210 3.2 利用状況"
+---
+
+<!-- id: 3.2 | standard: ISO 9241-210 | kind: terms | words: 37 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 112–120 -->
+
+**3.2**
+
+**利用状況**
+
+ユーザー、目標とタスク、資源及び環境の組合せ。
+
+注記 1：利用状況の「環境」は、技術的、物理的、社会的、文化的及び組織的な環境を含む。
+
+（出典：ISO 9241-11:2018 の 3.1.15）

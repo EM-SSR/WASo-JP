@@ -1,0 +1,1605 @@
+[
+ {
+  "en": "contacts",
+  "ja": "連絡先",
+  "unit": "cover"
+ },
+ {
+  "en": "release",
+  "ja": "リリース",
+  "unit": "cover"
+ },
+ {
+  "en": "document history",
+  "ja": "ドキュメントの履歴",
+  "unit": "history"
+ },
+ {
+  "en": "internal review",
+  "ja": "内部のレビュー",
+  "unit": "history"
+ },
+ {
+  "en": "comprehensive PMI Rec.Pracs.",
+  "ja": "包括的な PMI の推奨手順",
+  "unit": "history"
+ },
+ {
+  "en": "model-based enterprise",
+  "ja": "3D モデルに基づく企業",
+  "unit": "1"
+ },
+ {
+  "en": "use case",
+  "ja": "ユースケース",
+  "unit": "1"
+ },
+ {
+  "en": "downstream applications",
+  "ja": "後の工程のアプリケーション",
+  "unit": "1"
+ },
+ {
+  "en": "line segment",
+  "ja": "線分",
+  "unit": "1"
+ },
+ {
+  "en": "circular arc",
+  "ja": "円弧",
+  "unit": "1"
+ },
+ {
+  "en": "viewer",
+  "ja": "ビューアー",
+  "unit": "1"
+ },
+ {
+  "en": "joint successor",
+  "ja": "共同の後継",
+  "unit": "1"
+ },
+ {
+  "en": "STEP processor",
+  "ja": "STEP のプロセッサー",
+  "unit": "3"
+ },
+ {
+  "en": "file header",
+  "ja": "ファイルのヘッダー",
+  "unit": "3"
+ },
+ {
+  "en": "Document Identification",
+  "ja": "ドキュメントの識別",
+  "unit": "3"
+ },
+ {
+  "en": "Fundamental Concepts",
+  "ja": "基本の概念",
+  "unit": "4"
+ },
+ {
+  "en": "Outline Characters",
+  "ja": "アウトラインの文字",
+  "unit": "4"
+ },
+ {
+  "en": "Filled Characters",
+  "ja": "塗り潰した文字",
+  "unit": "4"
+ },
+ {
+  "en": "Stroked Characters",
+  "ja": "ストロークの文字",
+  "unit": "4"
+ },
+ {
+  "en": "Geometric Elements",
+  "ja": "幾何要素",
+  "unit": "4"
+ },
+ {
+  "en": "leader line",
+  "ja": "引出線",
+  "unit": "4"
+ },
+ {
+  "en": "witness line",
+  "ja": "寸法補助線",
+  "unit": "4"
+ },
+ {
+  "en": "feature control frame",
+  "ja": "公差記入枠",
+  "unit": "4"
+ },
+ {
+  "en": "centerline",
+  "ja": "中心線",
+  "unit": "4"
+ },
+ {
+  "en": "Basic Polylines",
+  "ja": "基本のポリライン",
+  "unit": "4.1"
+ },
+ {
+  "en": "Filled Polylines",
+  "ja": "塗り潰したポリライン",
+  "unit": "4.1"
+ },
+ {
+  "en": "Compatibility Notes",
+  "ja": "互換性の注記",
+  "unit": "4.1"
+ },
+ {
+  "en": "Pre-Processor Recommendations",
+  "ja": "プリプロセッサーへの推奨",
+  "unit": "4.1"
+ },
+ {
+  "en": "Post-Processor Recommendations",
+  "ja": "ポストプロセッサーへの推奨",
+  "unit": "4.1"
+ },
+ {
+  "en": "user name",
+  "ja": "ユーザー名",
+  "unit": "4.1"
+ },
+ {
+  "en": "anchor",
+  "ja": "アンカー",
+  "unit": "4.1"
+ },
+ {
+  "en": "PMI feature",
+  "ja": "PMI のフィーチャー",
+  "unit": "4.1"
+ },
+ {
+  "en": "definition plane",
+  "ja": "定義平面",
+  "unit": "4.1"
+ },
+ {
+  "en": "inner point",
+  "ja": "内部の点",
+  "unit": "4.1"
+ },
+ {
+  "en": "outer boundary、inner boundary",
+  "ja": "外側の境界、内側の境界",
+  "unit": "4.1"
+ },
+ {
+  "en": "trimmed curve",
+  "ja": "トリムした曲線",
+  "unit": "4.1"
+ },
+ {
+  "en": "granularity",
+  "ja": "細かさ",
+  "unit": "4.1"
+ },
+ {
+  "en": "Graphic Annotation Subsets",
+  "ja": "図形のアノテーションの部分集合",
+  "unit": "4.2"
+ },
+ {
+  "en": "native model",
+  "ja": "ネイティブのモデル",
+  "unit": "4.2"
+ },
+ {
+  "en": "model tree",
+  "ja": "モデルツリー",
+  "unit": "4.2"
+ },
+ {
+  "en": "feature tree",
+  "ja": "フィーチャーツリー",
+  "unit": "4.3"
+ },
+ {
+  "en": "harmonized list",
+  "ja": "調和したリスト",
+  "unit": "4.3"
+ },
+ {
+  "en": "Styling",
+  "ja": "スタイル設定",
+  "unit": "4.4"
+ },
+ {
+  "en": "overriding style",
+  "ja": "上書きするスタイル",
+  "unit": "4.4"
+ },
+ {
+  "en": "layer",
+  "ja": "レイヤー",
+  "unit": "4.4"
+ },
+ {
+  "en": "interoperability",
+  "ja": "相互運用性",
+  "unit": "4.4"
+ },
+ {
+  "en": "complex entity",
+  "ja": "複合エンティティー",
+  "unit": "4.4"
+ },
+ {
+  "en": "Recommended Practices for Model Styling and Organization",
+  "ja": "モデルのスタイル設定と構成についての推奨手順",
+  "unit": "4.4"
+ },
+ {
+  "en": "Presentation Organization",
+  "ja": "表示の構成",
+  "unit": "5"
+ },
+ {
+  "en": "Global Draughting Model",
+  "ja": "全体の製図モデル",
+  "unit": "5.2"
+ },
+ {
+  "en": "Global Styling Container",
+  "ja": "全体のスタイル設定のコンテナー",
+  "unit": "5.2"
+ },
+ {
+  "en": "cross-highlighting",
+  "ja": "クロスハイライト",
+  "unit": "5.3"
+ },
+ {
+  "en": "business agreement",
+  "ja": "業務上の合意",
+  "unit": "5.3"
+ },
+ {
+  "en": "External Element References、EER",
+  "ja": "外部の要素の参照",
+  "unit": "5.3"
+ },
+ {
+  "en": "global rule",
+  "ja": "大域の規則",
+  "unit": "5.3"
+ },
+ {
+  "en": "magic string",
+  "ja": "特別な文字列",
+  "unit": "5.3"
+ },
+ {
+  "en": "derived attribute",
+  "ja": "誘導属性",
+  "unit": "5.3"
+ },
+ {
+  "en": "backward compatibility",
+  "ja": "後方互換性",
+  "unit": "5.3"
+ },
+ {
+  "en": "viewing orientation",
+  "ja": "ビューの向き",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "zoom factor",
+  "ja": "ズームの倍率",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "view point",
+  "ja": "視点",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "unit transformation",
+  "ja": "恒等変換",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "projection point",
+  "ja": "投影点",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "view reference system、VRS",
+  "ja": "ビューの参照系",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "view plane distance、VPD",
+  "ja": "ビューの平面の距離",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "aspect ratio",
+  "ja": "縦横比",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "toolkit",
+  "ja": "ツールキット",
+  "unit": "5.4#01"
+ },
+ {
+  "en": "Section View",
+  "ja": "断面ビュー",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "sectioning",
+  "ja": "セクショニング",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "clipping",
+  "ja": "クリッピング",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "hidden line and surface removal",
+  "ja": "隠線と隠面の消去",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "light source",
+  "ja": "光源",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "half space",
+  "ja": "半空間",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "union、intersection",
+  "ja": "和集合、共通部分",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "cardinality",
+  "ja": "多重度",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "cross-hatching",
+  "ja": "クロスハッチング",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "supertype",
+  "ja": "上位の型",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "International Standard、IS",
+  "ja": "国際規格",
+  "unit": "5.4#02"
+ },
+ {
+  "en": "List of Figures",
+  "ja": "図の一覧",
+  "unit": "toc"
+ },
+ {
+  "en": "List of Tables",
+  "ja": "表の一覧",
+  "unit": "toc"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "4.2",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "4",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "5.1",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "cover",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "history",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "history",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5.1",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5.3",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、定義平面、断面の平面）か、エンティティーの名前（annotation_plane、PLANE、view_plane_distance など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の organization は、表示の要素をアノテーション平面や保存ビューにまとめる構成か、推奨手順の題名（Model Styling and Organization）の構成を指し、組織（団体）の概念ではない。「構成」と訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "原文の organization は、表示の要素をアノテーション平面や保存ビューにまとめる構成か、推奨手順の題名（Model Styling and Organization）の構成を指し、組織（団体）の概念ではない。「構成」と訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "原文の organization は、表示の要素をアノテーション平面や保存ビューにまとめる構成か、推奨手順の題名（Model Styling and Organization）の構成を指し、組織（団体）の概念ではない。「構成」と訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "原文の organization は、表示の要素をアノテーション平面や保存ビューにまとめる構成か、推奨手順の題名（Model Styling and Organization）の構成を指し、組織（団体）の概念ではない。「構成」と訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "5",
+  "exception": true,
+  "reason": "原文の organization は、表示の要素をアノテーション平面や保存ビューにまとめる構成か、推奨手順の題名（Model Styling and Organization）の構成を指し、組織（団体）の概念ではない。「構成」と訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の organization は、表示の要素をアノテーション平面や保存ビューにまとめる構成か、推奨手順の題名（Model Styling and Organization）の構成を指し、組織（団体）の概念ではない。「構成」と訳した"
+ },
+ {
+  "en": "this document（document の行）",
+  "ja": "この推奨手順",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので「この推奨手順」と訳した。用語集の document の行の「ドキュメント」は、この箇所の訳文に入らない"
+ },
+ {
+  "en": "this document（document の行）",
+  "ja": "この推奨手順",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので「この推奨手順」と訳した。用語集の document の行の「ドキュメント」は、この箇所の訳文に入らない"
+ },
+ {
+  "en": "this document（document の行）",
+  "ja": "この推奨手順",
+  "unit": "5.2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので「この推奨手順」と訳した。用語集の document の行の「ドキュメント」は、この箇所の訳文に入らない"
+ },
+ {
+  "en": "this document（document の行）",
+  "ja": "この推奨手順",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので「この推奨手順」と訳した。用語集の document の行の「ドキュメント」は、この箇所の訳文に入らない"
+ },
+ {
+  "en": "this document（document の行）",
+  "ja": "この推奨手順",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので「この推奨手順」と訳した。用語集の document の行の「ドキュメント」は、この箇所の訳文に入らない"
+ },
+ {
+  "en": "this document（document の行）",
+  "ja": "この推奨手順",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので「この推奨手順」と訳した。用語集の document の行の「ドキュメント」は、この箇所の訳文に入らない"
+ },
+ {
+  "en": "segment",
+  "ja": "線分",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の line segments は幾何の線分を指す。用語集の segment の行の「セグメント」（ドキュメントの一部）とは概念が違うので、「線分」と訳した"
+ },
+ {
+  "en": "description",
+  "ja": "description",
+  "unit": "3",
+  "exception": true,
+  "reason": "エンティティーの属性の名前の description に当たった。属性の名前は英字のまま書いた"
+ },
+ {
+  "en": "polyline presentation",
+  "ja": "PMI Polyline Presentation",
+  "unit": "3",
+  "exception": true,
+  "reason": "STEP のファイルに書く ID の文字列（PMI Polyline Presentation）に当たった。文字列は英字のまま書いた"
+ },
+ {
+  "en": "polyline",
+  "ja": "Polyline",
+  "unit": "3",
+  "exception": true,
+  "reason": "STEP のファイルに書く ID の文字列（PMI Polyline Presentation）に当たった。文字列は英字のまま書いた"
+ },
+ {
+  "en": "presentation",
+  "ja": "Presentation",
+  "unit": "3",
+  "exception": true,
+  "reason": "STEP のファイルに書く ID の文字列（PMI Polyline Presentation）に当たった。文字列は英字のまま書いた"
+ },
+ {
+  "en": "datum",
+  "ja": "datum",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "Part 21 の例の中の文字列（'Simple Datum.1'、'datum'）に当たった。STEP のファイルの行なので、英字のまま書いた"
+ },
+ {
+  "en": "process",
+  "ja": "処理",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の process は、塗り潰す部分を決める処理を指し、ライフサイクルのプロセスではない。「処理」と訳した。pre-processor と post-processor は「プリプロセッサー」「ポストプロセッサー」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の support は、塗り潰したポリラインへの対応を指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "元のシステム",
+  "unit": "4.2",
+  "exception": true,
+  "reason": "原文の source system は、エクスポートの元の CAD システムを指し、用語の項目の出典ではない。「元のシステム」と訳した"
+ },
+ {
+  "en": "annotation",
+  "ja": "annotation",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "エンティティーの名前の annotation_fill_area に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "general",
+  "ja": "general",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（general tolerance、general dimension）に当たった。表 1 の名前は英字のまま書いた"
+ },
+ {
+  "en": "datum target",
+  "ja": "datum target",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（datum target）に当たった。表 1 の名前は英字のまま書いた"
+ },
+ {
+  "en": "weld symbol",
+  "ja": "weld symbol",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（weld symbol）に当たった。表 1 の名前は英字のまま書いた"
+ },
+ {
+  "en": "annotation_occurrence",
+  "ja": "ANNOTATION_OCCURRENCE",
+  "unit": "5.1",
+  "exception": true,
+  "reason": "Part 21 の例の中のエンティティーの名前 ANNOTATION_OCCURRENCE に当たった。STEP のファイルの行なので、原文と同じ大文字のまま書いた"
+ },
+ {
+  "en": "datum",
+  "ja": "datum",
+  "unit": "5.1",
+  "exception": true,
+  "reason": "Part 21 の例の中の文字列（'Simple Datum.1'）に当たった。STEP のファイルの行なので、英字のまま書いた"
+ },
+ {
+  "en": "uncertainty",
+  "ja": "uncertainty",
+  "unit": "5.3",
+  "exception": true,
+  "reason": "Part 21 の例の中のエンティティーの名前 GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT に当たった。STEP のファイルの行なので、英字のまま書いた"
+ },
+ {
+  "en": "revision",
+  "ja": "改訂",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "原文の revision は、Part 46 を改訂する作業を指し、ドキュメントの改訂版ではない。「改訂」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "mapping_source",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "エンティティーの属性の名前 mapping_source に当たった。属性の名前は英字のまま書いた"
+ },
+ {
+  "en": "volume",
+  "ja": "view_volume",
+  "unit": "5.4#01",
+  "exception": true,
+  "reason": "エンティティーの名前 view_volume と、Part 21 の例の VIEW_VOLUME に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "design",
+  "ja": "mechanical_design_and_draughting_relationship",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "エンティティーの名前 mechanical_design_and_draughting_relationship に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "source",
+  "ja": "camera_model_with_light_sources",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "エンティティーの名前 camera_model_with_light_sources に当たった。エンティティーの名前は英字のまま書き、本文の light sources は「光源」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "5.4#02",
+  "exception": true,
+  "reason": "原文の support は、AP やシステムが機能や型に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "centroid",
+  "ja": "centroid",
+  "unit": "toc",
+  "exception": true,
+  "reason": "検証用のプロパティーの名前の文字列（'poyline centroid'）に当たった。STEP のファイルに書く名前なので、英字のまま書いた"
+ },
+ {
+  "en": "LOTAR",
+  "ja": "LOTAR",
+  "unit": "toc",
+  "exception": true,
+  "reason": "プロジェクトの名前の LOTAR に当たった。用語集の注記のとおり、プロジェクトの名前は英字で書いた"
+ },
+ {
+  "en": "angular dimension",
+  "ja": "angular dimension",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の angular dimension）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「角度寸法」は訳文に入らない"
+ },
+ {
+  "en": "angularity",
+  "ja": "angularity",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の angularity）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「傾斜度」は訳文に入らない"
+ },
+ {
+  "en": "coaxiality",
+  "ja": "coaxiality",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の coaxiality）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「同軸度」は訳文に入らない"
+ },
+ {
+  "en": "concentricity",
+  "ja": "concentricity",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の concentricity）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「同心度」は訳文に入らない"
+ },
+ {
+  "en": "cylindricity",
+  "ja": "cylindricity",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の cylindricity）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「円筒度」は訳文に入らない"
+ },
+ {
+  "en": "flatness",
+  "ja": "flatness",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の flatness）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「平面度」は訳文に入らない"
+ },
+ {
+  "en": "line profile",
+  "ja": "profile of line",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の profile of line）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「線の輪郭度」は訳文に入らない"
+ },
+ {
+  "en": "linear dimension",
+  "ja": "linear dimension",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の linear dimension）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「長さ寸法」は訳文に入らない"
+ },
+ {
+  "en": "parallelism",
+  "ja": "parallelism",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の parallelism）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「平行度」は訳文に入らない"
+ },
+ {
+  "en": "perpendicularity",
+  "ja": "perpendicularity",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の perpendicularity）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「直角度」は訳文に入らない"
+ },
+ {
+  "en": "roundness",
+  "ja": "roundness",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の roundness）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「真円度」は訳文に入らない"
+ },
+ {
+  "en": "straightness",
+  "ja": "straightness",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "STEP のファイルに書く名前の文字列（表 1 の straightness）に当たった。表 1 の名前は英字のまま書いた。用語集の訳語「真直度」は訳文に入らない"
+ },
+ {
+  "en": "Advanced Saved View Implementation",
+  "ja": "保存ビューの高度な実装",
+  "unit": "5.4#03"
+ },
+ {
+  "en": "flat to screen notes",
+  "ja": "画面に平行な注記",
+  "unit": "5.4#03"
+ },
+ {
+  "en": "flag notes",
+  "ja": "フラグ注記",
+  "unit": "5.4#03"
+ },
+ {
+  "en": "callout",
+  "ja": "コールアウト",
+  "unit": "5.4#03"
+ },
+ {
+  "en": "Recommendations for practical use",
+  "ja": "実用のための推奨",
+  "unit": "5.4#03"
+ },
+ {
+  "en": "foreground plane",
+  "ja": "前景の平面",
+  "unit": "5.4#03"
+ },
+ {
+  "en": "general property",
+  "ja": "一般のプロパティー",
+  "unit": "6"
+ },
+ {
+  "en": "reference points",
+  "ja": "基準点",
+  "unit": "6"
+ },
+ {
+  "en": "top-level part",
+  "ja": "最上位の部品",
+  "unit": "6.1"
+ },
+ {
+  "en": "semantic origin",
+  "ja": "意味の上の由来",
+  "unit": "6.1"
+ },
+ {
+  "en": "complex instance",
+  "ja": "複合インスタンス",
+  "unit": "6.2"
+ },
+ {
+  "en": "inheritance tree",
+  "ja": "継承の木",
+  "unit": "6.2"
+ },
+ {
+  "en": "known issue",
+  "ja": "既知の問題",
+  "unit": "6.2"
+ },
+ {
+  "en": "workaround",
+  "ja": "回避策",
+  "unit": "6.3"
+ },
+ {
+  "en": "curve length",
+  "ja": "曲線の長さ",
+  "unit": "6.3"
+ },
+ {
+  "en": "character recognition software",
+  "ja": "文字認識のソフトウェア",
+  "unit": "6.3"
+ },
+ {
+  "en": "font name",
+  "ja": "フォントの名前",
+  "unit": "6.3"
+ },
+ {
+  "en": "affected geometry",
+  "ja": "影響を受ける形状",
+  "unit": "6.3"
+ },
+ {
+  "en": "PMI statement",
+  "ja": "PMI の記述",
+  "unit": "6.3"
+ },
+ {
+  "en": "topologic definition",
+  "ja": "位相の定義",
+  "unit": "6.3"
+ },
+ {
+  "en": "half-cylinder",
+  "ja": "半円筒",
+  "unit": "6.3"
+ },
+ {
+  "en": "unbounded",
+  "ja": "境界のない",
+  "unit": "6.3"
+ },
+ {
+  "en": "reference plane",
+  "ja": "参照平面",
+  "unit": "6.3"
+ },
+ {
+  "en": "OCR font",
+  "ja": "OCR のフォント",
+  "unit": "6.5"
+ },
+ {
+  "en": "syntax checker",
+  "ja": "構文チェッカー",
+  "unit": "6.5"
+ },
+ {
+  "en": "implementation schemas",
+  "ja": "実装のスキーマ",
+  "unit": "annex-a"
+ },
+ {
+  "en": "long form",
+  "ja": "ロングフォーム",
+  "unit": "annex-a"
+ },
+ {
+  "en": "harmonized definition",
+  "ja": "調和した定義",
+  "unit": "annex-b"
+ },
+ {
+  "en": "sustainment",
+  "ja": "維持",
+  "unit": "B.1"
+ },
+ {
+  "en": "material specifications",
+  "ja": "材料の仕様",
+  "unit": "B.1"
+ },
+ {
+  "en": "user defined attributes",
+  "ja": "ユーザーが定めた属性",
+  "unit": "B.1"
+ },
+ {
+  "en": "general notes",
+  "ja": "一般注記",
+  "unit": "B.1"
+ },
+ {
+  "en": "tolerance dimensions",
+  "ja": "公差付きの寸法",
+  "unit": "B.1"
+ },
+ {
+  "en": "nominal value",
+  "ja": "呼び値",
+  "unit": "B.1"
+ },
+ {
+  "en": "interrogation",
+  "ja": "調べること",
+  "unit": "B.1"
+ },
+ {
+  "en": "Composite Material Definition",
+  "ja": "複合材料の定義",
+  "unit": "B.2"
+ },
+ {
+  "en": "dimension lines",
+  "ja": "寸法線",
+  "unit": "B.2"
+ },
+ {
+  "en": "extension lines",
+  "ja": "寸法補助線",
+  "unit": "B.2"
+ },
+ {
+  "en": "arrowheads",
+  "ja": "矢印",
+  "unit": "B.2"
+ },
+ {
+  "en": "visual representation",
+  "ja": "目に見える形で表す方法",
+  "unit": "B.3"
+ },
+ {
+  "en": "string variable",
+  "ja": "文字列の変数",
+  "unit": "B.3"
+ },
+ {
+  "en": "character code",
+  "ja": "文字コード",
+  "unit": "B.3"
+ },
+ {
+  "en": "consuming application",
+  "ja": "利用するアプリケーション",
+  "unit": "B.3"
+ },
+ {
+  "en": "competent human",
+  "ja": "知識のある人",
+  "unit": "B.3"
+ },
+ {
+  "en": "character recognition",
+  "ja": "文字認識",
+  "unit": "B.3"
+ },
+ {
+  "en": "Application Protocols",
+  "ja": "アプリケーションプロトコル",
+  "unit": "B.3"
+ },
+ {
+  "en": "Data Format",
+  "ja": "データ形式",
+  "unit": "annex-d"
+ },
+ {
+  "en": "View Designation",
+  "ja": "ビューの呼び方",
+  "unit": "annex-d"
+ },
+ {
+  "en": "View Window",
+  "ja": "ビューのウィンドウ",
+  "unit": "annex-d"
+ },
+ {
+  "en": "View Volume",
+  "ja": "視体積",
+  "unit": "annex-d"
+ },
+ {
+  "en": "Perspective Distance",
+  "ja": "透視の距離",
+  "unit": "annex-d"
+ },
+ {
+  "en": "Display Scale",
+  "ja": "表示の縮尺",
+  "unit": "annex-d"
+ },
+ {
+  "en": "view axis",
+  "ja": "ビューの軸",
+  "unit": "annex-d"
+ },
+ {
+  "en": "round-trip",
+  "ja": "往復",
+  "unit": "annex-d"
+ },
+ {
+  "en": "clipping planes",
+  "ja": "クリッピングの平面",
+  "unit": "annex-d"
+ },
+ {
+  "en": "camera handle",
+  "ja": "カメラのハンドル",
+  "unit": "annex-d"
+ },
+ {
+  "en": "eye direction",
+  "ja": "視線の方向",
+  "unit": "annex-d"
+ },
+ {
+  "en": "display state",
+  "ja": "表示状態",
+  "unit": "annex-d"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "5.4#03",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "6",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "6.1",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "6.5",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "annex-b",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "annex-d",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "PMI",
+  "ja": "PMI",
+  "unit": "B.2",
+  "exception": true,
+  "reason": "原文が略語の PMI だけで書く箇所である。用語集の注記のとおり「PMI」と書いた。元の用語は箇条 1 で示している"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.1",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.5",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "5.4#03",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、参照平面、クリッピングの平面、前景の平面）か、エンティティーの名前（annotation_plane など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、参照平面、クリッピングの平面、前景の平面）か、エンティティーの名前（annotation_plane など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "annex-d",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、参照平面、クリッピングの平面、前景の平面）か、エンティティーの名前（annotation_plane など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "B.3",
+  "exception": true,
+  "reason": "原文の plane は、幾何学の平面（アノテーション平面、参照平面、クリッピングの平面、前景の平面）か、エンティティーの名前（annotation_plane など）を指す。用語集の plane の行の「プレーン」はプリント配線板の層を指すので、概念が違う。平面の箇所は「平面」と訳し、エンティティーの名前は英字のまま書いた。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "5.4#03",
+  "exception": true,
+  "reason": "原文の support は、AP、システム、推奨手順が機能や型に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "原文の support は、AP、システム、推奨手順が機能や型に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の support は、AP、システム、推奨手順が機能や型に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "annex-a",
+  "exception": true,
+  "reason": "原文の support は、AP、システム、推奨手順が機能や型に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "B.3",
+  "exception": true,
+  "reason": "原文の support は、AP、システム、推奨手順が機能や型に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応」と訳した"
+ },
+ {
+  "en": "description",
+  "ja": "説明の文",
+  "unit": "5.4#03",
+  "exception": true,
+  "reason": "原文の description text は、フラグ注記の番号を説明する文を指す。用語集の description の行の「記述」（設計記述のように名前の後ろに付く語）とは用法が違うので、「説明の文」と訳した"
+ },
+ {
+  "en": "description",
+  "ja": "description",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "エンティティーの属性の名前の description（characterized_object の name と description）に当たった。属性の名前は英字のまま書いた"
+ },
+ {
+  "en": "object",
+  "ja": "characterized_object",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "エンティティーの名前 characterized_object と、Part 21 の例の CHARACTERIZED_OBJECT に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "object",
+  "ja": "characterized_object",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "エンティティーの名前 characterized_object と、Part 21 の例の CHARACTERIZED_OBJECT に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "object",
+  "ja": "characterized_object",
+  "unit": "6.5",
+  "exception": true,
+  "reason": "エンティティーの名前 characterized_object と、Part 21 の例の CHARACTERIZED_OBJECT に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "model",
+  "ja": "draughting_model",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "エンティティーの名前 draughting_model と、Part 21 の例の DRAUGHTING_MODEL に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "model",
+  "ja": "draughting_model",
+  "unit": "6.5",
+  "exception": true,
+  "reason": "エンティティーの名前 draughting_model と、Part 21 の例の DRAUGHTING_MODEL に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "product",
+  "ja": "product_definition_shape",
+  "unit": "6.5",
+  "exception": true,
+  "reason": "表 5 のエンティティーの名前 product_definition_shape に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "annotation_plane",
+  "ja": "ANNOTATION_PLANE",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "Part 21 の例の中のエンティティーの名前 ANNOTATION_PLANE に当たった。STEP のファイルの行なので、原文と同じ大文字のまま書いた"
+ },
+ {
+  "en": "geometric_curve_set",
+  "ja": "GEOMETRIC_CURVE_SET",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "Part 21 の例の中のエンティティーの名前 GEOMETRIC_CURVE_SET に当たった。STEP のファイルの行なので、原文と同じ大文字のまま書いた"
+ },
+ {
+  "en": "linear dimension",
+  "ja": "linear dimension",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "Part 21 の例の中の文字列（'linear dimension'）に当たった。STEP のファイルの行なので、英字のまま書いた"
+ },
+ {
+  "en": "specification",
+  "ja": "Unicode String Specification",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "参照するドキュメントの題名「Unicode String Specification」に当たった。CAx-IF のウェブサイトで探す名前なので、英字のまま書いた"
+ },
+ {
+  "en": "source",
+  "ja": "元の CAD システム",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の source CAD system は、アノテーションを作った元の CAD システムを指し、用語の項目の出典ではない。「元の CAD システム」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "ソースの構成",
+  "unit": "annex-d",
+  "exception": true,
+  "reason": "原文の source constructs は、CATIA の側でマッピングの元になる構成を指し、用語の項目の出典ではない。「ソースの構成」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "元のシステム",
+  "unit": "B.3",
+  "exception": true,
+  "reason": "原文の source system は、図形による表示を作った元のシステムを指し、用語の項目の出典ではない。「元のシステム」と訳した"
+ },
+ {
+  "en": "consistent",
+  "ja": "一致している",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の consistent with は、検証用のプロパティーの値が、それを付けた部分集合の内容と合うことを指す。用語集の consistent の行は内部に矛盾がないことを指し、概念が違うので、「一致している」と訳した"
+ },
+ {
+  "en": "segment",
+  "ja": "線分",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の line segments は幾何の線分を指す。用語集の segment の行の「セグメント」（ドキュメントの一部）とは概念が違うので、「線分」と訳した"
+ },
+ {
+  "en": "segment",
+  "ja": "線分",
+  "unit": "B.3",
+  "exception": true,
+  "reason": "原文の line segments は幾何の線分を指す。用語集の segment の行の「セグメント」（ドキュメントの一部）とは概念が違うので、「線分」と訳した"
+ },
+ {
+  "en": "concern",
+  "ja": "扱う",
+  "unit": "6",
+  "exception": true,
+  "reason": "原文の This section concerns は「この箇条は…を扱う」の意味の動詞である。用語集の concern の行の「関心事」（名詞）とは概念が違うので、「扱う」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "documents",
+  "unit": "annex-a",
+  "exception": true,
+  "reason": "URL の中の文字列 documents に当たった。URL は英字のまま書いた"
+ },
+ {
+  "en": "LOTAR",
+  "ja": "LOTAR",
+  "unit": "annex-b",
+  "exception": true,
+  "reason": "プロジェクトの名前の LOTAR に当たった。用語集の注記のとおり、プロジェクトの名前は英字で書いた"
+ },
+ {
+  "en": "format",
+  "ja": "データ形式",
+  "unit": "annex-d",
+  "exception": true,
+  "reason": "原文の Data Format は、STEP と CAD システムのデータの形式（表 6 の列の見出し）を指す。用語集の format の行の「様式」（ドキュメントの書式の見出し）とは概念が違うので、「データ形式」と訳した"
+ },
+ {
+  "en": "dimensioning",
+  "ja": "Geometric Dimensioning and Tolerancing",
+  "unit": "B.1",
+  "exception": true,
+  "reason": "GD&T の別の呼び名（Geometric Dimensioning and Tolerancing）に当たった。原文が呼び名として挙げる語なので、英字のまま書いた"
+ },
+ {
+  "en": "tolerancing",
+  "ja": "Geometric Dimensioning and Tolerancing、Functional Tolerancing and Annotation",
+  "unit": "B.1",
+  "exception": true,
+  "reason": "PMI と GD&T の別の呼び名（Geometric Dimensioning and Tolerancing、Functional Tolerancing and Annotation）に当たった。原文が呼び名として挙げる語なので、英字のまま書いた"
+ },
+ {
+  "en": "general",
+  "ja": "大まかな",
+  "unit": "B.3",
+  "exception": true,
+  "reason": "原文の general type of information は、表示する情報の大まかな種類を指す。用語集の general の行の「一般」は見出しの General の訳語で、用法が違うので、「大まかな」と訳した"
+ },
+ {
+  "en": "Computer-aided Design",
+  "ja": "コンピューター支援設計",
+  "unit": "B.1"
+ },
+ {
+  "en": "organized",
+  "ja": "整理",
+  "unit": "B.3"
+ }
+]

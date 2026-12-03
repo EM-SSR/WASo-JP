@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.16 移植性（品質特性）"
+---
+
+<!-- id: 3.2.16 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 16 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 291–295 -->
+
+**3.2.16**
+
+**移植性（品質特性）**
+
+ソフトウェアを、ある環境から別の環境に移せる能力。

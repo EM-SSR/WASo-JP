@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 29845 3.1 一般"
+---
+
+<!-- id: 3.1 | standard: ISO 29845 | kind: terms | words: 2 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 46–46 -->
+
+### 3.1 一般

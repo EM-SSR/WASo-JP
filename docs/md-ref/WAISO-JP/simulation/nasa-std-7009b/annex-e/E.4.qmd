@@ -1,0 +1,9 @@
+---
+pagetitle: "NASA-STD-7009B E.4 M&S の結果の評価"
+---
+
+<!-- id: E.4 | standard: NASA-STD-7009B | kind: body | words: 4 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 1684–1684 -->
+
+### E.4 M&S の結果の評価
+
+

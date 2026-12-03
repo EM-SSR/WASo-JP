@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 16792 3.2.5 分類コード 4"
+---
+
+<!-- id: 3.2.5 | standard: ISO 16792 | kind: terms | words: 54 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 88–94 -->
+
+### 3.2.5
+
+**分類コード 4**
+
+アノテーション付きモデルと図面からなるデータセット。
+
+注記 1：分類コード 4 は、全てのデータ要素が、デジタルデータと図面の両方にあることを示す。データセットが原本である。例えば、この要件を満たすために、モデルと図面のどちらかを単独で使うことが可能である。

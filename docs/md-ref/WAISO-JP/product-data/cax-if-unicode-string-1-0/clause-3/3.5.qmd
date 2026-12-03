@@ -1,0 +1,12 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 3.5 定めていない記号"
+---
+
+<!-- id: 3.5 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 55 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 293–296 -->
+
+### 3.5 定めていない記号
+
+アノテーションが、この推奨手順で扱わない記号を含む場合は、その定めていない記号を、Unicode の代替文字 FFFD に置き換えなければならない。
+この文字の表示は、次のとおりである。
+
+この状況は、3D モデルの元の PMI を作るのに企業固有の指針を使った場合や、製品定義の規格を使った場合に起こることがある。

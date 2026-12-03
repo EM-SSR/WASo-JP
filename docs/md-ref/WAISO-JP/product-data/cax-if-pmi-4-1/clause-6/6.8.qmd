@@ -1,0 +1,73 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.8 扱う公差の種類"
+---
+
+<!-- id: 6.8 | standard: CAx-IF PMI 4.1 | kind: body | words: 156 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1417–1500 -->
+
+### 6.8 扱う公差の種類
+
+次の表は、STEP が扱う幾何公差の種類を示す。表は、公差の名前と、それを表すのに使う STEP のエンティティーを挙げる。また、STEP のスキーマが、その公差の種類に対して、データムの参照の数に設ける制限も挙げる。
+
+**公差の種類：傾斜度／円周振れ／真円度（circularity／roundness）／同軸度**
+
+**STEP のエンティティー：angularity_tolerance／circular_runout_tolerance／roundness_tolerance／coaxiality_tolerance**
+
+**データム：1、2 か 3／1、2 か 3／なし／1、2 か 3**
+
+**公差の種類：同心度**
+
+**STEP のエンティティー：concentricity_tolerance**
+
+**データム：1、2 か 3**
+
+**円筒度**
+cylindricity_tolerance
+
+**なし**
+
+**平面度**
+flatness_tolerance
+
+**なし**
+
+**平行度**
+parallelism_tolerance
+
+**1、2 か 3**
+
+**直角度**
+perpendicularity_tolerance
+
+**1、2 か 3**
+
+**位置度**
+position_tolerance
+
+**なし、1、2 か 3**
+
+**線の輪郭度**
+line_profile_tolerance
+
+**なし、1、2 か 3**
+
+**面の輪郭度**
+surface_profile_tolerance
+
+**なし、1、2 か 3**
+
+**真直度**
+straightness_tolerance
+
+**なし**
+
+**対称度**
+symmetry_tolerance
+
+**1、2 か 3**
+
+**全振れ**
+total_runout_tolerance
+
+**1、2 か 3**
+
+**表 12：扱う公差の種類**

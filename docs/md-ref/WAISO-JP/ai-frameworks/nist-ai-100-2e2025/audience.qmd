@@ -1,0 +1,7 @@
+---
+pagetitle: "NIST AI 100-2e2025 対象読者"
+---
+
+<!-- id: audience | standard: NIST AI 100-2e2025 | kind: scope | words: 24 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-1.md 行 98–98 -->
+
+**対象読者** このドキュメントが主に対象とする読者は、AI システムの設計、開発、配備、評価、統治に責任を負う個人と集団を含む。

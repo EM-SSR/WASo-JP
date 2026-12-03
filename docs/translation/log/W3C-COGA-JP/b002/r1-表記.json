@@ -1,0 +1,131 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "summary",
+      "quote": "アイコンのような視覚的な手がかりのある",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "summary",
+      "quote": "ユーザーはほとんど手間をかけずに追加のサポートを受けられることがある",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "summary",
+      "quote": "ユーザビリティテスト",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "これまでのアクセシビリティは、感覚障害や身体障害（視覚、聴覚、運動機能）のある人がインターフェースを使えるようにすることを重視してきた。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "このガイダンスは全ての人のユーザビリティを高めるかもしれない。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "ここで示す目標とパターンは、WCAG の要件を超える補足のガイダンスである。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "文書中に繰り返し出てくる場合は、初出箇所で、「知的財産（以下「知財」という。）」などと示し、以降は省略した語をそのまま用いることができる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "各パターンについて、「使う例」が実装されている（コンテンツに関係がない場合を除く）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "各パターンについて、「避ける例」に挙げた事柄が避けられている（必要な場合や欠かせない場合を除く）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "次の場合、そのパターンはおそらく適用されている。",
+      "rule": "Ⅰ-1",
+      "basis": "動詞、副詞、形容詞は、漢字で書くことを基本とするが一部のものは仮名で書く",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "認知障害及び学習障害のある人が使えるようにする取り組みは",
+      "rule": "Ⅰ-2",
+      "basis": "また、「送り仮名の付け方」の通則７に従い、特定の領域の語で慣用が固定している名詞（「取締役」「書留」等）、一般に慣用が固定している名詞（「子守」「献立」「日付」等）は送り仮名を省いて書くこととなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#02",
+      "quote": "認知障害及び学習障害のある人、アクセシビリティ、ウェブについての背景",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#02",
+      "quote": "ユーザビリティテストのような調査の方法に、認知障害及び学習障害のある人を含める。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#02",
+      "quote": "注意が途切れた後に文脈を取り戻すには、見出しや道しるべを必要とすることがある（マルチメディアの中も含む）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities",
+      "quote": "ユーザーに少しでも加わってもらえば、アクセシビリティは大きく向上し得るため",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities",
+      "quote": "ユーザビリティは全ての人にとって重要である。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities",
+      "quote": "認知障害及び学習障害のある人が、おそらく身近にいるだろう。",
+      "rule": "Ⅰ-1",
+      "basis": "動詞、副詞、形容詞は、漢字で書くことを基本とするが一部のものは仮名で書く",
+      "severity": "Minor"
+    },
+    {
+      "unit": "usability-testing/finding-people-to-include",
+      "quote": "ユーザビリティとアクセシビリティは大きく変わり得る。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "usability-testing/finding-people-to-include",
+      "quote": "旅行やホテルのオンライン予約が難しい（家族に手伝いを頼む）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+name	note
+ISO	規格の発行元
+IEC	規格の発行元
+IEEE	規格の発行元
+JIS	日本産業規格
+JSA	日本規格協会
+ECSS	欧州宇宙標準化協力機構
+NASA	米国航空宇宙局
+NPR	NASA の手続の要求
+NID	NASA の暫定の指令
+ASD	欧州航空宇宙防衛産業協会
+AIA	米国航空宇宙工業会
+IPC	電子回路の規格の発行元
+ASME	米国機械学会
+NIST	米国国立標準技術研究所
+JCGM	計量のガイドの合同委員会
+GAO	米国会計検査院
+OMG	規格の発行元
+Windows	製品
+Python	製品
+Java	製品
+Perl	製品
+Strawberry	製品の名前の一部（Strawberry Perl）
+LaTeXML	製品
+MathML	形式
+RelaxNG	形式
+textlint	製品
+fuzz	製品（Z の型検査器）
+Quarto	製品
+KiCad	製品
+FreeCAD	製品
+SKiDL	製品
+GitHub	製品
+Claude	製品
+Code	製品の名前の一部（Claude Code）
+PDF	形式
+HTML	形式
+EBNF	形式（ISO/IEC 14977 の拡張バッカス・ナウア記法）
+LaTeX	形式
+Lean	製品
+SymPy	製品
+mpmath	製品
+lxml	製品
+MPXJ	製品
+GUI	管理 GUI の呼び名。ユーザーが使う語
+JavaScript	プログラミング言語
+C	プログラミング言語
+Rust	プログラミング言語
+Haskell	プログラミング言語
+JSON	データの形式の名前（ECMA-404）

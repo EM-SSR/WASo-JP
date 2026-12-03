@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 3864-3 1 適用範囲"
+---
+
+<!-- id: 1 | standard: ISO 3864-3 | kind: scope | words: 40 | source: docs/sources/standards/design/symbols/iso-2024-3864-3-graphical-symbols-design-preview.md 行 60–62 -->
+
+## 1 適用範囲
+
+この規格は、ISO 3864-1 が定義する安全標識に使う図記号の設計と、ISO 3864-2 が定義する製品安全ラベルの安全標識の要素の設計について、原則、基準及び手引を示す。

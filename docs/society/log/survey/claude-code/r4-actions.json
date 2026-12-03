@@ -1,0 +1,191 @@
+[
+ {
+  "unit": "society/survey/claude-code/PreToolUse が返せる三つの結果",
+  "rule": "基-2-(1)-ウ",
+  "quote": "### PreToolUse が返せる三つの結果",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/校正者の起動と受け取るもの",
+  "rule": "基-2-(1)-ウ",
+  "quote": "managed policy のファイル（IT 部門が組織全体に配る指示）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/要件との対応",
+  "rule": "Ⅰ-6-エ",
+  "quote": "MCP のツールにしてPreToolUse で止める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/Claude Code の仕組みとフック/フックの種類",
+  "rule": "Ⅰ-4-エ",
+  "quote": "LLM に1回で判定させる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装",
+  "rule": "Ⅰ-4-エ",
+  "quote": "ターンに呼出しが1回のときだけ効く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/これから確かめる問い",
+  "rule": "Ⅰ-4-エ",
+  "quote": "4種類の校正者を順に起動する手順",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/Claude Code の仕組みとフック/フックのイベントと出力",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "設定の変更を止める（`policy_settings` を除く）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/通信と設定の保護",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "動いているセッションに反映させない（`policy_settings` を除く）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/管理 GUI からの指示と停止",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "フックが動いたエージェント（サブエージェントを含む）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/実行時に外部から関与する仕組みの研究",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "block、pending（人の承認を待つ）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "送る前の文章を校正者が読み",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+  "rule": "Ⅱ-6-ア",
+  "quote": "コードのエージェントで危険な実行の 90 % 超を防いだ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/Claude Code の仕組みとフック/四つの仕組みに入れられるもの",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "フックはそのエージェントが動く間だけ動き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装",
+  "rule": "Ⅱ-2-イ",
+  "quote": "`-p` では `defer`",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+  "rule": "Ⅱ-6-ア",
+  "quote": "流れる文を行のまとまりごとに受け取り",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+  "rule": "Ⅱ-6-ア",
+  "quote": "文を流すアシスタントのメッセージの全てで動く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+  "rule": "Ⅱ-6-ア",
+  "quote": "定義ファイルに書いた `Agent(型)` の型の一覧は無視される。起動できる型を絞るには",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/仲介できる範囲",
+  "rule": "Ⅱ-2-イ",
+  "quote": "検閲と regimentation の関係",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/claude-code/これから確かめる問い",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "レビューの回の数は、管理システムで数える",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "このトピックは、スキルの要件のうち、次の九つに関わる。\n\n- **検閲の対象**、**校正者**、**状態の可視化**\n- **管理 GUI**、**作業の分担**、**通信**\n- **コンテクストの連結**、**コンテクストの表示と編集**、**フック**",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code",
+  "rule": "Ⅲ-4-エ",
+  "quote": "検閲は、送る前の文章を校正者が読み、ルールの違反があれば差し戻す仕組みを指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/Claude Code の仕組みとフック/フックのイベントと出力",
+  "rule": "Ⅲ-3-シ",
+  "quote": "表の「記載なし」は、ドキュメントが挙げる `additionalContext` の位置にそのイベントがないことを示す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/Claude Code の仕組みとフック/PreToolUse が返せる三つの結果",
+  "rule": "Ⅲ-2-イ",
+  "quote": "### PreToolUse が返せる三つの結果\n\nまとめると、PreToolUse は、許可、拒否、人間の確認の三つの結果を全て返せる。止められるのは、まだ起きていない行為のイベントである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+  "rule": "Ⅲ-3-オ",
+  "quote": "MessageDisplay：流れる文を行のまとまりごとに受け取り、`displayContent` で表示を置き換える。フックが返るまで表示を待つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+  "rule": "Ⅲ-3-オ",
+  "quote": "システムプロンプトは定義ファイルの本文に環境の情報を足したもので、Claude Code のシステムプロンプトは入らない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+  "rule": "Ⅲ-3-シ",
+  "quote": "ルール、用語集、ユニットごとの（見出し、原文、訳文）の集合の三つから成る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "claude-code/要件との対応",
+  "rule": "Ⅲ-3-シ",
+  "quote": "メインエージェントの編集は `agent_type` のない PreToolUse で拒むか `ask` にする",
+  "action": "修正",
+  "decision": null
+ }
+]

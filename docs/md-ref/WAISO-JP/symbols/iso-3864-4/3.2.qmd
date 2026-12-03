@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO 3864-4 3.2 コントラスト"
+---
+
+<!-- id: 3.2 | standard: ISO 3864-4 | kind: terms | words: 37 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 89–99 -->
+
+**3.2**
+
+**コントラスト**
+
+**$C$**
+
+図記号とその背景の輝度率の差を、二つのうち大きい輝度率 $\beta_a$ で割った値。ここで、$\beta_b$ は二つのうち小さい輝度率である。
+
+$$
+C = (\beta_a - \beta_b) / \beta_a
+$$

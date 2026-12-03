@@ -1,0 +1,47 @@
+---
+title: 穴付きの板の 2D 図面の一覧
+legal_owner: WASo-JP
+identification_number: PLATE-DRWL
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: CAD
+drawings:
+  - dxf: plate.dxf
+    step: ../model/plate.step
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板の 2D 図面（成果物 DRW）を構成するファイルを並べる。2D 図面は、3 個の形式で書き出した。3 個とも、同じ FreeCAD のドキュメント（../freecad/plate.FCStd）から書き出した。
+
+| 形式 | ファイル | 書き出し方 |
+|---|---|---|
+| PDF | plate.pdf | TechDraw のページ Page を、TechDrawGui.exportPageAsPdf で書き出した |
+| DXF | plate.dxf | TechDraw のページ Page を、TechDraw.writeDXFPage で書き出した |
+| AP242 | ../model/plate.step | 3D モデルの STEP が持つ表示の PMI と、2 個の保存したビュー（TopView、FrontView） |
+
+YAML のヘッダーの欄 drawings は、DXF の図面と、組になる 3D モデルの STEP を指す。検査 drawing-dxf は、この組で、DXF の寸法の値と公差クラスを 3D モデルの意味の PMI と比べる。
+
+このドキュメントのパスは、examples/waiso-auth/cad/drawing/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PLATE-MDL | 穴付きの板の 3D モデル（../model/plate.step） | 意味の PMI と保存したビュー |
+| docs/waiso-auth/cad/drawing.md | 2D 図面の検査の式 | 欄 drawings の形 |
+
+パス docs/waiso-auth/cad/drawing.md は、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。CDR に出す | 例の作成-2 |

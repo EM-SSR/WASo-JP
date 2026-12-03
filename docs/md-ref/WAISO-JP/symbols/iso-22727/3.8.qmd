@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.8 機能"
+---
+
+<!-- id: 3.8 | standard: ISO 22727 | kind: terms | words: 17 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 119–123 -->
+
+**3.8**
+
+**機能**
+
+図記号が伝える情報の目的の、文章による記述。

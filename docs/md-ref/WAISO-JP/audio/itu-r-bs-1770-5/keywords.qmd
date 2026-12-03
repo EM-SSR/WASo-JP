@@ -1,0 +1,9 @@
+---
+pagetitle: "ITU-R BS.1770-5 キーワード"
+---
+
+<!-- id: keywords | standard: ITU-R BS.1770-5 | kind: body | words: 12 | source: docs/sources/standards/design/audio/itu-r-2023-bs-1770-5-loudness-true-peak-1.md 行 22–24 -->
+
+### キーワード
+
+3/2 マルチチャンネル音響システム、先進的音響システム、ラウドネス、トゥルーピーク信号レベル。

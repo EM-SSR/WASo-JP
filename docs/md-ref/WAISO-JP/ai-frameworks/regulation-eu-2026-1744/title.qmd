@@ -1,0 +1,13 @@
+---
+pagetitle: "Regulation (EU) 2026/1744 題名"
+---
+
+<!-- id: title | standard: Regulation (EU) 2026/1744 | kind: body | words: 45 | source: docs/sources/standards/neuralware/frameworks/eu-2026-ai-act-amendment-2026-1744.md 行 9–15 -->
+
+## 欧州議会及び理事会の規則 (EU) 2026/1744
+
+2026 年 7 月 8 日付け。
+
+人工知能に関する整合規則の実施の簡素化について、規則 (EU) 2024/1689、(EU) 2018/1139 及び (EU) 2023/1230 を改正する規則（AI に関するデジタルオムニバス）
+
+（欧州経済領域（EEA）に関連するテキスト）

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.12 蓄光材料"
+---
+
+<!-- id: 3.12 | standard: ISO 3864-4 | kind: terms | words: 26 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 167–171 -->
+
+**3.12**
+
+**蓄光材料**
+
+りん光体を含む材料で、紫外放射又は可視放射で励起されるとエネルギーを蓄え、そのエネルギーをある時間にわたって光として放出するもの。

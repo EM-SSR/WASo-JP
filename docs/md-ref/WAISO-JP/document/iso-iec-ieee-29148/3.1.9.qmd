@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.9 顧客"
+---
+
+<!-- id: 3.1.9 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 84 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 124–129 -->
+
+### 3.1.9
+
+**顧客**
+
+製品又はサービスを受け取る、又は受け取る可能性がある人や組織。対象となる製品又はサービスは、その人や組織に向けたもの、又はその人や組織が要求するものである。
+
+注記 1：顧客は、利害関係者（3.1.28）の一部である。
+
+注記 2：顧客は、組織の内部にいる場合も、外部にいる場合もある。
+
+（出典：ISO 9000:2015 の 3.2.4 を変更した。元の注記 1 を注記 2 にし、新しい注記 1 を追加し、例を削除した。）

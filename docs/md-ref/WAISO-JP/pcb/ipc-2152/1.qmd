@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1 適用範囲"
+---
+
+<!-- id: 1 | standard: IPC-2152 | kind: scope | words: 39 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 504–506 -->
+
+### 1 適用範囲
+
+この規格は、電流、導体サイズ及び温度の関係を理解するための一般的な指針とすることを意図している。より具体的には、プリント配線板（PB）にある銅導体の設計と評価に使うことが可能である。

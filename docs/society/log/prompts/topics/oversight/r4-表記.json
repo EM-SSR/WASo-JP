@@ -1,0 +1,12 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+      "quote": "指摘を確かめる手間は、書き手と判定エージェントにかかる",
+      "rule": "Ⅰ-1",
+      "basis": "書き表そうとする語に使える漢字とその音訓が常用漢字表にある場合には、その漢字を用いて書くのが原則である。",
+      "severity": "Minor"
+    }
+  ]
+}

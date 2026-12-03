@@ -1,0 +1,173 @@
+---
+title: 部品の良否判定モデルの重要度の分類の記録
+legal_owner: WASo-JP
+identification_number: PCHK-CRIT
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Report
+document_status: レビュー中
+maturity: Baseline
+type: 重要度の分類の記録、ドキュメント
+domain: NW
+sources: [partcheck, tests]
+components:
+  - id: core
+    language: python
+    units: [partcheck/__init__.py, partcheck/data.py, partcheck/mlp.py, partcheck/train.py, partcheck/scores.py,
+            partcheck/records.py]
+    functions:
+      - name: 合成データの生成、モデルの学習、評価の量の計算
+        severity: III
+        compensation: 評価の記録を、ハーネスの検査が式で計算し直す
+    c0: C
+    reason: core が故障すると、誤ったモデルか誤った評価の値ができる。その結果、工程は、不良の部品を見逃すモデルを使う。部品の不良は製品の品質の問題で、人の安全には及ばない（PCHK-SYRS の前提 AS-3）
+    interferes: [onnx-io]
+    separations: []
+    c: C
+    proposer: 例-3
+    status: 案
+    approver: ""
+    date: 2026-11-25
+    thresholds: {stmt: 0.95, dec: 0.9, lint: 0, type: 0, cwe-reliability: 0, cwe-security: 0,
+                 cwe-performance-efficiency: 0, cwe-maintainability: 0, written: 2026-11-25}
+    justified: {}
+  - id: onnx-io
+    language: python
+    units: [partcheck/onnx_model.py, partcheck/export.py, partcheck/evaluate.py]
+    functions:
+      - name: ONNX のモデルの書き出し、モデルの実行、評価の記録の書き出し
+        severity: III
+        compensation: モデルの形式を nw-format で、評価の記録を Neuralware の検査で計算し直す
+    c0: C
+    reason: 故障すると、学習したモデルと違う ONNX のモデルか、誤った評価の記録ができる。結果は core と同じく、不良の部品の見逃しである
+    interferes: [core]
+    separations: []
+    c: C
+    proposer: 例-3
+    status: 案
+    approver: ""
+    date: 2026-11-25
+    thresholds: {stmt: 0.95, dec: 0.9, lint: 0, type: 0, cwe-reliability: 0, cwe-security: 0,
+                 cwe-performance-efficiency: 0, cwe-maintainability: 0, written: 2026-11-25}
+    justified: {}
+  - id: tests
+    language: python
+    units: [tests]
+    functions:
+      - name: 単体試験と結合試験
+        severity: IV
+        compensation: 試験の失敗は、試験の結果（JUnit XML）に出る
+    c0: D
+    reason: 試験のコードは、運用のときに動かない。故障しても、モデルの判定は変わらない
+    interferes: []
+    separations: []
+    c: D
+    proposer: 例-3
+    status: 案
+    approver: ""
+    date: 2026-11-25
+    thresholds: {stmt: 0.9, dec: 0.8, lint: 0, type: 0, cwe-reliability: 0, cwe-security: 0,
+                 cwe-performance-efficiency: 0, cwe-maintainability: 0, written: 2026-11-25}
+    justified: {stmt: 48, dec: 2}
+---
+
+# 範囲
+
+この記録は、Python のソースの重要度の分類（成果物 CRIT）である。ソースは、部品の良否判定モデル（以下、PCHK）のパッケージ partcheck と、その試験である。分類の結果は、core と onnx-io が C、tests が D である。分類は、機能を持つ最小のコンポーネントごとに付けた。分類の案は、ライターの例-3 が書いた。各コンポーネントの status は「案」で、人間の承認を待つ。ハーネスは、承認をこの欄の値から読む。人間が分類を承認したときは、status を「承認」にした版 B の記録を作る。版 B は src/ に置き、版 A のファイルは、内容を変えずに、別のディレクトリーに移す。ハーネスは、src/ の記録を 1 個だけ読むからである。
+
+ハーネスは、YAML のヘッダーの欄 sources と components を読む。パスは、この記録のディレクトリー（examples/waiso-auth/neuralware/src/）からの相対パスである。モデルのファイル（../model/part-check-fp16.onnx と ../model/part-check-fp32.onnx）は、ONNX の形式のファイルである。欄 units は Python のファイルを数えるので、モデルのファイルは欄 units に入れず、この節に書いた。2 個のモデルのファイルは、それを書き出すコンポーネント onnx-io に属する。
+
+この版 A は、SRR、PDR、CDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ECSS-Q-ST-80C Rev.2 | Space product assurance — Software product assurance | 6.2.2 の重要度の分類 |
+| docs/waiso-auth/software/criticality-record.md | 重要度の分類の記録の形式 | 欄の形 |
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | 使う場面と故障の影響 |
+| PCHK-SDD | 部品の良否判定モデルのソフトウェア設計ドキュメント | コンポーネントの中身 |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| CWE | ソフトウェアの弱点の一覧（Common Weakness Enumeration） |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| ISO、IEC | 国際標準化機構、国際電気標準会議 |
+| SHA-256 | ファイルの内容から 256 ビットの値を求める関数の名前（Secure Hash Algorithm 256-bit） |
+| WF | WAISO の Software の規則の ID に付ける接頭辞 |
+| PCHK と、SDP ほかの英大文字の記号 | システムの記号と、docs/waiso-auth/neuralware/process.md の成果物の表で定めた成果物の記号 |
+| SRR、PDR、CDR | システム要求レビュー、基本設計レビュー、詳細設計レビュー |
+
+# 解析の方法
+
+分類 c0 は、故障の影響の解析で決めた。解析では、コンポーネントごとに、故障したときに起きる事象を、要求仕様（PCHK-SYRS）の使う場面に当てはめた。重大度は、ECSS-Q-ST-80C の 4 段（I 破局的、II 重大、III 主要、IV 軽微）で付けた。この解析の方法は、ライターが選んだ。顧客とはまだ合意していない。顧客との合意は、人間が承認するときに確認する（規則 WF-22）。
+
+# コンポーネントと分類
+
+| id | ソース | 重大度 | c0 | interferes | c |
+|---|---|---|---|---|---|
+| core | partcheck/ の 6 個のファイル | III | C | onnx-io | C |
+| onnx-io | partcheck/ の 3 個のファイルと、2 個のモデルのファイル | III | C | core | C |
+| tests | tests/ | IV | D | なし | D |
+
+core と onnx-io の故障は、どちらも、不良の部品を良と判定するモデルを使う事象に至る。PCHK は、良と判定した部品を出荷に回す。そのため、見逃した不良の部品を、顧客が受け取る。部品の不良は製品の品質の問題で、人の安全には及ばない（PCHK-SYRS の前提 AS-3）。そこで、重大度を III（主要）にし、c0 を C にした。
+
+tests のコードは、運用のときに動かない。tests が故障しても、モデルの判定は変わらない。そこで、重大度を IV（軽微）にし、c0 を D にした。
+
+# 干渉
+
+| 組 | 故障の伝わり方 |
+|---|---|
+| core → onnx-io | core が誤った重みか誤った標準化の値を書くと、onnx-io は、誤ったモデルを書き出す |
+| onnx-io → core | onnx-io が誤った予測を書くと、core の scores が、誤った評価の値を計算する |
+
+分離を示した組はない。c は、そのコンポーネントと、interferes をたどって行き着くコンポーネントの c0 のうち、最も高い分類である（ECSS-Q-ST-80C の 6.2.2.10）。
+
+# しきい値
+
+次の量のしきい値には、出典の値がない。
+
+- 分類 C と D の網羅率
+- 静的解析と型の検査の指摘の数
+- ISO/IEC 5055 の弱点の数
+
+そこで、ライターが、評価の前の 2026-11-25 に、次の値を欄 thresholds に書いた（決定 42）。
+
+| しきい値 | C | D | 理由 |
+|---|---|---|---|
+| 命令網羅率 stmt | 0.95 | 0.9 | 小さなパッケージで、全ての関数を試験から呼べる。C は、例外の経路の数行だけを残す値にした |
+| 判定網羅率 dec | 0.9 | 0.8 | 分岐の両側を試験で通す。C は、分岐の 10 % まで残す値にした |
+| lint、type | 0 | 0 | ruff の既定の規則と mypy の既定の設定の指摘は、全て直せる |
+| 5055 の弱点の数 | 0 | 0 | 弱点は、全て直す |
+
+評価の日付は、アダプターが共通の形式のファイルを書いた日である。この版では、しきい値を書いた日と評価の日が、同じ 2026-11-25 である。
+
+tests の欄 justified の値（stmt 48、dec 2）は、tests/test_onnx_model.py のうち、アダプターの環境で実行されなかった命令と判定の数である。この箇所は、onnx と NumPy を入れた環境の試験で実行した（網羅率の検証の報告 PCHK-COV）。
+
+# 結果
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-25 |
+| 対象の成果物 | PCHK-SRC（版 A。src/partcheck/ と src/tests/） |
+| 使ったツール | 手で書いた解析。形式の検査は WAISO-Auth の sw-component-map と sw-crit（2026-11-25 の src/WAISO-harness。版の番号はないので、ファイルの SHA-256 の先頭 12 桁で版を示す。checks/criticality.py は 3c014879d8d6、components.py は 85893d6f17f2。） |
+| 結果 | 3 個のコンポーネントの分類は、core が C、onnx-io が C、tests が D である |
+
+# 結論
+
+core と onnx-io は分類 C、tests は分類 D である。分類は案で、人間の承認を待つ。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR、PDR、CDR に出す | 例-3 |

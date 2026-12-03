@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 29845 3.1.4 オブジェクト"
+---
+
+<!-- id: 3.1.4 | standard: ISO 29845 | kind: terms | words: 19 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 63–66 -->
+
+### 3.1.4
+
+**オブジェクト**
+
+設計、エンジニアリング、実現、運用、保守及び解体のプロセスで扱うエンティティー。
+
+（出典：ISO 15519-1:2010 の 3.3.2）

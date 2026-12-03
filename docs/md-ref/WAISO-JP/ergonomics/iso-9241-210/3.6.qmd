@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-210 3.6 目標"
+---
+
+<!-- id: 3.6 | standard: ISO 9241-210 | kind: terms | words: 8 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 150–156 -->
+
+**3.6**
+
+**目標**
+
+意図した結果。
+
+（出典：ISO 9241-11:2018 の 3.1.10）

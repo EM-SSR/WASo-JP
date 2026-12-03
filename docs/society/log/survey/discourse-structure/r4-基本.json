@@ -1,0 +1,117 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "survey/discourse-structure#LLM による一貫性と構造の判定",
+      "quote": "構造を評価させると、LLM は太字やリストそのものを好む。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "出典の記録の Zhang ら 2025 の行は「太字やリストの有無が違い、ほかは同じ応答の組」の勝率で、LLM に応答の良し悪しを比べさせた結果である。LLM に構造を評価させたという条件は記録にない。「構造を評価させると」と書くと、偏りが出る条件が記録と変わる。"
+    },
+    {
+      "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+      "quote": "表の κ と α は、評価者の一致を表す係数である。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor",
+      "note": "直後の表にあるのは GCDC の κ と DECOR の κ だけで、α は表にない（α が出るのは表の後の岸本らの段落と、SummEval の表である）。"
+    },
+    {
+      "unit": "survey/discourse-structure#結束性と一貫性",
+      "quote": "人は容易に見つける。語彙的結束性は計算でも見つかる",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor",
+      "note": "出典の記録のこの行の一文は We will show below that lexical cohesion is computationally feasible to identify. だけで、結束性を人が容易に見つけることを示す一文がない。記録の主張の列には書いてあるので、記録に出典の一文を足すか、訳文から外す必要がある。"
+    },
+    {
+      "unit": "survey/discourse-structure#結束性と一貫性",
+      "quote": "共参照は、二つの語句が同じ対象を指す関係である。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor",
+      "note": "共参照の定義は出典の記録にない。記録の Coh-Metrix の行は、$R_{ij}$ を co-referential relation の有無で決めることだけである。"
+    },
+    {
+      "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/距離",
+      "quote": "今回読んだ範囲で、関係を距離で割って重みを付ける式は、Coh-Metrix の $1/d$ である。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor",
+      "note": "読んだ範囲にほかの式がなかったことは、出典の記録にない。記録には Coh-Metrix の重み（1, 1/2, ..., 1/k）の行しかない。本文に調べた結果として書くなら、記録に行を足す必要がある。"
+    },
+    {
+      "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/話題の切れ目",
+      "quote": "二つのブロックの語の頻度 $w$ で類似度を求める。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor",
+      "note": "出典の記録の TextTiling の式の行は score(i) = Σt wt,b1 wt,b2 / ... だけで、$w$ が語の頻度であることを示す一文がない。"
+    },
+    {
+      "unit": "survey/discourse-structure#要件との対応",
+      "quote": "最上位を狭くした2段の階層が速い",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "出典の記録の Zaphiris の値で最も速いのは、最上位と下の階層が同じ 8 個の $8^2$（20.3 秒）で、最上位が狭い $4 \\to 16$（21.0 秒）より速い。記録から言えるのは、階層の深さと幅の節のまとめのとおり、最上位を下の階層より多くした $16 \\to 4$ と $32 \\to 16$ が遅かったことまでである。"
+    },
+    {
+      "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出/理論とモデル",
+      "quote": "中心が文から文へ続く遷移は、中心が移る遷移より好ましい（Rule 2）。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "出典の記録は、中心の移り方を continuation、retaining、shifting の3つに分け、この順に好まれるとする（Rule 2）。訳文は retaining を落とし、2つの比較にしている。"
+    },
+    {
+      "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目/話題の切れ目",
+      "quote": "WIKI-50 18.24 / Human 14.97",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "訳抜け。出典の記録の行「$P_k$ は 22.13（無作為 53.09）、Wiki-50 では 18.24、人は 14.97」のうち、Wiki-50 のモデルの値と人の値がドキュメントにない。ドキュメントに戻すか、記録の行を直す必要がある。"
+    },
+    {
+      "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+      "quote": "Structure, Concept, Procedure, Process, Classification, Principle, Fact",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "訳抜け。出典の記録の行「情報の種類は7つ」（Horn、pp. 7–8）がドキュメントにない。"
+    },
+    {
+      "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+      "quote": "With those four principles—chunking, relevancy, labeling, and consistency—I built the information block as a substitute for the paragraph.",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "訳抜け。出典の記録の行「原則は chunking、relevancy、labeling、consistency」のうち、ドキュメントには relevancy しかない。"
+    },
+    {
+      "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+      "quote": "When these distinctions are allowed to blur, the different kinds of documentation bleed into each other.",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "訳抜け。出典の記録の行「区別がぼやけると互いに混ざる」（Diátaxis）がドキュメントにない。出典の一覧には https://diataxis.fr/map/ のリンクだけが残っている。"
+    },
+    {
+      "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+      "quote": "calling the claim span a nucleus and the evidence span a satellite / for carefully written texts, virtually every text has an RST analysis that provides a structural place for every element of the text",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "訳抜け。出典の記録の RST の2行（核と衛星の関係、丁寧に書いた文章ではほぼ全ての部分が構造の中に位置を持つ）が、ドキュメントのどこにもない。出典の一覧にも RST のリンクがない。"
+    },
+    {
+      "unit": "survey/discourse-structure#ドキュメントを分ける単位",
+      "quote": "The average improvement over passage-based retrieval of Recall@20 is +10.1 on unsupervised dense retrievers and +2.7 on supervised retrievers",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "訳抜け。出典の記録の Dense X Retrieval の2行（100 語のパッセージより Recall@20 が平均 +10.1 と +2.7、パッセージは 100 語）がドキュメントにない。ドキュメントにあるのは命題の定義だけである。"
+    }
+  ]
+}

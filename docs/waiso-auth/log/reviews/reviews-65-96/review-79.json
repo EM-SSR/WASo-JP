@@ -1,0 +1,693 @@
+{
+ "review": 79,
+ "owner": "要件の執筆-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/requirements.md",
+  "docs/waiso-auth/survey/method.md",
+  "docs/waiso-auth/README.md",
+  "docs/waiso-auth/survey/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "WAISO-Auth は、認証官に出す前の審査を LLM にさせるハーネスで、分野を問わずに使う。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（requirements.md では LLM の元の用語を一度も示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "WAISO-Auth は、認証官に出す前の審査を LLM にさせるハーネスとして、WASo-JP の下に作る。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。（method.md では「大規模言語モデル（LLM）」の定義が初出より後にある）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "認証官に出す前の審査を LLM にさせるハーネス WAISO-Auth の設計である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（README.md では LLM の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "WAISO-Auth の要件を、LLM に対するコンテクストエンジニアリングの問題として一般化するための、先行研究の調査である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（survey/README.md では LLM の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Auth の PCB 向けの実装。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。（「プリント基板（PCB）」の定義が初出より後にある）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "機械の設計（CAD と CAE）の成果物を審査する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（CAD と CAE の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "人間が、localhost の管理 GUI から作業をオーケストレーションする。チャット UI は、インターフェースの一つである",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（GUI と UI の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "建築の BIM の自動適合検査",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NIST の OSCAL",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO GPS の群",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（GPS は日常では衛星測位の意味で使う略語で、元の用語がないと混同しやすい）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NAFEMS の ESQMS",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO 10303-242 の PMI、SASIG PDQ、VDA 4955、NIST の MBE の PMI の試験の事例、CAx-IF の推奨手順",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（PMI、PDQ、MBE の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ドキュメントとコメントは、全て日本語で、ASD-STE100 の和訳として書く。",
+     "rule": "Ⅱ-2-イ",
+     "basis": "専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。（requirements.md では ASD-STE100 が何であるかを書いていない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "許可が出たら、厳密な定式化を書き、ブートストラップを順に解く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "専門用語や外来語をむやみに用いないようにし、読み手に通じる言葉を選ぶ。（「ブートストラップを解く」が何を指すかが読み手に通じない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "メインエージェントがファイルを書くのは、利益が大きいときに限る。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "程度を表す言葉は、意味が曖昧になりがちである。（「利益が大きい」の程度が決まらない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "審査で見つかった違反は、提出の前に直す。",
+     "rule": "Ⅰ-1",
+     "basis": "具体的な運用については「公用文における漢字使用等について」の「１ 漢字使用について」に基づくものとする。（解説の本文も「誤りが見付かった場合には」と「見付かる」を用いる）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "サブエージェントどうしは、管理システムを通して通信する",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。（同じファイルの「規格同士の対応」とも表記が混在する）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規格どうしの対応の型",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "一段目のサブエージェントの成果物は",
+     "rule": "Ⅰ-4-ア",
+     "basis": "横書きでは、算用数字を使う。（順序を数える「～段目」は、語を構成する数や訓による数え方に当たらない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "二度目の校正は、一度目の校正者と別のコンテクストを持つ校正者がする。",
+     "rule": "Ⅰ-4-ア",
+     "basis": "横書きでは、算用数字を使う。（回数を数える「～度目」は、語を構成する数や訓による数え方に当たらない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "（コンピューターのメモリーは「メモリー」と書く）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "（りんごは「赤い」と書く）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Auth は、分野 $d$ の規格の集合 $\\mathcal{S}_d$ を入力にして、審査に使う規則と工程と成果物を作る。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（直後の式の出力は用語集 T_d と規格同士の対応 M_d を含む 5 個の要素であるが、本文は 3 個だけを挙げる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "英語の技術用語を日本語にするときは、定着した外来語か英字を選ぶ（コンテクスト、レビュー、ログ、公差、PMI、メッシュ）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（例の「公差」は外来語でも英字でもない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルの最後には「経緯」の節を置き、作業の経緯を書く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「このファイル」が method.md 自身と {トピック}-evidence.md のどちらを指すか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-Auth は、認証官に出す前の審査を LLM にさせるハーネスで、分野を問わずに使う。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## プロジェクトの構造と文体",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになり、おのずから標題と関連し対応するものとなる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [requirements.md](requirements.md) | WAISO-Auth の要件。作るもの、使う規格、作業の順序、管理システムとのつながり、一般化、構造と文体 |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# survey",
+     "rule": "Ⅲ-2-ア",
+     "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# waiso-auth：認証官に出す前の審査をするハーネス WAISO-Auth の設計の一覧",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題の文字数は、読み手の負担にならないよう、１行に収めるのが適当である。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAD（Computer-Aided Design、コンピューターによる設計）と CAE（Computer-Aided Engineering、コンピューターによる解析）で作る新しく作る",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。強調したい言葉であってもむやみに繰り返さない。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "| NAFEMS | 有限要素法とシミュレーションの国際団体 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "STEP の実装を相互に試験する団体",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "成果物は、CAD（Computer-Aided Design、コンピューターによる設計）と CAE（Computer-Aided Engineering、コンピューターによる解析）で作る新しく作る",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "分野を問わずに使い、WASo-JP の下に作る。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要件は、先行研究を参照し、LLM に対するコンテクストエンジニアリングの問題として一般化する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Auth は、分野 $d$ の規格の集合 $\\mathcal{S}_d$ を入力にして、審査に使う用語集、規則、工程、成果物、規格同士の対応を作る。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "既にある WAISO の調査（docs/waiso/survey/）と重なる点は、表の右の列のファイルを参照し、新しく調べた点を書く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "スキルは、D:\\work とグローバルの両方に登録する。今の環境には WAISO が入っていないので、WAISO を入れてからハーネスを起動する。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# survey：WAISO-Auth の先行研究の調査",
+     "rule": "Ⅲ-2-ア",
+     "basis": "報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "WAISO-Auth の要件は docs/waiso-auth/requirements.md にある。",
+     "rule": "基-2-(1)-エ",
+     "basis": "代わりに、別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/survey/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "成果物は qmd（Quarto のマークダウン）で書く。",
+     "rule": "Ⅰ-3",
+     "basis": "必要があって第２表に基づく場合には、一つの文書内で異同が生じないようにする。（同じファイルの表では「markdown のファイル」と英字で書き、同じ語の表記が混在している）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Auth のプリント基板（PCB）向けの実装。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（「WAISO-Auth」を略した「Auth」を、略すと示さずに使っている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| PCB と組立て | IPC-2221、IPC-2152、IPC-7351、IPC-7352、IPC-2611、IPC-2612、IPC-6012、IPC J-STD-001、IPC-A-610 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（LLM、PCB、GUI は元の用語を示しているが、IPC は元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分野ごとの違いは、入力の規格の集合に置き、手順は全ての分野で同じにする。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NIST の MBE の PMI の試験の事例",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NAFEMS のシミュレーションの品質管理の規格",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "# WAISO-Auth の先行研究の調査の指示",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "# survey：WAISO-Auth の先行研究の調査の一覧",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "出典の記録のファイルの最後には「経緯」の節を置き、作業の経緯を書く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Auth の CAD 向けの実装。機械の設計の成果物を審査する。成果物は、CAD（Computer-Aided Design、コンピューターによる設計）と CAE（Computer-Aided Engineering、コンピューターによる解析）で作る。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "基準にする版は、IEC、ISO、IPC（電子回路の業界団体）の最新版である。JIS は訳語の根拠に使う。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "WAISO-Auth の要件。作るもの、登録と導入、規格、作業の順序、管理システムと管理 GUI、一般化、構造とコメントと文体",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "機械の設計の成果物を審査する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分野の規格のデータと WASo-JP の日本語の校正を使い",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理 GUI のエージェントの親子と、各エージェントのコンテクストの ID",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "技術ドキュメントの英語の語彙と文法を制限する",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAD のモデルと製品データの品質の検査",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検閲のルールは、強い、弱い、近い、遠いの 4 種類で、種類ごとに別の校正者が判定する",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "許可が出たら、厳密な定式化を書く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物は qmd（Quarto の markdown）で書く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（method.md は成果物を docs/waiso-auth/survey/{トピック}.md に書くよう指示しており、記述が食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-Auth は、認証官に出す前の審査を大規模言語モデル（LLM）にさせるハーネスとして、WASo-JP の下に作る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械製図と幾何公差と 3D モデルの規格",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プログラムと LLM の判定の分け方と、再現率と適合率の値",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の自動適合検査（建築の BIM の自動適合検査、規制の文から規則を作る研究、LLM による適合検査、NIST の OSCAL）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "認証官に出す前の審査を大規模言語モデル（LLM）にさせるハーネス WAISO-Auth の設計である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-Auth の要件を、大規模言語モデル（LLM）に対するコンテクストエンジニアリングの問題として一般化するための、先行研究の調査である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "# survey：WAISO-Auth の先行研究を調べたドキュメントの一覧",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（一覧に載るのは調査の指示の method.md だけで、調べた結果のドキュメントはない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## 構造、コメント、文体",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。要件のファイルに、作る物の要件と並べて、エージェントの書き方の決まり（構造、コメント、文体）と作業の分担の手順が入っており、同じ文体の決まりが method.md の「文体と書式」にも重ねて書かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "和訳と執筆はサブエージェントがする。メインエージェントは、ファイルを書くのを控える。",
+     "rule": "A-1",
+     "basis": "AGENTS.md と CLAUDE.md には、エージェントに守らせる指示と、プロジェクトに固有の慣習を書く。エージェントに守らせる分担の指示が、要件のファイルに書かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# survey：WAISO-Auth の先行研究を調べたドキュメントの一覧",
+     "rule": "Ⅲ-2-ア",
+     "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。標題は調べた結果のドキュメントの一覧としているが、ディレクトリーにあるのは調査の指示（method.md）だけで、標題と中身が合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "次の表は、このディレクトリーにあるファイルの中身である。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され…るべきである。ディレクトリーツリーにある log/ が表に載っておらず、ディレクトリーの中身の一覧として過不足がある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/survey/{トピック}.md に書く。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/survey/ は 3 階層になる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルは、ユーザーの依頼（.work/waiso-auth/request.md）から取り出した要件をまとめる。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。requirements.md では、survey/method.md はリンクにしているが、依頼、docs/waiso/decisions.md、docs/society/decisions.md、docs/society/formalization.md、docs/waiso/generalization.md はパスの文字だけで、リンクになっていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "docs/waiso-auth/survey/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-12"
+   },
+   "reason": "docs/waiso-auth/survey/ は、docs から数えて 2 段目のディレクトリーで、G-3 の基準の 2 階層に収まる。既にある docs/waiso/survey/ と同じ深さで、作業の指示もこのパスを指定している。",
+   "decision": "認める",
+   "judge_reason": "対象の method.md に、既にある docs/waiso/survey/ が同じ深さで書かれ、調査の出力先も docs/waiso-auth/survey/ と指定されており、docs から 2 段目のディレクトリーは G-3 の「2 階層を基準にする」に収まるので、反論の根拠は対象のファイルに書かれている。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "## 構造、コメント、文体",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。要件のファイルに、作る物の要件と並べて、エージェントの書き方の決まり（構造、コメント、文体）と作業の分担の手順が入っており、同じ文体の決まりが method.md の「文体と書式」にも重ねて書かれている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-19"
+   },
+   "reason": "requirements.md の主題は、ユーザーの依頼から取り出した WAISO-Auth の要件である。依頼は、実装するファイルの構造、コメント、文体を、成果物への要件として求めている。メインエージェントの指示も、この節を要件のファイルに置くよう定めている。method.md の「文体と書式」は、調査を書くサブエージェントへの指示で、読み手と目的が別である。",
+   "decision": "認める",
+   "judge_reason": "requirements.md は冒頭で主題を「ユーザーの依頼から取り出した要件」と定め、指摘の節も「実装したファイル」と「ドキュメントとコメント」という成果物への要件として書かれているので一つの主題の中にあり、method.md の「文体と書式」は調査のサブエージェントへの指示という別のファイルの別の主題なので、F-3 の違反にはならない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "和訳と執筆はサブエージェントがする。メインエージェントは、ファイルを書くのを控える。",
+    "rule": "A-1",
+    "basis": "AGENTS.md と CLAUDE.md には、エージェントに守らせる指示と、プロジェクトに固有の慣習を書く。エージェントに守らせる分担の指示が、要件のファイルに書かれている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-20"
+   },
+   "reason": "この箇条は、WAISO-Auth が和訳を進める手順への要件で、ユーザーの依頼の要件 1 と 3 から取り出したものである。A-1 が AGENTS.md と CLAUDE.md に書かせるのは、このリポジトリーで作業するエージェントへの指示である。requirements.md の主題は依頼から取り出した要件なので、和訳の分担の要件はこのファイルに置く。",
+   "decision": "認める",
+   "judge_reason": "requirements.md は冒頭でユーザーの依頼から取り出した要件をまとめると述べ、当該の箇条は「作業の順序」の節で WAISO-Auth の和訳の手順の要件として書かれており、A-1 は AGENTS.md と CLAUDE.md に書く内容を定めるだけで要件のファイルが手順の要件を持つことを禁じていないため、指摘は A-1 に照らして成り立たない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/waiso-auth/survey/{トピック}.md に書く。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/survey/ は 3 階層になる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-23"
+   },
+   "reason": "docs/waiso-auth/survey/ は、docs から数えて 2 段目のディレクトリーで、G-3 の基準の 2 階層に収まる。既にある docs/waiso/survey/ と同じ深さである。同じディレクトリーへの指摘 2-12 への反論 784 は、この数え方で認められている。",
+   "decision": "認める",
+   "judge_reason": "docs から数えると docs/waiso-auth/survey/ は waiso-auth と survey の 2 階層で、G-3 の基準に収まり、対象の method.md が参照する docs/waiso/survey/ とも深さが同じなので、3 階層とする指摘には根拠がない。"
+  }
+ ]
+}

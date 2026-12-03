@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.18 品質特性（ソフトウェア）"
+---
+
+<!-- id: 3.2.18 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 30 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 305–311 -->
+
+**3.2.18**
+
+**品質特性（ソフトウェア）**
+
+ソフトウェア製品の品質を記述し、評価するための属性の集合。
+
+注記 ソフトウェア品質特性は、複数のレベルの副特性を持つことがある。

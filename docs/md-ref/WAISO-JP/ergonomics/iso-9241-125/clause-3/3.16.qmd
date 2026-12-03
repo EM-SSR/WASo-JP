@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-125 3.16 飽和度"
+---
+
+<!-- id: 3.16 | standard: ISO 9241-125 | kind: terms | words: 19 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 237–243 -->
+
+**3.16**
+
+**飽和度**
+
+ある領域（3.2）の明るさに対する割合で判断した、その領域の色み又はカラフルネス。
+
+（出典：ISO 9241-302:2008 の 3.2.23）

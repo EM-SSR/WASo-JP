@@ -1,0 +1,204 @@
+{
+ "review": 224,
+ "owner": "和訳-8",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/toc.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.2.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.4.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.5.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.6.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/README.md",
+  "docs/md-ref/WAISO-JP/symbols/README.md"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO 3864-1:2002 を技術的に改訂したもので、ISO 3864-1:2002 を取り消して置き換える",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。一つの文で同じ「ISO 3864-1:2002」を2回繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "目的は、事故の防止、防火、健康上のハザードの情報の提供及び緊急時の避難である。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の for the purpose of … は安全標識と安全マーキングを使う目的を述べるが、訳文では文を分けたため、規格の目的とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "健康上のハザードの情報の提供",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が三つ続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "事故の防止、防火、健康上のハザードの情報の提供及び緊急時の避難である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。一文の中に四つの目的を並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "鉄道、道路、河川、海上及び航空の交通を誘導するために使う信号には適用しない",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。一文の中に五つの交通の種類を並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "前の版（ISO 3864-1:2002）を技術的に改訂したもので、前の版を取り消して置き換える。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この安全標識と安全マーキングは、事故の防止、防火、健康ハザードの情報提供及び緊急時の避難のために使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。この文は目的を四つ並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ただし、鉄道、道路、河川、海上及び航空の交通を誘導するために使う信号には適用しない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。この文は交通の種類を五つ並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "事故の防止、防火、健康上のハザードの情報の提供及び緊急時の避難である",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "三つ以上の情報を並べるときには、箇条書を利用する。一文の中に四つの目的を並べている。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-4"
+   },
+   "reason": "原文の 1 適用範囲の第 1 段落は、四つの目的（accident prevention, fire protection, health hazard information and emergency evacuation）を一つの文の中に並べた段落で、箇条書きではない。訳文の検査「形が同じ」（docs/waiso/translation.md）は、原文と訳文の段落と箇条の数が一致することを求める。箇条書きにすると、原文にない箇条が増え、原文の形を損なう（基-2-(1)-ウ）。訳文は原文の内容と形のままにする。",
+   "decision": "認める",
+   "judge_reason": "原文の適用範囲の第1段落は四つの目的を一文の中に並べた段落で箇条書きではなく、和訳では原文の内容と形（段落と箇条の数）をそのまま保つ必要があるため、訳文だけを箇条書きに変えるよう求める Ⅲ-3-ウ の指摘は和訳には当てはまらない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "鉄道、道路、河川、海上及び航空の交通を誘導するために使う信号には適用しない",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "三つ以上の情報を並べるときには、箇条書を利用する。一文の中に五つの交通の種類を並べている。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-5"
+   },
+   "reason": "原文の 1 適用範囲の第 2 段落は、五つの交通（rail, road, river, maritime and air traffic）を一つの文の中に並べた段落で、箇条書きではない。訳文の検査「形が同じ」（docs/waiso/translation.md）は、原文と訳文の段落と箇条の数が一致することを求める。箇条書きにすると、原文にない箇条が増え、原文の形を損なう（基-2-(1)-ウ）。訳文は原文の内容と形のままにする。",
+   "decision": "認める",
+   "judge_reason": "原文では五つの交通を一文の中で並べているので、和訳では原文の内容と段落の形をそのまま残すべきであり、箇条書にすると原文にない箇条が増えて形が変わるため、ここに Ⅲ-3-ウ を当てはめる指摘は妥当でない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "この安全標識と安全マーキングは、事故の防止、防火、健康ハザードの情報提供及び緊急時の避難のために使う。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。この文は目的を四つ並べている。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-2"
+   },
+   "reason": "原文の 1 適用範囲の第 1 段落は、四つの目的を一つの文の中に並べた段落で、箇条はない。指摘のとおり箇条書きにすると、訳文の箇条が 4 個増え、tools/check/structure.py が原文と訳文の箇条の数の外れ（原文 0、訳文 4）を出す。訳文の検査「形が同じ」（docs/waiso/translation.md）を満たさなくなるので、段落の形のままにする。1 回目の同じ指摘 1-4 への反論は認められた。",
+   "decision": "認める",
+   "judge_reason": "原文の 1 適用範囲の第 1 段落は箇条のない一文なので、訳文を箇条書きにすると原文と形が変わり、訳文の検査「形が同じ」を満たさなくなる。Ⅲ-3-ウ の解説も「箇条書を利用するなどして」と書いており箇条書きを必須とはしていないため、段落の形を保つ反論は妥当である。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "ただし、鉄道、道路、河川、海上及び航空の交通を誘導するために使う信号には適用しない。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。この文は交通の種類を五つ並べている。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-3"
+   },
+   "reason": "原文の 1 適用範囲の第 2 段落は、五つの交通を一つの文の中に並べた段落で、箇条はない。指摘のとおり箇条書きにすると、訳文の箇条が 5 個増え、tools/check/structure.py が原文と訳文の箇条の数の外れ（原文 0、訳文 5）を出す。訳文の検査「形が同じ」（docs/waiso/translation.md）を満たさなくなるので、段落の形のままにする。1 回目の同じ指摘 1-5 への反論は認められた。",
+   "decision": "認める",
+   "judge_reason": "原文は箇条のない一文の段落で、和訳は原文の内容と形を保つ必要があり、また五つの語は「交通」を修飾する一まとまりの句であって解説の例のように並立する情報の項目ではないため、Ⅲ-3-ウの箇条書きを求める指摘はこの訳文に当てはまらない。"
+  }
+ ]
+}

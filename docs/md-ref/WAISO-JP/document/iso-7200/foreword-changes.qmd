@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 7200 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 7200 | kind: foreword-changes | words: 16 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 19–19 -->
+
+この第 2 版は、第 1 版（ISO 7200:1984）を技術的に改訂したもので、第 1 版を取り消して置き換える。

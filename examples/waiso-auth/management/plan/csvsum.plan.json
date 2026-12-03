@@ -1,0 +1,57 @@
+{
+ "type": "タスクの計画",
+ "title": "csvsum のタスクの計画",
+ "written": "2026-11-30T11:30:00",
+ "start": "t1",
+ "finish": "t6",
+ "t_star": 25200,
+ "limits": {"agents": 20},
+ "tasks": [
+  {"task": "w1", "title": "csvsum の開発", "summary": true, "es": 0, "ef": 25200, "budget": 2250000, "account": "1.1"},
+  {"task": "t1", "title": "開始", "d": 0, "parent": "w1", "account": "1.1"},
+  {"task": "t2", "title": "要求仕様の作成", "d": [1800, 3600, 7200],
+   "resources": {"tokens": [200000, 300000, 600000], "agents": [4, 4, 4]}, "budget": 450000, "account": "1.1",
+   "parent": "w1", "state": "完了", "actual": {"start": 0, "end": 4000, "cost": 420000}},
+  {"task": "t3", "title": "設計ドキュメントの作成", "d": [1800, 3600, 7200],
+   "resources": {"tokens": [200000, 300000, 600000], "agents": [4, 4, 4]}, "budget": 450000, "account": "1.1",
+   "parent": "w1", "state": "完了", "actual": {"start": 4000, "end": 7600, "cost": 400000}},
+  {"task": "t4", "title": "実装", "d": [3600, 7200, 14400],
+   "resources": {"tokens": [400000, 600000, 1200000], "agents": [4, 4, 4]}, "budget": 900000, "account": "1.1",
+   "parent": "w1", "state": "未着手"},
+  {"task": "t5", "title": "試験", "d": [1800, 3600, 7200],
+   "resources": {"tokens": [200000, 300000, 600000], "agents": [4, 4, 4]}, "budget": 450000, "account": "1.1",
+   "parent": "w1", "state": "未着手"},
+  {"task": "t6", "title": "終了", "d": 0, "parent": "w1", "account": "1.1"}
+ ],
+ "edges": [
+  {"pred": "t1", "succ": "t2", "kind": "FS", "lag": 0},
+  {"pred": "t2", "succ": "t3", "kind": "FS", "lag": 0},
+  {"pred": "t3", "succ": "t4", "kind": "FS", "lag": 0},
+  {"pred": "t4", "succ": "t5", "kind": "FS", "lag": 0},
+  {"pred": "t5", "succ": "t6", "kind": "FS", "lag": 0}
+ ],
+ "actions": [],
+ "parameters": {
+  "kappa": {"value": 0.005, "written": "2026-11-30T11:30:00"},
+  "eac": {"value": "ACWP + (BAC - BCWP) / CPI", "written": "2026-11-30T11:30:00"},
+  "jcl_distribution": {"value": "triangular", "written": "2026-11-30T11:30:00"},
+  "jcl_samples": {"value": 10000, "written": "2026-11-30T11:30:00"},
+  "jcl_seed": {"value": 20261130, "written": "2026-11-30T11:30:00"},
+  "replan_max": {"value": 3, "written": "2026-11-30T11:30:00"}
+ },
+ "thresholds": {
+  "WR-5": {"value": 0, "written": "2026-11-30T11:30:00"},
+  "WR-6": {"value": 0, "written": "2026-11-30T11:30:00"},
+  "WR-7": {"value": 0, "written": "2026-11-30T11:30:00"},
+  "WR-13": {"value": 0.9, "written": "2026-11-30T11:30:00"}
+ },
+ "results": {
+  "WR-5": {"value": 0, "records": ["csvsum.plan.json"], "evaluated": "2026-11-30T14:20:00"},
+  "WR-6": {"value": 0, "records": ["csvsum.plan.json"], "evaluated": "2026-11-30T14:20:00"},
+  "WR-7": {"value": 0, "records": ["csvsum.plan.json"], "evaluated": "2026-11-30T14:20:00"},
+  "WR-9": {"evaluated": "2026-11-30T14:20:00"},
+  "WR-11": {"evaluated": "2026-11-30T14:20:00"},
+  "WR-13": {"value": 1.0976, "records": ["csvsum.plan.json"], "evaluated": "2026-11-30T14:20:00"},
+  "WR-14": {"value": 0.8814, "records": ["csvsum.plan.json"], "evaluated": "2026-11-30T14:20:00"}
+ }
+}

@@ -1,0 +1,174 @@
+---
+title: 通知を設定する画面の開発の計画
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-SDP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、スマートフォンのアプリで通知を設定する画面（以下、画面）をデザインする開発の計画を定める。計画の期間は、システム要求レビュー（SRR）から詳細設計レビュー（CDR）までである。書く内容は、次のとおりである。
+
+- 工程と、各工程の成果物
+- 使う道具
+- 設計の規則
+- 日程、資源、責任、リスク
+
+このドキュメントは、開発の計画（成果物 SDP）の版 A である。版 A は、SRR から CDR までの内容を、1 回の作業で書いた版である。ヘッダーの maturity には、成果物の表が CDR で求める Updated を書いた。次の 3 回のレビューの工程は、この計画の範囲の外である。
+
+- 適格性確認レビュー（QR）
+- 受入れレビュー（AR）
+- 運用準備レビュー（ORR）
+
+このドキュメントに書いたパスのうち、docs/waiso、docs/waiso-auth、src/、.claude/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/design/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | 開発する画面の要求 |
+| NTF-SET-REVP | 通知を設定する画面のレビューの計画 | 各レビューの入力と判定 |
+| NTF-SET-VERP | 通知を設定する画面の検証の計画 | 要求ごとの検証の方法 |
+| docs/waiso-auth/design/process.md | Design の工程と成果物の表 | 工程、成果物、成熟度 |
+| docs/waiso-auth/design/checks.md | プロファイル Design の検査 | 8 個の検査の式としきい値 |
+| docs/waiso-auth/design/headers.md | 評価の報告書と検査の結果の記録のヘッダー | qmd の探し方 |
+| docs/waiso-auth/decisions.md | WAISO-Auth のユーザーの決定 | 決定 42（色差のしきい値） |
+| .claude/skills/waiso-for-design/SKILL.md | waiso-for-design でデザインを作り、審査する手順 | 成果物の作り方と審査の手順 |
+| WCAG 2.2 | Web Content Accessibility Guidelines 2.2 | 1.4.6 のコントラスト比 |
+| IEC 81346-1 | Industrial systems, installations and equipment and industrial products — Structuring principles and reference designations — Part 1: Basic rules | 参照指定（ARCH を除外した理由） |
+| ISO 9241-210:2019 | Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems | 箇条 7 の活動 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+| WCAG | ウェブコンテンツのアクセシビリティー指針（Web Content Accessibility Guidelines） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| AR | 受入れレビュー（Acceptance Review） |
+| ORR | 運用準備レビュー（Operational Readiness Review） |
+| DTCG | W3C（World Wide Web Consortium）の Design Tokens Community Group |
+| SVG | ベクター画像の形式（Scalable Vector Graphics） |
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| HTML | ウェブページの記述言語（HyperText Markup Language） |
+| PNG | ラスター画像の形式（Portable Network Graphics） |
+| WAV | 音声のファイルの形式（Waveform Audio File Format） |
+| qmd | Quarto が読む Markdown のファイルの形式（Quarto Markdown） |
+| CTX、URQ、SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、TOK、STY、SCR、VEC、IMG、SND、CHK、EVR、USRD、ACCP、MNTP | 成果物の記号。docs/waiso-auth/design/process.md の成果物の表で定めた |
+
+# 工程と成果物
+
+工程は、docs/waiso-auth/design/process.md の成果物の表に従う。各レビューで終える活動は、ISO 9241-210 の箇条 7 の活動である。
+
+| レビュー | 終える活動 |
+|---|---|
+| SRR | 7.2 利用の状況の理解と明示、7.3 ユーザーの要求の明示 |
+| PDR | 7.4 設計の解の作成（構想） |
+| CDR | 7.4 設計の解の作成（具体化） |
+
+成果物と、CDR で求める成熟度は、次の表のとおりである。ファイルの一覧と識別番号は、ドキュメントの一覧（docs/docl.qmd）にある。
+
+| 記号 | ファイル | CDR で求める成熟度 |
+|---|---|---|
+| CTX | docs/ctx.qmd | Updated |
+| URQ、SYRS | docs/urq.qmd | Updated |
+| SDP | docs/sdp.qmd | Updated |
+| REVP | docs/revp.qmd | Updated（PDR で求める値を、CDR に引き継ぐ） |
+| VERP | docs/verp.qmd | Updated |
+| VERR | docs/verr.qmd | Preliminary |
+| DOCL | docs/docl.qmd | Baseline |
+| HDR | docs/hdr.qmd | Baseline |
+| TOK | tokens/base.tokens.json | Baseline |
+| STY | styles/settings.css | Baseline |
+| SCR | screens/notification-settings.html | Baseline |
+| VEC | images/bell.svg | Baseline |
+| IMG | images/notification-settings.png | Baseline |
+| SND | sounds/notify.wav | Baseline |
+| CHK | chk-cdr.qmd | Baseline |
+| EVR | evr.qmd | Preliminary |
+| USRD | docs/usrd.qmd | Preliminary |
+
+次の成果物は作らない。
+
+| 記号 | 扱い | 理由 |
+|---|---|---|
+| ARCH | 除外 | 画面 1 個のデザインには、IEC 81346 の参照指定を付けるシステム要素がない。成果物の間の依存は、この計画の「設計の規則」の節と、ドキュメントの一覧に書いた |
+| ACCP、MNTP | 未着手 | 成果物の表は、CDR までのレビューで成熟度を求めない |
+
+評価の報告書（evr.qmd）と検査の結果の記録（chk-cdr.qmd）は、ディレクトリー examples/waiso-auth/design/ の直下に置く。ハーネスの検査は、成果物のディレクトリーから親のディレクトリーへ順にたどり、評価の報告書と検査の結果の記録を探すからである（docs/waiso-auth/design/headers.md の「qmd の探し方」）。
+
+# 道具
+
+| 道具 | 版 | 使う作業 |
+|---|---|---|
+| Playwright for Python（Chromium を含む） | 1.65.2 | 画面の描画、PNG の作成、検査 contrast、spacing、target |
+| axe-core | 4.14.1 | 検査 contrast、spacing、target |
+| colour-science | 0.4.7 | 検査 contrast、color-difference |
+| Pillow | 13.0.0 | 検査 contrast（PNG） |
+| soundfile | 0.14.0 | 音声の作成、検査 loudness、true-peak |
+| pyebur128 | 0.1.1 | 音声の作成、検査 loudness、true-peak |
+| NumPy | uv が入れた最新の版 | 音声の波形の計算 |
+| uv | 端末に入っている版 | 上の Python のライブラリーを一時的な環境に入れる |
+
+音声は scripts/make_sound.py で、PNG は scripts/make_png.py で作る。手順は scripts/README.md にある。
+
+# 設計の規則
+
+1. 色と大きさの値は、トークン（tokens/base.tokens.json）に書く。スタイルシートは、トークンと同じ値の CSS の変数を使う。
+2. 画面の文字は、WCAG 2.2 の 1.4.6 のコントラスト比を満たす色にする。
+3. 操作の部品は、CSS で appearance を none にし、枠線を描く。ブラウザーの既定の外観では、検査が非テキストのコントラスト比を判定できないからである（docs/waiso-auth/design/checks.md の「画面の非テキストの対」）。
+4. 文字の背景には、背景の画像を使わない。背景の画像があると、検査が文字の背景の色を決められないからである。
+5. 色差 $\Delta E_{00}$ のしきい値は、検査の結果を初めて記録した後に変えない。しきい値は、区別する 2 色の色差の最小値と、合わせる 2 色の色差の最大値である。この決まりは、docs/waiso-auth/decisions.md の決定 42 による。
+6. PNG は、画面を描画して作る。そのため、PNG の内容は、画面とスタイルシートで決まる。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | 利用の状況の記述、要求、計画を書く（SRR の成果物） |
+| 2026-11-25 | トークン、スタイルシート、画面を作る（PDR の成果物） |
+| 2026-11-25 | アイコン、PNG、音声、検査の結果の記録、評価の報告書を作る（CDR の成果物） |
+| 人間の承認の後 | SRR、PDR、CDR の判定 |
+
+# 資源
+
+| 資源 | 中身 |
+|---|---|
+| 人 | ライター 1 体（例-1）、エディター、人間 1 人 |
+| 計算機 | WASo-JP の端末（Windows 11） |
+| ソフトウェア | 「道具」の節の道具。全て無料で使える |
+
+# 責任
+
+| 役割 | 責任 |
+|---|---|
+| ライター（例-1） | 成果物を作り、検査とレビューを受ける |
+| エディター | 成果物の文と、見た目と聞こえ方を評定する |
+| メインエージェント | 規則の承認の後に、全ての成果物を審査し直す。人間の承認をまとめて依頼する |
+| 人間 | 成果物を承認し、成熟度を決める。見た目の規則を評定する |
+
+# リスク
+
+| 記号 | リスク | 対策 |
+|---|---|---|
+| R-1 | Design の規則が承認されず、waiso_check が規則を当てない | ハーネスの検査の関数を直接呼んで値を測り、検査の結果の記録に書く。規則の承認の後に、メインエージェントが審査し直す |
+| R-2 | 文字の輪郭を滑らかに描く処理で、PNG に前景の色と同じ画素がなくなる | 太い文字と大きい文字を含む領域を、評価の報告書の regions に選ぶ |
+| R-3 | 版 A だけで、成熟度 Updated を名乗ることになる | 各ドキュメントの範囲の節に、maturity の値の理由を書く。成熟度の扱いは、人間が承認のときに決める |
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

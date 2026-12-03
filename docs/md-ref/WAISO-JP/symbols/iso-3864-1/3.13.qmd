@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-1 3.13 標識の高さ"
+---
+
+<!-- id: 3.13 | standard: ISO 3864-1 | kind: terms | words: 18 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 145–149 -->
+
+**3.13**
+
+**標識の高さ**
+
+円形の幾何学的形状の直径、又は長方形若しくは三角形の幾何学的形状の高さ。

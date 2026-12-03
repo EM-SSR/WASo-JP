@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.1 取得者"
+---
+
+<!-- id: 3.1.1 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 40 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 81–85 -->
+
+### 3.1.1
+
+**取得者**
+
+供給者（3.1.31）から製品又はサービスを取得又は調達する利害関係者（3.1.28）。
+
+注記 1：取得者を指して一般に使うほかの語には、買い手、顧客（3.1.9）、オーナー、購入者、内部のスポンサー又は組織のスポンサーがある。
+
+（出典：ISO/IEC/IEEE 15288:2015 の 4.1.1）

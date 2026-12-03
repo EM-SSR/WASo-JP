@@ -1,0 +1,47 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "glossary/intro",
+      "quote": "W3C の Cognitive and Learning Disabilities Accessibility Task Force が作った文書 Making Content Usable for People with Cognitive and Learning Disabilities（以下「COGA」という。）を訳すときの用語集である。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Early Stage Dementia",
+      "quote": "認知症と診断される前に、症状が出ていることもある。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Mild Cognitive Impairment、MCI",
+      "quote": "COGA の定義は、MCI を加齢に伴う物忘れと認知症の間の段階とする見方があると書いている。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Voice User Interfaces、VUI",
+      "quote": "docs/translation/standard/review.md の「ルール」の表（Ⅱ-3-ア、イ の行）にある「インターフェース」の表記と、user の訳語「ユーザー」に合わせた。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/control",
+      "quote": "stay in control のように、ユーザーが自分で判断して決められることを指す箇所は、「自分で決められる」のように句全体を文脈に合わせて訳す。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/distraction",
+      "quote": "COGA の distraction は、Limit Interruptions や Distractions (User Story) で、通知や広告のように注意をそらす物事を指す。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    }
+  ]
+}

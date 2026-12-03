@@ -1,0 +1,60 @@
+---
+title: csvsum の詳細設計レビューの決定の記録
+type: レビューの決定の記録、記録
+domain: MG
+legal_owner: WASo-JP
+identification_number: CSVSUM-REVD-CDR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: MG の例-1
+document_type: 記録
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: examples/waiso-auth/management の成果物の 12 行（版 A）
+tool: waiso_check
+tool_version: 2026-11-30 の管理システム
+result: 差戻しの所見 0 件
+review: CDR
+rids: []
+results:
+  WR-14: {value: 0.8814, records: ["../plan/csvsum.plan.json"], evaluated: "2026-11-30T14:20:00"}
+---
+
+# 範囲
+
+この記録は、コマンド csvsum を開発するプロジェクトの詳細設計レビューの決定を記録する。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CSVSUM-SEMP`（`semp.qmd`） | csvsum のシステムズエンジニアリングの管理の計画 | 出口の条件 |
+| `CSVSUM-TPL`（`../plan/csvsum.plan.json`） | csvsum のタスクの計画 | JCL の推定値 |
+| `ISO/IEC/IEEE 24748-1` | ライフサイクルの管理の規格 | 表 1 の決定の選択肢 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| JCL | コストと日程の同時信頼水準 |
+| MG | マネジメントのプロファイルの分野の名前 |
+| RID | Review Item Discrepancy。レビューで問題を記録する様式 |
+| YAML | qmd のヘッダーのデータの形式 |
+| qmd | Quarto で描画する Markdown のファイル |
+
+# 審査の結果
+
+ライターは、waiso_check で、工程の表の 12 行の成果物と、タスクの計画 `CSVSUM-TPL` を審査した。差戻しの所見は 0 件である。RID は 0 件である。JCL の推定値は 0.8814 で、0.70 以上である。
+
+# 決定
+
+決定は、`ISO/IEC/IEEE 24748-1` の表 1 の 5 個の選択肢のどれかである。版 A は、決定を記録していない。決定は、人間が選択する。ライターは、人間が選択した決定を YAML のヘッダーの欄 decision に記載し、版 B の記録を作成する。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | MG の例-1 |

@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.29 ソフトウェアユニット"
+---
+
+<!-- id: 3.2.29 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 14 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 11–15 -->
+
+**3.2.29**
+
+**ソフトウェアユニット**
+
+単独でテストできる、最小のレベルのソフトウェアコンポーネント。

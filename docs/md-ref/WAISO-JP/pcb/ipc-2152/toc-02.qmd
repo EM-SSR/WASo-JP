@@ -1,0 +1,14 @@
+---
+pagetitle: "IPC-2152 目次（2）"
+---
+
+<!-- id: toc#02 | standard: IPC-2152 | kind: toc | words: 50 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 482–498 -->
+
+- 表
+- 表 A-1 内層の銅はくの最小の厚さ（参考）
+- 表 A-2 外層の最小導体厚（参考）
+- 表 A-3 材料の熱伝導率
+- 表 A-4 表皮深さのパラメーター
+- 表 A-5 NBS のデータの参照表
+- 表 A-6 NBS のデータの参照表（続き）
+- 表 A-7 NBS のデータの参照表（続き）

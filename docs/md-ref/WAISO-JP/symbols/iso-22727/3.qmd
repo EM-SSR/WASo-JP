@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 22727 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 22727 | kind: terms | words: 22 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 71–73 -->
+
+## 3 用語及び定義
+
+この規格で用いる用語及び定義は、ISO 17724 によるほか、次による。

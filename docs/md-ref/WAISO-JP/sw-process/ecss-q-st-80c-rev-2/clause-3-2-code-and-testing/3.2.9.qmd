@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.9 非活性化コード"
+---
+
+<!-- id: 3.2.9 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 38 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 239–245 -->
+
+**3.2.9**
+
+**非活性化コード**
+
+対象のソフトウェア製品か、その運用の構成で、実行することを意図していないコード。
+
+注記 防御的プログラミングに関わるコードは、非活性化コードに含めない。

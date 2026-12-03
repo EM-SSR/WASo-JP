@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.4 力量のある評価者"
+---
+
+<!-- id: 3.2.4 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 30 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 203–209 -->
+
+**3.2.4**
+
+**力量のある評価者**
+
+ISO/IEC 15504 に適合するプロセスアセスメントを主導するのに必要な技能、力量、経験を示した人。
+
+注記 ISO/IEC 15504:1998 の第 9 部を改変した。

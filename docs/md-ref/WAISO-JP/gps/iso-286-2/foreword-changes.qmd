@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 286-2 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 286-2 | kind: foreword-changes | words: 70 | source: docs/sources/standards/mechanical/gps/iso-2010-286-2-limit-deviations-preview.md 行 40–45 -->
+
+この第 2 版は、第 1 版（ISO 286-2:1988）を技術的に改訂したもので、第 1 版を取り消して置き換える。この版は、技術正誤表 ISO 286-2:1988/Cor.1:2006 も取り込んでいる。
+
+ISO 286 は、総称を「製品の幾何特性仕様（GPS）－長さに関わるサイズ公差の ISO コード方式」とし、次の部からなる。
+
+- 第 1 部：サイズ公差、サイズ差及びはめあいの基礎
+
+- 第 2 部：穴及び軸の基本サイズ公差クラス並びに許容差の表

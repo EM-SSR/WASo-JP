@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.7 溶接記号の基本記号"
+---
+
+<!-- id: 8.7 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 58 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 654–659 -->
+
+### 8.7 溶接記号の基本記号
+
+基本記号は、行う溶接の種類を表す。各溶接は、一つの記号だけで表す。記号の反転を図形で表す 2 番目の記号は、使わない。記号の向きは、記号を定めた区域で表す。
+
+WLDNNN\w\w2°\n◠
+
+WLDNNN\w\w\w3°\n◠
+
+WLD\w\w⩗2
+
+WLD\w\w\w⩗3

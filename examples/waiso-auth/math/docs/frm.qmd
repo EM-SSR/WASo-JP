@@ -1,0 +1,134 @@
+---
+title: 有限和の公式の定式化
+type: 定式化のドキュメント、記述
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-FRM
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Technical specification
+document_status: Baseline
+maturity: Baseline
+symbol_tables: [sym.qmd]
+thresholds:
+  WT-17: {value: 3.4e-16, written: 2026-11-30T09:00:00}
+results:
+  WT-17: {value: 0, records: [../num/sums-cdr.json], evaluated: 2026-11-30T10:00:00}
+---
+
+# 範囲
+
+このドキュメントは、自然数の有限和についての 3 個の命題を定式化する。3 個の命題は、次のとおりである。
+
+- 最初の $n$ 個の奇数の和の公式
+- 1 から $n$ までの整数の和の公式
+- 連続する 2 個の自然数の積の偶奇
+
+このドキュメントは、CDR に Baseline の成熟度で提出する定式化のドキュメント（成果物 FRM）の版 A である。各命題の形式の証明は、Lean 4 で書いた。定理と形式の証明の対応は、SUMS-THM（records/thm.qmd）にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| ISO/IEC Directives Part 2 | Principles and rules for the structure and drafting of ISO and IEC documents | 27.5 の数式の書き方 |
+| ISO 80000-2 | Quantities and units, Part 2: Mathematics | 和の記号の意味 |
+| ISO/IEC 10967-1 | Language independent arithmetic, Part 1: Integer and floating point arithmetic | A.6 の 1 個の演算の最大誤差 |
+| SUMS-NUM | 有限和の公式の数値計算の記録 | 合成した計算の行 c6 |
+| SUMS-SYM | 有限和の公式の記号表 | このドキュメントの数式の記号 |
+| SUMS-THM | 有限和の公式の定理と証明の対応の記録 | 定理と Lean の宣言の対応 |
+| math/process.md | Math の工程と成果物の表（docs/waiso-auth/math/process.md） | 成果物の記号 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission） |
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| FRM | 成果物の記号。定式化のドキュメントを指す（math/process.md の成果物の表） |
+| ulp | 浮動小数点数の最後の位の単位（unit in the last place） |
+| YAML | データを記載する形式の名前（YAML Ain't Markup Language） |
+
+# 記号
+
+このドキュメントの数式の記号は、SUMS-SYM で定義した。記号は、次のどれかである。
+
+- 自然数を値に有する変数
+- 自然数から自然数への関数
+- 実数の許容幅 $\epsilon_{\mathrm{rel}}$
+
+自然数は、0 を含む。
+
+# 和の定義
+
+関数 $f$ と自然数 $n$ について、和 $\sum_{i=0}^{n-1} f(i)$ を、次の 2 個の式で定義する。1 個目の式は、項のない和の値である。
+
+$$
+\sum_{i=0}^{-1} f(i) = 0
+$$
+
+2 個目の式は、自然数 $k$ について、項を 1 個加えた和の値である。
+
+$$
+\sum_{i=0}^{k} f(i) = \sum_{i=0}^{k-1} f(i) + f(k)
+$$
+
+この定義は、Lean の関数 Sums.sumTo の定義と同じである。Lean の `sumTo f n` は、$\sum_{i=0}^{n-1} f(i)$ を表す。
+
+# 定理
+
+::: {#thm-sum-odd}
+## 奇数の和
+
+全ての自然数 $n$ について、最初の $n$ 個の奇数の和は $n^2$ に等しい。
+
+$$
+\sum_{i=0}^{n-1} (2i+1) = n^2
+$$
+:::
+
+証明は、$n$ についての数学的帰納法で行う。自然数 $n$ が 0 のとき、左辺と右辺は、どちらも 0 である。ある自然数 $k$ で等式が成り立つと仮定する。和の定義の 2 個目の式と仮定から、$n = k + 1$ のときの左辺の和は $k^2 + 2k + 1$ になる。この値は $(k+1)^2$ に等しいので、等式は $n = k + 1$ でも成り立つ。
+
+::: {#thm-sum-succ}
+## 1 から $n$ までの整数の和
+
+全ての自然数 $n$ について、1 から $n$ までの整数の和の 2 倍は $n(n+1)$ に等しい。
+
+$$
+2 \sum_{i=0}^{n-1} (i+1) = n(n+1)
+$$
+:::
+
+左辺の和の項は、$i = 0$ のときに 1、$i = n - 1$ のときに $n$ である。そのため、左辺の和は 1 から $n$ までの整数の和である。証明は、[@thm-sum-odd] と同じく、$n$ についての数学的帰納法で行う。自然数 $n$ が 0 のとき、左辺と右辺は、どちらも 0 である。ある自然数 $k$ で等式が成り立つと仮定する。和の定義の 2 個目の式と仮定から、$n = k + 1$ のときの左辺は $k(k+1) + 2(k+1)$ になる。この値は $(k+1)(k+2)$ に等しいので、等式は $n = k + 1$ でも成り立つ。
+
+::: {#cor-mul-succ}
+## 連続する 2 個の自然数の積
+
+全ての自然数 $n$ について、積 $n(n+1)$ は偶数である。
+
+$$
+n(n+1) \equiv 0 \pmod{2}
+$$
+:::
+
+[@thm-sum-succ] から、積 $n(n+1)$ は、自然数の和の 2 倍に等しい。2 倍の自然数は偶数なので、この積は偶数である。
+
+# 数値計算の精度
+
+数値計算の記録 SUMS-NUM（num/sums-cdr.json）の行 c6 は、3 個の演算を合成した計算である。3 個の演算は、加算、乗算、除算である。行 c6 は、$n = 100$ のときの $n(n+1)/2$ を binary64 で計算する。binary64 は、ISO/IEC 60559 が規定する 64 ビットの 2 進の浮動小数点数の形式である。ISO/IEC 10967 は、合成した計算の誤差を規定しない。そのため、このドキュメントは、相対誤差の許容幅 $\epsilon_{\mathrm{rel}}$ を、評価の前に YAML のヘッダーの欄 thresholds に記載した。
+
+binary64 の 1 個の演算の相対誤差は、ISO/IEC 10967-1 の A.6 の最大誤差 0.5 ulp から、$2^{-53}$ 以下である。c6 の入力は正確な整数なので、3 個の演算の誤差は、積で合成される。そのため、合成した計算の相対誤差は、$(1 + 2^{-53})^{3} - 1$ 以下である。この上界は、約 $3.33 \times 10^{-16}$ である。この値を切り上げ、$\epsilon_{\mathrm{rel}} = 3.4 \times 10^{-16}$ にした。
+
+c6 の計算の値は 5,050 で、真の値と等しい。そのため、相対誤差の最大値は 0 である。この値は、YAML のヘッダーの欄 results に記載した。
+
+# 形式の証明との対応
+
+各定理の形式の証明は、Lean のプロジェクト lean/ のファイル Sums.lean にある。Lean の宣言の名前は、SUMS-THM の theorems の欄にある。Lean の文は、全ての自然数についての命題を、束縛した変数 $n$ の関数の型で表す。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1、Math の例-2 |

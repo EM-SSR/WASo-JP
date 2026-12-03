@@ -1,0 +1,61 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+      "quote": "まとめると、関係する語は2〜3文の範囲でつながり、それより離れると戻りとして働く。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「…から…まで」のように期間や区間を表す際にも、起点と終点を示すようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目/距離",
+      "quote": "4文以上離れた語は、前の連鎖への「戻り」として働く。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「…から…まで」のように期間や区間を表す際にも、起点と終点を示すようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/LLM による一貫性と構造の判定",
+      "quote": "点数が大きく割れた例を見直した2回目 0.7127",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+      "quote": "40,067 組の節（clause）の対",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+      "quote": "GPT-4o の重み付き F1 はゼロショット 66.56 %、16 例 69.33 %",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/ドキュメントを分ける単位",
+      "quote": "2〜7 個のブロックを map にまとめる",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/モジュール分割の指標とドキュメントへの当てはめ/全てを詰め込んだファイル（神ファイル）と、情報の散らばりの検出",
+      "quote": "\\mathrm{GodClass} = (\\mathrm{ATFD} > \\mathrm{Few}) \\wedge (\\mathrm{WMC} \\ge \\mathrm{VeryHigh}) \\wedge (\\mathrm{TCC} < 1/3)",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/日本語",
+      "quote": "40,067 組の節（clause）の対に7種類の談話関係を付けた",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    }
+  ]
+}

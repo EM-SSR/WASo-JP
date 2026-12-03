@@ -1,0 +1,37 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.10 独立した点の検証用のプロパティー"
+---
+
+<!-- id: 4.10 | standard: CAx-IF GVP 4.6 | kind: body | words: 465 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 357–380 -->
+
+### 4.10 独立した点の検証用のプロパティー
+
+**4.10.1 点の数**<br>点についての「独立した」という呼び方は、その点がより上位の要素の定義に使われないことを指す。つまり、辺の頂点、B スプラインの制御点、軸の配置の原点として使われないことである。このような独立した点は、ツールの目標点や参照点など、いろいろな目的に使うことがある。ほとんどの場合、独立した点は補助形状に分類される。
+
+個々の点に検証用のプロパティーを定めることには、意味がない。検証の情報は、点の定義の繰り返しになるだけだからである。そのため、点の数は、部品／製品の水準で与えることが望ましい。
+
+**図 8：形状の検証用のプロパティー「独立した点の数」**
+
+なお、これを実装する方法は二つある。1 番目の方法は全てのアプリケーションプロトコル（AP）で有効であるが、2 番目の方法はこの値の整数の型を保つ。
+
+- AP203e1（AP203 第 1 版）と AP214 では、この値は VALUE_REPRESENTATION_ITEM である。その VALUE_COMPONENT は COUNT_MEASURE（実数）である。
+
+- AP203e2（AP203 第 2 版）と AP242 では、この値は INTEGER_REPRESENTATION_ITEM である。その THE_VALUE は整数の値である。
+
+**Part 21 の例**
+
+`/* AP203e1 / AP214 */ #367=VALUE_REPRESENTATION_ITEM('number of independent points', COUNT_MEASURE(4.0)); /* AP203e2 / AP242 */ #367=INTEGER_REPRESENTATION_ITEM('number of independent points',4.);`
+
+`#368=REPRESENTATION('number of independent points',(#367),#219); #369=PROPERTY_DEFINITION('geometric validation property','',#252); #370=PROPERTY_DEFINITION_REPRESENTATION(#369,#368);`
+
+注記：INTEGER_REPRESENTATION_ITEM の値は、REAL の数として、つまり末尾に小数点を付けて書かなければならない。
+
+- 一般に、INTEGER の型の値は、Part 21 のファイルの中で整数として、つまり小数点なしで表す。ただし、INTEGER_REPRESENTATION_ITEM の場合は特別である。INTEGER_REPRESENTATION_ITEM は INT_LITERAL の下位の型で、INT_LITERAL は LITERAL_NUMBER の下位の型である。LITERAL_NUMBER は、属性 the_value を NUMBER の型として定める。INT_LITERAL は、その属性を宣言し直して、INTEGER に制限する。Part 21 は、宣言し直した属性では、元の（より一般的な）型を実装に使わなければならないと定める。ここでは、その型は NUMBER である。そして、NUMBER は Part 21 で REAL に対応するので、小数点が付く。要するに、INTEGER_REPRESENTATION_ITEM は、自分が何者か分からなくなった整数である。ただし、文脈（エンティティーの名前）から、小数点を無視しなければならないことは明らかである。
+
+- 既存のデータとの互換性のために、インポートでは、小数点のない INTEGER_REPRESENTATION_ITEM の値にも対応しなければならない。
+
+**4.10.2 独立した点の重心**<br>モデルの中の独立した点の数（前の節を参照）に加えて、その位置も重要である。独立した点の重心には、部品の水準で、全ての独立した点を合わせた重心を格納しなければならない。箇条 4.4 を参照する。インスタンス化は、箇条 4.7.3、図 6 とその後の Part 21 の例で定めたパターンにそのまま従う。ただし、異なる決まった文字列を使う。
+
+- REPRESENTATION.NAME = 'independent points centroid'。なお、以下の箇条 4.12 で定めるように、一つのモデルの要素について複数の検証用のプロパティーをまとめるときは、REPRESENTATION.NAME は空になる。
+
+- CARTESIAN_POINT.NAME = 'independent points centre point'

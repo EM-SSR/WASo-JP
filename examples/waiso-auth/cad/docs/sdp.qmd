@@ -1,0 +1,140 @@
+---
+title: 穴付きの板の開発の計画
+legal_owner: WASo-JP
+identification_number: PLATE-SDP
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）の開発の計画（成果物 SDP）である。板の要求は、要求仕様（PLATE-SYRS）にある。この計画は、次のことを定める。
+
+- 工程と、各レビューに出す成果物
+- 使う道具
+- 設計の規則
+- 日程、資源、責任、リスク
+
+この版 A は、CDR に Updated の成熟度で出す。この例では、SRR から CDR までの成果物を同じ日にそろえたので、版 A は SRR と PDR の版にも当たる。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| docs/waiso-auth/cad/process.md | CAD の工程と成果物の表 | 成果物とレビューと成熟度 |
+| .claude/skills/waiso-for-cad/SKILL.md | waiso-for-cad で機械の設計を作り、審査する手順 | 道具と作り方 |
+| ISO 2768-1 | General tolerances — Part 1 | 普通公差の公差クラス m |
+| ISO 8015 | Geometrical product specifications (GPS) — Fundamentals | 独立の原則 |
+| ISO 128-3 | Technical product documentation — General principles of representation — Part 3 | 第一角法 |
+| PLATE-SYRS | 穴付きの板の要求仕様 | 要求 |
+| PLATE-REVP | 穴付きの板のレビューの計画 | レビューの進め方 |
+| PLATE-VERP | 穴付きの板の検証の計画 | 検証の方法 |
+
+docs/ と .claude/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| SRR、PDR、CDR、QR、AR、ORR | システム要求レビュー、基本設計レビュー、詳細設計レビュー、適格性確認レビュー、受入れレビュー、運用準備レビュー |
+| STEP、AP242 | 製品データの交換の規格 ISO 10303、その応用規格 242 |
+| PMI | 製品と製造の情報（Product and Manufacturing Information） |
+| GVP | 形状の検証用のプロパティー（Geometric Validation Properties） |
+| FEM | 有限要素法（Finite Element Method） |
+| DXF | CAD の図面を交換する形式（Drawing Exchange Format） |
+| SFA | NIST の STEP File Analyzer and Viewer |
+| RPC | 遠隔手続き呼出し（Remote Procedure Call） |
+| SYRS ほかの英大文字の記号 | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 工程と成果物
+
+工程は、docs/waiso-auth/cad/process.md の工程のモデル waiso-cad である。管理システムに、`waso_organize_plan(root="examples/waiso-auth/cad", model="waiso-cad")` で登録する。CDR までに出す成果物は、次の 16 行である。
+
+| 記号 | 成果物 | パス（examples/waiso-auth/cad/ から） | CDR で求める成熟度 |
+|---|---|---|---|
+| SYRS | 要求仕様 | docs/syrs.qmd | Updated |
+| SDP | 開発の計画 | docs/sdp.qmd | Updated |
+| REVP | レビューの計画 | docs/revp.qmd | Updated（PDR の値） |
+| VERP | 検証の計画 | docs/verp.qmd | Updated |
+| ARCH | システムの構造と参照指定の表 | docs/arch.qmd | Updated |
+| MDL | 3D モデル | model/plate.step | Baseline |
+| DRW | 2D 図面 | drawing/plate.dxf | Baseline |
+| BOM | 部品表 | docs/bom.qmd | Baseline |
+| MESH | メッシュと解析の結果 | analysis/Mesh_grid1.frd | Baseline |
+| ANA | 解析の報告書 | analysis/ana.qmd | Baseline |
+| CHK | 検査の結果の記録 | docs/chk.qmd | Baseline |
+| FAB | 製造に出す STEP のデータ | docs/fab.qmd | Preliminary |
+| VERR | 検証の報告 | docs/verr.qmd | Preliminary |
+| USRD | 取扱説明書 | docs/usrd.qmd | Preliminary |
+| DOCL | ドキュメントの一覧 | docs/docl.qmd | Updated |
+| HDR | 各ドキュメントのヘッダー | docs/docl.qmd | Updated |
+
+ACCP と MNTP は、CDR までのレビューで成熟度を求めないので、CDR の後に作る。
+
+# 使う道具
+
+| 道具 | 版 | 使い道 |
+|---|---|---|
+| FreeCAD | 1.1.4 | 立体、TechDraw の図面、FEM の解析のドキュメント |
+| freecad-mcp の RPC のサーバー | FreeCAD のアドオン | ライターが、FreeCAD に Python のコードを送る |
+| FreeCAD-WAISO | src/FreeCAD-WAISO | PMI、保存したビュー、GVP を足し、STEP AP242 で書き出す |
+| Gmsh | 4.15.0 | FEM の格子を作る |
+| CalculiX（ccx） | 2.22 | 静解析を解く |
+| NIST の SFA | 5.54 | STEP の構文を検査する |
+| WASo-JP の waiso_check | — | 成果物を承認した規則で審査する |
+
+# 設計の規則
+
+- 長さの単位は mm、角度の単位は °にする。
+- 3D モデルは、尺度 1:1 で作る。
+- STEP のファイルは直接編集しない。全ての成果物のファイルは、FreeCAD のドキュメント（.FCStd）から書き出す。
+- 個別の公差を書かない長さには、ISO 2768-1 の公差クラス m を当てる。図面の表題欄と注記に、そのことを書く。
+- 図面は、ISO 8015 の独立の原則に従う。
+- 図面の投影法は第一角法にする。
+- 3D モデルの意味の PMI と、2D 図面の寸法を、同じ値と公差クラスにする。
+
+# 日程
+
+| 日付 | すること |
+|---|---|
+| 2026-11-24 | SRR、PDR、CDR の成果物をそろえ、waiso_check で審査する |
+| 人間が決める日 | CDR で成果物を承認する |
+| CDR の後 | 製造に出す STEP を書き出し、試作品を作り、試験 T-1 を行う |
+
+# 資源
+
+| 資源 | 内容 |
+|---|---|
+| 人 | ライター（例の作成-2）、メインエージェント、成果物を承認する人間 |
+| 計算機 | Windows 11 の計算機 1 台。FreeCAD 1.1.4 を GUI で起動する |
+| 試作 | CDR の後に、アルミニウム合金の板材と、穴を加工する機械が要る |
+
+# 責任
+
+| 役割 | 責任 |
+|---|---|
+| ライター | 成果物を作り、waiso_check で審査し、レビューを受ける |
+| メインエージェント | ライターに作業を頼み、結果を人間に伝える |
+| 人間 | 規則と成果物を承認する。製造のデータの書き出しを承認する |
+
+# リスク
+
+| リスク | 影響 | 対策 |
+|---|---|---|
+| TechDraw の DXF が、記号の文字を UTF-8 で書き、ヘッダーのコードページを ANSI_1252 にする | ほかの CAD で開くと、⌀ と ± の文字が化ける | 検査の記録（PLATE-CHK）に書く。寸法の値は DIMENSION の実体の測った値で比べるので、検査には影響しない |
+| 材料の値を、材料のカードの値だけで決めた | 実際の材料の値と違うと、変位が変わる | 材料の証明書で確かめる（PLATE-SYRS の AS-2） |
+| 解析の妥当性確認をしていない | 解析の変位と実際の変位が違うことがある | QR の前の試験 T-1 で比べる |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。SRR、PDR、CDR に出す | 例の作成-2 |

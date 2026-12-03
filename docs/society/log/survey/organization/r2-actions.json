@@ -1,0 +1,338 @@
+[
+ {
+  "unit": "organization#スウォームとエージェント・ソサエティ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "社会の法、規範、慣習。制裁で執行する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームとエージェント・ソサエティ",
+  "rule": "基-2-(2)-カ",
+  "quote": "agent society は、役割、規範、制裁を持つ開いた系を指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームとエージェント・ソサエティ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "swarm は、役割と明示した規範の両方を持たない自己組織化を指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "基-2-(1)-ウ",
+  "quote": "それでも、エージェントの間の不整合は、自然言語でやり取りするフレームワークの中で起こる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "基-2-(1)-ウ",
+  "quote": "TaskState（submitted、working、input-required、completed、failed、canceled、rejected、auth-required）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#リードエージェントが自分で行う作業",
+  "rule": "基-2-(1)-ウ",
+  "quote": "オーケストレーターの持たない知識を要するタスクでは、委任の正答率は大きく下がる場合があった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#規範、役割、制度、制裁",
+  "rule": "基-2-(1)-ア",
+  "quote": "規範のシステムは、エージェントが規範をどこまで変えられるかを定める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#これから確かめる問い",
+  "rule": "基-2-(1)-ア",
+  "quote": "Boella らの定義では、規範を変える範囲を規範のシステムが定める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#規範、役割、制度、制裁",
+  "rule": "基-2-(1)-ア",
+  "quote": "物理的にできること",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#規範、役割、制度、制裁",
+  "rule": "基-2-(1)-ア",
+  "quote": "許可、禁止、義務",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#ログと検査の段階",
+  "rule": "基-2-(1)-ア",
+  "quote": "MCP の仕様は、クライアントに次の三つを勧める（SHOULD）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#送り先ごとの検査の位置",
+  "rule": "基-2-(1)-ウ",
+  "quote": "MCP は、検査を送る向きで分ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#これから確かめる問い",
+  "rule": "基-2-(1)-ウ",
+  "quote": "MCP は向きで検査を分ける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#エージェントの組織と通信：先行研究の調査",
+  "rule": "基-2-(2)-カ",
+  "quote": "中央でエージェントを選ぶ構成は、トークンを減らし、誤りの広がりを抑える。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームとエージェント・ソサエティ",
+  "rule": "Ⅰ-3",
+  "quote": "エージェント・ソサエティ",
+  "action": "反論",
+  "decision": "却下"
+ },
+ {
+  "unit": "organization#役割を分けた構成と単一のエージェント",
+  "rule": "Ⅰ-5-(2)-ウ",
+  "quote": "実行できる度合い（4 が満点）1.0 → 4.0、人の修正 10 → 2.5 | 0.915 → 1.385 ドル",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#ログと検査の段階",
+  "rule": "Ⅰ-6-ク",
+  "quote": "KQML のルーター（Finin ら 1994）は、内容の欄を読まない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#ログと検査の段階",
+  "rule": "Ⅰ-6-ク",
+  "quote": "FIPA の仲介（brokering）では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "Ⅰ-6-ク",
+  "quote": "| 項目 | KQML | FIPA ACL | A2A 1.0.0 | MCP の tools/call |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#LLM のマルチエージェントシステムでの比較",
+  "rule": "Ⅰ-6-ク",
+  "quote": "Han・Zhang 2025（LbMAS、MATH）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅰ-6-ク",
+  "quote": "NLSOM（Zhuge ら 2023）は、画像についての質問応答（VQA）で二つの構成を比べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#失敗の分類",
+  "rule": "Ⅰ-6-ク",
+  "quote": "MAST（Cemri ら 2025）は、七つのフレームワークで集めた 1,642 件の実行記録を、14 の失敗に分類した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅱ-4-イ",
+  "quote": "平ら A↔B↔C：10.5 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームとエージェント・ソサエティ",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "NLSOM：王制と民主制の構成を比べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#エージェントの組織と通信：先行研究の調査",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "このスキルの検閲は、経路の上では regimentation であり、判定の精度の上では enforcement である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#このスキルの検閲の位置付け",
+  "rule": "Ⅱ-4-イ",
+  "quote": "弱いルール、近いルール、遠いルールは、判定に解釈が要る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#ログと検査の段階",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "performative とその引数で送り先を決める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#ログと検査の段階",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "正答率をほぼ保ったまま、トークンが 0.22〜0.34 倍になった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#LLM のマルチエージェントシステムでの比較",
+  "rule": "Ⅱ-7-ア",
+  "quote": "主エージェントが名前を指定して直接呼ぶ構成（master-slave）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#LLM のマルチエージェントシステムでの比較",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "MMLU で 0.27、GPQA で 0.22、MATH で 0.34 だった。正答率の差は、3 データセットとも 1 ポイント未満だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "Finance Agent では、集中が +80.8 % だった。順に制約を満たす計画のタスク PlanCraft では、全ての MAS が −39〜−70 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "リーダーが答えを選ぶ構成の正答率は 66.20 % だった。全員の投票による構成は 63.41 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#失敗の分類",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "各システムの失敗率は 41〜86.7 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#これから確かめる問い",
+  "rule": "Ⅲ-1-オ",
+  "quote": "送り先（エージェント、管理システム、人間）ごとに検査を変えるべきか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#LLM のマルチエージェントシステムでの比較",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "制御ユニットのない構成に対するトークンの比は、MMLU で 0.27、GPQA で 0.22、MATH で 0.34 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "Kim ら（2025）は、六つのベンチマーク、三つのモデルの系統、260 の設定で構成を比べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "弱いルール、近いルール、遠いルールは、判定に解釈が要る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "行為の種類、会話の識別子、状態か失敗の項目は、それぞれ三つのプロトコルにある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームとエージェント・ソサエティ",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "agent society は、役割、規範、制裁を持つ開いた系を指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-3-キ",
+  "quote": "実行記録の上の誤りの増幅",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-3-キ",
+  "quote": "エージェントの間の調整の失敗で増えた計算量",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#LLM のマルチエージェントシステムでの比較",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Kim ら（2025）は、黒板のような古典的な仕組みは自然言語でなく構造化したメッセージを前提にするので、LLM エージェントにそのまま当てはめにくいと書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#regimentation と enforcement",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Artikis らは、有効な regimentation の機会は限られるので制裁の仕組みが要ると書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#送り先ごとの検査の位置",
+  "rule": "Ⅲ-3-イ",
+  "quote": "regimentation は全ての行為を仲介層が制御するときに成り立ち、enforcement は観測と監視を要する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-オ",
+  "quote": "そのため、強いルールでは $\\hat V_j$ は $V$ に近づき、検閲は regimentation として成り立つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#リードエージェントが自分で行う作業",
+  "rule": "Ⅲ-3-オ",
+  "quote": "順に制約を満たすタスクでは、全ての MAS が下がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-シ",
+  "quote": "これらの効果は監視の精度で決まり、enforcement と同じ性質を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#エージェントの組織と通信：先行研究の調査",
+  "rule": "Ⅲ-4-イ",
+  "quote": "結論を先に書く。中央でエージェントを選ぶ構成は、トークンを減らし、誤りの広がりを抑える。このスキルの検閲は、経路の上では regimentation であり、判定の精度の上では enforcement である。このスキルは agent society に当たる。（冒頭に挙げた問い4「メッセージには、どの項目が要るか」の結論がない）",
+  "action": "修正",
+  "decision": null
+ }
+]

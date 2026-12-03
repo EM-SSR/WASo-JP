@@ -1,0 +1,159 @@
+---
+title: 部品の良否判定モデルのトレース行列
+legal_owner: WASo-JP
+identification_number: PCHK-TRC
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Report
+document_status: レビュー中
+maturity: Baseline
+type: トレース行列、ドキュメント
+domain: NW
+trace:
+  requirements: [SR-1, SR-2, SR-3, SR-4, SR-5, SR-6, SR-7]
+  design: [D-1, D-2, D-3, D-4, D-5]
+  code: [partcheck/__init__.py, partcheck/data.py, partcheck/mlp.py, partcheck/train.py, partcheck/onnx_model.py,
+         partcheck/export.py, partcheck/evaluate.py, partcheck/scores.py, partcheck/records.py]
+  tests: [UT-1, UT-2, UT-3, UT-4, UT-5, UT-6, UT-7, UT-8, UT-9, UT-10, UT-11, UT-12, UT-13, UT-14, UT-15, UT-16,
+          UT-17, UT-18, UT-19, UT-20, UT-21, IT-1, IT-2, IT-3, IT-4, VT-1, VT-2, VT-3, VT-4, VT-5, VT-6, VT-7, VT-8]
+  links:
+    - [SR-1, D-1]
+    - [SR-1, D-4]
+    - [SR-2, D-5]
+    - [SR-3, D-5]
+    - [SR-4, D-4]
+    - [SR-4, D-5]
+    - [SR-5, D-3]
+    - [SR-6, D-1]
+    - [SR-6, D-2]
+    - [SR-6, D-3]
+    - [SR-7, D-5]
+    - [D-1, partcheck/__init__.py]
+    - [D-2, partcheck/data.py]
+    - [D-3, partcheck/mlp.py]
+    - [D-3, partcheck/train.py]
+    - [D-4, partcheck/onnx_model.py]
+    - [D-4, partcheck/export.py]
+    - [D-5, partcheck/evaluate.py]
+    - [D-5, partcheck/scores.py]
+    - [D-5, partcheck/records.py]
+    - [SR-1, IT-1]
+    - [SR-1, IT-2]
+    - [SR-1, VT-6]
+    - [SR-2, IT-3]
+    - [SR-3, UT-15]
+    - [SR-3, UT-16]
+    - [SR-3, UT-17]
+    - [SR-3, UT-19]
+    - [SR-3, UT-21]
+    - [SR-3, IT-3]
+    - [SR-3, VT-1]
+    - [SR-3, VT-2]
+    - [SR-3, VT-3]
+    - [SR-4, UT-18]
+    - [SR-4, IT-3]
+    - [SR-4, IT-4]
+    - [SR-4, VT-4]
+    - [SR-4, VT-5]
+    - [SR-5, UT-8]
+    - [SR-5, UT-9]
+    - [SR-5, UT-10]
+    - [SR-5, UT-11]
+    - [SR-5, UT-12]
+    - [SR-5, UT-13]
+    - [SR-5, UT-14]
+    - [SR-5, VT-7]
+    - [SR-6, UT-1]
+    - [SR-6, UT-2]
+    - [SR-6, UT-3]
+    - [SR-6, UT-4]
+    - [SR-6, UT-5]
+    - [SR-6, UT-6]
+    - [SR-6, UT-7]
+    - [SR-6, VT-8]
+    - [SR-7, UT-20]
+  justified: []
+---
+
+# 範囲
+
+この記録は、部品の良否判定モデル（以下、PCHK）のトレース行列（成果物 TRC）である。行列にトレースの欠けはない。行列は、次の 4 種の要素の間のリンクを持つ。
+
+| 要素 | 数 | ソース |
+|---|---|---|
+| ソフトウェアの要求 SR-1〜SR-7 | 7 | PCHK-SRS |
+| 設計の要素 D-1〜D-5 | 5 | PCHK-SDD |
+| コードの部分 | 9 個のファイル | src/partcheck/ |
+| 試験 | 33 | PCHK-TSTP、PCHK-SVS |
+
+ハーネスの検査 sw-trace は、YAML のヘッダーの欄 trace を読む。この版 A は、PDR と CDR に Baseline の成熟度で出す。記録は、作った後に変えない（規則 WD-17）。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.8.3.3〜5.8.3.6 のトレース |
+| PCHK-SRS | ソフトウェア要求仕様 | SR-1〜SR-7 |
+| PCHK-SDD | ソフトウェア設計ドキュメント | D-1〜D-5 |
+| PCHK-TSTP | 単体と結合の試験計画 | UT-1〜UT-21、IT-1〜IT-4 |
+| PCHK-SVS | 妥当性確認の仕様 | VT-1〜VT-8 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構 |
+| SR、D、UT、IT、VT | ソフトウェアの要求、設計の要素、単体試験、結合試験、妥当性確認の試験の記号に付ける接頭辞 |
+| PDR、CDR | 基本設計レビュー、詳細設計レビュー |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| SHA-256 | ファイルの内容から 256 ビットの値を求める関数の名前（Secure Hash Algorithm 256-bit） |
+| WD | WAISO のドキュメントの規則の ID に付ける接頭辞 |
+| PCHK と、SRS ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 要求から設計とコード
+
+| 要求 | 設計の要素 | コードの部分 |
+|---|---|---|
+| SR-1 | D-1、D-4 | __init__.py、onnx_model.py、export.py |
+| SR-2 | D-5 | evaluate.py |
+| SR-3 | D-5 | evaluate.py、scores.py、records.py |
+| SR-4 | D-4、D-5 | onnx_model.py、export.py、evaluate.py |
+| SR-5 | D-3 | mlp.py、train.py |
+| SR-6 | D-1、D-2、D-3 | __init__.py、data.py、mlp.py、train.py |
+| SR-7 | D-5 | records.py |
+
+全てのコードの部分は、設計の要素へのリンクを持つ。そのため、欄 justified は空である。
+
+# 要求から試験
+
+| 要求 | 試験 |
+|---|---|
+| SR-1 | IT-1、IT-2、VT-6 |
+| SR-2 | IT-3 |
+| SR-3 | UT-15〜UT-17、UT-19、UT-21、IT-3、VT-1〜VT-3 |
+| SR-4 | UT-18、IT-3、IT-4、VT-4、VT-5 |
+| SR-5 | UT-8〜UT-14、VT-7 |
+| SR-6 | UT-1〜UT-7、VT-8 |
+| SR-7 | UT-20 |
+
+# 結果
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-25 |
+| 対象の成果物 | PCHK-SRS、PCHK-SDD、PCHK-SRC、PCHK-TSTP、PCHK-SVS（いずれも版 A） |
+| 使ったツール | 手で書いた行列。検査は WAISO-Auth の sw-trace（2026-11-25 の src/WAISO-harness。版の番号はないので、ファイル waiso_for_software/checks/trace.py の SHA-256 の先頭 12 桁 b61b0cb6d395 で版を示す。） |
+| 結果 | 要求から設計、設計からコード、コードから設計、要求から試験のリンクに欠けはない |
+
+# 結論
+
+全ての要求は、設計の要素と試験へのリンクを持つ。全ての設計の要素は、コードの部分へのリンクを持つ。トレースの欠けはない。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PDR と CDR に出す | 例-3 |

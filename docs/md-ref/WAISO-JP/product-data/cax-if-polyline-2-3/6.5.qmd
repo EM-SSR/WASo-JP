@@ -1,0 +1,72 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 6.5 PMI の検証用のプロパティーが持つ属性の要約"
+---
+
+<!-- id: 6.5 | standard: CAx-IF Polyline 2.3 | kind: body | words: 195 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 842–892 -->
+
+### 6.5 PMI の検証用のプロパティーが持つ属性の要約
+
+次の表は、上に定めた全ての PMI の検証用のプロパティーについて、属性の値を要約する。
+
+**検証用のプロパティー**
+
+**ファイルごとのアノテーションの総数**
+
+**ファイルごとのビューの総数**
+
+**保存ビューごとのアノテーションの数**
+
+**ポリラインの曲線の長さ**
+
+**ポリラインの重心**
+
+**等価な Unicode 文字列**
+
+**等価な Unicode 文字列（光学文字認識（Optical Character Recognition、OCR）のフォント）**
+
+**影響を受ける形状**
+**property_definition.name**
+
+**'pmi validation property'**
+**property_definition.definition**
+**product_definition_shape**
+
+**'pmi validation property'**
+**product_definition_shape**
+
+**'pmi validation property'**
+**draughting_model && characterized_object（\*）**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+**annotation_occurrence && characterized_object（\*）**
+**annotation_occurrence && characterized_object（\*）**
+**annotation_occurrence && characterized_object（\*）**
+**annotation_occurrence && characterized_object（\*）**
+**annotation_occurrence && characterized_object（\*）**
+**representation_item.name と型 'number of annotations' integer_rep_item**
+
+**'number of views' integer_rep_item**
+
+**'number of annotations' integer_rep_item**
+
+**'polyline curve length' positive_length_measure**
+
+**'polyline centre point' cartesian_point**
+
+**'equivalent unicode string' descriptive_rep_item**
+
+**'font name' descriptive_rep_item**
+
+**'affected area' area_measure か 'affected curve length' positive_length_measure**
+
+**表 5：PMI の検証用のプロパティーが持つ属性の要約**
+
+注記（\*）：ここで AP2013e2 と AP214e3 に使うこれらのエンティティーの構造は、EXPRESS の規則に反する。STEP の構文チェッカーは、これをエラーとして示す。詳しくは、箇条 6.2 と 6.3 の強調した注記を参照する。

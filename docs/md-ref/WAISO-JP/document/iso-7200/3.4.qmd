@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7200 3.4 セグメント"
+---
+
+<!-- id: 3.4 | standard: ISO 7200 | kind: terms | words: 20 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 49–51 -->
+
+### 3.4
+
+**セグメント**
+
+ドキュメントの決まった部分で、ほかの部分と識別番号を共有するが、個別に表示し保存するもの。

@@ -1,0 +1,7 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2 この規格に固有の用語"
+---
+
+<!-- id: 3.2 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 7 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 181–181 -->
+
+## 3.2 この規格に固有の用語

@@ -1,0 +1,15 @@
+---
+pagetitle: "NASA-STD-7009B 3.1 頭字語と略語"
+---
+
+<!-- id: 3.1 | standard: NASA-STD-7009B | kind: terms | words: 156 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 105–115 -->
+
+### 3.1 頭字語と略語
+
+AIAA ANOVA ASME CAIB CM COTS CPIAC DoD DoE EIA FS GOTS HDBK IEC IEEE ISO JANNAF M&S M&SCO MIL MOTS MSFC MUF NASA
+
+米国航空宇宙学会、分散分析、米国機械学会、コロンビア号事故調査委員会、構成管理、市販品、化学推進情報解析センター、米国国防総省、実験計画法、米国電子工業会、安全率、政府の既製品、ハンドブック、国際電気標準会議、米国電気電子学会、国際標準化機構、陸軍・海軍・NASA・空軍の合同、モデルとシミュレーション、モデル化とシミュレーションの調整室、軍用、改修した既製品、マーシャル宇宙飛行センター、モデルの不確かさ係数、米国航空宇宙局。
+
+NESC NPR NTRS OMB RPG RWS SME SP STD V&V VCS VV&A
+
+NASA 技術安全センター、NASA の手続の要件、NASA の技術報告書サーバー、行政管理予算局、推奨手順の手引、現実のシステム、対象分野の専門家、特別出版物、規格、検証と妥当性確認、任意の合意規格、「検証、妥当性確認と認定」。

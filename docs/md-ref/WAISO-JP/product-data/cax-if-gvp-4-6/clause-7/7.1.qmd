@@ -1,0 +1,37 @@
+---
+pagetitle: "CAx-IF GVP 4.6 7.1 子の数"
+---
+
+<!-- id: 7.1 | standard: CAx-IF GVP 4.6 | kind: body | words: 315 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 603–630 -->
+
+### 7.1 子の数
+
+一つ以上のインスタンスの親のノードである各ノードには、そのノードの子のインスタンスの実際の数を数えるプロパティーを付ける。この数は、送り手のシステムが定める。データを受け取ると、STEP のファイルを後処理するシステムは、変換したアセンブリーのデータが、各ノードで正しい数の子のインスタンスを持つことを調べる。
+
+このプロパティーは、STEP のエンティティーで次のように定める。
+
+- PRODUCT_DEFINITION のエンティティーを、一つ以上の NEXT_ASSEMBLY_USAGE_OCCURRENCE のエンティティーが RELATING_PRODUCT_DEFINITION として使うときは、その PRODUCT_DEFINITION は PROPERTY_DEFINITION を持つ。この PROPERTY_DEFINITION の名前は、'assembly validation property' である。
+
+- PROPERTY_DEFINITION_REPRESENTATION で PROPERTY_DEFINITION にリンクする REPRESENTATION の名前は、'number of children' である。
+
+- この REPRESENTATION のただ一つの REPRESENTATION_ITEM の名前は、'number of children' である。これを実装する方法は二つある。1 番目の方法は全てのアプリケーションプロトコル（AP）で有効であるが、2 番目の方法はこの値の整数の型を保つ。
+
+o AP203e1（AP203 第 1 版）と AP214 では、この REPRESENTATION_ITEM は VALUE_REPRESENTATION_ITEM である。その VALUE_COMPONENT は COUNT_MEASURE（実数）である。
+
+o AP203e2（AP203 第 2 版）と AP242 では、この REPRESENTATION_ITEM は INTEGER_REPRESENTATION_ITEM である。その THE_VALUE は整数の値である。
+
+- 定める値は、NEXT_ASSEMBLY_USAGE_OCCURRENCE のエンティティーの数を表す。数えるのは、RELATING_PRODUCT_DEFINITION が、このプロパティーを付けた PRODUCT_DEFINITION であるエンティティーである。これを次に示す。
+
+注記：INTEGER_REPRESENTATION_ITEM の値は、REAL の数として、つまり末尾に小数点を付けて書かなければならない。詳細は、箇条 4.10.1 の説明を参照する。
+
+**図 19：アセンブリーの検証用のプロパティー「子の数」**
+
+**Part 21 の例**
+
+`#10=PRODUCT('as1','as1',$,(#8)); #14=PRODUCT_DEFINITION_FORMATION('v0','v0 for as1',#10); #15=PRODUCT_DEFINITION('design',$,#14,#9); #333=PROPERTY_DEFINITION('assembly validation property','',#15); #335=REPRESENTATION('number of children',(#334),#266); #336=PROPERTY_DEFINITION_REPRESENTATION(#333,#335);`
+
+`/* AP203e1 / AP214 */ #334=VALUE_REPRESENTATION_ITEM('number of children',COUNT_MEASURE(4.0)); /* AP203e2 / AP242 */ #334=INTEGER_REPRESENTATION_ITEM('number of children',4.);`
+
+STEP のファイルの中に、#15 を RELATING_PRODUCT_DEFINITION とする、次のインスタンスの定義があるとする。
+
+`#294=NEXT_ASSEMBLY_USAGE_OCCURRENCE('PART44_PLATE','','PART44_PLATE',#15,#2 1, 'PART44_PLATE'); #315=NEXT_ASSEMBLY_USAGE_OCCURRENCE('PART44_LBRACKASS_1','', 'PART44_LBRACKASS',#15,#51,'PART44_LBRACKASS'); #318=NEXT_ASSEMBLY_USAGE_OCCURRENCE('PART44_LBRACKASS_2','', 'PART44_LBRACKASS',#15,#51,'PART44_LBRACKASS'); #330=NEXT_ASSEMBLY_USAGE_OCCURRENCE('PART44_RODASS','','PART44_RODASS',#15, #63,'PART44_RODASS');`

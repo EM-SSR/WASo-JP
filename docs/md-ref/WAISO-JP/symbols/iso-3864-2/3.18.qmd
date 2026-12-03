@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.18 警告"
+---
+
+<!-- id: 3.18 | standard: ISO 3864-2 | kind: terms | words: 22 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 215–219 -->
+
+**3.18**
+
+**警告**
+
+避けなければ、死亡又は重傷を招く可能性がある、潜在的に危険な状況を示すために使うシグナルワード。

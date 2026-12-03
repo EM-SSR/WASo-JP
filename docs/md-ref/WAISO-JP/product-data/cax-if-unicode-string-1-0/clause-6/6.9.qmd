@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.9 ざぐり（SF）"
+---
+
+<!-- id: 6.9 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 13 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 504–505 -->
+
+### 6.9 ざぐり（SF）
+
+ざぐりは、文字「SF」で識別する。例は DIM\w4XØ8\nSFØ20 R2 である。

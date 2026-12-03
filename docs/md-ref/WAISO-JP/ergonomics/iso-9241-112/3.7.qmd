@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-112 3.7 モダリティー"
+---
+
+<!-- id: 3.7 | standard: ISO 9241-112 | kind: terms | words: 44 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 155–163 -->
+
+**3.7**
+
+**モダリティー**
+
+人間の感覚の一つに関わる、インタラクションの様式。
+
+注記 1：ICT（情報通信技術）で最も一般的に使う三つのモダリティーは、視覚、聴覚、触覚又は力覚である。
+
+注記 2：モダリティーは、ユーザー（3.1）とシステムの間のインタラクションで使う。

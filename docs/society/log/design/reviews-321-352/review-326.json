@@ -1,0 +1,267 @@
+{
+ "review": 326,
+ "owner": "フェーズ 4 の設計-1-1",
+ "kind": "document",
+ "paths": [
+  "docs/society/design-records.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Σ のどの書き込みで状態が変わっても",
+     "rule": "Ⅰ-5-(2)-イ",
+     "basis": "他の符号を用いる場合には、文書内で用法を統一し、濫用を避ける。（記録は本文の他の箇所では数式の $\\Sigma$ で書いており、ここだけ数式の外の文字 Σ で書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 個の操作は、`many` で 1 回の commit にする。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "state-machine.md の「censor_jobs にレビューの job を含める」は、変更しなくても満たす。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理システムを起動すると、$\\nu$ は 0 から数え直す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "state の値「取下げ」に、エージェントの停止でも移る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "状態機械と、遷移の前後の状態の組ごとの $N_x(s \\to s')$",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "[design-trial.md](design-trial.md)「課題の対象と、終わりの条件」",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。本文で参照する design-trial.md と guard.md が、参照するドキュメントの節の表に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 個の操作の関数は、それぞれの書き込みを、`many` の 1 回の commit で行う。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "タスクの 4 個の記録の表は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "状態機械 $x$ と、遷移の前の状態 $s$ と後の状態 $s'$ の組ごとに、$N_x(s \\to s')$ を持つ",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "管理システムを起動すると、管理システムは $\\nu$ を 0 から数え直す。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。一つの文に主語の「管理システム」が2回出ており、2回目は要らない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "`run`、`script`、`many` は、commit の後に、ロックの中で次の三つを行う。`many` は、文の列を 1 回の commit で実行する新しい関数である。エージェントの停止、根拠の説明の要求、変更の取消しの関数は、操作 1 回の全ての書き込みを、`many` の 1 回の呼出しで行う。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "エージェントの停止、根拠の説明の要求、変更の取消しの関数は",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GET /api/events の SSE（Server-Sent Events）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。初出箇所で正式名称を示した上で括弧内に略語を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "session TEXT、t REAL、obj TEXT、oid TEXT",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ループの添え字のように使う範囲の短い変数は、短い名前にしてよい。表 transitions の列は使う範囲が広く、1 文字の t や省略形の obj、oid はこれに当たらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "課題の終わりの条件に使う対象の ID と、課題を始めたときの値を JSON で持つ",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "boot は、最後の `server_start` の events の ID である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個の操作の関数（design-operations.md）は、操作 1 回の全ての書き込みを、`many` の 1 回の呼出しで行う。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`http.server` の既定の版は HTTP/1.0 で、応答の本体は接続を閉じるまで続く。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "増えていれば、$t_c = 0.1$ 秒待ち、$\\nu_s$ を新しい値にして、`frame(ν_s, state())` を書く。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design.md の記録の表、遷移の記録、書き込みの回数、サーバープッシュの節を移した",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 個の操作の関数（design-operations.md）は、操作 1 回の全ての書き込みを、`many` の 1 回の呼出しで行う。",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。本文が引く design-operations.md が「参照するドキュメント」の表に載っておらず、参照するドキュメントの節が本文の参照を網羅していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### サーバー",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。この見出しは GET /api/events の stream の手順という節の中心を示しておらず、見出しだけでは論点がつかめない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

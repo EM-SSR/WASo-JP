@@ -1,0 +1,68 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code#八つの関与の操作",
+      "quote": "入力の差替え（ほかに冒頭の段落「入力の差替え」、要件との対応の表「入力の取得と差替え」「差替えは Agent の `updatedInput`」）",
+      "rule": "Ⅰ-2",
+      "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#通信と設定の保護",
+      "quote": ".claude への書込みは default で確認",
+      "rule": "Ⅰ-2",
+      "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#状態の記録",
+      "quote": "InstructionsLoaded は CLAUDE.md の読込みを",
+      "rule": "Ⅰ-2",
+      "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#四つの仕組みに入れられるもの",
+      "quote": "Claude Code の組込みツール",
+      "rule": "Ⅰ-2",
+      "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#これから確かめる問い",
+      "quote": "MCP サーバーへの受け渡しは書かれていない",
+      "rule": "Ⅰ-2",
+      "basis": "該当するのは、「公用文における漢字使用等について」に示された、以下の名詞である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#送る前の検閲",
+      "quote": "文はすでに表示されている",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "AgentSpec（Wang ら, ICSE 2026）",
+      "rule": "Ⅰ-5-(1)-ア",
+      "basis": "ただし、両者が混在しないよう留意する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "ASB で 70.3 → 3.9 %",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#フックのイベントと出力",
+      "quote": "| PreToolUse | `deny`、終了コード 2 | `updatedInput` | ツールの結果の隣 | allow、deny、ask、defer |",
+      "rule": "Ⅰ-5-(2)-イ",
+      "basis": "これらの用い方について特に定めはないが慣用に倣い、文書内での用法を統一するとともに、むやみに多用しない。",
+      "severity": "Minor"
+    }
+  ]
+}

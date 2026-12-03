@@ -1,0 +1,159 @@
+{
+ "review": 66,
+ "owner": "メインエージェント",
+ "kind": "document",
+ "paths": [
+  "examples/led-indicator/docs/changes.qmd",
+  "examples/led-indicator/docs/syrs.qmd",
+  "examples/led-indicator/docs/docl.qmd",
+  "examples/led-indicator/docs/README.md"
+ ],
+ "state": "対応中",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CDR で、記録を要求仕様から分けた。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は「略語は、元になった用語を示してから用い、必要に応じて説明を添える」とする。changes.qmd には略語の表がなく、CDR、SRR、GUI、LED、ERC、ASM、DOCL、HDR、CR、REQ、AS が、元の用語を示さずに使われている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "要求仕様（[syrs.qmd](syrs.qmd)）の版 C までは、要求仕様の中にこの表を置いていた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。syrs.qmd の変更の履歴では、版 C で表を changes.qmd に分けたとあり、今の版 C は表を持たない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この記録は、承認した成果物への変更の要求と、その承認を書く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。主語「この記録は」と述語「書く」が呼応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表題欄に識別の値を書き、銅の層の数を 2 と指定し、シルク印刷の識別を「LED-IND-PCB B」にする",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。3 つの変更を中止法でつないでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CDR の版の成果物の参照指定と照らした結果を足す",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "どの抵抗値でも、版 A の REQ-4 の下限 8.0 mA は満たせない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。抵抗値を小さくすれば下限は満たせる。後の計算が示すとおり、満たせないのは下限 8.0 mA と上限 12.0 mA を同時に満たすことである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "公称の 2.0 V は、PF1 のデータシートの順電流と順電圧の曲線で、順電流が 10 mA のときの値と同じである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。AS-2 の欄では、標準の順電圧は 20 mA のときに 2.0 V で、順電流が少ないほど順電圧は下がるとしており、10 mA で 2.0 V とする記述と食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "REQ-11 の板厚は、製造のデータ（LED-IND-FAB）の製造の指示に書いた",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。LED-IND-FAB の題名は「製造の指示と書き出しの計画」で、docl.qmd は CDR では製造のデータを書き出していないとする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "変更の要求 CR-5 の規則 WP-30",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。変更の要求の表は changes.qmd に移っており、このドキュメントは CR-5 と WP-30 をもう使っていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このドキュメントの版 A のライターは事例-1",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PDR で承認した後の変更は、要求仕様（LED-IND-SYRS）の変更の要求 CR-4〜CR-12 にある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。変更の要求は、要求仕様から変更の要求の記録（LED-IND-CR、changes.qmd）に移っている。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "各ドキュメントのヘッダーの値は、次のとおりである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。一覧には docs/changes.qmd（LED-IND-CR）が載っているが、ヘッダーの値の表には行がない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CDR で作ったドキュメント（erc-cdr.qmd、fab.qmd、asm.qmd、usrd.qmd）を足し",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。版 C の一覧には changes.qmd も足されているが、変更の履歴に書かれていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "FAB：製造のデータ（製造の指示と、書き出しの計画）",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。docl.qmd によると、FAB の題名は CDR で「製造のデータ」から「製造の指示と書き出しの計画」に変わり、製造のデータはまだ書き出していない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "承認した後の変更の要求と、その承認は、[変更の要求の記録](changes.qmd)（LED-IND-CR）に書く。",
+     "rule": "WD-36",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4、水準は無料。要求仕様が引く規格とドキュメントは、参照の節に載っている。LED-IND-CR は、syrs.qmd の「参照するドキュメント」の表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| LED-IND-SCH | LED の表示灯の回路図 | 変更の要求 CR-4 |",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼されるべきである。変更の要求の表を changes.qmd に分けた後も、参照の表の「使った箇所」が、要求仕様の中の CR-4 などを指したままである（LED-IND-LAND、LED-IND-ARCH、LED-IND-VERR、pcb.md の行も同じ）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "PDR で承認した後の変更は、要求仕様（LED-IND-SYRS）の変更の要求 CR-4〜CR-12 にある。",
+     "rule": "基-2-(1)-エ",
+     "basis": "必要とする人が適宜情報を得られるようにしておく。変更の要求は changes.qmd（LED-IND-CR）に移っており、この案内では読み手が変更の要求を見付けられない。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

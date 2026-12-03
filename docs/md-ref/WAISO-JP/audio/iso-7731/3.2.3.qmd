@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7731 3.2.3 聴覚の警告信号"
+---
+
+<!-- id: 3.2.3 | standard: ISO 7731 | kind: terms | words: 48 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 113–119 -->
+
+**3.2.3**
+
+**聴覚の警告信号**
+
+危険を除くか制御するための適切な処置を必要とする、危険な状況の可能性か実際の発生を示す信号。
+
+注記 1：聴覚の警告信号は、とるべき行動と処置についての情報も与えることがある。

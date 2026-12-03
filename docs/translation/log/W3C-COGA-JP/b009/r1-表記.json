@@ -1,0 +1,68 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+      "quote": "ユーザーに直接語りかけ",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+      "quote": "「電源ボタンを押す」（現在形と能動態）",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/keep-text-succinct",
+      "quote": "心がける",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/keep-text-succinct",
+      "quote": "ユーザビリティテストで確かめる",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/keep-text-succinct",
+      "quote": "雪や氷の状況での移動を避けるようお願いしたい」とドウ長官は述べた。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-literal-language",
+      "quote": "重要な箇所のユーザビリティを高められる",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "書いている言語のきまりのとおりに使う",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+      "quote": "ヴァヴ（ו）",
+      "rule": "Ⅰ-3",
+      "basis": "原則として「バビブベボ」を用い、「ヴ」をむやみに使用することは慎む。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+      "quote": "文字を単色で塗りつぶす",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    }
+  ]
+}

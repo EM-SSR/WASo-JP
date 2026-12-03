@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-7351 1 適用範囲"
+---
+
+<!-- id: 1 | standard: IPC-7351 | kind: scope | words: 37 | source: docs/sources/standards/electronics/pcb/ipc-2010-ipc-7351b-toc.txt 行 907–910 -->
+
+### 1 適用範囲
+
+この規格は、電子部品の表面実装に使うランドパターンの形状についての一般要件を示す。また、実装したデバイスとの間で最良のはんだ接合部を得るための、表面実装設計の推奨事項を示す。

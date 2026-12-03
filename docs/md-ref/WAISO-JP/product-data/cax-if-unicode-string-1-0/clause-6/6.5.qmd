@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.5 全周（AAS）"
+---
+
+<!-- id: 6.5 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 13 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 487–488 -->
+
+### 6.5 全周（AAS）
+
+DIM か FCF のキーワードの前に付ける。例は AAS\w\FCF\w \0.05\wA\wB である。

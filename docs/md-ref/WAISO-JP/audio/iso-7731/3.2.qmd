@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3.2 危険信号"
+---
+
+<!-- id: 3.2 | standard: ISO 7731 | kind: terms | words: 43 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 93–97 -->
+
+**3.2**
+
+**危険信号**
+
+緊急の度合いと、危険が人に与えるおそれのある影響に応じて、聴覚の危険信号を 3 種類に区別する。3 種類は、聴覚の緊急信号、聴覚の緊急避難信号、聴覚の警告信号である。

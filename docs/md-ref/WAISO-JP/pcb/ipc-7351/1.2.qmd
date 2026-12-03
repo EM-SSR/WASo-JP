@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-7351 1.2 ドキュメンテーションの階層"
+---
+
+<!-- id: 1.2 | standard: IPC-7351 | kind: scope | words: 111 | source: docs/sources/standards/electronics/pcb/ipc-2010-ipc-7351b-toc.txt 行 940–946 -->
+
+### 1.2 ドキュメンテーションの階層
+
+この規格は、表面実装部品のランドパターンを作るときに関わる、物理設計の一般的な原則を示す。この規格を補うものとして、シェアウェアの IPC-7351 Land Pattern Calculator がある。このツールは、グラフィカルユーザーインターフェースを通して、部品ごとの寸法と、それに対応するランドパターンの推奨値を、部品のファミリーに基づいて示す。IPC-7351 Land Pattern Calculator は、この規格の一部として CD-ROM に収録されている。ランドパターン寸法の更新は、新しい部品ファミリーのパターンも含めて、IPC のウェブサイト（www.ipc.org）から入手可能である。掲載先は、「Knowledge」メニューにある「PCB Tools and Calculators」である。IPC-7351 Land Pattern Calculator の詳細は、附属書 B を参照する。

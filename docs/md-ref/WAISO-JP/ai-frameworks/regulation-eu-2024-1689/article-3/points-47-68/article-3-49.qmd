@@ -1,0 +1,11 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (49) 重大インシデント"
+---
+
+<!-- id: article-3-49 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 70 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 29–33 -->
+
+- (49) 「重大インシデント」とは、AI システムのインシデント又は誤作動で、直接又は間接に次のどれかにつながるものをいう。
+  - (a) 人の死亡、又は人の健康への重大な危害
+  - (b) 重要インフラの管理又は運用の、重大で不可逆な途絶
+  - (c) 基本権を保護することを意図した EU 法が定める義務の侵害
+  - (d) 財産又は環境への重大な危害

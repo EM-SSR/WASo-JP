@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.15 補足安全情報パネル"
+---
+
+<!-- id: 3.15 | standard: ISO 3864-2 | kind: terms | words: 37 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 193–199 -->
+
+**3.15**
+
+**補足安全情報パネル**
+
+追加の説明を与えることを主な目的とする、安全情報の記号又は安全情報のテキスト。
+
+注記 1：補足安全情報パネルは、一般に、ハザードの結果の情報か、ハザードの回避の情報を伝える。

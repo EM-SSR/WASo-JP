@@ -1,0 +1,40 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "glossary/Autistic",
+      "quote": "| Autistic | 自閉スペクトラム症 | … COGA は Autistic people のように、特性を先に置く書き方を選んでいる。訳文では「自閉スペクトラム症の人」と訳す。別名の autism spectrum disorder、ASD、autism も、この訳語で訳す。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/control",
+      "quote": "制御や主導権の意味の control は、名詞も動詞も「制御」と訳す（WAIC の 1.4.2 音声の制御）。stay in control のような箇所がこれに当たる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/directions",
+      "quote": "COGA の directions は、主に目的地までの道案内を指す（Provide Help with Directions）。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Anxiety Disorders",
+      "quote": "DSM-5（米国精神医学会の精神疾患の診断・統計マニュアル 第5版）の日本精神神経学会による病名は「不安症／不安障害」である。",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Voice User Interfaces、VUI",
+      "quote": "user の訳語「ユーザー」と、docs/translation/standard/units.md の「インターフェース」の表記に合わせた。",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Minor"
+    }
+  ]
+}

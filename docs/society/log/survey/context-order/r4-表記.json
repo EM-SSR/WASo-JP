@@ -1,0 +1,61 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+      "quote": "指標 CDDI（Constraint Difficulty Distribution Index）で表した",
+      "rule": "Ⅰ-6-ク",
+      "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+      "quote": "POSIX（PrOmpt Sensitivity IndeX、Chatterjee ら 2024）は",
+      "rule": "Ⅰ-6-ク",
+      "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/強調と強弱/印と大文字",
+      "quote": "PASTA（Post-hoc Attention STeering Approach、Zhang ら、ICLR 2024）は",
+      "rule": "Ⅰ-6-ク",
+      "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/強調と強弱/強い言い回し",
+      "quote": "Zhang ら（2025、IHEval：Instruction Hierarchy Evaluation）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+      "quote": "表の値は PAR（Priority Adherence Ratio、%）である。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/強調と強弱/分量の配分",
+      "quote": "成績の変化は ±0.5〜+1.85 ポイントであった。",
+      "rule": "Ⅰ-5-(2)-イ",
+      "basis": "「～」（波形） 時間や距離などの起点と終点を表す。「から」「まで」を表す 等",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+      "quote": "証明の順と他の順の差は",
+      "rule": "Ⅰ-1",
+      "basis": "例）虞→おそれ  且つ→かつ  但し→ただし  但書→ただし書  外・他→ほか",
+      "severity": "Minor"
+    },
+    {
+      "unit": "context-order/書式とファイルの境目",
+      "quote": "モデルは入力の出どころを区別しやすくなる",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    }
+  ]
+}

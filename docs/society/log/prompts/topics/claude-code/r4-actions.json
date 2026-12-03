@@ -1,0 +1,79 @@
+[
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象（ユーザーのチャットへのメッセージ）",
+    "rule": "基-2-(1)-ウ",
+    "quote": "校正が入れば差し戻され、その次。つまりn+1の校正はまっさらな校正者が行う。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象（質問フォームなど、ツールの呼び出しでユーザーに出すメッセージ）",
+    "rule": "基-2-(1)-ウ",
+    "quote": "ユーザーのメインのチャットUIへのメッセージの前に「検閲・校正」が入る形にする",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/フック（校正の手順の八つ）",
+    "rule": "基-2-(1)-ウ",
+    "quote": "メインエージェントは、その修正を1件ずつ確かめる（docs/translation/standard/review.md の「終了条件」）。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/冒頭（関与の操作の七つに、コンテクストの追加と取得、校正者の結果を待つ保留がない）",
+    "rule": "基-2-(1)-ア",
+    "quote": "関与の操作は、次の七つである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+    "rule": "Ⅰ-6-ク",
+    "quote": "エージェントが通信を送るときと管理システムへ書き込むとき、MCP のツールを使うとする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/一次資料",
+    "rule": "Ⅱ-5-ア-(ア)",
+    "quote": "ドキュメントで答えが決まらない点は、調査のドキュメントの「これから確かめる問い」に入れる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/作業の分担",
+    "rule": "Ⅲ-3-シ",
+    "quote": "利益が大きい場合はメインエージェントが書いてよいので、二つの方法を分けて確かめる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/校正者",
+    "rule": "Ⅲ-3-シ",
+    "quote": "校正者が書けるファイルを、指摘を書く JSON のファイルに限り、文章を直す役を書き手に残す方法も確かめる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/状態の可視化",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "状態機械の状態のうち、フックの入力、OpenTelemetry の出力、トランスクリプトのどれからも取れない状態はあるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件/校正者",
+    "rule": "Ⅲ-3-イ",
+    "quote": "差し戻した文章を、新しく起動した校正者に校正させ、ルールとコンテクストの二つを渡す方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/手掛かり",
+    "rule": "Ⅲ-3-キ",
+    "quote": "ページ（一次資料の表の URL の後に付く名前）か論文",
+    "action": "修正",
+    "decision": null
+  }
+]

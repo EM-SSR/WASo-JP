@@ -1,0 +1,9 @@
+---
+pagetitle: "NASA-STD-7009B 4.2.8 M&S の開発での不確かさの特徴付けの推奨事項"
+---
+
+<!-- id: 4.2.8 | standard: NASA-STD-7009B | kind: body | words: 26 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 395–396 -->
+
+### 4.2.8 M&S の開発での不確かさの特徴付けの推奨事項
+
+責任者は、不確かさの特徴付けの解析で考慮しなかった、重要な物理的プロセス、効果、シナリオ又は環境を記録することが望ましい。

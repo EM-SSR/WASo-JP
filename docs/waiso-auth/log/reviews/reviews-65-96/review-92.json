@@ -1,0 +1,413 @@
+{
+ "review": 92,
+ "owner": "原文の取得-1",
+ "kind": "document",
+ "paths": [
+  "docs/sources/standards/mechanical/drawing/README.md",
+  "docs/sources/standards/mechanical/gps/README.md",
+  "docs/sources/standards/mechanical/product-data/README.md",
+  "docs/sources/standards/mechanical/README.md",
+  "docs/sources/standards/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GVP の 4.6 版と PMI の 4.1 版の PDF のページには",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。GVP と PMI は、後の箇条書で元の用語を示す前に、この文で使われている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAx-IF を、PDM や CAE などのほかの分野のフォーラムと並べて載せている",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。product-data/README.md では、PDM と CAE の元の用語をどこにも示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "mechanical/ — 機械の CAD と CAE で作るドキュメントとデータを定めた規格",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。standards/README.md では、CAD と CAE の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "STEP の推奨手順と ISO 10303 は mechanical/product-data/ にある",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。standards/README.md では、STEP の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "製品の幾何特性仕様（GPS：Geometrical Product Specifications）",
+     "rule": "Ⅰ-5-(2)-イ",
+     "basis": "他の符号を用いる場合には、文書内で用法を統一し、濫用を避ける。mechanical/README.md では、略語と元の用語の区切りに、CAD（Computer-Aided Design。…）、STEP（STandard …。…）では「。」を、GPS では「：」を使っていて、そろっていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "内容を変えずにそのまま続けると決めたことを指す",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "表現の重複に留意する。「変えずに」と「そのまま」は同じ意味を重ねている（drawing/README.md と gps/README.md の両方にある）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "プレビューの用語の章の後には「Only informative sections of the standard are publicly available. To view the full standard you will need to purchase it.」と表示され、それより後の章は表示されない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（後の段落で Bibliography も表示されるとしており、用語の章のない規格もある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プレビューの用語の章の後には「Only informative sections of the standard are publicly available. To view the full standard you will need to purchase it.」と表示され、それより後の章は表示されない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（gps の表で ISO 1101 の附属書 E の E.1 がプレビューに表示されるとしており、食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 14405-1 の URL は、ほかの規格と違い、番号を含む形（/standard/14405-1）である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（ほかの規格の URL も数の ID を含み、「番号」がどの番号か判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーには、ISO 10303 の 3 部の、規格のページの本文も置く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 10303 の 3 部",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。（「Part 3」と「3 本の部」のどちらにも取れる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "STEP の ISO の規格 3 本（ISO 10303-21、10303-242、10303-59）の、規格のページの本文も置く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規格が定める対象は、GPS の基本原則、幾何公差、データム、サイズ公差とはめあい、普通公差である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製図の ISO の規格は mechanical/drawing/ に、GPS（製品の幾何特性仕様）の ISO の規格は mechanical/gps/ に、解析の規格とガイダンスは mechanical/simulation/ に、STEP の推奨手順と ISO 10303 は mechanical/product-data/ にある",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械の CAD（Computer-Aided Design。コンピューターによる設計）と CAE（Computer-Aided Engineering。コンピューターによる解析）で作るドキュメントとデータについて、規格と推奨手順の原文を置く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（simulation/ にはガイダンスも置くとしており、置くものの範囲が欠けている）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# product-data — 製品データ交換の推奨手順と入手範囲",
+     "rule": "Ⅲ-2-ア",
+     "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。このファイルは ISO 10303 の 3 部の入手範囲も扱い、節「ISO 10303 の 3 部」があるが、標題は推奨手順だけを示している。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO/AWI 129-1 が作成中である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-クは「略語は、元になった用語を示してから用い、必要に応じて説明を添える」とするが、段階を示す略語 AWI（同じ文書の DIS、gps 以外の CD も同様）は元の用語が示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "検証用のプロパティー（GVP。Geometric and Assembly Validation Properties）：送り手が STEP のファイルに",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "Ⅱ-5-ウ-(イ)は「回りくどい言い方や不要な繰り返しはしない」とするが、GVP と PMI の展開と説明は直前の箇条書きで既に示しており、同じ括弧書きを繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| Recommended Practices for Geometric and Assembly Validation Properties |",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "Ⅰ-5-(1)-キは「そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する」とするが、同じ文書で推奨手順の一覧の表では公式の資料に〔公式〕を付け、推奨手順の原文の表では同じ団体の公式の資料に〔公式〕を付けておらず、用法がそろっていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ほかの規格の URL の末尾は、ISO が規格のページに付けた数字の ID である（例：/standard/55979.html）。ISO 14405-1 の URL の末尾は、規格番号の 14405-1 である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この推奨手順は、題名が PMI と GVP のどちらも指さず、cad-model-checking.md も引いていないので、取得していない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 10303-21、10303-242、10303-59 については、規格のページの本文を置く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "プレビューに表示された範囲は、下の表の「入手した範囲」の列と、表の後の段落に書いた。",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "プレビューに表示された範囲は、下の表の「入手した範囲」と「入手できなかった範囲と理由」の列と、表の後の段落に書いた。",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 推奨手順の一覧",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- 検証用のプロパティー（GVP。Geometric and Assembly Validation Properties）の推奨手順の 4.6 版",
+     "rule": "Ⅲ-4-オ",
+     "basis": "書き連ねたものは、よく見直し、必要性の低い情報は分量を調整する段階で削る。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "拡張子のないファイルは、.pdf と .txt の組である。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "AP203 と AP214 で PMI を線分の集まり（ポリライン）で表示する方法",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO 10303-21、10303-242、10303-59 は、iso.org の規格のページに載っている概要（Abstract と General information）を置く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 10303-21、10303-242、10303-59 は、iso.org の規格のページに載っている概要（Abstract と General information）を置く。ISO 10303-21、10303-242、10303-59 は",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 10303-21 と ISO 10303-242 の販売の形式は HTML である。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "目次は、プレビューの目次を全て開いた状態の項目を、入れ子の箇条書きにした。",
+     "rule": "Ⅰ-2",
+     "basis": "解説 Ⅰ-2 ウに「特定の領域の語で慣用が固定している名詞（「取締役」「書留」等）、一般に慣用が固定している名詞（「子守」「献立」「日付」等）は送り仮名を省いて書くこととなっている」とあり、「箇条書」は「法令における漢字使用等について」の例に挙がる語で、公用文の本文も「箇条書」と書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "箇条書きの記号と矢印の一部が、Unicode の私用領域の文字（U+F0B7、U+F0E0、U+F0A7 など）になっている。",
+     "rule": "Ⅰ-2",
+     "basis": "解説 Ⅰ-2 ウに「特定の領域の語で慣用が固定している名詞（「取締役」「書留」等）、一般に慣用が固定している名詞（「子守」「献立」「日付」等）は送り仮名を省いて書くこととなっている」とあり、「箇条書」は「法令における漢字使用等について」の例に挙がる語で、公用文の本文も「箇条書」と書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "プレビューに表示された範囲は、次の節の表の「入手した範囲」の列と、表の後の段落に書いた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（ISO 10209 の行では、プレビューに表示された範囲「プレビューには番号だけが表示される」を「入手できなかった範囲と理由」の列に書いており、この文が示す書き場所と合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の節の表の「入手した範囲」の列と",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各ファイルの先頭には、URL、取得した日、版、ソースを書いた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の節の表の「入手した範囲」と「入手できなかった範囲と理由」の列と、表の後の段落に書いた。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP の 4.6 版と PMI の 4.1 版の PDF のページには",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表のファイルの列の名前には、拡張子を付けていない。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "目次、Foreword、適用範囲、引用規格、用語と定義。「Read sample」のプレビューが本文を表示しない",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（本文を一つも入手していないのに、「入手できなかった範囲」の列には前付けと 1〜3 章に当たる部分だけを挙げている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製図の ISO の規格の、無料で読める範囲の原文",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械の CAD（Computer-Aided Design。コンピューターによる設計）と CAE（Computer-Aided Engineering。コンピューターによる解析）で作るドキュメントとデータについて、規格、ガイダンス、推奨手順の原文を置く。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## ISO 10303-21、10303-242、10303-59",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

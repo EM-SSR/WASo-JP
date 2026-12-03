@@ -1,0 +1,338 @@
+[
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(2)-カ",
+  "quote": "Dodor & Lopes（2025、Checkstyle+）は、Java の 380 ファイルで、Google Java Style Guide のコメントと命名の 9 項目を調べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "基-2-(1)-ウ",
+  "quote": "まとめると、一覧と品詞のパターンによるチェッカーの全体の適合率と再現率は、79〜94 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/要件との対応",
+  "rule": "基-2-(1)-ウ",
+  "quote": "全体の適合率と再現率は 79〜94 %。用法や文法の情報が要る規則で下がる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| MLSP 2024 の日本語（非母語話者、Pearson の相関） | TUBELEX-JA の対数頻度：0.6420 | GPT-4 の 3-shot：0.7333 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 日本語教育語彙表の 3 段階（正解率） | 語の頻度：0.646 | 品詞、文字の頻度、語の頻度、語の埋め込み：0.763 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 方法 | F1 | 再現率 | 適合率 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| ツール | 正しい指摘 | 誤検出 | 見逃し | 適合率 | 再現率 | 1 ファイルの時間 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Ide ら（2023）の日本語のデータでは",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "理解する人が国民の 4 人に 3 人を超える段階を、定着した語とした。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "提案は、60 歳以上の理解度も別に示している。そのため、国民全体では最上位の段階の「インパクト」「ケア」も、提案に含めた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "基-2-(1)-ウ",
+  "quote": "全国調査の理解度で、定着した語を外す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "基-2-(1)-ウ",
+  "quote": "評価の正解には、Wiktionary が分野に限った用法と記した語と、その分野の組を使った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Wiktionary の網羅性は分野で違うので、評価には再現率を使っている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$\\varepsilon_t$：Meister ら（2023）の local typicality の値",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "s(w_t) = -\\log p(w_t \\mid w_{<t}), \\qquad\n\\mathrm{PPL} = \\exp\\Bigl(\\tfrac{1}{T}\\textstyle\\sum_{t=1}^{T} s(w_t)\\Bigr)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "要旨を読んだもの：[Hans ら 2024](https://arxiv.org/abs/2401.12070)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ユーザーストーリー 182 件の比較（XP 2026）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(1)-ウ",
+  "quote": "上げ幅は、評価データの BEA-dev で最大 3.64、CoNLL-2014 で 3.37、FCE-test で 1.84 である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/要件との対応",
+  "rule": "基-2-(2)-カ",
+  "quote": "言語モデルが生成した文は予測しやすい語でできている",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "『日本語の語彙特性』の単語親密度",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一覧と品詞のパターンによる検出",
+  "rule": "Ⅰ-5-(2)-エ",
+  "quote": "| 形態素の情報を使う人手の規則（土屋ら） | 86.8 | 83.7 | 85.2 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅰ-5-(2)-エ",
+  "quote": "分類器の正解率は、学習と同じコーパスでほぼ 100 % になった。別の原語からの翻訳では、60 % を下回ることもあった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#処理時間とメモリー",
+  "rule": "Ⅰ-4-ウ",
+  "quote": "Binoculars は 7B のモデルを 2 個使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "『日本語の語彙特性』の単語親密度",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅱ-2-ア",
+  "quote": "1 項目に 16 人以上（異なり 3,392 人）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "広く使われる語の出現ごとに ScholarBERT で言い換えの候補を出し、候補で出現を語義に分けた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅱ-2-ア",
+  "quote": "単名詞に連接する名詞の頻度を使い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#言語モデルの値と共起の強さ",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "モデルが生成した文の情報量は、これより低い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一覧と品詞のパターンによる検出",
+  "rule": "Ⅱ-2-イ",
+  "quote": "機能表現と同じ形態素列は、内容的な用法でも現れる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一覧と品詞のパターンによる検出",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "形態素とチャンクの特徴量",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#ルールベースのチェックと LLM の分担",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "名詞の数：+8.65",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#ルールベースのチェックと LLM の分担",
+  "rule": "Ⅱ-2-イ",
+  "quote": "限定詞：+8.57",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#処理時間とメモリー",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "1 件の通信の待ち時間はミリ秒の単位に収まる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check",
+  "rule": "Ⅲ-3-キ",
+  "quote": "強いルールのチェックは、形態素解析の上での一覧の照合にする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-サ",
+  "quote": "各課題の結果は次のとおりである。LCP（Lexical Complexity Prediction）は、語の難しさを連続値で予測する課題である。MLSP は Multilingual Lexical Simplification Pipeline の課題である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-オ",
+  "quote": "Ide ら（2023）の日本語のデータでは、評定者の一致（Krippendorff の α）を母語の群ごとに測った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-オ",
+  "quote": "提案は、60 歳以上の理解度も別に示している。そのため、国民全体では最上位の段階の「インパクト」「ケア」も、提案に含めた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-2-ウ",
+  "quote": "まとめると、なじみの判定では、頻度による方法が上位に入る（SemEval 2016 で F が 1 位、MLSP 2024 で 2〜4 位）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-3-シ",
+  "quote": "評価の正解には、Wiktionary が分野に限った用法と記した語と、その分野の組を使った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-3-キ",
+  "quote": "再現率の曲線の下の面積（AUC）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-3-シ",
+  "quote": "英語からの機械翻訳の日本語は、日本語で書かれた文と文ごとに見分けられ、正解率は 0.88〜0.95 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "Ⅲ-3-サ",
+  "quote": "次の式は、四つの値を表す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-3-オ",
+  "quote": "77 % の文はそのまま残った。新しい修正も、元の指摘の消失も起きなかった文である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-3-キ",
+  "quote": "しきい値は、コロナ禍の前の年の語の大半が下回るように決めた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-2-ウ",
+  "quote": "まとめると、一覧と品詞のパターンによるチェッカーの全体の適合率と再現率は、79〜94 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "上げ幅は、評価データの BEA-dev で最大 3.64、CoNLL-2014 で 3.37、FCE-test で 1.84 である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-シ",
+  "quote": "著者らは、一致、代名詞の指す先、時制の誤りの訂正は、文の外の情報に頼りやすいと述べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-オ",
+  "quote": "誤検出は 2 件と 1 件で、同じ水準だった。",
+  "action": "修正",
+  "decision": null
+ }
+]

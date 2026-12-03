@@ -1,0 +1,135 @@
+[
+ {
+  "unit": "survey/oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "本文の一部を読んだもの（3、5、6.1、7.2.2 節）：[Park ら 2026](https://arxiv.org/abs/2609.24234)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "- セキュリティー",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/監視する人間の負担と見逃し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| Skitka ら 1999 | 自動化が事象を知らせない、又は誤った指示を出す |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/大規模言語モデル（LLM）による LLM の監視/弱い信頼できるモデルと、同じモデルによる監視",
+  "rule": "基-2-(1)-ウ",
+  "quote": "人間の監査の代わりに GPT-4（H）を使い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/大規模言語モデル（LLM）による LLM の監視/共謀と、その対策",
+  "rule": "基-2-(1)-ウ",
+  "quote": "変数名に「variable」を含める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/指示を受ける側からの監視と、仕組みによる強制",
+  "rule": "Ⅰ-1",
+  "quote": "とくにすべきことをしなかった誤りで失敗しやすかった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/指示を受ける側からの監視と、仕組みによる強制",
+  "rule": "Ⅰ-6-ク",
+  "quote": "実運航をまねた訓練（LOFT）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/校正者の独立性",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "CoT を見せると、明らかな妨害の検出は 25 ポイント下がった（「大規模言語モデル（LLM）による LLM の監視」の節）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/大規模言語モデル（LLM）による LLM の監視/弱い信頼できるモデルと、同じモデルによる監視",
+  "rule": "Ⅰ-6-ケ",
+  "quote": "| 手順 | 安全性 | 有用性 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "Claude Code の許可の確認では、ユーザーは確認の 93 % を承認した",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅱ-2-イ",
+  "quote": "自動化への過信（complacency）と自動化バイアスの研究をまとめた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/大規模言語モデル（LLM）による LLM の監視/監視する側に推論を見せるか",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "検出率は微妙な妨害で平均 10 ポイント上がり",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/能力の低い側による監督",
+  "rule": "Ⅱ-2-イ",
+  "quote": "MMLU と時間制限付きの QuALITY",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/指示を受ける側からの監視と、仕組みによる強制",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "部下による指摘は、判断の誤りで失敗しやすく、とくにすべきことをしなかった誤りで失敗しやすかった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/校正者の独立性",
+  "rule": "Ⅱ-8-エ",
+  "quote": "内容をまとめて渡した会話でよく働いた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/要件との対応",
+  "rule": "Ⅲ-3-シ",
+  "quote": "同じモデルの監視は安全性 79 %、弱いモデルの監視は有用性が同程度で 62 %。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/大規模言語モデル（LLM）による LLM の監視/再現率を優先したときの精度",
+  "rule": "Ⅲ-3-サ",
+  "quote": "同じモデルによる監視（79 %）は、有用性が同程度の trusted monitoring（62 %）より安全性が高い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/指示を受ける側からの監視と、仕組みによる強制",
+  "rule": "Ⅲ-3-シ",
+  "quote": "部下による指摘は、判断の誤りで失敗しやすく、とくにすべきことをしなかった誤りで失敗しやすかった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/oversight/要件との対応",
+  "rule": "Ⅲ-3-シ",
+  "quote": "部下の指摘は判断の誤りで失敗しやすく",
+  "action": "修正",
+  "decision": null
+ }
+]

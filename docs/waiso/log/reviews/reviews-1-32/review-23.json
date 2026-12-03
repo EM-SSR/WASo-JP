@@ -1,0 +1,538 @@
+{
+ "review": 23,
+ "owner": "メインエージェント",
+ "kind": "document",
+ "paths": [
+  "docs/waiso/formalization.md",
+  "docs/waiso/decisions.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "KLC の値を $\\theta_q$ の既定にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "IEC の用語は IEV の番号で作る",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "EARS の型に合わない文",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "工程の列は ECSS のレビューの列である（決定 1）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "\\Phi = (\\mathrm{SRR},\\ \\mathrm{PDR},\\ \\mathrm{CDR},\\ \\mathrm{QR},\\ \\mathrm{AR},\\ \\mathrm{ORR})",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "\\omega_{\\mathrm{jis}} \\in \\{\\mathrm{IDT}, \\mathrm{MOD}, \\text{古い版}, \\text{なし}\\}",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "和訳は、COGA の手順（docs/translation/standard/）を次の点で変えて使う",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS のレビューの列（SRR、PDR、CDR、QR、AR、ORR）を $\\Phi$ にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "版は IEC、ISO、IPC の最新版である（決定 10）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理システムの $\\Sigma$、エディター、検閲の回は WASo-JP harness（[docs/society/formalization.md](../society/formalization.md)）のまま使い、工程と成果物の状態機械は WASo-organize-harness（[docs/organize/formalization.md](../organize/formalization.md)）を一般化して使う。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$q$ が $S$ に入るのは、判定が一覧の照合、集合の比較、表と式の計算、文法の検査で決まり、$\\theta_q$ が理由と共に記録されているときである",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$T$ は、各規格の箇条 3（用語と定義）と、IEC の用語は IEV の番号で作る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "提案から承認、承認の後の変更は、人間が管理 GUI で承認する（決定 11）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物 $\\delta$ を作るライター $a$ のコンテクストは、WASo-JP の $C_a$ の段階に次のファイルを置く",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "[questions.md](questions.md) の 13 の問いについて、2026-11-21 に決まった内容である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の変更（規則の追加、変更、パラメーターの決定）と、取り消せない操作（製造のデータの書き出しなど）の前",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Quarto 1.11.9 は、ユーザーのプログラムのディレクトリー（%LOCALAPPDATA%\\Programs\\Quarto）に入れた。PATH には足していない",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Quarto 1.11.9 は、ユーザーのプログラムのディレクトリー（%LOCALAPPDATA%\\Programs\\Quarto）に入れた。PATH には足していない",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。決定の一覧に、決定ではない環境の導入状況が混ざっている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（generalization.md「規格の要素と、$T$ と $Q$ を取り出す元」）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。冒頭ではリンクにしている generalization.md を、ここではリンクにしていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "和訳は、COGA の手順（docs/translation/standard/）を次の点で変えて使う（generalization.md「要件ごとの帰結」）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。参照先がリンクになっていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "(1) 規則の変更：規則の追加と変更、パラメーターの決定。(2) 取り消せない操作：製造のデータの書き出しなど",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は（）（丸括弧）と「」（かぎ括弧）を基本とする。この文書は他の箇所で全角の（）を使っているのに、ここは半角の「(1)」「(2)」で、括弧の表記がそろっていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| 5. EDA | KiCad 9 の kicad-cli で ERC と DRC を実行する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。本文は「略語の元の用語は、formalization.md の「略語」の表にある」と書くが、EDA はその表になく、元の用語がどこにも示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規則の 1 件は、出典、検査の述語、パラメーター、範囲、対象、状態を持つ。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC 81346-2 のクラスのコードの一覧にあり",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "KiCad のライブラリーの規約（KLC）の値を、パラメーターの既定にする",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### 強いルールの検査",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。この小見出しは「## 規則」ではなく、間に入った「# 強いルールの検査の設計」の「## 補足」の下に位置し、似た名前の見出しが別の階層で重なっている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "（W3C のガイド。WASo-JP が和訳した）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$S$ の規則は、次の検査の族で実装する。",
+     "rule": "基-2-(2)-エ",
+     "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規則の状態は次の機械に従う。",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "管理システムの $\\Sigma$、エディター、検閲の回には、WASo-JP harness（[docs/society/formalization.md](../society/formalization.md)）をそのまま使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$r$ は WASo-JP のルールの範囲、$y$ は検査の対象の種類（回路図、基板、部品表、ドキュメントなど）である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$g(\\delta)$ は 15289 の汎用の型（記述、計画、方針、手順、報告、要求、仕様、記録）、$\\mu(\\delta, k) \\in \\{\\text{Initial}, \\text{Preliminary}, \\text{Baseline}, \\text{Updated}, \\text{Final}\\}$ である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "レビューごとに、出すかと、求める成熟度を持つ。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、表現を工夫して伝える。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS の訳語と違いを注記と $M$ に書く",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{ja}_{\\mathrm{JIS}}(t) \\text{ と違いを } \\mathrm{note}(t) \\text{ と } M \\text{ に書く}",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### 強いルールの検査",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。途中の「# エディターの分け方」「## 結論」の後に来るため、規則の検査の小見出しが「結論」の下に入り、階層が内容と合っていない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "### 強いルールの検査",
+     "rule": "Ⅰ-6-ウ",
+     "basis": "項目の細別と階層を適切に示す。2 個目の 1 階層目の見出しが入ったことで、この項目が「規則」の細別として示されていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規格どうし、規格とツールの対応と、その 1 件",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "## 規格どうしの対応",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規格どうしの対応 $M$",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "5. EDA（電子回路の設計の自動化のツール）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "版は IEC、ISO、IPC の最新版である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "今は無料の範囲（目次、適用範囲、用語と定義）",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規格どうし、規格とツールの対応と、その 1 件",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "訳語は次の順で決める（決定 10）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\theta_q$ は、仕様と使う環境から決める値で、ネットクラスの単位で持つ。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物の状態 $\\sigma(\\delta)$ と P-2〜P-4 は、organize のままである。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そこで organize の工程のモデルを、ハーネスが渡すデータにする。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "m = (a,\\ b,\\ \\gamma,\\ \\omega,\\ \\mathrm{src})",
+     "rule": "基-2-(2)-ア",
+     "basis": "文書が平易に書かれていたとしても、読み手が欲しいと思っている情報が提供されていなければ、意味を成さない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "訳文の文の規定の種類を、原文と同じにする：$\\kappa(j(x)) = \\kappa(x)$",
+     "rule": "基-2-(2)-ア",
+     "basis": "文書が平易に書かれていたとしても、読み手が欲しいと思っている情報が提供されていなければ、意味を成さない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "訳文の文の規定の種類",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠が本文か無料の範囲の規則に反したら差し戻す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ドキュメントの成果物は qmd で書き、YAML のヘッダーに ISO 7200 のデータフィールドを持つ。描画は Quarto で行う（決定 13）。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 規格どうしの対応\n\n```math\nm = (a,\\ b,\\ \\gamma,\\ \\omega,\\ \\mathrm{src})",
+     "rule": "Ⅲ-4-イ",
+     "basis": "最初に主旨を理解してもらった上で、次の段落から、その目的や理由、根拠など、案件の詳細を説明していく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO について決まった点",
+     "rule": "Ⅲ-2-ア",
+     "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "### 強いルールの検査",
+    "rule": "Ⅲ-2-ウ",
+    "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。この小見出しは「## 規則」ではなく、間に入った「# 強いルールの検査の設計」の「## 補足」の下に位置し、似た名前の見出しが別の階層で重なっている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-6"
+   },
+   "reason": "formalization.md に「# 強いルールの検査の設計」と「## 補足」の見出しはない。「### 強いルールの検査」は「## 規則」の直下にあり、見出しは「## 規則」→「### 強いルールの検査」→「## 工程と成果物」の順である。",
+   "decision": "認める",
+   "judge_reason": "formalization.md に「# 強いルールの検査の設計」と「## 補足」の見出しはなく、「### 強いルールの検査」は「## 規則」の直下で内容に合う小見出しになっているので、Ⅲ-2-ウ の指摘は対象の本文と合わない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "### 強いルールの検査",
+    "rule": "Ⅲ-2-ウ",
+    "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。途中の「# エディターの分け方」「## 結論」の後に来るため、規則の検査の小見出しが「結論」の下に入り、階層が内容と合っていない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "3-10"
+   },
+   "reason": "formalization.md に「# エディターの分け方」と「## 結論」の見出しはない。「### 強いルールの検査」は「## 規則」の直下にあり、「## 規則」→「### 強いルールの検査」→「## 工程と成果物」の順に並ぶ。",
+   "decision": "認める",
+   "judge_reason": "formalization.md には「# エディターの分け方」と「## 結論」の見出しがなく、「### 強いルールの検査」は「## 規則」の直下で内容に合う階層にあるため、指摘は対象のファイルに根拠がない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "### 強いルールの検査",
+    "rule": "Ⅰ-6-ウ",
+    "basis": "項目の細別と階層を適切に示す。2 個目の 1 階層目の見出しが入ったことで、この項目が「規則」の細別として示されていない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-11"
+   },
+   "reason": "formalization.md の 1 階層目の見出しは「# WAISO の定式化」の 1 個だけである。「### 強いルールの検査」は「## 規則」の細別として、その直下に置いてある。",
+   "decision": "認める",
+   "judge_reason": "formalization.md の 1 階層目の見出しは「# WAISO の定式化」だけで、「### 強いルールの検査」は「## 規則」の直下に置かれており、Ⅰ-6-ウ の階層は適切に示されているため、指摘の前提は対象と合わない。"
+  }
+ ]
+}

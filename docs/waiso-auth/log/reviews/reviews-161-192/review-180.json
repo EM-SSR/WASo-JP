@@ -1,0 +1,413 @@
+{
+ "review": 180,
+ "owner": "用語集-2",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/glossary.md",
+  "docs/md-ref/WAISO-JP/glossary/versions.md",
+  "docs/md-ref/WAISO-JP/glossary/README.md",
+  "docs/md-ref/WAISO-JP/glossary/software/README.md",
+  "docs/md-ref/WAISO-JP/glossary/software/rules.md",
+  "docs/md-ref/WAISO-JP/glossary/software/process.md",
+  "docs/md-ref/WAISO-JP/glossary/software/ecss.md",
+  "docs/md-ref/WAISO-JP/glossary/software/testing.md",
+  "docs/md-ref/WAISO-JP/glossary/software/test-types.md",
+  "docs/md-ref/WAISO-JP/glossary/software/test-techniques.md",
+  "docs/md-ref/WAISO-JP/glossary/software/quality.md",
+  "docs/md-ref/WAISO-JP/glossary/software/documentation.md",
+  "docs/md-ref/WAISO-JP/glossary/lifecycle.md",
+  "docs/md-ref/WAISO-JP/glossary/simulation-nasa.md",
+  "docs/md-ref/WAISO-JP/glossary/simulation.md",
+  "docs/md-ref/WAISO-JP/glossary/documents.md",
+  "docs/md-ref/WAISO-JP/glossary/design-ergonomics.md"
+ ],
+ "state": "対応中",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "project（開始と終了を決めた取組み）",
+     "rule": "Ⅰ-2",
+     "severity": "Minor",
+     "basis": "送り仮名の付け方は、「送り仮名の付け方」（昭和48年内閣告示第２号）に基づくものとする。また、その具体的な運用については、「公用文における漢字使用等について」（平成22年内閣訓令第１号）の「２ 送り仮名の付け方について」及び「３ その他」に基づくものとする。",
+     "censor": "W'"
+    },
+    {
+     "quote": "組込みのユーザー向け情報",
+     "rule": "Ⅰ-2",
+     "severity": "Minor",
+     "basis": "同様の漢字を使う複合の語でも、186語に当たらないものは送り仮名の付け方の「本則」に従って書く（解説 Ⅰ－２ イ）。「組込み」は 186語にない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "多くは読出し専用の記憶装置に置く。",
+     "rule": "Ⅰ-2",
+     "severity": "Minor",
+     "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。「読出し」は送り仮名を省く 186語にない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "さらに処置が必要なインシデント",
+     "rule": "Ⅰ-1",
+     "severity": "Minor",
+     "basis": "接続詞は「さらに」と仮名で書くが、副詞の「更に」「更なる」は漢字で書く（解説 Ⅰ－１（3）イ）。ここの「さらに」は副詞である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "見つけなかったか行わなかった作業",
+     "rule": "Ⅰ-1",
+     "severity": "Minor",
+     "basis": "漢字の使用は、「常用漢字表」に基づくものとする。常用漢字表に使える漢字がある語は、例外を除いてその漢字を使って書き表す（解説 Ⅰ－１（1）ア）。「付」には「つける」の訓がある。",
+     "censor": "W'"
+    },
+    {
+     "quote": "テストの活動が完了したとみなす条件を指す。",
+     "rule": "Ⅲ-1-エ",
+     "severity": "Minor",
+     "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い（解説 Ⅲ－１ エ）。",
+     "censor": "W'"
+    },
+    {
+     "quote": "調べて、是正の処置を受けることができる",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "severity": "Minor",
+     "basis": "回りくどい言い方や不要な繰り返しはしない（例：利用することができる → 利用できる）。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ステージに分けて組み立てることができる。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "severity": "Minor",
+     "basis": "回りくどい言い方や不要な繰り返しはしない（例：利用することができる → 利用できる）。",
+     "censor": "W'"
+    },
+    {
+     "quote": "行為を行うための物理的な手段か装置を指す。",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "severity": "Minor",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "censor": "W'"
+    },
+    {
+     "quote": "バディチェック",
+     "rule": "Ⅰ-3",
+     "severity": "Minor",
+     "basis": "-ty、-ry など、y で終わる語も長音符号を用いて書く（解説 Ⅰ－３ エ）。この作業でも、外来語の語末の長音は付けると決めている。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "情報セキュリティーの分野の語を当てた。常用漢字でない字は仮名で書いた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（「脆」は平成 22 年の常用漢字表に入っており、根拠の文が事実と合わない）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC 25010 の品質特性の safety は、[quality.md](quality.md) の safety（品質特性）の行で訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（quality.md の行の英語は「safety（ソフトウェアの品質特性）」で、参照先の名前と一致しない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "- symbols、accessibility、audio\n足す表は、[glossary.md](../glossary.md) の冒頭の一覧にある design- で始まる 4 本（222 行）である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（空行がないため、後ろの文が箇条書の項目の続きになる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC の 4 本（IEC 61082-1、IEC 60617、IEC 81346-1、IEC 81346-2）は、配信元のサーバーが無料のプレビューの PDF を返さなかった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "英語の列に括弧を付けた行は、business process、capability、engineering、facility、hardware、interoperating system、management、operator、party、portfolio、problem、project、qualification、release、resource、retirement、software、software engineering、technical management、view、viewpoint、aspect、correspondence、component、criticality、unit の 26 行である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "外れが多く出たのは、FDA のガイダンスと IPC の規格の testing、製図の規格と CAx-IF の推奨手順の engineering、NASA-STD-7009B の management である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "判定のステートメントの述語の部分の判定結果に関わるデータ使用を指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テストアイテムの入力の構文の形式的な定義の要素を実行する仕様ベースのテスト技法を指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テストの活動と資源の管理、選択、優先順位付け、使用を、リスクの種類と水準に意識して基づかせるテストを指す。",
+     "rule": "基-2-(3)-イ",
+     "basis": "読み手が違和感を抱かないように書く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テスターの行動を、テストケースの書いた指示で決めない動的テストを指す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。（「テストケースの書いた」は、テストケースが書いた主体に読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファズと呼ぶ大量のランダムか、ほぼランダムなデータを、テストアイテムの入力に使うテストの方法を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テストを実行した結果として観察した、テストアイテムの振る舞いか条件、関連するデータかテスト環境の条件の集合を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "設計者かプログラマーが、開発チームなどの参加者を連れて、ソフトウェアの一部を順に説明する静的解析の手法を指す。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（参加者に順に説明する意味が「連れて」で変わる）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/glossary/lifecycle.md（15,359 字、見出し 3 個）",
+     "rule": "G-2",
+     "basis": "14,000 字か見出し 40 個を超えるファイルは、神ファイルの候補として確かめる。lifecycle.md は 15,359 字で、glossary/README.md の「1 本のファイルが 14,000 字を超えたら、規格の単位でファイルを分ける」にも反する。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "lifecycle.md が 14,000 字に近いためである。",
+     "rule": "G-2",
+     "basis": "14,000 字を超えるファイルは神ファイルの候補として確かめる。lifecycle.md は既に 14,000 字を超えているのに、「近い」として分けずに注記を短くする対応にとどめている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## lifecycle.md の行に足した箇条の定義",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。process.md（12207、42010、24765 の用語）に、lifecycle.md の行の注記に当たる、26514、20246、ECSS の定義の違いを置いている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 表のファイル",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。rules.md は「共通する決め方」のファイルだが、software/README.md と同じ表のファイルの一覧を重ねて持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [versions.md](versions.md) | 用語集のバージョンごとの対象の語、人間が決めた値、変更点。表はない |",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。glossary/ の一覧の表に、ディレクトリーにある neuralware/ の行がなく、一覧がディレクトリーの中身と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### バージョン 2 の追記",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。versions.md は「バージョンごとの中身」を移したファイルだが、バージョン 2 の追記の詳細は glossary.md に残っていて、同じ主題が 2 本のファイルに分かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [glossary/software/process.md](glossary/software/process.md) |",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。WAISO-JP/glossary/software/ は 3 階層目で、リンクも ../../../../ をたどる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [glossary/design-ergonomics.md](glossary/design-ergonomics.md) |",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。Software の表は software/ に分けたが、同じバージョン 5 で足した Design の表は design- の接頭辞を付けて glossary/ の直下に置いていて、分け方がそろわない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 英語 | 訳語 | 種類 | 箇条 | 根拠 | 水準 | 注記 |",
+     "rule": "基-1-(1)-エ",
+     "basis": "一つの文書の中で、同じ用語に幾つもの表記が混在することのないようにする。glossary.md の「列の意味」とほかの表は「概念の番号」とするが、simulation.md の表だけ「箇条」と書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- symbols、accessibility、audio\n足す表は、[glossary.md](../glossary.md) の冒頭の一覧にある design- で始まる 4 本（222 行）である。",
+     "rule": "基-2-(2)-オ",
+     "basis": "文書のレイアウトを工夫する。箇条書きの後に空行がないので、続く段落が最後の項目の中に入ってしまう。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 解析の検証と妥当性確認の用語（米国食品医薬品局のガイダンス、米国機械学会、NAFEMS）",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題の文字数は、読み手の負担にならないよう、１行に収めるのが適当である。括弧で資料名を並べた標題が長い。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 101,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「層間剝離」は、glossary.md の「バージョン 2 で選んだ訳語の理由」の節に、バージョン 2 から書かれている語である。この節は、delamination の訳語の候補として JIS C 5603 が使うかもしれない語を挙げ、JIS の本文で照らすと書いている。照らす対象の語そのものなので、ほかの語に替えると、照らす対象がなくなる。プリント配線板の技術者は、積層板の不具合の名前として、この語を使っている。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の「バージョン 2 で選んだ訳語の理由」は、「層間剝離」を delamination の JIS の訳語の候補として挙げ、同じ文で「積層板の層の間が離れる意味」と説明しているので、この語は JIS C 5603 の本文と照らす対象そのものであり、ほかの語に替えると照らす対象がなくなる。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 101,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-2"
+   },
+   "reason": "S1-1 と同じ箇所の「層間剝離」である。glossary.md の「バージョン 2 で選んだ訳語の理由」の節は、delamination の訳語の候補として、JIS C 5603 が使うかもしれないこの語を挙げ、JIS の本文で照らすと書いている。照らす対象の語なので、替えられない。プリント配線板の技術者は、積層板の不具合の名前として、この語を使っている。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の「バージョン 2 で選んだ訳語の理由」の節は、「層間剝離」を delamination の訳語の候補として挙げ、JIS C 5603 の本文で照らす語としているため、ほかの語に替えると何を照らすのかが分からなくなるので、反論を認める。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "運用者",
+    "line": 38,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.90、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary/software/process.md",
+    "censor": "S",
+    "fid": "S1-3"
+   },
+   "reason": "「運用者」は、ISO/IEC/IEEE 12207 の 3.1.40 の operator の訳語である。12207 に対応する JIS X 0160 と、15288 に対応する JIS X 0170 は、operator を「運用者」と訳している。用語集は、決定 10 の 1 で JIS の訳語を優先する。読み手はシステムとソフトウェアのライフサイクルの規格を和訳する技術者で、この語は、その分野の JIS の語である。「オペレーター」は、機械を操作する人の意味に取れて、システムの運用を行う組織を含む 12207 の定義から外れる。",
+   "decision": "認める",
+   "judge_reason": "process.md の operator の行は、根拠を「JIS X 0160 の訳語に合わせた」とし、注記は「システムの運用を行う個人か組織」と定めていて、rules.md と glossary.md も JIS X 0160 が 12207 に対応することと決定 10 の 1 で JIS の訳語を優先することを書いているので、ファイルに根拠が書かれている「運用者」は替えなくてよい（JIS X 0170 の訳語の主張だけは対象のファイルに書かれていない）。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "情報セキュリティーの分野の語を当てた。常用漢字でない字は仮名で書いた。",
+    "rule": "基-2-(1)-ア",
+    "basis": "誤りのない正確な文書を作成する。（「脆」は平成 22 年の常用漢字表に入っており、根拠の文が事実と合わない）",
+    "severity": "Major",
+    "censor": "N",
+    "fid": "1-11"
+   },
+   "reason": "「脆」は、平成 22 年の常用漢字表の 2,136 字に入っていない。平成 22 年に足した 196 字は「挨」「曖」「宛」から「脇」までで、「脆」はその中にない。WASo-JP の lint（textlint の joyo-kanji の規則）も、この字を常用漢字でないと指摘した。そのため、vulnerability の訳語は「ぜい弱性」と書き、根拠の列にその理由を書いた。根拠の文は事実と合っている。",
+   "decision": "認める",
+   "judge_reason": "「脆」は平成 22 年の常用漢字表で足した 196 字に入っておらず表外字のままなので、ecss.md の vulnerability の行の根拠「常用漢字でない字は仮名で書いた」は事実と合っていて、基-2-(1)-ア の「誤り」には当たらない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/glossary/lifecycle.md（15,359 字、見出し 3 個）",
+    "rule": "G-2",
+    "basis": "14,000 字か見出し 40 個を超えるファイルは、神ファイルの候補として確かめる。lifecycle.md は 15,359 字で、glossary/README.md の「1 本のファイルが 14,000 字を超えたら、規格の単位でファイルを分ける」にも反する。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "1-24"
+   },
+   "reason": "lifecycle.md は、Software の箇条を足した時点で 13,993 字で、上限の 14,000 字を超えていなかった。その後、同じ時に動く Neuralware のライターが、lifecycle.md の 11 か所に Neuralware の規格の箇条を足し、15,359 字になった。分けるかどうかは、用語集-2 から、メッセージ 647 でメインエージェントに決定を求めた。lifecycle.md の行は、Design と Neuralware のファイルを含む多くのファイルが「（lifecycle.md）」として参照している。Neuralware のライターが書いている途中のファイルの参照を、用語集-2 が書き換えると、Neuralware のライターの作業と食い違う。そのため、このレビューでは分けず、メインエージェントの決定を待つ。",
+   "decision": "却下",
+   "judge_reason": "lifecycle.md は今 14,000 字を超えており、対象の glossary/README.md の「1 本のファイルが 14,000 字を超えたら、規格の単位でファイルを分ける」と、versions.md の「14,000 字を超えないようにする」に照らすと、指摘は正しいので、反論は却下する。字数を増やしたのが Neuralware のライターであることや、メインエージェントの決定を待っていることは対象のファイルに書かれておらず、どちらも指摘の誤りを示す根拠にならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "lifecycle.md が 14,000 字に近いためである。",
+    "rule": "G-2",
+    "basis": "14,000 字を超えるファイルは神ファイルの候補として確かめる。lifecycle.md は既に 14,000 字を超えているのに、「近い」として分けずに注記を短くする対応にとどめている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-25"
+   },
+   "reason": "指摘の文は、「lifecycle.md が F-1 の上限の 14,000 字を超えないようにするためである。」に直した。用語集-2 が注記を短くした時点では、lifecycle.md は 13,993 字であった。15,359 字になったのは、その後に Neuralware のライターが Neuralware の規格の箇条を足したからである。lifecycle.md を分けることは、多くのファイルの参照の書き直しを伴う。そのため、メッセージ 647 でメインエージェントに決定を求めた。ほかのライターが書いている途中のファイルの参照を書き換えないように、このレビューでは分けない。",
+   "decision": "却下",
+   "judge_reason": "ライター自身が lifecycle.md は 15,359 字と認めており、G-2 の神ファイルの候補に当たるうえ、glossary/README.md は「14,000 字を超えたら、規格の単位でファイルを分ける」と定めているのに、対象のファイルには分けない判断も確かめた結果も書かれておらず、反論の根拠のメッセージ 647 は対象のファイルにも参照された資料にもないため、指摘は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "| [glossary/software/process.md](glossary/software/process.md) |",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。WAISO-JP/glossary/software/ は 3 階層目で、リンクも ../../../../ をたどる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-30"
+   },
+   "reason": "G-3 の「2 階層」は、docs/md-ref/WAISO-JP をルートとするドキュメントの中の深さである。glossary/software/process.md は、WAISO-JP の下の glossary と software の 2 階層にある。同じ用語集の Neuralware の表も、glossary/neuralware/ に置いている。Software の 8 本を glossary/ の直下に置くと、直下の項目は 30 個になり、Neuralware の 11 本も直下に置くと、D-2 の幅の上限の 32 を超える。リンクの ../../../../ は、docs/ の下の waiso と waiso-auth のドキュメントへのリンクで、ファイルの深さとは別のものである。",
+   "decision": "認める",
+   "judge_reason": "用語集の起点の glossary.md は WAISO-JP の直下にあり、process.md はそこから glossary/software/ の 2 階層目にあるので G-3 の基準に収まり、同じ形の neuralware/ も glossary/README.md に挙がっていて、../../../../ は docs/ の下の waiso-auth への参照の深さでファイルの深さの根拠にならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "| [glossary/design-ergonomics.md](glossary/design-ergonomics.md) |",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。Software の表は software/ に分けたが、同じバージョン 5 で足した Design の表は design- の接頭辞を付けて glossary/ の直下に置いていて、分け方がそろわない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-31"
+   },
+   "reason": "Design の 5 本（design-rules.md と 4 本の表）は、Design のライターが書いたファイルで、このレビューの依頼の範囲は Software の表と glossary.md の索引である。Design の表を glossary/design/ に移すと、ほかのファイルから design-ergonomics.md などへのリンクと「（design-ergonomics.md）」の参照を、全て書き直す必要がある。Neuralware の表のファイルにも、この参照がある。分け方をそろえるかは、用語集の全体の構成の決定なので、メインエージェントに報告する。Software の表は、Neuralware の表と同じく、主題のディレクトリーに分けた。",
+   "decision": "却下",
+   "judge_reason": "対象の glossary.md と glossary/README.md の一覧では、Software と Neuralware の表は主題のディレクトリーにあるのに、Design の表は design- の接頭辞を付けて glossary/ の直下にあり、D-6 の指摘はファイルに根拠がある。反論は、依頼の範囲とリンクを書き直す手間を挙げているが、その範囲は対象のファイルに書かれておらず、分け方がそろっていないという指摘を崩していない。"
+  }
+ ]
+}

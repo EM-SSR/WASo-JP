@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (64) 高影響能力"
+---
+
+<!-- id: article-3-64 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 19 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 53–53 -->
+
+- (64) 「高影響能力」とは、最も高度な汎用目的 AI モデルで記録された能力に並ぶか、その能力を超える能力をいう。

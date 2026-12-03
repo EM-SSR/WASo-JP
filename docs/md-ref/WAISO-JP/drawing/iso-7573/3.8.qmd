@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7573 3.8 技術データ"
+---
+
+<!-- id: 3.8 | standard: ISO 7573 | kind: terms | words: 9 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 117–123 -->
+
+### 3.8
+
+**技術データ**
+
+**呼び方**
+
+語又は記号による指示。

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-11 3.3.1 建築環境"
+---
+
+<!-- id: 3.3.1 | standard: ISO 9241-11 | kind: terms | words: 28 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 239–245 -->
+
+**3.3.1**
+
+**建築環境**
+
+人が使用するために、発注し、設計し、建設し、管理する、外部と内部の環境と、その全ての要素、構成部分又は設備。
+
+（出典：ISO 21542:2011 の 3.10）

@@ -1,0 +1,47 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/claude-code/一次資料",
+      "quote": "Claude Code のバージョンと MCP の仕様の版が上がるたびに変わる。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/担当する要件",
+      "quote": "差し戻すたびに新しい校正者を起動させ、ルールとコンテクストの二つを渡す方法",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/校正者",
+      "quote": "差し戻すたびに、新しい校正者を起動させる方法はあるか。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/Claude Code の仕組み",
+      "quote": "プラグイン（フックとエージェントを含められる）",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/担当する要件",
+      "quote": "送る側と受け取る側の両方を調べる",
+      "rule": "Ⅰ-5-(1)-ア",
+      "basis": "句点には「。」（マル）、読点には「、」（テン）を用いることを原則とするが、横書きでは事情に応じて「，」（コンマ）を用いることもできる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/フック",
+      "quote": "surveyor.md の「ルールの種類と分担」では",
+      "rule": "Ⅰ-5-(2)-イ",
+      "basis": "これらの用い方について特に定めはないが慣用に倣い、文書内での用法を統一するとともに、むやみに多用しない。",
+      "severity": "Minor"
+    }
+  ]
+}

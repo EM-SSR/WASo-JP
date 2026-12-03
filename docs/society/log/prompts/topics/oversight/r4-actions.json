@@ -1,0 +1,65 @@
+[
+ {
+  "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+  "rule": "Ⅰ-1",
+  "quote": "指摘を確かめる手間は、書き手と判定エージェントにかかる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "書き手が起動した校正者による監視で、校正者の独立性はどの条件で保たれるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/担当する要件",
+  "rule": "Ⅲ-3-キ",
+  "quote": "全体の指示書（docs/society/prompts/surveyor.md）の「スキルの要件」のうち",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/担当する要件",
+  "rule": "Ⅲ-3-オ",
+  "quote": "誤検出は、監視する側が誤りとして指摘したが、実際には正しかった箇所である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/調べる問い",
+  "rule": "Ⅲ-3-サ",
+  "quote": "問いは次のとおりである。各問いの名前は太字で示す。手掛かりの節は、この名前で資料を分ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/調べる問い",
+  "rule": "Ⅲ-3-サ",
+  "quote": "上の先例のうち、オーケストレーターが人間の場合に当てはまるものと、メインエージェントの場合に当てはまるもの",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "広げる情報には、書き手の推論の過程と依頼の経緯を含める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-シ",
+  "quote": "評価が関連するモデルの側に偏る現象",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-ア",
+  "quote": "Zouhar ら（2024）は、Error Span Annotation（ESA）で、AI が付けた誤りの箇所を下書きとして見せる方式（ESA^AI）を調べた。",
+  "action": "修正",
+  "decision": null
+ }
+]

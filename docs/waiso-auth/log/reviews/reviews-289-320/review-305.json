@@ -1,0 +1,450 @@
+{
+ "review": 305,
+ "owner": "語彙の修正-調査-1",
+ "kind": "document",
+ "paths": [
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\survey\\README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "技術ドキュメントの規格、検査のツール、Language Confusion",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "一般になじみのない外来語の中には、重要な意味を持つ専門用語として使われていて、分かりやすく言い換えることが困難なものもある。そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルの一覧に出てくる略語も、この表にある",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "改訂の記号は、ドキュメントの変更の履歴の行の数である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "解析の V&V と品質管理の規格の版と、審査で求める記録",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS のレビューごとの成果物",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Language Confusion を減らす方法",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "分かりやすく言い換えることが困難なものは、説明を付ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この README の一覧に出てくる略語も、abbreviations.md の表にある",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（一覧の abbreviations.md の行は、内容を「method.md と topics.md に出てくる略語の元の用語」としており、README の略語も載るという記述と食い違う。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "解析の V&V と品質管理の規格の版と、審査で求める記録",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「解析の」が「品質管理」にも係るか、「規格の」が「V&V」にも係るかが判然としない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "メッシュの要素の品質の測度としきい値：出典の記録",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械製図と幾何公差の規格の版と価格と、対応する JIS",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "変更の履歴がないドキュメントの改訂の記号は、1 である。",
+     "rule": "WD-10",
+     "basis": "ISO 7200 5.1.4（無料）：承認の後に内容を変えたドキュメントは、前の版と違う revision_index を持つ。（変更の履歴がない版も、履歴が 1 行の版も改訂の記号が 1 になる。この README は、履歴の節を追加した変更の前後でどちらも「1」になり、前の版と区別できない）",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "| [abbreviations.md](abbreviations.md) | 略語の元の用語。この README の一覧に出てくる略語も、abbreviations.md の表にある |",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。（一覧の表では abbreviations.md の内容を「method.md と topics.md に出てくる略語の元の用語」としていて、README の略語も載っているとする記述と食い違う）",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "メッシュの要素の品質の測度としきい値：出典の記録",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（「の」が 3 回続く）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プログラムで判定する項目と LLM で判定する項目の分け方と、判定の再現率と適合率",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「と」が 3 回続き、「判定の再現率と適合率」が何の判定に係るのか、どの語とどの語が並んでいるのかが分かりにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC 5338 と、ISO/IEC/IEEE 15288 と 12207 の工程の関係",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「の工程」が 12207 だけに係るのか 3 個の規格の全てに係るのか、何と何の関係なのかが判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個目の依頼が求めた調査について、報告と出典の記録の行を追加した",
+     "rule": "基-2-(2)-ア",
+     "basis": "発信者の視点からではなく、読み手の求めていることが何であるのかに配慮した内容とするよう努める。（「3 個目の依頼」は書き手の作業の中の言い方で、どの調査とどの行のことか読み手には分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "語彙を分野の標準の用語に修正した",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（どの語をどの分野のどの用語に直したのかを示していない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "survey/evidence/conformity-assessment-evidence.md",
+     "rule": "G-3",
+     "basis": "G-3：ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/survey/evidence は 4 階層ある。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "調査の目的は、WAISO-Auth の要件を、大規模言語モデル（LLM）に対するコンテクストエンジニアリングの問題として一般化することである。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "5 個の言語の検査のツールと、その出力の形式",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "解析の V&V の規格と、解析の品質管理の規格の版",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "監督の画面の規格の版と価格",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "メッシュの要素品質の測度の式と、出典ごとのしきい値",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "改訂の記号を変更の履歴の行の数にした",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "method.md、topics.md と、この README に出てくる略語の元の用語",
+     "rule": "Ⅲ-3-ス",
+     "basis": "読点をどこに打つかによって、文の意味が変わることがある。意図する意味で読み手に伝わるよう読点を打つ位置に留意する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "列の名前を「内容」に、変更の履歴などの動詞を「追加する」に修正した",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "変更の履歴などの動詞を「追加する」に修正した",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "識別番号を docs/waiso-auth 起点のパスにし、改訂の記号を変更の履歴の行の数にした",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "変更の履歴がないドキュメントの改訂の記号を 0 にし、全ての行の改訂を変更の履歴の行数に合わせた",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "[survey/evidence/conformity-assessment-evidence.md](evidence/conformity-assessment-evidence.md)",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "14 個のトピックの対象と調べること。依頼ごとの節で並べる",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "技術ドキュメントの規格、検査のツール、Language Confusion",
+    "rule": "Ⅱ-3-ウ",
+    "basis": "一般になじみのない外来語の中には、重要な意味を持つ専門用語として使われていて、分かりやすく言い換えることが困難なものもある。そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "1-1"
+   },
+   "reason": "指摘の文は、docs-standards.md の標題をそのまま一覧に写したもので、README の側で変えると、一覧の題名とファイルの標題が合わなくなる。Language Confusion は、requirements.md の「用語」の表が「LLM の出力に、指定した言語と別の言語が混ざる現象」と定義している。docs-standards.md も冒頭の箇条で「指定と違う言語が混ざる現象（Language Confusion）」と説明している。3 個目の依頼も、この語を英語のまま使い、Language Confusion を起こさないことを求める。",
+   "decision": "認める",
+   "judge_reason": "指摘の語句は一覧に写した docs-standards.md の標題で、README の側で変えると題名とファイルの標題が合わなくなり、Language Confusion の意味は README が参照するドキュメントに挙げた requirements.md の用語の表と docs-standards.md の冒頭で説明されているので、Ⅱ-3-ウ が求める説明は参照された資料にあるため。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "解析の V&V と品質管理の規格の版と、審査で求める記録",
+    "rule": "Ⅰ-6-ク",
+    "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-1"
+   },
+   "reason": "V&V の元の用語は、この README が参照するドキュメントの表に挙げる abbreviations.md の 32 行目にある（Verification and Validation、検証と妥当性確認）。abbreviations.md の行の内容の列も、この README に出てくる略語の元の用語を持つと修正した。同じ行の題名の列も、cae-standards.md の題名を「解析の検証、妥当性確認、品質管理の規格の調査」と書いている。",
+   "decision": "認める",
+   "judge_reason": "V&V の元の用語は、README が参照するドキュメントの表に挙げ、この README の略語も持つと明記した abbreviations.md にあり、同じ行の題名の列でも V&V より前に「検証、妥当性確認」と示しているため、元になった用語を示さずに略語を用いたとは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "ECSS のレビューごとの成果物",
+    "rule": "Ⅰ-6-ク",
+    "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-2"
+   },
+   "reason": "ECSS の元の用語は、この README が参照するドキュメントの表に挙げる abbreviations.md の 50 行目にある（European Cooperation for Space Standardization、欧州で宇宙分野の規格を定める団体）。abbreviations.md の行の内容の列も、この README に出てくる略語の元の用語を持つと修正した。",
+   "decision": "認める",
+   "judge_reason": "document の基準では、対象と、そこで参照する資料に根拠があればよく、この README は参照するドキュメントの表と一覧で abbreviations.md を挙げ、README に出てくる略語の元の用語がその表にあると書いているので、ECSS の元の用語は参照先で示されている。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "メッシュの要素の品質の測度としきい値：出典の記録",
+    "rule": "Ⅲ-3-キ",
+    "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-6"
+   },
+   "reason": "この語句は、一覧の題名の列に写した evidence/mesh-quality-evidence.md の標題で、ファイルの 1 行目の標題「メッシュの要素の品質の測度としきい値：出典の記録」と同じである。README の側だけで変えると、一覧の題名とファイルの標題が合わなくなる。標題を変えるかは、そのファイルの担当が決める事項で、この作業の対象の外である。",
+   "decision": "認める",
+   "judge_reason": "指摘の語句は、README がリンクで参照する evidence/mesh-quality-evidence.md の標題を題名の列に写したものであり、README 自身の行の題名もそのファイルの標題と一致していることから、この列は各ファイルの標題を写す列と読めるので、README の側だけで助詞の連続を直すと一覧とファイルの標題が食い違うというライターの主張は、対象のファイルと参照された資料に根拠がある。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "変更の履歴がないドキュメントの改訂の記号は、1 である。",
+    "rule": "WD-10",
+    "basis": "ISO 7200 5.1.4（無料）：承認の後に内容を変えたドキュメントは、前の版と違う revision_index を持つ。（変更の履歴がない版も、履歴が 1 行の版も改訂の記号が 1 になる。この README は、履歴の節を追加した変更の前後でどちらも「1」になり、前の版と区別できない）",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "2-8"
+   },
+   "reason": "改訂の記号の決め方は、前の版の変更の履歴（「識別番号を docs/waiso-auth 起点のパスにし、改訂の記号を変更の履歴の行の数にした」）で決めた規則で、一覧の全ての行がこの規則で値を持つ。履歴がない版と 1 行の版の区別は、履歴の節がない版はまだ承認されていない最初の版で、承認の後の変更は必ず履歴の行を追加するので、承認の後の版は前の版と違う値を持つ。今回、変更の履歴が 2 行になった 2 本の出典の記録の改訂は、規則に従って 2 にした。規則を変えると、一覧の全ての行の値を見直すことになり、この作業の対象の外である。",
+   "decision": "却下",
+   "judge_reason": "反論の「履歴の節がない版は承認前の最初の版である」という前提は、対象のファイルにも参照された資料にも書かれていない。一方で、この README の履歴は前の版があったことを示しているが、その前の版も今の版も改訂の記号が 1 になって区別できず、WD-10 に反するので、指摘は正しい。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "メッシュの要素の品質の測度としきい値：出典の記録",
+    "rule": "Ⅲ-3-キ",
+    "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（「の」が 3 回続く）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "3-1"
+   },
+   "reason": "同じ語句への指摘 2-6 の反論 2472 は、2 回目でジャッジに認められた。この語句は、一覧の題名の列に写した evidence/mesh-quality-evidence.md の標題で、ファイルの 1 行目と同じである。README の側だけで変えると、一覧の題名とファイルの標題が合わなくなる。",
+   "decision": "認める",
+   "judge_reason": "一覧の題名の列は参照先のファイルの標題を写す列であり、変更の履歴にも題名を標題に合わせたとあるので、README だけで語句を変えると標題と合わなくなるという反論は対象のファイルの記述に裏付けられる。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "survey/evidence/conformity-assessment-evidence.md",
+    "rule": "G-3",
+    "basis": "G-3：ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/survey/evidence は 4 階層ある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-6"
+   },
+   "reason": "docs/waiso-auth/survey/evidence/ は既にあるディレクトリーで、この作業では作っていない。置き場所は method.md の節「出典の記録」が定め、README はその一覧を示すだけである。G-3 は深さを「基準にする」とだけ定める。同じ指摘への反論は、レビュー 302 で 3 回（2445、2449、2468）ジャッジに認められた。waso_organize_scan（強い規則）も、docs/waiso-auth/survey に指摘を出していない。",
+   "decision": "認める",
+   "judge_reason": "対象の README.md は既にある survey/evidence/ のファイルを一覧に示すだけで、ディレクトリーの深さはこのドキュメントでは直せず、G-3 も深さを「基準にする」と定めるだけなので、この一覧の行を G-3 の違反とする指摘は当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "[survey/evidence/conformity-assessment-evidence.md](evidence/conformity-assessment-evidence.md)",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-12"
+   },
+   "reason": "同じ指摘（3-6）への反論 2475 は、3 回目でジャッジに認められた。README は、既にある survey/evidence/ のファイルを一覧に示すだけで、README を直してもディレクトリーの深さは変わらない。G-3 は深さを「基準にする」とだけ定める。",
+   "decision": "認める",
+   "judge_reason": "G-3 はディレクトリーの深さを「基準にする」と定めるだけで、対象の README は既にある survey/evidence/ のファイルを一覧に示すだけなので、README の記述を G-3 の違反として指摘する根拠は対象のファイルにもルールにも書かれていない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "14 個のトピックの対象と調べること。依頼ごとの節で並べる",
+    "rule": "基-1-(1)-ア",
+    "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-13"
+   },
+   "reason": "topics.md には、トピックの見出し（###）が 14 個ある。最初の依頼の 5 個（conformity-assessment、compliance-checking、mechanical-drawing-standards、cae-standards、cad-model-checking）、2 個目の依頼の 5 個（design-standards、software-standards、neuralware-standards、neuralware-models、software-languages）、3 個目の依頼の 4 個（docs-standards、management-standards、math-standards、operator-gui）である。トピックは、依頼ごとの節（## 最初の依頼のトピック、## 2 個目の依頼のトピック、## 3 個目の依頼のトピック）で並ぶ。行の記述は、ファイルの内容と一致する。指摘は、どの点が不正確かを示していない。",
+   "decision": "認める",
+   "judge_reason": "指摘は、行「14 個のトピックの対象と調べること。依頼ごとの節で並べる」のどこが読み手の理解や信頼を損なうかを、対象のファイルにも参照された資料にも根拠を挙げて示しておらず、反論が示す topics.md の 14 個の見出しと 3 個の依頼ごとの節の構成を退ける根拠がないため、反論を認める。"
+  }
+ ]
+}

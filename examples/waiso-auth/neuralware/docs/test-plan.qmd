@@ -1,0 +1,118 @@
+---
+title: 部品の良否判定モデルの単体と結合の試験計画
+legal_owner: WASo-JP
+identification_number: PCHK-TSTP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Test plan
+document_status: レビュー中
+maturity: Baseline
+type: 試験計画、ドキュメント
+domain: NW
+---
+
+# 範囲
+
+この計画は、Python のパッケージ partcheck の単体試験と結合試験（成果物 TSTP）を定める。partcheck は、部品の良否判定モデル（以下、PCHK）を作り、動かすパッケージである。この版 A は、CDR に Baseline の成熟度で出す。PDR には、同じ版を Preliminary として出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ISO/IEC/IEEE 29119-1:2022 | Software and systems engineering — Software testing — Part 1 | 3.85 の試験ケース |
+| PCHK-SRS | 部品の良否判定モデルのソフトウェア要求仕様 | SR-1〜SR-7 |
+| PCHK-SDD | 部品の良否判定モデルのソフトウェア設計ドキュメント | 設計の要素 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| UT、IT | 単体試験（unit test）、結合試験（integration test）の記号に付ける接頭辞 |
+| ONNX | ニューラルネットワークのモデルの交換の形式 |
+| FP32、FP16 | 32 ビットと 16 ビットの浮動小数点数 |
+| ECE、MCE | 校正の誤差、区間ごとの校正の誤差の最大値 |
+| DPD、DPR、EOD | 選択率の差、選択率の比、均等オッズの差 |
+| SQNR | 信号対量子化雑音比 |
+| CSV、JSON | 値をコンマで区切ったテキストの形式、データを書く形式の名前 |
+| PDR、CDR | 基本設計レビュー、詳細設計レビュー |
+| PC | パーソナルコンピューター |
+| ISO、IEC、IEEE | 国際標準化機構、国際電気標準会議、米国電気電子学会 |
+| SR | ソフトウェアの要求（software requirement）の記号に付ける接頭辞 |
+| PCHK と、SRS ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 試験の環境
+
+| 環境 | 中身 | 走る試験 |
+|---|---|---|
+| アダプターの環境 | Software のアダプターが作る uv の一時の環境。pytest 9.2.0 と coverage.py 7.17.5 だけが入る | UT-1〜UT-21。IT-1〜IT-4 は、onnx がないので実行されない |
+| onnx を入れた環境 | uv の一時の環境に、pytest 9.2.0、coverage.py 7.17.5、onnx 1.23.2、NumPy 2.5.5 を入れる | UT-1〜UT-21 と IT-1〜IT-4 |
+
+どちらの環境でも、カレントディレクトリーを src/ にして、`python -m pytest` で走らせる。
+
+# 試験ケース
+
+全ての試験ケースの事前条件は、カレントディレクトリーが src/ で、試験の環境があることである。入力は試験の関数の中で作り、一時のディレクトリーに書く。
+
+| 記号 | 試験の関数 | 入力 | 期待する結果 |
+|---|---|---|---|
+| UT-1 | test_data.py の test_generate_is_reproducible | 50 件、種 7 を 2 回 | 2 回のデータが同じ |
+| UT-2 | test_defect_follows_tolerance | 公差の内と外の寸法 | 公差の外だけが不良 |
+| UT-3 | test_mass_follows_volume | 200 個の真の寸法 | 質量の平均が 1.2 g から 0.01 g 以内、反りが 0 以上 |
+| UT-4 | test_csv_round_trip | 20 件 | 書いて読んだ値が 10⁻⁶ 以内で同じ |
+| UT-5 | test_standardize_nominal_is_zero | 呼びの値 | 標準化した値が全て 0 |
+| UT-6 | test_main_writes_both_splits | 出力のディレクトリー | 2,000 件と 1,000 件の CSV |
+| UT-7 | test_command_line（test_data.py） | コマンドの引数 | 終了コード 0 |
+| UT-8 | test_mlp.py の test_sigmoid_both_signs | 0、±2、−800 | 0.5、和が 1、桁あふれしない |
+| UT-9 | test_gradient_matches_finite_difference | 1 個の標本 | 勾配が差分の値と 10⁻⁵ 以内で同じ |
+| UT-10 | test_flatten_round_trip | 幅 3 のモデル | 平らにして戻したモデルが同じ |
+| UT-11 | test_training_reduces_loss | 4 個の標本 | 学習の後の損失が前より小さい |
+| UT-12 | test_dict_round_trip | 幅 3 のモデル | JSON を通したモデルが同じ |
+| UT-13 | test_train_main_writes_weights | 64 件、2 エポック | 重みの JSON に特徴量と標準化の値がある |
+| UT-14 | test_train_command_line | 32 件 | 終了コード 0 |
+| UT-15 | test_scores.py の test_classification_from_counts | 5 件の正解と予測 | 正解率 3/5、F1 スコア 4/6、再現率 2/3、特異度 1/2、偽陽性率 1/2 |
+| UT-16 | test_calibration_two_bins | 4 件の確信度 | ECE と MCE が 0.45 |
+| UT-17 | test_fairness_two_groups | 2 群 4 件 | DPD 0.5、DPR 0.5、EOD 1 |
+| UT-18 | test_quantization_errors | 誤差 0 と 0.05 | SQNR が無限大と 40 dB |
+| UT-19 | test_record_has_common_keys | 記録 1 個 | 共通の 4 個のキーがある |
+| UT-20 | test_record_is_not_overwritten | 同じパスに 2 回 | 2 回目に FileExistsError |
+| UT-21 | test_record_bodies | 記録の中身 | 検査が読むキーの形 |
+| IT-1 | test_onnx_model.py の test_fp32_model_matches_python | 200 件で 3 エポック学習したモデル | FP32 のモデルの出力が Python の計算と 10⁻⁵ 以内、隠れ層が 100 × 12 |
+| IT-2 | test_fp16_model_is_close | 同上 | FP16 と FP32 の出力の差が 0.002 以内 |
+| IT-3 | test_evaluate_writes_records | 同上 | 評価の記録が書かれ、正解率が 0〜1 |
+| IT-4 | test_command_lines | 同上 | export と evaluate のコマンドの終了コードが 0 |
+
+試験の関数を置いたファイルは、次のとおりである。
+
+| 試験 | ファイル |
+|---|---|
+| UT-1〜UT-7 | test_data.py |
+| UT-8〜UT-14 | test_mlp.py |
+| UT-15〜UT-21 | test_scores.py |
+| IT-1〜IT-4 | test_onnx_model.py |
+
+# 日程
+
+試験は、CDR の前の 2026-11-25 に、2 個の環境で走らせる。
+
+# 資源
+
+Windows 11 の PC 1 台と、uv 0.11.25。
+
+# 責任
+
+ライター（例-3）が試験を書き、走らせ、結果を試験の報告（PCHK-TSTR）に書く。
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| アダプターの環境では IT-1〜IT-4 が実行されないので、onnx を使うコードの網羅率を測れない | onnx と NumPy を入れた環境（onnx を入れた環境）で、全ての試験を走らせる。その網羅率は、網羅率の検証の報告（PCHK-COV）に書く |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PDR と CDR に出す | 例-3 |

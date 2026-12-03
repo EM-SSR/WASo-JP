@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-110 3.3 目標"
+---
+
+<!-- id: 3.3 | standard: ISO 9241-110 | kind: terms | words: 8 | source: docs/sources/standards/design/ergonomics/iso-2020-9241-110-interaction-principles-preview.md 行 122–128 -->
+
+**3.3**
+
+**目標**
+
+意図した結果。
+
+（出典：ISO 9241-11:2018 の 3.1.10）

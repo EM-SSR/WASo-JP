@@ -1,0 +1,240 @@
+[
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "ノードリンク図の最短経路の課題で人間が正答できる規模は、密度によって 50〜100 ノードまでである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "まとめると、図の最短経路の課題で人間が正答できる規模は、密度によって 50〜100 ノードまでである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "最短経路の課題で人間が正答できる規模は、密度によって 50〜100 ノードまで。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Region を二つ以上持つ状態が orthogonal State で、直交する Region は並行に動く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "グラフは 5〜20 ノードで、モデルは PaLM 62B である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Herbst ら（2025）では、Qwen-7B の正答率は JSON で一番高かった（34 %）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "Qwen-7B は JSON が最良",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "スパンの属性は次の9項目である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "コンテクストの中身の記録は Opt-In で、送った順序を保つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "entity（成果物）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "12 名の多くが、この画面を分析の助けと答えた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "状況認識の客観的な測り方に、Endsley の SAGAT（Situation Awareness Global Assessment Technique）がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "AgentLens はテキストの再生より、T3 と T6 で 71.6〜78.3 % 速い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "gpt-oss-120B は、PyG 以外の書式で同じ程度だった（88 %）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "XES のトレースは、一つのケースのイベントをまとめる。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "支援エージェントの透明性を3段階で比べた。透明性を上げると成績、信頼、使いやすさが上がった。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-イ",
+  "quote": "ノードリンク図と行列、7 種類の課題 | 20 頂点を超えると、経路の探索を除く多くの課題で行列が良い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-イ",
+  "quote": "OpenTelemetry の生成 AI の規約（Development）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "再開ではノードを最初から実行するので、interrupt の前の副作用はべき等にする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "ほかのビューが関係する計画を表示する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "出力関数 $\\omega$ は、LLM、ツール、決まったプロンプトを返す関数のどれかである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "費用は 1/5 と 1/3 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "gpt-oss-120B は、PyG 以外の書式で同じ程度だった（88 %）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "サブエージェントの呼出しは submachine State で、並行して動くサブエージェントは直交する Region で表せる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "遷移の契機に使えるフックの出力は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "監視をチャットと状態の一覧で行う場合、見逃しと判断の速さはどう違うか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "まとめると、正答率はツリーマップが一番高く、速さはツリーと同じ水準だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "このスキルの要素は、次のように当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Region を二つ以上持つ状態が orthogonal State で、直交する Region は並行に動く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "task ledger は事実、推測、計画を持ち、progress ledger は五つの問いへの答えを持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-キ",
+  "quote": "マルチエージェントの調査システムの失敗の原因を",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-キ",
+  "quote": "AGDebugger の前のほうの編集",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "W3C の PROV-DM（PROV Data Model）は、entity（成果物）、activity（活動）、agent（活動や成果物に責任を持つ主体）の三つで来歴を記録する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-4-エ",
+  "quote": "### 「グラフベースのコンパートメント」の解釈の候補",
+  "action": "修正",
+  "decision": null
+ }
+]

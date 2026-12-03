@@ -1,0 +1,89 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "指示を受ける側が、指示を出す側を監視する仕組みの先例を調べる。",
+      "rule": "Ⅲ-3-ス",
+      "basis": "読点をどこに打つかによって、文の意味が変わることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "書き手が校正者を起動するときに、校正者の独立性を保つ条件を調べる。",
+      "rule": "Ⅲ-3-ス",
+      "basis": "読点をどこに打つかによって、文の意味が変わることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "サブエージェントは、自分の書いた文章を、自分で起動したサブエージェントに校正させる。",
+      "rule": "Ⅲ-3-ク",
+      "basis": "複数の修飾節が述部に掛かるときには、長いものから示した方が理解しやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "違反の一覧の形と、直し方を書き手に任せる分担は、既存の調査で扱った。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "- 人間と機械の判断の分け方：オーケストレーションを人間が行う前提で、人間が持つ判断と LLM に任せる判断を、どう分けるか。",
+      "rule": "Ⅲ-2-ウ",
+      "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "監督制御（supervisory control）は、人間が機械に目標を与え、機械の動きを監視し、必要なときに介入する制御である。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "untrusted monitoring では、監視される側と同じモデルを別に起動し、そのモデルが監視する。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "debate は、二つのモデルが反対の答えを主張し合い、それを読んだ人間かモデルが正しい答えを選ぶ方式である。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "セキュリティー設計の原則での特権の分離",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "起動の手順と、監視する側へ渡す内容を決める者による違い。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "ルールとコンテクストの二つを渡す場合と、書き手の推論の過程や依頼の経緯も渡す場合を比べる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "評価者が LLM のときの独立性を調べた研究で、既存の調査（docs/translation/survey/review.md の「評価者の独立性」）に載っている研究のほかのもの",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    }
+  ]
+}

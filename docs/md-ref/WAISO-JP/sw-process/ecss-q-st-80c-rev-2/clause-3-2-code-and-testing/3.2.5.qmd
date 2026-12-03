@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.5 条件"
+---
+
+<!-- id: 3.2.5 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 8 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 211–215 -->
+
+**3.2.5**
+
+**条件**
+
+ブール演算子を含まないブール式。

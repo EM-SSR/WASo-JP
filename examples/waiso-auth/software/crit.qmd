@@ -1,0 +1,215 @@
+---
+title: 重要度の分類の記録（unitconv、CDR）
+type: 重要度の分類の記録、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-CRIT
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Report
+document_status: レビュー中
+maturity: Baseline
+sources:
+  - unitconv
+components:
+  - id: CONVERSION
+    language: python
+    units:
+      - unitconv/__init__.py
+      - unitconv/convert.py
+      - unitconv/units.py
+    functions:
+      - name: 長さの値を、ある単位から別の単位に換算する
+        severity: III
+        compensation: なし
+    c0: C
+    reason: 換算を誤ると、CONVERSION は、呼出し側のツールに誤った寸法を返す。誤った寸法で作った部品は、作り直しになる。この影響は重大度 III（major）で、補償の手段がないので、分類は C である。
+    interferes: []
+    separations: []
+    c: C
+    proposer: 例-2
+    status: 案
+    approver: ""
+    date: 2026-11-25
+    thresholds:
+      stmt: 1
+      dec: 1
+      mcdc: 1
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-25
+    justified: {}
+  - id: VALIDATION
+    language: python
+    units:
+      - unitconv/validate.py
+    functions:
+      - name: 換算の入力の値と単位の記号を検証し、誤った入力を拒む
+        severity: IV
+        compensation: なし
+    c0: D
+    reason: VALIDATION だけが故障すると、VALIDATION は誤った入力を拒まない。VALIDATION は、それだけでは換算の値を作らない。この影響は重大度 IV（minor）で、分類は D である。
+    interferes:
+      - CONVERSION
+    separations: []
+    c: C
+    proposer: 例-2
+    status: 案
+    approver: ""
+    date: 2026-11-25
+    thresholds:
+      stmt: 1
+      dec: 1
+      mcdc: 1
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-25
+    justified: {}
+---
+
+# 範囲
+
+この記録は、パッケージ unitconv のコンポーネントごとに、重要度の分類の案を書く。分類の案はライターが書き、人間が承認する（docs/waiso-auth/decisions.md の決定 45）。この記録は、成果物 CRIT（重要度の分類の記録）の版 A で、CDR に Baseline の成熟度で出す。
+
+結論として、CONVERSION と VALIDATION の分類の案は、どちらも C である。VALIDATION の c0 は D である。しかし、VALIDATION は CONVERSION の故障を起こせるので、CONVERSION の C を引き継ぐ。
+
+記録の欄の形式は、docs/waiso-auth/software/criticality-record.md による。YAML のヘッダーの欄のうち、検査が読む欄は、次のとおりである。
+
+- 記録の欄：type、sources
+- コンポーネントの欄：id、language、units、c0、c、status、interferes、thresholds、justified
+
+ほかの欄は、人間が承認のときに読む。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SDD | unitconv のソフトウェア設計ドキュメント | コンポーネントの構成と、コンポーネントが互いに呼ぶ関数 |
+| UNITCONV-SYRS | unitconv の要求仕様 | パッケージの使い方と、換算の誤りの影響 |
+| ECSS-Q-ST-80C Rev.2 | Space product assurance — Software product assurance | 6.2.2.1〜6.2.2.10（分類の手順）、附属書 D.1（重大度と分類） |
+| docs/waiso-auth/software/criticality-record.md | 重要度の分類の記録の形式 | 欄の形式、記録の探し方、評価の日付 |
+| docs/waiso-auth/decisions.md | WAISO-Auth の設計で決まった点 | 決定 42（出典にしきい値がない量）、決定 45（分類を付ける者と単位） |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.8.3.5b（分類ごとの網羅率） |
+| ISO/IEC 5055 | Software measurement — Software quality measurement — Automated source code quality measures | 弱点を数える 4 個の特性 |
+| NIST SP 500-235 | Structured Testing: A Testing Methodology Using the Cyclomatic Complexity Metric | 2.5（循環的複雑度のしきい値 10） |
+| docs/waiso/rules/document-items.md | document の規則（ドキュメントの項目） | 規則 WD-17（記録を作った後に変えない） |
+
+docs/waiso/ と docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、この記録のディレクトリー examples/waiso-auth/software/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ISO、IEC | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission） |
+| NIST | 米国国立標準技術研究所（National Institute of Standards and Technology） |
+| MC/DC | 改良条件判定網羅（Modified Condition/Decision Coverage） |
+| CWE | ソフトウェアの弱点の一覧（Common Weakness Enumeration）。thresholds で cwe- から始まる欄には、ISO/IEC 5055 の特性ごとに、弱点の数のしきい値を書く |
+| stmt、dec、mcdc | 網羅の種類。命令網羅（statement）、判定網羅（decision）、MC/DC |
+| lint、type | 量の種類。静的解析の指摘と、型の検査の指摘 |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| c0、c | 重要度の分類の記号。c0 は解析で決めた分類で、c は干渉するコンポーネントの分類を引き継いだ後の分類である（docs/waiso-auth/software/formalization.md の「記号」） |
+
+# 記録の内容
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-25 |
+| 対象の成果物 | ソースコード UNITCONV-SRC の版 A（unitconv/ の 4 個のファイル） |
+| 使ったツール | なし。分類は、設計ドキュメントを読んで決めた |
+| 結果 | CONVERSION の分類の案は C、VALIDATION の分類の案は C である |
+
+# 解析の方法
+
+分類は、ECSS-Q-ST-80C の 6.2.2.2 に従い、機能の故障の影響から決めた。各機能について、その機能だけが故障したときに、呼出し側に起きることを書いた。そして、その影響の重大度を、附属書 D.1 の I〜IV のどれかにした。補償の手段がないとき、重大度と分類は、次のように対応する。
+
+| 重大度 | 分類 |
+|---|---|
+| I | A |
+| II | B |
+| III | C |
+| IV | D |
+
+ECSS-Q-ST-80C の 6.2.2.3b は、解析の方法を、供給者と顧客の合意で決めるとする。この例では、人間が記録を承認するときに、この方法にも合意する。
+
+# 想定する使い方
+
+機械の設計を補助するツールは、図面の寸法の単位を換算するために、unitconv を呼ぶ。換算した値は、人間が図面で確認してから使う。この記録では、この確認を、補償の手段に数えない。人間の確認が誤りを見落とすことがあるからである。補償の手段は、故障の影響を、そのソフトウェアの外で抑える手段である（ECSS-Q-ST-80C の附属書 D.1）。
+
+# コンポーネントと分類
+
+| コンポーネント | ソースファイル | 機能 | 重大度 | c0 | c |
+|---|---|---|---|---|---|
+| CONVERSION | unitconv/__init__.py、unitconv/convert.py、unitconv/units.py | 長さの値を、ある単位から別の単位に換算する | III | C | C |
+| VALIDATION | unitconv/validate.py | 換算の入力の値と単位の記号を検証し、誤った入力を拒む | IV | D | C |
+
+## 干渉の関係
+
+VALIDATION は、CONVERSION の故障を起こせる。CONVERSION は、VALIDATION が検証した値でメートルへの換算を計算する。VALIDATION が負の値や有限でない値を拒まないと、CONVERSION は誤った値を返す。VALIDATION と CONVERSION は、同じプロセスで動き、同じメモリーを使う。そのため、unitconv は、6.2.2.10 の注記が挙げる分離の手段を、どれも使っていない。この組（VALIDATION、CONVERSION）は、干渉の関係に入る。
+
+CONVERSION は、VALIDATION の故障を起こさない。CONVERSION は、VALIDATION の関数を呼ぶだけで、VALIDATION が読む単位の表を変えない。単位の表（unitconv/units.py）は CONVERSION に属するが、VALIDATION は表を読むだけである。表の値が誤っていても、VALIDATION の判定は変わらない。VALIDATION は、判定に、表の値でなく、表の記号だけを使うからである。
+
+VALIDATION の分類は、6.2.2.10 により、VALIDATION と CONVERSION の c0 のうち、最も高い C になる。
+
+## 分離
+
+この記録には、分離を示した組はない。
+
+# しきい値
+
+ECSS-E-ST-40C の 5.8.3.5b は、分類 C について、網羅率のしきい値を定めない。次の量についても、しきい値を定める出典はない。
+
+- lint の指摘の数
+- type の指摘の数
+- ISO/IEC 5055 の特性ごとの弱点の数
+
+そのため、これらのしきい値を、評価の前に、YAML のヘッダーの thresholds に書いた（決定 42）。値を書いた日は、2026-11-25 である。
+
+| しきい値 | 値 | 値を選んだ理由 |
+|---|---|---|
+| stmt、dec | 1 | 両方のコンポーネントは、合わせて 22 行と 8 個の分岐を持つ。この数の行と分岐は、全て試験で通せる |
+| mcdc | 1 | 分類 A の値と同じにした。Python のアダプターは MC/DC を測れないので、規則の判定の値は情報不足になる |
+| lint、type | 0 | 静的解析と型の検査の指摘を、全て直す |
+| cwe-reliability、cwe-security、cwe-performance-efficiency、cwe-maintainability | 0 | ISO/IEC 5055 の弱点を、全て直す |
+
+循環的複雑度のしきい値は、NIST SP 500-235 の 10 を使う。complexity_reason の欄は書かない。
+
+試験は全ての行と分岐を網羅したので、justified は空である。
+
+# 承認
+
+両方のコンポーネントの status は「案」である。人間が承認するまで、分類でしきい値が変わる規則は、判定の値が情報不足になる。人間は、次の三つを承認する。
+
+- CONVERSION と VALIDATION の c0 と c
+- 解析の方法
+- thresholds の値
+
+この記録は、作った後に内容を変えない（docs/waiso/rules/document-items.md の規則 WD-17）。人間が承認したら、ライターが、承認の結果を新しい版 B の記録に書く。版 B では、各コンポーネントの status を「承認」にし、approver に承認した人の名前を書く。版 B は crit.qmd の名前で置き、この版 A は、内容を変えずに crit-history/crit-A.qmd に移す。検査は、examples/waiso-auth/software/ に置いた記録を、1 個だけ使うからである。
+
+# 結論
+
+CONVERSION と VALIDATION の分類の案は、どちらも C である。両方のコンポーネントについて、thresholds に次のしきい値を書いた。
+
+- 命令網羅率、判定網羅率、MC/DC の網羅率
+- 静的解析と型の検査の指摘の数
+- ISO/IEC 5055 の特性ごとの弱点の数
+
+人間が分類を承認するまで、これらのしきい値を使う規則の判定の値は、情報不足になる。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

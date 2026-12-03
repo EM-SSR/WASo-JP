@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 16792 3.1.3 製品定義データセット"
+---
+
+<!-- id: 3.1.3 | standard: ISO 16792 | kind: terms | words: 39 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 38–44 -->
+
+### 3.1.3
+
+**製品定義データセット**
+
+**データセット**
+
+図形の表記、テキスト形式の表記、又はその両方によって、製品の物理的な要件と機能の要件を（直接に、又は参照によって）示す、一つ以上のコンピューターファイルの集まり。

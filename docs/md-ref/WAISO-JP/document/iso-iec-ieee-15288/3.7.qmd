@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.7 監査"
+---
+
+<!-- id: 3.7 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 26 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 48–50 -->
+
+### 3.7
+
+**監査**
+
+仕様、規格、契約上の合意（3.4）又はその他の基準に準拠しているかを評価するために、作業成果物（3.32）又は作業成果物の集合を独立した立場で調べること。

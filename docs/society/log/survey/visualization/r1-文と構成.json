@@ -1,0 +1,180 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "候補ごとの表示と操作は前の節の表のとおり",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Anthropic のマルチエージェントの調査システムは、本番のトレースで失敗の原因を調べた。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "このトピックは、スキルの要件のうち**状態の可視化**、**コンテクストの表示と編集**、**管理 GUI**、**人間による利用**、**監視の分担**に関わる。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "成功率は ReAct より InterCode SQL で 13 %、ALFWorld で 28 % 高く、費用は 1/5 と 1/3 だった。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Magentic-One のオーケストレーターは、計画を持つ task ledger と、5 つの問いに答えて作る progress ledger を二重のループで更新する。遷移の契機に使えるフックの出力は、Official-ASIC-jp の docs/survey/04_verifiers_and_context.md の「6 Claude Code のフックの仕組み」にある。",
+      "rule": "Ⅲ-2-エ",
+      "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "mermaid 12.3.0 の既定値は、テキストの上限 maxTextSize が 50000、エッジの上限 maxEdges が 500、配置のアルゴリズムが ELK である。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "XES（IEEE 1849-2023）はイベントログの規格で、トレースは一つのケースのイベントをまとめる。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "5〜20 ノードのグラフでつながったノードを答える課題",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "5〜20 ノードのグラフでつながったノードを答える課題の正答率は、エッジの一覧（adjacency）で 19.8 %、ノードごとの隣接（incident）で 53.8 % だった（PaLM 62B）。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Herbst ら（2025）では、Qwen-7B は JSON で一番良く（34 %、49 課題中 24 課題）、gpt-oss-120B は PyG 以外の書式で同じ程度だった（88 %）。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Qwen-7B は JSON で一番良く（34 %、49 課題中 24 課題）",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "スパンの属性は、名前、開始時刻、所要時間、入出力、エラー、メトリクス、イベント、Parent ID、Links である。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "監視の対象は判断のパターンとやり取りの構造で、会話の中身は対象の外に置いた。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "derivation は既存の entity から新しい entity を作る関係、delegation は代理として activity を行う権限と責任を agent に与える関係である。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "連結の前の markdown ファイルは entity、連結したコンテクストは derivation で作る entity、サブエージェントの1回の実行は activity、メインエージェントからの依頼は delegation に当たる。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "結果を選ぶと関係する計画をほかのビューが表示する画面",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "助けを求めたのは 10 % のタスク",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "関与は認知負荷を増やし、計画の質を下げる場面もあった",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "AutoGen Studio は、エージェントを JSON の宣言的な仕様で表す。Magentic-UI のセッションの一覧は、入力待ち、実行中、答えありの3種類の印を表示する。",
+      "rule": "Ⅲ-2-エ",
+      "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "介入の操作は、計画の編集、アクションの承認、中断と再開、途中からのやり直しの4種類にまとまり、どれも状態のチェックポイントを前提にしている。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "SUS の項目 $k$ の回答を $s_k \\in \\{1, \\dots, 5\\}$、NASA-TLX の尺度 $i$ の評価を $r_i \\in \\{0, 5, \\dots, 100\\}$、15 通りの一対比較で選ばれた回数を $w_i$ とする。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "まとめると、管理 GUI の指針は、概要から詳細へ進む階層、状態の常時の表示、直接操作、修正と取消しの出口の四つにまとまる。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "mermaid は subgraph と `--` で両方を描け、エッジの上限は 500。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "渡した後の編集はチェックポイントからの fork で行い、前のほうの編集が効いた",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "監視の課題と、ELK の配置が更新で動く量の測定はこれから",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    }
+  ]
+}

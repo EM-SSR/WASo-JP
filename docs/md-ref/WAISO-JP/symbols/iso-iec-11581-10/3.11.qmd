@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.11 マニピュレーション"
+---
+
+<!-- id: 3.11 | standard: ISO/IEC 11581-10 | kind: terms | words: 9 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 238–242 -->
+
+**3.11**
+
+**マニピュレーション**
+
+選択したアイコンを、起動せずに制御すること。

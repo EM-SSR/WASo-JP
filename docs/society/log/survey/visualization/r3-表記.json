@@ -1,0 +1,26 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "activity：時間をかけて起こり、entity を使い、作るもの",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "関与はユーザーに高い認知負荷をかけた。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "要求が多すぎると感じた参加者がいた",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    }
+  ]
+}

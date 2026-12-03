@@ -1,0 +1,7 @@
+---
+pagetitle: "NASA-STD-7009B 3 頭字語、略語及び定義"
+---
+
+<!-- id: 3 | standard: NASA-STD-7009B | kind: terms | words: 5 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 103–103 -->
+
+### 3. 頭字語、略語及び定義

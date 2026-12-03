@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.8 データベース"
+---
+
+<!-- id: 3.1.8 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 30 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 51–53 -->
+
+### 3.1.8
+
+**データベース**
+
+データの特性と、データに対応する実体の間の関係とを記述する概念構造に従って編成したデータの集まりで、一つ以上の応用分野を支援するもの。

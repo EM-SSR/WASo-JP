@@ -1,0 +1,41 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.12 効率のよい実装のための検証用のプロパティーの組合せ"
+---
+
+<!-- id: 4.12 | standard: CAx-IF GVP 4.6 | kind: body | words: 282 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 420–443 -->
+
+### 4.12 効率のよい実装のための検証用のプロパティーの組合せ
+
+上で述べた形状の検証用のプロパティーは、どれも全く同じパターンで定める。そのパターンは、PROPERTY_DEFINITION → PROPERTY_DEFINITION_REPRESENTATION → REPRESENTATION → REPRESENTATION_ITEM である。検証用のプロパティーが多い大きなファイルでは、エンティティー、特に REPRESENTATIONS の数が、かなり多くなることがある。このときの検証用のプロパティーは、ほとんどの場合、いろいろな種類からなる。エンティティーの数が多いと、システムの性能に影響することがある。
+
+そのため、特定の状況では、複数の検証用のプロパティーをまとめることが可能であると合意した。まとめたプロパティーは、同じ PROPERTY_DEFINITION、PROPERTY_DEFINITION_REPRESENTATION と REPRESENTATION を共有する。その結果の構造を、以下の図 11 に示す。
+
+検証用のプロパティーは、次の条件を満たすときに、この方法でまとめることが可能である。
+
+- 種類（PROPERTY_DEFINITION.NAME）が同じである。<br>- 同じモデルの要素（PROPERTY_DEFINITION.DEFINITION）に付ける。
+
+この場合、REPRESENTATION.NAME は空でなければならない。個々の検証用のプロパティーは、それぞれの REPRESENTATION_ITEM.NAME で区別する。各検証用のプロパティーは、モデルの要素ごとに多くても 1 回しかインスタンス化しないので、これによる曖昧さはない。
+
+**図 11：体積、面積と重心を一つのプロパティーの定義にまとめる**
+
+**Part 21 の例**
+
+`#233=MEASURE_REPRESENTATION_ITEM('volume measure', VOLUME_MEASURE(664.38055098),#226); #234=REPRESENTATION('',(#233,#237,#241),#219); #235=PROPERTY_DEFINITION('geometric validation property', 'volume of #217',#232); #236=PROPERTY_DEFINITION_REPRESENTATION(#235,#234); #237=MEASURE_REPRESENTATION_ITEM('surface area measure', AREA_MEASURE(747.16814693),#229); #241=CARTESIAN_POINT('centre point',(0.0,0.0,1.5));`
+
+注記：この方法でまとめることが不可能な形状の検証用のプロパティーは、点群（COPS）（以下の箇条 6 を参照）だけである。COPS は、サンプリング点の種類を区別するのに、REPRESENTATION.NAME を使うからである。
+
+この例外を除いて、この最適化は、全ての種類の検証用のプロパティーに同じように適用可能である。つまり、次の各種類について、モデルの要素ごとに PROPERTY_DEFINITION … REPRESENTATION を一つだけインスタンス化すれば十分である。
+
+- 'geometric validation property'
+
+- 'assembly validation property'
+
+- 'tessellated validation property'
+
+- 'attribute validation property'
+
+- 'pmi validation property'
+
+- 'composite validation property'
+
+種類は、定めたときに更に加わることがある。

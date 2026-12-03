@@ -1,0 +1,78 @@
+---
+title: charcount のテストの結果の記録（詳細設計レビュー）
+type: 記録
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-CHK
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 記録
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: examples/waiso-auth/documentation の 14 個のドキュメントの版 A
+tool: 管理システムのツール waiso_check（分野 Docs）
+tool_version: 2026-11-30 に使用した管理システム
+result: 14 個のドキュメントの全てで、差戻しの所見は 0 件である。注意の所見は、各ドキュメントに 1 件である
+---
+
+# 範囲
+
+この記録の内容は、テスト `waiso_check` の結果である。ライターは、詳細設計レビューの前に、このテストを実行した。この記録は、テストの結果の記録の版 A である。詳細設計レビューがこの記録に求める成熟度は、Baseline である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-DOCL`（`../docl.qmd`） | charcount のドキュメントの一覧 | テストした 14 個のドキュメント |
+| `docs/waiso/rules/docs/README.md` | Docs の規則の表の一覧 | 規則の ID |
+
+`docs/waiso/` を先頭に有するパスは、リポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| YAML | qmd のヘッダーに使用するデータの形式（YAML Ain't Markup Language） |
+| qmd | Quarto で描画する Markdown のファイルの形式（Quarto Markdown） |
+| WI | Docs の規則の識別子の接頭辞。`docs/waiso/rules/docs/README.md` の規則の表が付けた記号である |
+
+# 方法
+
+ライターは、2026-11-30 に、各ドキュメントのパスを引数にしてテストを実行した。分野の引数は、Docs である。テストは、承認された全ての規則のうち、判定者がプログラムのテストである規則を判定する。判定者がエディターの規則は、ドキュメントのレビューで判定する。
+
+# 結果
+
+| ファイル | 型 | 差戻し | 注意 | 注意の規則 |
+|---|---|---:|---:|---|
+| `docs/syrs.qmd` | 要求仕様、仕様 | 0 | 1 | WI-38 |
+| `docs/sdp.qmd` | 計画 | 0 | 1 | WI-38 |
+| `docs/revp.qmd` | 計画 | 0 | 1 | WI-38 |
+| `docs/verp.qmd` | 計画 | 0 | 1 | WI-38 |
+| `docs/imp.qmd` | 計画 | 0 | 1 | WI-38 |
+| `docs/styp.qmd` | 方針 | 0 | 1 | WI-38 |
+| `docs/impr.qmd` | 手順 | 0 | 1 | WI-38 |
+| `docs/usrd.qmd` | 記述 | 0 | 1 | WI-38 |
+| `docs/verr.qmd` | 報告 | 0 | 1 | WI-38 |
+| `docs/devr.qmd` | 報告 | 0 | 1 | WI-38 |
+| `docs/docl.qmd` | 記録 | 0 | 1 | WI-38 |
+| `docs/hdr.qmd` | 記録 | 0 | 1 | WI-38 |
+| `docs/records/revm-cdr.qmd` | 記録 | 0 | 1 | WI-38 |
+| `docs/records/chk-cdr.qmd` | 記録 | 0 | 1 | WI-38 |
+
+表のパスは、`examples/waiso-auth/documentation/` からの相対パスである。
+
+規則 WI-38 の所見の判定の値は、情報不足である。WI-38 は、和文の読みやすさを、jReadability の記録から計算する。どのドキュメントも、YAML のヘッダーに、しきい値と jReadability の記録を有しない。WI-38 の水準は知識なので、所見の扱いは注意である。
+
+# 結論
+
+14 個のドキュメントは、全て提出できる。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

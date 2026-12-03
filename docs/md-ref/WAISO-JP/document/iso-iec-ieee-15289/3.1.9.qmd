@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.9 記述"
+---
+
+<!-- id: 3.1.9 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 16 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 55–57 -->
+
+### 3.1.9
+
+**記述**
+
+計画上か実際かを問わず、概念、機能、設計又はオブジェクトを表す情報項目（3.1.12）。

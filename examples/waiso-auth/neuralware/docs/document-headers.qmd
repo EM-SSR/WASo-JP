@@ -1,0 +1,59 @@
+---
+title: 部品の良否判定モデルの各ドキュメントのヘッダー
+legal_owner: WASo-JP
+identification_number: PCHK-HDR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）の各ドキュメントのヘッダーの一覧（成果物 HDR）である。qmd のドキュメントは、YAML のヘッダーに ISO 7200 のデータフィールドを持つ。ドキュメントの一覧は、PCHK-DOCL にある。この版 A は、SRR、PDR、CDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ISO 7200:2004 | Technical product documentation — Data fields in title blocks and document headers | ヘッダーのデータフィールド |
+| PCHK-DOCL | 部品の良否判定モデルのドキュメントの一覧 | ヘッダーを持つドキュメント |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構 |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| SRR、PDR、CDR | システム要求レビュー、基本設計レビュー、詳細設計レビュー |
+| PCHK と、DOCL ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# ヘッダー
+
+qmd のドキュメントは、全て次のデータフィールドを持つ。値は、各ファイルの YAML のヘッダーにある。
+
+| データフィールド | YAML のキー | 全てのドキュメントで同じ値 |
+|---|---|---|
+| 法的所有者 | legal_owner | WASo-JP |
+| 識別番号 | identification_number | — |
+| 改訂の記号 | revision_index | A |
+| 発行日 | date_of_issue | 2026-11-25 |
+| 言語コード | language_code | ja |
+| 題名 | title | — |
+| 責任部署 | responsible_department | WAISO ケーススタディー |
+| 作成者 | creator | 例-3 |
+| ドキュメントの種類 | document_type | — |
+| ドキュメントの状態 | document_status | レビュー中 |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PCHK-DOCL から分けた。SRR、PDR、CDR に出す | 例-3 |

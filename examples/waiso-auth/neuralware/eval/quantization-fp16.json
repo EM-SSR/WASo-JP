@@ -1,0 +1,12 @@
+{
+ "recorded": "2026-11-25",
+ "target": "PCHK-MODL-FP16 A",
+ "tool": "partcheck.evaluate（onnx.reference.ReferenceEvaluator でモデルを動かす）",
+ "tool_version": "partcheck 1.0.0、onnx 1.23.2、numpy 2.5.5",
+ "pairs": [
+  {
+   "reference": "arrays/probability-fp32.npy",
+   "quantized": "arrays/probability-fp16.npy"
+  }
+ ]
+}

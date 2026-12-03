@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (5) 認定代理人"
+---
+
+<!-- id: article-3-5 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 52 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 19–19 -->
+
+- (5) 「認定代理人」とは、EU の域内に所在するか設立された自然人又は法人で、AI システム又は汎用目的 AI モデルの提供者から書面の委任を受けて受諾した者をいう。その委任は、この規則が定める義務と手続を、提供者に代わってそれぞれ履行し実施することを内容とする。

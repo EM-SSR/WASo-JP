@@ -1,0 +1,19 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1 用語及び定義"
+---
+
+<!-- id: 3.1 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 89 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 9–19 -->
+
+### 3.1 用語及び定義
+
+この規格で用いる用語及び定義は、次による。
+
+注記 システムとソフトウェアのエンジニアリングの分野のほかの用語及び定義は、ISO/IEC/IEEE 24765 を参照する。ISO/IEC/IEEE 24765 は、SEVOCAB（Systems and software Engineering Vocabulary）のデータベースの「スナップショット」として定期的に発行され、www.computer.org/sevocab で公開されている。
+
+ISO、IEC 及び IEEE は、標準化に使う用語のデータベースを、次のアドレスで管理している。
+
+- ISO Online browsing platform：http://www.iso.org/ で利用できる
+
+- IEC Electropedia：http://www.electropedia.org/ で利用できる
+
+- IEEE Standards Dictionary Online：http://ieeexplore.ieee.org/xpls/dictionary.jsp で利用できる

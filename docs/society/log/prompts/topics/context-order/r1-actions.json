@@ -1,0 +1,177 @@
+[
+ {
+  "unit": "prompts/topics/context-order/担当する要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "必要ならフックを(作らせるのでは消してなく！)利用させる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/順序による差の測り方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "連結の順序で結果が変わることは、$\\Delta > 0$ に当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/抽象から具体への順序",
+  "rule": "基-2-(1)-ウ",
+  "quote": "既存の調査には、2万トークンを超える資料を前に、質問を最後に置くと、応答の質が最大30%上がったという記述がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/書式と分量",
+  "rule": "基-2-(1)-ウ",
+  "quote": "書式（markdown、XML など）の違いと、項目ごとの分量の配分で、出力はどれだけ変わるか。どちらも、内容に強弱を付ける方法として調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/担当する要件",
+  "rule": "基-2-(1)-ア",
+  "quote": "調べることは次の三つである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "docs/survey/04_verifiers_and_context.md（Official-ASIC-jp の調査。git のインデックスにある）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "Anthropic のプロンプトのドキュメント（長い資料を前に、質問を最後に置く）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/形式的な扱い",
+  "rule": "Ⅰ-2",
+  "quote": "コンテクストの組み立てを、式で扱った研究を探す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/手掛かり",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "Zhang ら 2025 \"IHEval\"",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅰ-6-ク",
+  "quote": "Shi ら GSM-IC",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/強調の効果",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "強調でモデルの注意を向けられるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/強調の効果",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "強い言い回しの強調に、モデルが過剰に反応した例も集める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/形式的な扱い",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "形式的な扱い：コンテクストの組み立てを、式で扱った研究を探す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order",
+  "rule": "Ⅲ-2-ア",
+  "quote": "# コンテクストを連結する順序と強調",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/担当する要件",
+  "rule": "Ⅲ-4-エ",
+  "quote": "調べることは次の三つである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/担当する要件",
+  "rule": "Ⅲ-4-イ",
+  "quote": "一般化した問題は、コンテクストに置く情報の順序と強調が、LLM の出力をどう変えるかである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/担当する要件",
+  "rule": "Ⅲ-3-オ",
+  "quote": "メインエージェントが markdown ファイルを連結する手順は、この問題の答えから導く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い",
+  "rule": "Ⅲ-2-ウ",
+  "quote": "- 順序の効果の大きさ：同じ内容を並べ替えると、LLM の出力はどれだけ変わるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/抽象から具体への順序",
+  "rule": "Ⅲ-3-シ",
+  "quote": "2万トークンを超える資料を前に、質問を最後に置くと",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/階層のある指示",
+  "rule": "Ⅲ-3-シ",
+  "quote": "システムプロンプトとユーザーの指示の優先順位のように、階層のある指示を、モデルはどう扱うか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/手掛かり",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "Lu ら 2022 \"Fantastically Ordered Prompts and Where to Find Them\"、Zhao ら 2021 \"Calibrate Before Use\"、Chen ら 2024 \"Premise Order Matters in Reasoning with Large Language Models\"",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/手掛かり",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "Liu ら 2023 \"Instruction Position Matters in Sequence Generation with Large Language Models\"、Hsieh ら 2024 \"Found in the Middle\"、Levy ら 2024 \"Same Task, More Tokens\"",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-オ",
+  "quote": "調査のドキュメントでは、ファイル名と節を示して参照する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-シ",
+  "quote": "長い資料を前に、質問を最後に置く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "Liu ら \"Lost in the Middle\"、Shi ら GSM-IC、Chroma \"Context Rot\"",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,87 @@
+---
+title: 各ドキュメントのヘッダーの仕様（unitconv）
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-HDR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、パッケージ unitconv の各ドキュメントが先頭に持つヘッダーの欄と、その値を定める。このドキュメントは、CDR に Baseline の成熟度で出す各ドキュメントのヘッダー（成果物 HDR）の版 A である。各ドキュメントの識別番号と題名は、ドキュメントの一覧 UNITCONV-DOCL にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-DOCL | unitconv のドキュメントの一覧 | 各ドキュメントの識別番号、題名、改訂の記号 |
+| docs/waiso/rules/document-items.md | document の規則（ドキュメントの項目） | ヘッダーの欄の規則（WD-1、WD-5〜WD-7） |
+| ISO 7200 | Technical product documentation — Data fields in title blocks and document headers | ヘッダーのデータフィールド |
+| ISO 29845 | Technical product documentation — Document types | document_type の値 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso/ と docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| HDR | 成果物の記号。各ドキュメントのヘッダーを指す（docs/waiso-auth/software/process.md の成果物の表） |
+| SW | Software の分野の名前 |
+
+# 仕様を書いた日と対象
+
+| 項目 | 値 |
+|---|---|
+| 書いた日 | 2026-11-25 |
+| 対象の成果物 | UNITCONV-DOCL の「ドキュメント」の表の 19 個のドキュメント（全て版 A） |
+| 使ったツール | なし。各ドキュメントのヘッダーを読んで書いた |
+
+# ヘッダーの欄
+
+各ドキュメントの先頭の YAML のヘッダーは、ISO 7200 のデータフィールドとして、次の欄を持つ。
+
+| 欄 | ISO 7200 の箇条 | 規則 | 値 |
+|---|---|---|---|
+| legal_owner | 5.1.2 | WD-5 | WASo-JP |
+| identification_number | 5.1.3 | WD-5 | UNITCONV- と成果物の記号 |
+| revision_index | 5.1.4 | WD-5 | A |
+| date_of_issue | 5.1.5 | WD-5 | 2026-11-25 |
+| language_code | 5.1.8 | WD-5 | ja |
+| title | 5.2.2 | WD-6 | UNITCONV-DOCL の表の題名 |
+| responsible_department | 5.3.2 | WD-7 | WAISO-Auth の例 |
+| creator | 5.3.5 | WD-7 | 例-2 |
+| document_type | 5.3.6 | WD-7、WD-1 | WD-1 の types の名前のうち一つ |
+| document_status | 5.3.8 | WD-7 | レビュー中 |
+
+全てのドキュメントのヘッダーは、ほかに次の 3 個の欄を持つ。
+
+| 欄 | 値 |
+|---|---|
+| type | WAISO-Auth の審査の型。型を「、」で区切って複数書ける |
+| domain | 審査する分野。この例では SW である |
+| maturity | CDR で求める成熟度 |
+
+検査が読む記録は、更に次の欄を持つ。
+
+| ドキュメント | 欄 |
+|---|---|
+| UNITCONV-CRIT | sources、components |
+| UNITCONV-TRC | trace |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

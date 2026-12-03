@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.13 情報項目の内容"
+---
+
+<!-- id: 3.1.13 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 24 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 76–78 -->
+
+### 3.1.13
+
+**情報項目の内容**
+
+要件又はニーズを満たすために情報項目（3.1.12）に含めた情報で、システム、製品又はサービスに関連するもの。

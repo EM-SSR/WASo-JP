@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.13 CIE 等色関数"
+---
+
+<!-- id: 3.13 | standard: ISO/CIE 11664-1 | kind: terms | words: 33 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 200–206 -->
+
+**3.13**
+
+**CIE 等色関数（複数形）**
+
+CIE 1931 標準表色系の関数 $\bar{x}(\lambda), \bar{y}(\lambda), \bar{z}(\lambda)$、又は CIE 1964 標準表色系の関数 $\bar{x}_{10}(\lambda), \bar{y}_{10}(\lambda), \bar{z}_{10}(\lambda)$。
+
+（出典：CIE S 017:— の項目 17-23-047）

@@ -1,0 +1,19 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.2 公差記入枠（FCF）"
+---
+
+<!-- id: 6.2 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 57 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 468–474 -->
+
+### 6.2 公差記入枠（FCF）
+
+公差記入枠の始まりを表す。FCF の後の各 \w は、公差記入枠の次の区画の始まりを示す。
+
+FCF\w⌖\w0.1\wA\wB\wC
+
+複合の FCF の表し方は、3 通りある。二つのセグメントとして表すと、次のとおりである。
+
+FCF\w⌖\w⌀0.8 Ⓜ\wD\wE\wF\n\w⌖\w⌀0.25Ⓜ \wD\wE
+
+FCF\w⌖\w⌀0.8Ⓜ\wD\wE\wF\x\w⌖\w⌀0.25Ⓜ \wD\wE は、連結して表した例である。
+
+FCF\w⌖\w⌀0.8Ⓜ\wD\wE\wF FCF\w⌖\w⌀0.25Ⓜ\wD\wE は、二つの個別の公差記入枠として表した例である。

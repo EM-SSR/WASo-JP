@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.8 標準の穴"
+---
+
+<!-- id: 6.8 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 59 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 501–503 -->
+
+### 6.8 標準の穴
+
+穴の指示は、穴の詳細を述べるプレーンテキストとして扱う。この情報の例は、穴の直径と、1 インチ当たりのねじ山の数である。一条ねじと二条ねじの別と、形状もその例である。等級と左ねじの情報も挙げられる。この情報は、ここに挙げていないものも含む。穴の指示の記号は、深ざぐりと皿ざぐりの情報を含むことがある。面取りの角度の情報を含むこともある。
+
+DIM\wØ0.397 THRU\n⌴Ø0.709↧0.433

@@ -1,0 +1,68 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "survey/discourse-structure#要件との対応",
+      "quote": "語彙の連鎖は2〜3文で切れる",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "survey/discourse-structure#要件との対応",
+      "quote": "2段の階層は3段以上より速い",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Major"
+    },
+    {
+      "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出/日本語",
+      "quote": "横野・奥村（2010）は、日本語の entity grid に結束性の要素を加えた。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/discourse-structure#これから確かめる問い",
+      "quote": "日本語の entity grid は 68.7〜72.5 %",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/discourse-structure#局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+      "quote": "整合性（consistency）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/discourse-structure#モジュール分割の指標とドキュメントへの当てはめ/凝集度と結合度",
+      "quote": "\\mathcal{CF}(c_i) = \\frac{2\\mu_i}{2\\mu_i + \\sum_{j \\ne i} (\\varepsilon_{ij} + \\varepsilon_{ji})} \\quad (\\mu_i > 0)",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/discourse-structure#モジュール分割の指標とドキュメントへの当てはめ/神ファイルと情報の散らばりの検出",
+      "quote": "人同士の一致は κ −0.02 と 0.48 で低かった。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/discourse-structure#関係する内容の距離と、話題の切れ目",
+      "quote": "見出しの境目と話題の切れ目のずれは、WindowDiff と同じ形で測れる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/discourse-structure#これから確かめる問い",
+      "quote": "今回読んだ論文に相関の値はない",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

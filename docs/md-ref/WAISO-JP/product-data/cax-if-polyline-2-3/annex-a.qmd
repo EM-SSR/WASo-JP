@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 附属書 A 実装のスキーマの入手"
+---
+
+<!-- id: annex-a | standard: CAx-IF Polyline 2.3 | kind: body | words: 63 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 904–909 -->
+
+### 附属書 A 実装のスキーマの入手
+
+**AP214 第 3 版（2010）** AP214 のスキーマは、記述したとおりの機能の実装に対応する。スキーマは、次から入手が可能である。
+
+- http://www.cax-if.de/documents/AP214E3_2010.zip
+
+**AP203 第 2 版（2011）** AP203 の第 2 版のロングフォームの EXPRESS スキーマは、次から入手が可能である。
+
+- http://www.cax-if.de/documents/part403ts_wg3n2635mim_lf.exp
+
+なお、推奨手順は、AP203 の第 1 版にはもう対応していない。

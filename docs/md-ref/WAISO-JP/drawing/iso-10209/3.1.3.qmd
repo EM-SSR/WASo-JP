@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 10209 3.1.3 分析"
+---
+
+<!-- id: 3.1.3 | standard: ISO 10209 | kind: terms | words: 15 | source: docs/sources/standards/mechanical/drawing/iso-2022-10209-vocabulary-preview.md 行 88–92 -->
+
+### 3.1.3
+
+**分析**
+
+製品開発のプロセスのうち、要件の仕様を作成する部分。

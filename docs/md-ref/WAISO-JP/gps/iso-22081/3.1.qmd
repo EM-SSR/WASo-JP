@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22081 3.1 普通幾何仕様"
+---
+
+<!-- id: 3.1 | standard: ISO 22081 | kind: terms | words: 19 | source: docs/sources/standards/mechanical/gps/iso-2021-22081-general-specifications-preview.md 行 92–96 -->
+
+### 3.1
+
+**普通幾何仕様**
+
+製品技術ドキュメンテーション（TPD）に指示した幾何仕様のうち、個別仕様でないもの。

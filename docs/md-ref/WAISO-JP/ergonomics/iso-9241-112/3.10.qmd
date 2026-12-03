@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 9241-112 3.10 グループ"
+---
+
+<!-- id: 3.10 | standard: ISO 9241-112 | kind: terms | words: 17 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 187–191 -->
+
+**3.10**
+
+**グループ**
+
+意味的に関係し、知覚的に区別できる、情報項目又はユーザーインターフェース要素（3.3）の集合。

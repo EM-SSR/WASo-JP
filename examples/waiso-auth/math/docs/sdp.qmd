@@ -1,0 +1,92 @@
+---
+title: 有限和の公式の開発の計画
+type: 計画、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-SDP
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Plan
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、有限和の公式の成果物を作成する活動と、その順序を規定する。この計画は、CDR に Updated の成熟度で提出する開発の計画（成果物 SDP）の版 A である。対象の成果物は、SUMS-DOCL に一覧がある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| ISO/IEC/IEEE 15289 | Systems and software engineering, Content of life-cycle information items | 10.16 の開発の計画の項目 |
+| math/process.md | Math の工程と成果物の表（docs/waiso-auth/math/process.md） | レビューごとの成熟度 |
+| SUMS-SYRS | 有限和の公式の要求仕様 | 開発する成果物の要求 |
+| SUMS-REVP | 有限和の公式のレビューの計画 | レビューの方法 |
+| SUMS-VERP | 有限和の公式の検証の計画 | 検証の方法 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC、IEEE | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission）、米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+| SRR、PDR、CDR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| GUI | グラフィカルユーザーインターフェース（Graphical User Interface） |
+| MathML | 数式のマークアップ言語（Mathematical Markup Language） |
+| SHA-256 | 文字列から 256 ビットの値を計算するハッシュ関数の名前（Secure Hash Algorithm 256-bit） |
+| SDP | 成果物の記号。開発の計画を指す（software/process.md の成果物の表） |
+
+# 目的
+
+この計画の目的は、SUMS-SYRS の 7 個の要求を満たす成果物を、CDR までに作成することである。
+
+# 活動
+
+| 番号 | 活動 | 成果物 |
+|---|---|---|
+| 1 | 要求を記載する | SUMS-SYRS |
+| 2 | 計画を記載する | SUMS-SDP、SUMS-REVP、SUMS-VERP |
+| 3 | 定理と記号を定式化する | SUMS-FRM、SUMS-SYM |
+| 4 | 形式の証明を記載し、lake build を実行する | SUMS-SRC |
+| 5 | 言語のアダプターで証明のテストを実行する | SUMS-SAN |
+| 6 | 定理と証明の対応を記録する | SUMS-THM |
+| 7 | 数式の MathML と数値計算の記録を作成する | SUMS-MML、SUMS-NUM |
+| 8 | 全ての成果物に waiso_check を実行し、検証の結果を記載する | SUMS-VERR |
+| 9 | 取扱説明書と、ドキュメントの一覧とヘッダーを記載する | SUMS-USRD、SUMS-DOCL、SUMS-HDR |
+
+# 日程
+
+この例は、SRR と PDR の版を作成せず、CDR に提出する版を最初の版として作成した。活動 1〜9 は、2026-11-30 に、番号の順に実施した。
+
+# 方法
+
+定理の証明には、Lean 4.36.0 の標準のライブラリーを使用する。証明のテストには、WAISO-Auth の Lean の言語のアダプターを使用する。成果物の審査には、WASo-JP の管理システムの waiso_check を、プロファイル Math で使用する。
+
+# 責任
+
+| 役割 | 担当 | 責任 |
+|---|---|---|
+| 作成者 | ライターのエージェント「Math の例-1」と「Math の例-2」 | 活動 1〜9 |
+| 承認者 | 人間 | 定理の文の承認、成果物の承認と除外の承認 |
+
+# 資源
+
+- Lean 4.36.0 と lake 5.0.0
+- Python 3.12 と、src/WAISO-harness のパッケージ
+- WASo-JP の管理システムと管理 GUI
+
+# リスク
+
+| リスク | 対応 |
+|---|---|
+| Lean の文が、自然言語の定理と異なる命題を表す | 人間が、管理 GUI で 2 個の文を比較してから承認する |
+| 承認の後に Lean の文が変わる | math-theorems が SHA-256 を比較し、statement-changed の行を出力する |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

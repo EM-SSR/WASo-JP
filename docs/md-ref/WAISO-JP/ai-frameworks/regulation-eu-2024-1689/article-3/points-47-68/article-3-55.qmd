@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (55) AI 規制のサンドボックス"
+---
+
+<!-- id: article-3-55 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 52 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 39–39 -->
+
+- (55) 「AI 規制のサンドボックス」とは、所管当局が設ける管理された仕組みをいう。この仕組みは、AI システムの提供者又は提供者になろうとする者に、サンドボックス計画に従って、革新的な AI システムを開発し、訓練し、妥当性確認し、テストする機会を与える。これらの活動の期間は限られ、活動は規制の監督の下に置かれる。適切な場合は、活動を実環境の条件で行う。

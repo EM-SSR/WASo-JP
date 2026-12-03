@@ -1,0 +1,25 @@
+---
+pagetitle: "CAx-IF GVP 4.6 表紙"
+---
+
+<!-- id: cover | standard: CAx-IF GVP 4.6 | kind: cover | words: 34 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 1–15 -->
+
+**推奨手順**
+
+**形状とアセンブリーの検証用のプロパティー**
+
+バージョンは 4.6 である。
+
+発行日は 2023 年 4 月 21 日である。
+
+Jochen Boy PROSTEP AG jochen.boy@prostep.com
+
+Doug Cheney ITI Global doug.cheney@iti-global.com
+
+CAx-IF
+
+Rosemary Astheimer NIST rosemary.astheimer@nist.gov
+
+Technical
+
+Phil Rosché ACCR, LLC. phil.rosche@accr-llc.com

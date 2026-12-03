@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.6 条件"
+---
+
+<!-- id: 3.1.6 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 27 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 110–112 -->
+
+### 3.1.6
+
+**条件**
+
+要件（3.1.19）に対して定める、測定可能な質的又は量的な属性（3.1.2）で、その要件を適用する状況又は事象を示すもの。

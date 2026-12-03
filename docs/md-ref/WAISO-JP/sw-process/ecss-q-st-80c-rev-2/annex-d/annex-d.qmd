@@ -1,0 +1,7 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 附属書 D（規定）ソフトウェアの重要度に基づくこの規格のテーラリング"
+---
+
+<!-- id: annex-d | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 11 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 274–274 -->
+
+## 附属書 D（規定）ソフトウェアの重要度に基づくこの規格のテーラリング

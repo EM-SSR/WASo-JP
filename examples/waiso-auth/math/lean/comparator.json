@@ -1,0 +1,4 @@
+{
+  "theorem_names": ["Sums.sum_odd", "Sums.two_mul_sum_succ", "Sums.mul_succ_mod_two"],
+  "permitted_axioms": []
+}

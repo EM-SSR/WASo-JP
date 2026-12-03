@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.27 ソフトウェアの問題"
+---
+
+<!-- id: 3.2.27 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 20 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 379–385 -->
+
+**3.2.27**
+
+**ソフトウェアの問題**
+
+ソフトウェアの使用に困難か不確かさを生む、ソフトウェア製品の状態。
+
+[CMU/SEI-92-TR-022]

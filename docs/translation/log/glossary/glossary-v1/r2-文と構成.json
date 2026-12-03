@@ -1,0 +1,82 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "glossary/intro",
+      "quote": "WAIC（ウェブアクセシビリティ基盤委員会）による WCAG（Web Content Accessibility Guidelines）2.2 の訳に訳語がある語は、その訳語を使う。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Anxiety Disorders",
+      "quote": "DSM-5（米国精神医学会の精神疾患の診断・統計マニュアル 第5版）の日本精神神経学会による病名は「不安症／不安障害」である。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/cognitive disability",
+      "quote": "COGA の定義は、この語の意味が地域によって違うとしている。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/working memory",
+      "quote": "心理学ではカタカナでも呼ぶ。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Mild Cognitive Impairment、MCI",
+      "quote": "COGA の定義は、加齢に伴う物忘れと認知症の間の段階とみなされることがあるとし、MCI の人の多くは認知症にならないとも書いている。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Help Users Understand What Things are and How to Use Them",
+      "quote": "ユーザーが、ものが何であるかと、その使い方を理解できるようにする",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Help Users Find What They Need",
+      "quote": "必要なものをユーザーが見つけられるようにする",
+      "rule": "Ⅲ-3-エ",
+      "basis": "日本語では、「いつ」「どこで」「誰が」「何を」「どうした」という順で書かれることが多い。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/page",
+      "quote": "COGA の PDF のテキストでは、page の 219 回のうち web page は 27 回である。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/site",
+      "quote": "COGA の PDF のテキストでは、site の 187 回のうち web site は 68 回である。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/interruptions",
+      "quote": "WAIC の WCAG 2.2 の訳は「割込み」と書く",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/interruptions",
+      "quote": "「割込み」は「公用文における漢字使用等について」が送り仮名を省くとする語に入っていないので、「送り仮名の付け方」の本則の「割り込み」を選んだ。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

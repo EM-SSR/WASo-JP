@@ -1,0 +1,19 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "user-stories/objective-3/visual-presentation",
+      "quote": "コンテンツ、節、ボックスを、小さく短いまとまりにしてほしい。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/cognitive-stress",
+      "quote": "ソーシャルメディア、注意をそらすもの、騒音、トリガーなど、ある種のコンテンツを避ける必要があることもある。",
+      "rule": "基-2-(2)-エ",
+      "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。",
+      "severity": "Minor"
+    }
+  ]
+}

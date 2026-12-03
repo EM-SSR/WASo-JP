@@ -1,0 +1,23 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.8 サーフェスの形状の検証用のプロパティー"
+---
+
+<!-- id: 4.8 | standard: CAx-IF GVP 4.6 | kind: body | words: 217 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 320–330 -->
+
+### 4.8 サーフェスの形状の検証用のプロパティー
+
+**4.8.1 独立したサーフェスの面積**<br>サーフェスについての「独立した」という呼び方は、そのサーフェスがソリッドの面でないことを指す。このようなサーフェスは、サーフェスモデル（開いたシェルか閉じたシェル）の構成要素として現れることも、ソリッドモデルの中の追加の要素として現れることもある。モデルの中のこのサーフェスの全体の面積を検証して、データの完全さの確保が可能である。
+
+インスタンス化は、箇条 4.7.2、図 5 とその後の Part 21 の例で定めたパターンにそのまま従う。ただし、異なる決まった文字列を使う。
+
+- REPRESENTATION.NAME = 'independent surface area'。なお、以下の箇条 4.12 で定めるように、一つのモデルの要素について複数の検証用のプロパティーをまとめるときは、REPRESENTATION.NAME は空になる。
+
+- REPRESENTATION_ITEM.NAME = 'independent surface area measure'
+
+**4.8.2 独立したサーフェスの重心**<br>独立したサーフェスの全体の面積（前の節を参照）に加えて、その位置も重要である。位置は、モデルの中の全ての独立したサーフェスを合わせた重心で検証可能である。
+
+インスタンス化は、箇条 4.7.3、図 6 とその後の Part 21 の例で定めたパターンにそのまま従う。ただし、異なる決まった文字列を使う。
+
+- REPRESENTATION.NAME = 'independent surface centroid'。なお、以下の箇条 4.12 で定めるように、一つのモデルの要素について複数の検証用のプロパティーをまとめるときは、REPRESENTATION.NAME は空になる。
+
+- CARTESIAN_POINT.NAME = 'surface centre point'

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 128-2 3.4 製図"
+---
+
+<!-- id: 3.4 | standard: ISO 128-2 | kind: terms | words: 33 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-2-lines-preview.md 行 176–182 -->
+
+### 3.4
+
+**製図**
+
+構造を明らかにして製作を可能にする目的で、技術的な設備、プロセス又は製品を示す図面。
+
+（出典：ISO 5127:2017 の 3.4.7.54 を変更した。注記 1 を削除した。）

@@ -1,0 +1,61 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/discourse-structure/担当する要件",
+      "quote": "その良し悪しの測り方を調べる",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表にない漢字（表外漢字）や漢字が表にあっても採用されていない音訓は、原則として用いない。（常用漢字表の「悪」の訓は「わるい」だけで、「悪し（あし）」の訓は表にない。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "文章の部分どうしの関係",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。（「どうし」は常用漢字で「同士」と書ける語で、仮名で書く例外の一覧にない。解説も「専門家同士」と漢字で書いている。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "OASIS の規格",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（OASIS はこの文書に2か所出るが、元になった用語がどこにも示されていない。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "DITA（Darwin Information Typing Architecture）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。（ここでは略語を先に置き、正式名称を括弧に入れている。同じ文書の「大規模言語モデル（LLM）」「修辞構造理論（RST）」「検索拡張生成（RAG）」は、名称を先に置いている。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "構造の良し悪しを判定させたとき",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表にない漢字（表外漢字）や漢字が表にあっても採用されていない音訓は、原則として用いない。（常用漢字表の「悪」の訓は「わるい」だけで、「悪し（あし）」の訓は表にない。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/手掛かり",
+      "quote": "データセット GCDC",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（GCDC には説明を添えているが、元になった用語を示していない。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+      "quote": "（git のインデックスにあり、surveyor.md の「先に読むもの」に書いた方法で読む）",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。（括弧の中は「読む」で終わる文で、引用でも名詞でもない。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+      "quote": "文の順を入れ替えたほうが",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。（「ほう」は「方」と書ける語で、仮名で書く形式名詞の一覧にない。解説も「学校教育で学ぶ表記を用いた方が良い場合がある」と漢字で書いている。）",
+      "severity": "Minor"
+    }
+  ]
+}

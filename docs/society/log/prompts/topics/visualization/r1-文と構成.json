@@ -1,0 +1,61 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/visualization",
+      "quote": "# エージェントの状態とコンテクストの可視化と操作",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/担当する要件",
+      "quote": "人間がその画面でコンテクストの供給をグラフィカルに監視し、編集する操作も扱う。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/担当する要件",
+      "quote": "グラフィカルに監視し、編集する操作も扱う",
+      "rule": "Ⅲ-3-ス",
+      "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/担当する要件",
+      "quote": "人間と LLM の監視の役割の分け方",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い",
+      "quote": "OpenTelemetry が生成 AI 向けに定めた semantic conventions（トレースの属性の名前と意味の規約）で、どの属性を記録するかも確かめる。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い",
+      "quote": "トレースの属性の名前と意味の規約",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い",
+      "quote": "チャットの画面と状態を一覧する画面では",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり",
+      "quote": "- 状態機械とワークフローの記法",
+      "rule": "Ⅲ-2-カ",
+      "basis": "見出しの文字サイズは本文よりも少し大きめに設定するか、本文のフォントと異なるフォントを使う方法がある。",
+      "severity": "Minor"
+    }
+  ]
+}

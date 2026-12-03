@@ -1,0 +1,26 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "次の三つについて、結果に与える効果と、トークンの消費に与える効果を調べる。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "確かめ方は、先行研究での使われ方を調べることである。この確認は、このトピックで行う。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "先行研究では、親のエージェント（lead agent）がメインエージェントに当たる。",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 8015 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 8015 | kind: foreword-changes | words: 16 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 63–63 -->
+
+この第 2 版は、第 1 版（ISO 8015:1985）を技術的に改訂したもので、第 1 版を取り消して置き換える。

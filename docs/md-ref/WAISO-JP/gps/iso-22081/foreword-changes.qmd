@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 22081 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 22081 | kind: foreword-changes | words: 52 | source: docs/sources/standards/mechanical/gps/iso-2021-22081-general-specifications-preview.md 行 52–57 -->
+
+この第 1 版は、ISO 2768-2:1989 を技術的に改訂したもので、ISO 2768-2:1989 を取り消して置き換える。
+
+ISO 2768-2:1989 からの主な変更点は、次のとおりである。
+
+- 普通幾何仕様と普通サイズ仕様を指定する手段を追加した。
+
+- 普通幾何仕様と普通サイズ仕様の適用の規則を明確にした。

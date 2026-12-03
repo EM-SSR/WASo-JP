@@ -1,0 +1,677 @@
+{
+ "review": 85,
+ "owner": "一般化の執筆-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/generalization.md",
+  "docs/waiso-auth/questions.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathsf{A}$ は $d$ に依らない。",
+     "rule": "Ⅰ-1",
+     "basis": "漢字が表にあっても採用されていない音訓は、原則として用いない（例：依る・拠る→よる）。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "分野に依らない部分と、分野のプロファイル",
+     "rule": "Ⅰ-1",
+     "basis": "漢字が表にあっても採用されていない音訓は、原則として用いない（例：依る・拠る→よる）。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "（仮説。17 U.S.C. 105 の扱いは、cad-model-checking「オープンソースのツール」が SFA について示した）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "プリント基板（PCB）と機械（CAD）は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ほかの範囲の規則は、プログラムが候補を拾い、LLM か人間が判定する",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ERC と DRC、導体の幅、参照指定、表題欄",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathrm{Fmt}_{\\text{CAD}}$ は STEP AP242 のファイル",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "WAISO と OSCAL は 2 値である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS と ASME の条件は、確かめられていない",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS のレビューの表",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査ツールの API は毎回 3,019 W を返した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1. ISO の内容を LLM に使うことを、どう扱うか",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "表の GPS の JIS は全て ISO の IDT か MOD である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "GVP の重心の相対の許容差は、産業の例で 0.1 % である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2015 年の試験では、STEP、JT、3D PDF の全ての変換に有意な差があった",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PDQ2_V3R0 の価格は 520 ユーロである",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "単位を表す符号を用いる場合は、文書内で用法を統一して使う（同じ文書の「USD 380」「USD 60、72、85」は通貨を符号で書いている）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "出典は、上から順に、mechanical-drawing-standards「無料の範囲を LLM で使う条件」、compliance-checking「判定の分け方と、誤った指摘の抑え方」、conformity-assessment「審査の指摘の分類と記録の形」、compliance-checking「規則と審査の結果を持つ共通のモデル（OSCAL）」、mechanical-drawing-standards「二つの体系がある要素：ISO GPS と ASME Y14.5」、cad-model-checking「形状の品質：ISO 10303-59、SASIG PDQ、VDA 4955」、cae-standards「V&V の手順の式」、compliance-checking「LLM による適合検査と規則の生成」、cad-model-checking「NIST の PMI の試験」である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "解の証明（クラス 4）と、リスクと証拠の十分さの判断は、$Q_H$ に置く（仮説）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "（docs/sources/standards/process/iso-iec-ieee/README.md）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（docs/waiso/translation.md「発行元ごとに訳す範囲」）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "（generalization.md「分野に依らない部分と、分野のプロファイル」）",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字があっても仮名で書く例として「依る・拠る→よる」が挙げられている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO 7200、ISO 29845、ISO/IEC/IEEE 15288、15289、29148 は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。IEC と IEEE は、記号と略語の表にも本文にも元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "3. IEC、IPC、JIS、ASME の内容を LLM に使うことを、どう扱うか",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。IEC と IPC は、questions.md の表にも generalization.md の「記号と略語」の表にもない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| CAE の式の入手 | V&V 10、20、40 は有料である |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。CAE の元の用語は、記号と略語の表にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathrm{Fmt}_{\\text{PCB}}$ は KiCad のファイルと qmd、",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。qmd の元の用語は示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| mechanical-drawing-standards | 許諾の相手と条件、JISC の閲覧の範囲、",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。JISC の元の用語は、記号と略語の表にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| cad-model-checking | ISO 10303-59 の等号と価格と第 5 版、VDA 4955、SASIG PDQ のしきい値、",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。VDA、SASIG、PDQ の元の用語は、どちらのドキュメントの表にもない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| cae-standards | V&V 10、20、40 の本文、ESQMS と HQC001、AIAA G-077、",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。AIAA と ESQMS の元の用語は示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| | C：A と B に、品質管理の規格（NAFEMS ESQMS、日本計算工学会 HQC001）を足す |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。NAFEMS と ESQMS の元の用語は、どちらの表にもない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "病院の規制では、論理の規則に書き直せた要求の 98 % がクラス 1 と 2 であった（compliance-checking「建築の BIM の自動適合検査」）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。BIM の元の用語は、記号と略語の表にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "17 U.S.C. 105 の扱いは、cad-model-checking「オープンソースのツール」が SFA について示した。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。U.S.C. の元の用語は示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "F1 は、条項ごとに似た例で 0.703、無作為の例で 0.535〜0.606 であった。",
+     "rule": "Ⅱ-4-イ",
+     "basis": "意味がよく知られていない語は、内容を明確にする。F1 が何を測る指標かが説明されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PoLL では、3 モデルの多数決の $\\kappa$ は、3 データセットで GPT-4 単独より高く、",
+     "rule": "Ⅱ-4-イ",
+     "basis": "意味がよく知られていない語は、内容を明確にする。$\\kappa$ が何の一致の指標かが説明されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "\\mathbb{E}_{\\delta}\\bigl[\\, |V^{*}(\\delta) \\cap (\\hat V(\\delta) \\setminus \\hat V'(\\delta))| \\,\\bigr] \\le \\varepsilon_{\\mathrm{rb}}",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。添え字の rb は省略形で、元の語がドキュメントのどこにも示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "C_{\\mathrm{jg}}(f) = \\mathrm{Concat}\\bigl(",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。添え字の jg と ed は省略形で、記号と略語の表にもない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JIS と ASME の条件は、確かめられていない",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "EVIDENT では、LLM の最終判定は本物のバグの 27.5〜45.0 % を外し、証明を求めた構成はバグを全て残した。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "LLM はモデルごとに 3,019〜7,585 W を返し、検査ツールの API は毎回 3,019 W を返した。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PoLL では、3 モデルの多数決の $\\kappa$ は、3 データセットで GPT-4 単独より高く、費用は 7 分の 1 未満であった",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "docs/waiso-auth と src/WAISO-Auth、スキル waiso-auth を足し、docs/waiso と src/WAISO-harness とスキル waiso は PCB として残す",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "強いルール（表題欄）はプログラムで判定を続ける",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "generalization.md「分野に依らない部分と、分野のプロファイル」",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "generalization.md「分野に依らない部分と、分野のプロファイル」",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathcal{R}(\\delta)$ は反論をジャッジが認めた所見の集合である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 7200、ISO 29845、ISO/IEC/IEEE 15288、15289、29148 は、発行元の要旨の上では機械の設計にも当てはまる",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{Fmt}_{\\text{CAD}}$ は STEP AP242 のファイル、2D の図面、解析の報告書、qmd である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "質問は questions.md の番号である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "17065 が求める独立は、評価に関わらない人である",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAD の表題欄は、ISO 7200 のほかの規格で決める",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## 質問と選択肢",
+     "rule": "Ⅲ-2-イ",
+     "basis": "複数の論点があるとき、文書の分量が多いときには、内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 モデルの多数決のほうが、GPT-4 単独より人の判定とよく一致した",
+     "rule": "Ⅰ-1",
+     "basis": "漢字の使用は、「常用漢字表」（平成22年内閣告示第２号）に基づくものとする。（「方」は常用漢字表に音「ホウ」があり、比較の「ほう」は解説の例「東京より京都の方が寒い」のとおり漢字で書く）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$P$、$L$、$H$ は、プログラム、LLM、人間である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（LLM の元の用語は、この文より後の「記号と略語」の表で初めて示される）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathrm{Fmt}_{\\text{CAD}}$ は STEP AP242 などの CAD のファイルと解析の報告書である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（STEP、AP242、CAD の元の用語は、この文より後の「記号と略語」の表で初めて示される）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "所見の形は、17021-1 の所見（要求事項、不適合の記述、客観的証拠、分類）を基にし",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（「17021-1」は規格の番号を縮めた形で、元の規格名 ISO/IEC 17021-1 が文書のどこにも示されていない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "17065 では、評価に関わらなかった人がレビューと決定をする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（「17065」は規格の番号を縮めた形で、元の規格名 ISO/IEC 17065 が文書のどこにも示されていない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$z_q(\\delta)$ は判定の値、$\\mathcal{R}(\\delta)$ は反論を認めた所見の集合で、認める者は「誤った指摘を落とす仕組み」で決める。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "所見の形は、17021-1 の所見（要求事項、不適合の記述、客観的証拠、分類）を基にし、判定した者の種類 $\\eta$ を足す",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの範囲の規則は、プログラムが候補を拾い、LLM か人間が判定する",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$Q^{\\mathrm{maj}}_d$ は、違反が意図した結果を達成する能力に影響する規則の集合である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要件の校正者も、修正案を出さない。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PoLL では、別の系統の 3 モデルの多数決が、GPT-4 単独より人と一致した。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\eta(q) = L$ の規則は、コンテクストに $(s, c)$ だけを置き、水準を知識として扱う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "制約は、前の節の許諾、担当の独立、証拠、記述の式に、次の四つを足したものである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "制約は、前の節の許諾、担当の独立、証拠、記述の式に、次の四つを足したものである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "単発の生成の一致は 0.47、試験で直すと 0.85",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO の今の実装の行き先",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "解析の報告書の記録と数値の規則は、$Q_P$ に入る",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "形状の品質の規格の等号",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "機械製図と GPS の ISO 20 本と、ISO 10303-59 の規則を失う",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO で既に訳した ISO と ISO/IEC/IEEE の 5 本の訳文と、そこから作った規則を、どう扱うか",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAD の形状の品質のしきい値 $\\theta_q$ を、どこから取るか",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP の重心の相対の許容差は、産業の例で 0.1 % である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### WAISO の今の実装の行き先",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。要件の一般化のファイルに、今の実装のファイルをどこへ移すかという別の主題の節がある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 調査で確かめる点",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。要件の一般化のファイルに、これから調べる点の一覧という別の主題の節がある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 記号と略語",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。文書全体に使う記号と略語の表が、「一般化した問題」の小見出しとして置かれていて、階層が中身と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 調査結果どうしのトレードオフ",
+     "rule": "Ⅲ-2-カ",
+     "basis": "見出しを目立たせるよう工夫する。この見出しは、前の表の最後の行のすぐ次の行にあり、間に空行がないので、表と区切られず目立たない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "制約は、前の節の許諾、担当の独立、証拠、記述の式に、次の四つを足したものである。",
+     "rule": "Ⅲ-4-カ",
+     "basis": "「下記」「別記」等を適切に活用する。指している許諾、担当の独立、証拠、記述の式は、直前の節ではなく「コンテクストの組立て」「評価、レビュー、決定の担当」「一般化した問題」の別々の節にあるので、「前の節」ではどこを指すのかが合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": "### WAISO の今の実装の行き先",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。要件の一般化のファイルに、今の実装のファイルをどこへ移すかという別の主題の節がある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-23"
+   },
+   "reason": "この節は、要件の一般化の一部である。一般化の主題は、Auth が分野によらずに持つものと、分野のプロファイルが持つものを分けることで、今の WAISO の要素がどちらに入るかは、その分け方を WAISO に当てはめた結果である。メインエージェントの指示も、generalization.md に「WAISO の今の実装（docs/waiso/formalization.md の記号）のどれが Auth に移り、どれが WAISO-for-PCB に残るかを書く」と求めている。節は「分野によらない部分と、分野のプロファイル」の下の小見出しで、主題は一つのままである。",
+   "decision": "認める",
+   "judge_reason": "この節（今の見出しは「今の WAISO を分ける先」）は「分野によらない部分と、分野のプロファイル」の下で、Auth が持つ要素とΠ_d が持つ要素の分け方を今の WAISO に当てはめたものであり、ファイルの「変数、目的、制約」も「ディレクトリーとスキルの分け方」を決める変数Θに含めているので、要件の一般化という一つの主題の中にあり、G-1 の違反ではない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "## 調査で確かめる点",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。要件の一般化のファイルに、これから調べる点の一覧という別の主題の節がある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-24"
+   },
+   "reason": "手本の docs/waiso/generalization.md と同じ構成で、一般化に使った調査の残りの点を最後に置いている。メインエージェントの指示は「調査を続ければ答えが出る点は、generalization.md の最後の節に残す」と明示している。questions.md の「入れなかった質問」はこの節を参照するので、別のファイルに移すと、二つのファイルの分担が指示と合わなくなる。",
+   "decision": "認める",
+   "judge_reason": "「調査で確かめる点」は、一般化に使った調査のうちまだ確かめていない点を挙げる節で、一般化の根拠の範囲を示すので同じ主題の中にあり、対象の questions.md「入れなかった質問」もこの節を一覧の置き場として参照しているため、別の主題とする指摘は当たらない。"
+  }
+ ]
+}

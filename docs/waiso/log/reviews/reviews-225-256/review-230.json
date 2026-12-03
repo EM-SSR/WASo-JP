@@ -1,0 +1,67 @@
+{
+ "review": 230,
+ "owner": "和訳-8",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/toc.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.2.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.4.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.5.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/3.6.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-2/README.md"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 3864-2 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 3864-2 目次」であるが、ファイルの見出しは「2 回目のレビューの結果の報告」「レビューの方法の経緯」「新しい方法の提案」で、標題と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "pagetitle: \"ISO 3864-2 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 3864-2 目次」であるが、ファイルの見出しは「2 回目のレビューの結果の報告」「レビューの方法の経緯」「新しい方法の提案」で、標題と呼応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-1"
+   },
+   "reason": "指摘が挙げる見出し「2 回目のレビューの結果の報告」「レビューの方法の経緯」「新しい方法の提案」は、訳文のファイル docs/md-ref/WAISO-JP/symbols/iso-3864-2/toc.qmd にない。ファイルは pagetitle、ID のコメント、目次の箇条だけで、見出しは一つもない。pagetitle「ISO 3864-2 目次」は、ファイルの中身（目次）と呼応している。レビュー 227 の同じ指摘 2-2 と 3-6 への反論も認められた。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には見出しが一つもなく、指摘が挙げる三つの見出しは対象にないため、標題「ISO 3864-2 目次」と見出しが呼応しないという Ⅲ-2-オ の指摘は成り立たない。"
+  }
+ ]
+}

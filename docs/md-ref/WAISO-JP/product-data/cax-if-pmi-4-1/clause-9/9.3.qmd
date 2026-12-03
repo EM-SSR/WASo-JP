@@ -1,0 +1,187 @@
+---
+pagetitle: "CAx-IF PMI 4.1 9.3 アノテーションとほかの要素のリンク"
+---
+
+<!-- id: 9.3 | standard: CAx-IF PMI 4.1 | kind: body | words: 1385 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2536–2728 -->
+
+### 9.3 アノテーションとほかの要素のリンク
+
+アノテーションは、それだけでも既に、モデルを利用する人に価値のある多くの情報を与える。それでも、アノテーションを文脈の中に置くと、つまりファイルの中のほかの要素とリンクすると、その有用性を大きく高められる。
+
+関心のある「対象」は、次の四つである。
+
+\1. PMI の表示と表現のリンク（上の箇条 7.2.5 を参照）。
+
+\2. アノテーションと形状のリンク（「クロスハイライト」）。
+
+\3. アノテーションとほかのアノテーションのリンク（グループ化）。
+
+\4. アノテーションと構成部品のインスタンスのリンク（アセンブリーの PMI）。
+
+#### 9.3.1 アノテーションと形状のリンク（「クロスハイライト」）
+
+3D アノテーション一般と、特に PMI の要素は、通常、形状、つまり幾何形状の特定の部分にリンクする。ユーザーは、通常、次の動作でこのリンクを知る。モデルの面か辺を選ぶ（強調表示する）と、関連付けた全てのアノテーションも強調表示される。逆に、アノテーションを選ぶと、関連付けた面か辺が強調表示される。この機能を「クロスハイライト」と呼ぶ。
+
+アノテーションが関係する形状の部分を定めるには、まず、対応する幾何要素を識別しなければならないとされている。下の図 89 の例では、この幾何要素は advanced_face である。この advanced_face は、幾何形状を定める advanced_brep_shape_representation に、要素の連鎖を通してリンクしている。次に、その面を参照するための shape_aspect を定める。shape_aspect と advanced_face の間のリンクは、geometric_item_specific_usage の型のエンティティーで作る。
+
+**図 89：形状の関係する部分の識別**
+
+**Part 21 の例** `#15=PRODUCT_DEFINITION_SHAPE('','',#14);`
+
+`#21=(GEOMETRIC_REPRESENTATION_CONTEXT(3)GLOBAL_UNCERTAINTY_ASSIGNED _CONTEXT((#20))GLOBAL_UNIT_ASSIGNED_CONTEXT((#16,#17,#19))REPRESENT ATION_CONTEXT('',''));`
+
+`#24=ADVANCED_BREP_SHAPE_REPRESENTATION('NONE',(#26),#21);`
+
+`#25=SHAPE_DEFINITION_REPRESENTATION(#15,#24);`
+
+`#26=MANIFOLD_SOLID_BREP('PartBody',#35);`
+
+`#35=CLOSED_SHELL('Closed Shell',(#75,#124,#136,#180,#211,#266, #290,#350,#410,#432,#439,#461,#468,#492,#509,#526,#543));`
+
+`#350=ADVANCED_FACE('PartBody',(#313,#331,#349),#295,.T.);`
+
+`#1180=SHAPE_ASPECT('','GDT',#15,.F.);`
+
+`#1181=GEOMETRIC_ITEM_SPECIFIC_USAGE('','GDT',#1180,#24,#350);`
+
+次の段階では、アノテーションの draughting_callout を、識別した形状にリンクする。これには draughting_model_item_association を使う。このエンティティーは、「全体の」draughting_model と、識別した項目を参照する。また、上で定めた shape_aspect も参照する。この shape_aspect は、アノテーションが関係する形状の部分に関係する。
+
+なお、draughting_callout と advanced_face の関係は、n:m になることがある。一つのアノテーションが二つ以上の面をクロスハイライトすることがあり、逆に、同じ面に二つ以上のアノテーションがリンクしていることがあるからである。共通の shape_aspect の役割は、送り手のシステムにあるのと同じクロスハイライトを、受け手のシステムのユーザーに見せることだけである。
+
+下の図 90 は、形状の関係する部分を識別し、アノテーションをそれにリンクする完全な構造を示す。図 90 は、リンクの経路の全体を強調している。
+
+**図 90：アノテーションと形状の関連付け** **Part 21 の例**
+
+`#566=DRAUGHTING_MODEL('',(#572,#887),#21); #572=ANNOTATION_PLANE('Front View.1',(#573),#571,(#580,#613)); #580=DRAUGHTING_CALLOUT('Simple Datum.1',(#581)); #581=ANNOTATION_CURVE_OCCURRENCE('Simple Datum.1',(#582),#577); #1180=SHAPE_ASPECT('','GDT',#15,.F.); #1182=DRAUGHTING_MODEL_ITEM_ASSOCIATION('','',#1180,#566,#580);`
+
+#### 9.3.2 アノテーションと部品の全体のリンク（「クロスハイライト」）
+
+基本の考え方は、上で記述した、アノテーションを対象の形状にリンクする方法と同じである。ただし、ここでは、PMI の要素を部品の全体に適用する使用の場面を扱う。これは、箇条 6.3 で記述した、意味を持つ表現の水準での「全面」の考え方に当たる。
+
+この場合、draughting_model_item_association は、draughting_callout を、shape_aspect でなく product_definition_shape と直接リンクする。
+
+**図 91：アノテーションと部品の全体の関連付け**
+
+**Part 21 の例** `#15=PRODUCT_DEFINITION_SHAPE('','',#14); #21=(GEOMETRIC_REPRESENTATION_CONTEXT(3)GLOBAL_UNCERTAINTY_ASSIGNED _CONTEXT((#20))GLOBAL_UNIT_ASSIGNED_CONTEXT((#16,#17,#19))REPRESENT ATION_CONTEXT('','')); #24=ADVANCED_BREP_SHAPE_REPRESENTATION('NONE',(#26),#21); #25=SHAPE_DEFINITION_REPRESENTATION(#15,#24); #566=DRAUGHTING_MODEL('',(#572,#580),#21); #572=ANNOTATION_PLANE('Front View.1',(#573),#571,(#580,#613)); #580=DRAUGHTING_CALLOUT('Simple Datum.1',(#581)); #1185=DRAUGHTING_MODEL_ITEM_ASSOCIATION('','',#15,#566,#580);`
+
+#### 9.3.3 アノテーションとほかのアノテーションのリンク
+
+**9.3.3.1 draughting_callout_relationship を使ったグループ化** アノテーション同士を関係付けると有用なシナリオがある。例えば、上で記述した「クロスハイライト」の機能では、データムの参照を表示するアノテーションを、データムを表示するアノテーションとリンクできなければならない。前に何度か述べたとおり、draughting_callout は、実装の方法に関係なく、どのアノテーションについても「アンカー」のエンティティーである。そのため、このリンクには draughting_callout_relationship を使う。
+
+**図 92：アノテーションとほかのアノテーションのリンク** なお、draughting_callout_relationship で作ったリンクは、二つのアノテーションが互いに関係することだけを示し、ほかの（意味的な）意味を持たない。そのため、クロスハイライトでは、二つのアノテーションの一方を選ぶと、もう一方も強調表示しなければならない。この関係は、それ以上の効果を持ってはならない。例えば、ビューの中で、リンクしたアノテーションを表示するかどうかにも影響してはならない。
+
+**9.3.3.2 アノテーション平面を使ったグループ化** 上の箇条 9.1 で記述したとおり、図形による表示の各アノテーションは、一つの annotation_plane と結び付く。この関係の主な目的は、アノテーションの位置と向きの情報を与えることである。CAx のシステムの一部は、同じ annotation_plane で定めたアノテーションのエンティティーを、データをグループ化する手段とも解釈する。その結果、次の規約を置く。annotation_plane が draughting_model の項目の集合に含まれるときは、annotation_plane の要素の集合に含まれる全ての要素も、その draughting_model に含まれる（見える）。draughting_callout をグループ化するための annotation_plane の使用を、下の図 93 に示す。これは、モデルの全体の定義（9.2 を参照）か、保存ビューの定義（9.4.2 を参照）に適している。
+
+**図 93：annotation_plane を使った、draughting_callout の一部のグループ化**
+
+#### 9.3.4 アノテーションと構成部品のインスタンスのリンク（アセンブリーの PMI）
+
+この推奨手順で記述した全ての PMI の要素と、それらをモデルに適用する方法は、単一の部品を前提にしている。しかし、考え方の多くがアセンブリーの文脈でも適用できることは明らかである。寸法は、一つの部品の二つの面の間だけでなく、同じように、二つの違う部品（又は部品のインスタンス）の二つの面の間にも定めることが可能である。この寸法は、アセンブリーの中での部品の正確な配置を定める。
+
+このことは、実装に追加の課題をもたらす。アノテーションと幾何要素の間の関係に、経路の指定を加えなければならないからである。この経路は、アセンブリーの PMI の文脈を定める相対的なルートノードから始まり、対象の構成部品のインスタンスで終わる。
+
+これには、component_path_shape_aspect（CPSA）のエンティティーを使う。CPSA は shape_aspect の下位の型で、追加の属性を二つ持つ。
+
+- component_shape_aspect は、構成部品の上の対象の形状を識別する shape_aspect を指す。
+
+- location は、multi_level_reference_designator（MLRD）のインスタンスを指す。MLRD は assembly_component_usage の下位の型である。MLRD は、next_assembly_usage_occurrence（NAUO）の中間のインスタンスを全て並べることで、相対的なルートノードから対象の構成部品のインスタンスまでの経路を識別する。
+
+CPSA と MLRD の二つのエンティティーの組合せ方には、次の四つの規則がある。
+
+- MLRD のルートノードは、MLRD.location のリストの最初の NAUO が relating_product_definition として参照する product_definition と定める。
+
+- MLRD のリーフノードは、MLRD.location のリストの最後の NAUO が related_product_definition として参照する product_definition と定める。
+
+- CPSA そのものは、ルートノードの文脈で定めなければならないとされている。
+
+- CPSA.component_shape_aspect が参照する shape_aspect は、リーフノードの文脈で定めなければならないとされている。
+
+これによって、図 94 に示すとおり、同じ部品の二つの違うインスタンスで、同じ面の二つの出現の間に寸法を定めることが可能になる。
+
+**図 94：AS1 に基づくアセンブリーの PMI の図**
+
+下の図 95 に示す構造も、AS1 の例に基づく。この構造は、アセンブリーの中でアノテーションを対象の形状にリンクする方法を示す。上の箇条 9.3.1 の図 90 で記述した単一の部品のシナリオと比べると、CPSA が、draughting_model_item_association と、部品の水準で定めた shape_aspect の間に入ることが分かる。また、MLRD が、ルートからリーフまでの曖昧さのない経路をどう定めるかも分かる。
+
+なお、図 95 は単純にした図で、関わる全てのエンティティーのインスタンスを示してはいない。読みやすくするために、最も関係するエンティティーと属性だけを示している。
+
+**図 95：アセンブリーにある構成部品のインスタンスとアノテーションのリンク**
+
+ここで記述した方法は、全ての情報（アセンブリーの構造、形状、PMI）が一つの STEP のファイルに入っているシナリオを扱う。新しい二つのエンティティーの型 CPSA と MLRD は、外部の要素の参照のシナリオにも対応するように特に設計されている。このシナリオでは、情報が幾つかのファイルに分かれている。外部の参照を扱う CAx-IF の推奨手順は、将来のバージョンで、このシナリオを詳しく扱う予定である。
+
+**Part 21 の例**
+
+`/* Root Node: AS1 */`
+
+`#41=PRODUCT('as1','as1',' ',(#11));`
+
+`#46=PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE('`
+
+`','`
+
+`',#41,.NOT_KNOWN.);`
+
+`#51=PRODUCT_DEFINITION('design',' ',#46,#16);`
+
+`#111=PRODUCT_DEFINITION_SHAPE(' ',' ',#51);`
+
+`/* L-Bracket Assembly */`
+
+`#831=PRODUCT('l-bracket-assembly','l-bracket-assembly',' ',(#11));`
+
+`#836=PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE('`
+
+`','`
+
+`',#831,.NOT_KNOWN.);`
+
+`#841=PRODUCT_DEFINITION('design',' ',#836,#16);`
+
+`/* Leaf Node: L-Bracket */`
+
+`#1486=PRODUCT('L-BRACKET','L-BRACKET',' ',(#11));`
+
+`#1491=PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE('`
+
+`','`
+
+`',#1486,.NOT_KNOWN.);`
+
+`#1496=PRODUCT_DEFINITION('design',' ',#1491,#16);`
+
+`/* Shape Aspect for Face on L-Bracket */`
+
+`#1501=SHAPE_ASPECT(' ',$,#1557,.T.);`
+
+`#1557=PRODUCT_DEFINITION_SHAPE(' ',' ',#1496);`
+
+`#1592=GEOMETRIC_ITEM_SPECIFIC_USAGE(' ',$,#1501,#1612,#4362);`
+
+`#1612=ADVANCED_BREP_SHAPE_REPRESENTATION('L-BRACKET',(#4012),#92);`
+
+`#1617=SHAPE_DEFINITION_REPRESENTATION(#1557,#1612);`
+
+`/* NAUO for L-Bracket in L-Bracket Assembly */`
+
+`#1621=NEXT_ASSEMBLY_USAGE_OCCURRENCE('L-BRACKET_1',' BRACKET_1',#841,#1496,' ');`
+
+`','L-`
+
+`/* NAUO for L-Bracket Assembly in AS1 */`
+
+`#1771=NEXT_ASSEMBLY_USAGE_OCCURRENCE('l-bracket-assembly_1',' ','lbracket-assembly_1',#51,#841,' ');`
+
+`/* Linking Annotation to Face on Instance of L-Bracket in AS1 */`
+
+`#2366=(CHARACTERIZED_OBJECT(*,*)CHARACTERIZED_REPRESENTATION()DRAUG HTING_MODEL()REPRESENTATION('',(#3266),#2016));`
+
+`#3231=ANNOTATION_CURVE_OCCURRENCE('Dimension.1',(#3226),#3221);`
+
+`#3271=MULTI_LEVEL_REFERENCE_DESIGNATOR('Dimension.1',' ','Dimension.1',*,*,' ',(#1771,#1621));`
+
+`#3277=DRAUGHTING_MODEL_ITEM_ASSOCIATION('Dimension.1',$,#3281,#2366 ,#3231);`
+
+`#3281=COMPONENT_PATH_SHAPE_ASPECT('Dimension.1',$,#111,.T.,#3271,#1 501);`
+
+`/* Face on L-Bracket */`
+
+`#4362=ADVANCED_FACE('',(#267,#357),#117,.T.);`

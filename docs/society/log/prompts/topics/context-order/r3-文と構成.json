@@ -1,0 +1,47 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/context-order",
+      "quote": "コンテクストの連結についての調査の指示",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/担当する要件",
+      "quote": "調査では、この要件を「コンテクストに置く情報の順序と強調が、大規模言語モデル（LLM）の出力をどう変えるか」という問題に一般化する。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+      "quote": "資料と指示のどちらを前に置くかを元のドキュメントで確かめ、この記述と上の順序が両立する条件を調べる。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+      "quote": "この記述と上の順序が両立する条件を調べる",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+      "quote": "元のドキュメントで確かめ",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/強調と強弱",
+      "quote": "強い言い回しで強調した指示を、モデルが対象外の場面に当てはめた例を集める。",
+      "rule": "Ⅲ-3-ス",
+      "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+      "severity": "Minor"
+    }
+  ]
+}

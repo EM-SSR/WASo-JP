@@ -1,0 +1,10 @@
+cabal-version: 3.0
+name:          liquid
+version:       0.1.0
+
+library
+  exposed-modules:  Bounded
+  hs-source-dirs:   src
+  build-depends:    base, liquidhaskell
+  ghc-options:      -fplugin=LiquidHaskell
+  default-language: Haskell2010

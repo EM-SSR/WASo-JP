@@ -1,0 +1,99 @@
+---
+title: 穴付きの板のレビューの計画
+legal_owner: WASo-JP
+identification_number: PLATE-REVP
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）のレビューの計画（成果物 REVP）である。SRR、PDR、CDR の 3 個のレビューで、決めること、入力、通る条件、出席する役割を定める。成果物の表は、REVP に PDR で Updated を求め、CDR では新しい成熟度を求めない。この版 A は、PDR の Updated の版として出し、CDR でもこの版を使う。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| docs/waiso-auth/cad/process.md | CAD の工程と成果物の表 | 各レビューで決めることと成熟度 |
+| docs/waiso-auth/formalization/review.md | 判定の値と、レビューを通る条件 | 通る条件の式 |
+| PLATE-SDP | 穴付きの板の開発の計画 | 成果物のパス |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| SRR、PDR、CDR | システム要求レビュー、基本設計レビュー、詳細設計レビュー |
+| FDA | 米国食品医薬品局（Food and Drug Administration） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface） |
+| API | プログラムから管理システムを呼ぶ口（Application Programming Interface） |
+| SYRS ほかの英大文字の記号 | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 各レビューで決めること
+
+| レビュー | 決めること |
+|---|---|
+| SRR | 要求仕様、開発の計画、レビューの計画、ドキュメントの一覧を固定する。解析の報告書では、FDA 2023 の手順 1〜3 を終える |
+| PDR | 板の構造、検証の方法を決める。3D モデル、2D 図面、部品表、格子の案を出す。解析の報告書では、手順 4〜6 を終える |
+| CDR | 3D モデル、2D 図面、部品表、解析の結果を固定し、試作に進めるかを決める。解析の報告書では、手順 7〜9 を終える |
+
+# 各レビューの入力
+
+各レビューの入力は、docs/waiso-auth/cad/process.md の成果物の表で、そのレビューまでに成熟度を求める行の成果物である。パスは、開発の計画（PLATE-SDP）の「工程と成果物」の表にある。
+
+# 通る条件
+
+CAD の分野のレビュー $k$ は、次の条件で通る（docs/waiso-auth/formalization/review.md の「レビューを通る条件」）。
+
+```math
+\mathrm{pass}_{\mathrm{CAD}}(k) \iff \forall \delta \in \Delta_{\mathrm{CAD}} :\ \mu^{*}(\delta, k) \text{ がある} \Rightarrow
+\bigl(\sigma(\delta) = \text{承認} \land \hat\mu(\delta) \ge \mu^{*}(\delta, k) \land \mathrm{submit}(\delta) \land \hat\nu(\delta) \ge \nu(\delta, k)\bigr) \lor \sigma(\delta) = \text{除外}
+```
+
+解析の報告書（ANA）の $\nu(\text{ANA}, k)$ は、SRR で 3、PDR で 6、CDR で 9 である。報告書の YAML の欄 steps は、手順 1〜9 を持つので、$\hat\nu = 9$ である。
+
+レビューを通るかは、管理システムの API の /api/waiso-auth/gates?root=examples/waiso-auth/cad の passed で確かめる。
+
+# 出席する役割
+
+| 役割 | すること |
+|---|---|
+| 人間 | 成果物を読み、承認するかを決める。注意の所見と、人の確認の所見の判定の値を決める |
+| ライター | 成果物と審査の結果を説明する |
+| メインエージェント | レビューの結果を記録し、次の作業を頼む |
+
+# 日程
+
+| レビュー | 日付 |
+|---|---|
+| SRR、PDR、CDR | 成果物は 2026-11-24 にそろえた。人間が承認する日に行う |
+
+# 資源
+
+管理 GUI（ブラウザーで開く管理の画面）と、成果物のファイルを開く FreeCAD 1.1.4 を使う。
+
+# 責任
+
+成果物を承認する責任は、人間にある。ライターは、成果物を「レビュー中」にするまでを受け持つ。
+
+# リスク
+
+| リスク | 影響 | 対策 |
+|---|---|---|
+| 承認の後に成果物のファイルが変わる | 成果物が「要更新」になり、レビューを通らない | 承認の後は、変更の要求を出してから変える |
+| 人の確認の所見が残る | 注意の所見は提出を止めないが、人間の判断が要る | レビューの前に、人の確認の一覧を README.md に書く |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。SRR、PDR、CDR に出す | 例の作成-2 |

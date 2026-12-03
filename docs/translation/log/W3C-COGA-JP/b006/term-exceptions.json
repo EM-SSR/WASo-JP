@@ -1,0 +1,38 @@
+[
+ {
+  "en": "help",
+  "ja": "助け、助かる、役立つ、手伝ってもらう",
+  "unit": "*",
+  "reason": "ペルソナの help は全て動詞か、人の助けの意味（get help、with the help of、look for help）である。用語集の注記どおり「助ける」「役立つ」の系統で訳した。機能としての help は出てこない。"
+ },
+ {
+  "en": "control",
+  "ja": "操作する",
+  "unit": "personas/kwame",
+  "reason": "control his computer using speech commands は、音声でコンピューターを操作する意味の動詞で、画面の部品としてのコントロールではない。"
+ },
+ {
+  "en": "form",
+  "ja": "何らかの",
+  "unit": "personas/maria",
+  "reason": "some form of mistake は「何らかのミス」の意味で、入力欄のフォームではない（用語集の注記）。"
+ },
+ {
+  "en": "clear",
+  "ja": "はっきりした、明快な、くっきり",
+  "unit": "personas/sam",
+  "reason": "理解の明晰さ（his understanding is not always as clear）、図形の縁の見え方（edges ... appear as clear）、言葉の明快さを表す。文脈に合わせて訳し分けた。"
+ },
+ {
+  "en": "action",
+  "ja": "操作",
+  "unit": "personas/sam",
+  "reason": "complete the action は、フォームの入力を終える行為を指す一般の語なので、文脈に合わせて訳した。"
+ },
+ {
+  "en": "process",
+  "ja": "手間、処理する",
+  "unit": "personas/tal",
+  "reason": "the process makes it even harder は、OCR で読み取るまでの一連の手間の意味で、auditory processing skills は聴覚情報を処理する力である。どちらも用語としてのプロセスではない。"
+ }
+]

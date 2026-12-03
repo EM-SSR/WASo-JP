@@ -1,0 +1,54 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "glossary/intro",
+      "quote": "W3C の Cognitive and Learning Disabilities Accessibility Task Force が作った文書",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/undo",
+      "quote": "OS やアプリケーションのメニューで使われている語を当てた。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/api",
+      "quote": "英字で書くのが普通の語なので、英字のまま書く。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/related-user-story",
+      "quote": "「Related User Story: …」の形をとる。",
+      "rule": "Ⅰ-5-(2)-イ",
+      "basis": "これらの用い方について特に定めはないが慣用に倣い、文書内での用法を統一するとともに、むやみに多用しない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/related-user-story",
+      "quote": "の形をとる。",
+      "rule": "Ⅰ-1",
+      "basis": "書き表そうとする語に使える漢字とその音訓が常用漢字表にある場合には、その漢字を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/autistic",
+      "quote": "<br>・autism spectrum disorder：自閉スペクトラム症<br>・ASD：自閉スペクトラム症（ASD）",
+      "rule": "Ⅰ-5-(2)-ウ",
+      "basis": "箇条書や見出しの冒頭に置く様々な符号（・、○、●、◎、◇、◆、□、■ 等）の用い方についても特に定めはないが、文書内での用法を統一し、読み手に意図が伝わるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/page",
+      "quote": "page は 219 回出る。そのうち web page は 27 回である。",
+      "rule": "Ⅰ-4-エ",
+      "basis": "その際、全角と半角が混在すると、印刷文字（フォント）の選択によっては、不ぞろいや不自然な空白などが生じ、読み取りにくくなる場合があることに留意する。",
+      "severity": "Minor"
+    }
+  ]
+}

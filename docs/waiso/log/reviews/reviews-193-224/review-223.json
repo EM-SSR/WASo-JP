@@ -1,0 +1,398 @@
+{
+ "review": 223,
+ "owner": "和訳-5",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-47.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-48.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-49.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-50.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-51.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-52.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-53.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-54.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-55.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-56.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/article-3-57.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "テストは、適切な場合は、実環境の条件で行う。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文の where appropriate in real-world conditions は develop, train, validate and test の全てに掛かるが、訳文はテストだけに限っている。原文の for a limited time under regulatory supervision も、機会を与えることではなく開発などの活動に掛かる。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "地理と人口と時間の範囲",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（population scope は対象になる人の範囲を指すが、「人口」は人の数を表す語なので、意味がずれる。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "EU の機関、専門機関、事務所及び団体が使用開始するか使う AI システムについては、この規則が国の所管当局又は市場監視当局を参照する箇所は、欧州データ保護監察官を参照するものと解釈するものとする。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "地理と人口と時間の範囲",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テストは、適切な場合は、実環境の条件で行う。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI の機会とリスク、及び AI によって生じる可能性のある危害を認識するためのものでもある。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "その際には、この規則の文脈でのそれぞれの権利と義務を考慮する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "実験室その他の模擬の環境の外の実環境の条件で行うもの",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "地理と人口と時間の範囲",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文の population scope は、テストの対象にする人の範囲を指す。「人口」は人の数を表す語で、意味が変わる。用語集 eu-ai-act.md の real-world testing plan の行の注記は「地理と人と時間の範囲」と書く。）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。（訳文のファイルは docs/ から 7 階層の深さに置かれている。）",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "実環境の条件でのテストの、目的、方法論、地理、対象となる人及び時間の範囲、監視、組織及び実施を記述したドキュメントをいう。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "実環境の条件でのテストの、目的、方法論、地理、対象となる人及び時間の範囲、監視、組織及び実施を記述したドキュメントをいう。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "サンドボックスの中の活動の、目的、条件、期間、方法論及び要件を記述したドキュメントをいう。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "EU の機関、専門機関、事務所及び団体が使用開始するか使う AI システムについては、次のとおりとする。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文に「次のとおりとする」に当たる語句はなく、文を分けたことで、後の文の読替えが EU の機関の AI システムに限られることが読み取りにくくなっている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| article-3-58.qmd | (58) 被験者 |",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。README の一覧は article-3-58.qmd〜article-3-68.qmd を載せるが、ディレクトリーにはこれらのファイルがなく、一覧と実際のファイルが一致しない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「AI リテラシー」とは、技能、知識及び理解で、提供者、導入者及び影響を受ける者が、この規則の文脈でのそれぞれの権利と義務を考慮して、次の二つを行えるようにするものをいう。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規則の国の所管当局又は市場監視当局への参照を",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "欧州委員会を参照するものと解釈するものとする",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "慎重になったり、念を入れたりしようとすると回りくどい言葉遣いになりがちである。必要のない言葉は削り、すっきりとした表現にする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "これらの活動は、規制の監督の下で、限られた期間に行い、適切な場合は実環境の条件で行う。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "強調したい言葉であってもむやみに繰り返さない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "EU の機関、専門機関、事務所及び団体が使用開始するか使う AI システムについては、この規則の中で国の所管当局又は市場監視当局と書いた箇所は、欧州データ保護監察官と読み替えるものとする。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "目的、方法論、範囲（地理、対象となる人及び時間）、監視、組織及び実施",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "目的、条件、期間、方法論及び要件",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "提供者、導入者及び影響を受ける者が持つ、技能、知識及び理解をいう。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は skills, knowledge and understanding that allow providers, deployers and affected persons … で、それらの者を可能にする技能などと定義しており、それらの者が「持つ」とは書いていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "意図した目的のための AI システムの一時的なテスト",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。原文の for its intended purpose は testing に係るが、訳文では「意図した目的のための」が「AI システム」にも「テスト」にも係ると読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "EU 法の下の義務の侵害",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。（訳文のファイルは docs/ から 7 階層の深さに置かれている。）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-10"
+   },
+   "reason": "このディレクトリーの階層は、WAISO の和訳の手順（docs/waiso/translation.md）が決めた配置に従う。訳文は docs/md-ref/WAISO-JP/{群}/{規格}/ に置き、規格の直下の要素が 32 個を超えるときは、構造の規則 D-2 に従ってサブディレクトリーに分ける。第 3 条のユニットは 70 個あり、1 個のディレクトリーに入らないので、メインエージェントの指示のとおり article-3/ の下を号の番号の範囲で分けた。階層を浅くすると、1 個のディレクトリーの要素が 32 個を超え、D-2 に反する。同じ配置の points-24-46/ への同じ指摘（レビュー 219 の 4-4、反論 2334）は認められた。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで上限を定めておらず、この配置は和訳の手順（docs/waiso/translation.md）が決めた {群}/{規格}/ の置き場所と、規格の直下が 32 個を超えたときに分けることを求める D-2 に従った結果であるため、指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "| article-3-58.qmd | (58) 被験者 |",
+    "rule": "基-1-(1)-ア",
+    "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。README の一覧は article-3-58.qmd〜article-3-68.qmd を載せるが、ディレクトリーにはこれらのファイルがなく、一覧と実際のファイルが一致しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-5"
+   },
+   "reason": "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/ には、article-3-58.qmd から article-3-68.qmd までの 11 個のファイルが実際にある。ディレクトリーの中身は README.md と article-3-47.qmd〜article-3-68.qmd の 22 個の訳文で、README の一覧と一致する。このレビューの回に渡したのは (47)〜(57) の訳文だけで、(58)〜(68) は次の回のレビューで渡すので、エディターから見えなかったものと考える。",
+   "decision": "認める",
+   "judge_reason": "指摘はレビューで渡された (47)〜(57) の訳文だけを見て、(58)〜(68) のファイルがないと判断したが、ディレクトリー名 points-47-68 と README の範囲はどちらも (47)〜(68) を示しており、(58)〜(68) は次の回に渡すというライターの説明に無理がないので、一覧と実際のファイルが一致しないことを根拠にした基-1-(1)-ア の指摘は成り立たない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "実環境の条件でのテストの、目的、方法論、地理、対象となる人及び時間の範囲、監視、組織及び実施を記述したドキュメントをいう。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-2"
+   },
+   "reason": "原文の第 3 条 (53) は、計画が記述する事項を一つの文に並べた 1 個の箇条で、入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。並べた事項は短い名詞で、範囲の内訳は 2-1 を受けて括弧にまとめたので、6 個の事項（目的、方法論、範囲、監視、組織、実施）を読点と「及び」で区別できる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。同じ理由の反論 2326、2329、2331、2333（第 3 条 (37)）は認められた。",
+   "decision": "認める",
+   "judge_reason": "今の訳文は範囲の内訳を括弧にまとめ、短い名詞の 6 事項を読点と「及び」で区別していて、Ⅲ-3-ウ の解説が許す「箇条書を利用するなどして分かりやすく示す」に当たり、1 文の原文の箇条を入れ子の箇条書に変えなくてもよいので、指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "サンドボックスの中の活動の、目的、条件、期間、方法論及び要件を記述したドキュメントをいう。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-3"
+   },
+   "reason": "原文の第 3 条 (54) は、サンドボックス計画が記述する事項を一つの文に並べた 1 個の箇条で、入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。並べた 5 個の事項（目的、条件、期間、方法論、要件）は短い名詞で、読点と「及び」で区別できる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。同じ理由の反論 2326、2329、2331、2333（第 3 条 (37)）は認められた。",
+   "decision": "認める",
+   "judge_reason": "原文の (54) は 1 個の箇条の中の一文なので、入れ子の箇条書にすると原文の形が変わり（基-2-(1)-ウ）、短い名詞 5 個は読点と「及び」で区別できるうえ、Ⅲ-3-ウ の解説も「箇条書を利用するなどして」とほかの示し方を許しているため、指摘は当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "目的、方法論、範囲（地理、対象となる人及び時間）、監視、組織及び実施",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "4-4"
+   },
+   "reason": "2 回目の指摘 2-2 と同じ箇所の同じ指摘で、反論 2343 は認められた。原文の第 3 条 (53) は、計画が記述する事項を一つの文に並べた 1 個の箇条で、入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。並べた 6 個の事項は短い名詞で、範囲の内訳を括弧にまとめたので、読点と「及び」で区別できる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、箇条書以外の示し方も許しているので、反論を認める。(53) は原文の一文の定義を和訳したもので、短い名詞を読点と「及び」で並べ、範囲の内訳を括弧にまとめて分かりやすく示しており、入れ子の箇条書にすると原文の形が変わる。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "目的、条件、期間、方法論及び要件",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "4-5"
+   },
+   "reason": "2 回目の指摘 2-3 と同じ箇所の同じ指摘で、反論 2344 は認められた。原文の第 3 条 (54) は、サンドボックス計画が記述する事項を一つの文に並べた 1 個の箇条で、入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。並べた 5 個の事項は短い名詞で、読点と「及び」で区別できる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。",
+   "decision": "認める",
+   "judge_reason": "原文の第 3 条 (54) は五つの事項を一文に並べた 1 個の号で、箇条書に変えると原文の形が変わるため（基-2-(1)-ウ）、また Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書いてほかの示し方も許しており、短い名詞を読点と「及び」で区別した今の訳文で足りるため、反論を認める。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-47-68/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-9"
+   },
+   "reason": "1 回目の指摘 1-10 と同じ箇所の同じ指摘で、反論 2337 は認められた。この階層は、WAISO の和訳の手順（docs/waiso/translation.md）が決めた置き場所 {群}/{規格}/ と、1 個のディレクトリーの要素を 32 個以下にする構造の規則 D-2 に従った結果である。第 3 条のユニットは 70 個あり、メインエージェントの指示のとおり article-3/ の下を号の番号の範囲で分けた。G-3 は 2 階層を基準とするだけで、上限を定めていない。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで上限を定めておらず、この階層は和訳の手順が決めた置き場所 {群}/{規格}/ と、1 個のディレクトリーの要素を 32 個以下にする D-2 に従って 70 個のユニットを分けた結果なので、指摘は当たらない（同じ箇所への反論 2337 も認められている）。"
+  }
+ ]
+}

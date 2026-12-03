@@ -1,0 +1,45 @@
+---
+pagetitle: "CAx-IF PMI 4.1 9.4 保存ビュー（4）"
+---
+
+<!-- id: 9.4#04 | standard: CAx-IF PMI 4.1 | kind: body | words: 598 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2978–3027 -->
+
+**9.4.2.6 ビューの向きとズームの倍率の定義** 保存ビューの定義が述べるとおり、保存ビューは、ビューで表示するモデルの形状の部分集合とアノテーションを参照する。それだけでなく、保存ビューは、モデルに対する視点とビューの方向も定める。STEP のファイルでは、下の図 99 に示すとおり、draughting_model の項目の集合に camera_model_d3 を加えて、これを行う。
+
+なお、STEP で保存ビューを定めるのは、この camera_model_d3 と draughting_model の組合せである。draughting_model の項目の集合に、二つ以上の camera_model_d3 があってもよい。これは、同じ内容を違う方向から表示することを意味する。そのため、保存ビューの名前は、カメラのモデルの name の属性に格納する。
+
+**Part 21 の例**
+
+`#276=PLANAR_BOX('#276',73.59058615,71.21669627,#275);`
+
+`#277=CARTESIAN_POINT('#277',(0.0,0.0,0.0));`
+
+`#278=VIEW_VOLUME(.PARALLEL.,#277,40.620193,40.620193,.T.,162.48078 ,.T.,.T.,#276);`
+
+`#282=AXIS2_PLACEMENT_3D('#282',#279,$,$);`
+
+`#283=CAMERA_MODEL_D3('TOP',#282,#278);`
+
+`#315=DRAUGHTING_MODEL('#315',(#307,#283,#295,#369,#371),#269);`
+
+なお、Part 46 の改訂の中で、camera_model_d3 と view_volume の使い方に変更があった。この推奨手順は、合意した変更を既に反映している。
+
+**図 99：保存ビューのカメラの定義**
+
+実際に使うための推奨は、次のとおりである。• projection_point は、view_reference_system の原点（0/0/0）になければならない。• view_reference_system の z 軸は、ビューの方向でなければならない。向きは、カメラから対象へ向かう向きとする。• view_window の配置は、回転させてはならない。• view_window の配置の位置は、view_window の中心が（0/0）に来る位置でなければならない。planar_box.placement の位置は、左下の角である。• view_window は、縦横比を保ちながら、CAD システムのウィンドウにできる限り合うようにマッピングしなければならない（下の図を参照）。• view_volume.front_plane_clipping と .back_plane_clipping は、.F.（偽）にしなければならない。• view_volume.view_plane_distance は常に正で、モデルを表示するときのビューの距離、つまりズームの倍率を決める。• view_plane_distance と planar_box の大きさは、geometric_representation_context の単位で定めなければならないとされている。
+
+主な合意は、ビューの参照系の原点を投影点に置くことである。これを Part 46 の第 2 版（ISO 10303-46:2008）の箇条 4.4.36 の図 11 と図 12 に当てはめると、ビューの平面の距離が、目の位置から対象までの距離に等しいことが分かる。
+
+**図 100：保存ビューのカメラの設定の図**
+
+**図 101：STEP の view_window と CAD システムのウィンドウのマッピング**
+
+**9.4.2.7 デフォルトの保存ビューの定義** 「デフォルトの」保存ビューを定めたいという、ユーザーの要件がある。意図は、ビューアーか CAD システムでモデルを開いたときに、この保存ビューを自動的に有効にしなければならない、ということである。これによって、モデルを理解し、モデルで作業するのに役立つ情報を、すぐに画面に表示することが可能になる。米国の国際武器取引規則（International Traffic in Arms Regulations、ITAR）の記述は、この文脈での使用の場面の一つである。
+
+なお、この機能は、多くの CAD システムが作る、いわゆる「標準の」保存ビュー（「top」、「left」、「front」など）とは関係しない。
+
+図 96 に示すとおり、STEP の保存ビューは、model_geometric_view で表す。model_geometric_view は、ビューの内容を定める draughting_model と、視点を与える camera_model_d3 を組み合わせる。
+
+デフォルトのビューは、AP242 の第 2 版で導入した下位の型 default_model_geometric_view を使って定める。この型に、追加の属性はない。このエンティティーがあると、参照する保存ビューがデフォルトのビューになる。このエンティティーの型は shape_aspect の下位の型でもあり、ビューを定める部品の product_definition_shape を参照しなければならないとされている。これは、モデルごとにデフォルトの保存ビューが一つだけであることを確保する一意性の規則に対応するためである。
+
+**図 102：デフォルトの保存ビューの定義**

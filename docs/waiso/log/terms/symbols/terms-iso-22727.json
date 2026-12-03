@@ -1,0 +1,89 @@
+[
+ {
+  "en": "creation procedure",
+  "ja": "作成の手順",
+  "unit": "toc"
+ },
+ {
+  "en": "preliminary phase",
+  "ja": "準備の段階",
+  "unit": "toc"
+ },
+ {
+  "en": "negation bar",
+  "ja": "否定のバー",
+  "unit": "toc"
+ },
+ {
+  "en": "body of water",
+  "ja": "水域",
+  "unit": "toc"
+ },
+ {
+  "en": "checklist",
+  "ja": "チェックリスト",
+  "unit": "toc"
+ },
+ {
+  "en": "drawing",
+  "ja": "描き方",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の Drawing the human figure など、動詞の draw（描く）に当たった。製図の図面ではないので「描き方」と訳した"
+ },
+ {
+  "en": "format",
+  "ja": "ファイル形式",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の file format に当たった。IPC の目次の様式（format）ではなく、データのファイルの形式なので「ファイル形式」と訳した"
+ },
+ {
+  "en": "commissioning",
+  "ja": "発注",
+  "unit": "1"
+ },
+ {
+  "en": "traffic signs",
+  "ja": "交通標識",
+  "unit": "1"
+ },
+ {
+  "en": "fire safety signs",
+  "ja": "防火安全標識",
+  "unit": "1"
+ },
+ {
+  "en": "registration",
+  "ja": "登録",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の submission for registration（承認された図記号としての登録）に当たった。IPC の層の位置合わせ（registration）ではないので「登録」と訳した"
+ },
+ {
+  "en": "format",
+  "ja": "ファイル形式",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の file format に当たった。IPC の目次の様式（format）ではなく、データのファイルの形式なので「ファイル形式」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "public information symbol",
+  "ja": "案内用図記号",
+  "unit": "3.2"
+ }
+]

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 14405-1 3.3 サイズ特性"
+---
+
+<!-- id: 3.3 | standard: ISO 14405-1 | kind: terms | words: 42 | source: docs/sources/standards/mechanical/gps/iso-2025-14405-1-linear-sizes-preview-2.md 行 36–42 -->
+
+### 3.3
+
+**サイズ特性**
+
+サイズ（3.1）に関する特性で、抽出外殻形体から定義するもの。
+
+注記 1：一つのサイズは、複数のサイズ特性（例えば、2 点間直径又は当てはめ形体の直径）による評価が可能である。

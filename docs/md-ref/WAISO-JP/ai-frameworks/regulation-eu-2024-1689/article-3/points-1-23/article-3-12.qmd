@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (12) 意図した目的"
+---
+
+<!-- id: article-3-12 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 51 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 26–26 -->
+
+- (12) 「意図した目的」とは、提供者が意図した AI システムの用途をいい、使用の特定の文脈と条件を含む。この用途は、提供者が次の 3 種類の資料で与えた情報に示されたものである。1 種類目は、使用説明書である。2 種類目は、販促又は販売の資料及び表明である。3 種類目は、技術ドキュメンテーションである。

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.8 常時点灯形安全標識"
+---
+
+<!-- id: 3.8 | standard: ISO 3864-4 | kind: terms | words: 24 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 143–147 -->
+
+**3.8**
+
+**常時点灯形安全標識**
+
+通常の動作モード又は非常時の動作モードが必要な間は、常に内蔵のランプに通電している標識。

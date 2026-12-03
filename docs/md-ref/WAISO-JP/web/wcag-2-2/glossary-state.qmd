@@ -1,0 +1,11 @@
+---
+pagetitle: "WCAG 2.2 用語集 状態"
+---
+
+<!-- id: glossary-state | standard: WCAG 2.2 | kind: terms | words: 51 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-2.md 行 125–129 -->
+
+**状態**
+
+ユーザーの操作か自動的なプロセスに応じて変わることがある、ユーザーインターフェースコンポーネントの特徴を表す動的なプロパティー。
+
+状態は、コンポーネントの本質に影響せず、コンポーネントに関連するデータか、ユーザーのインタラクションの可能性を表す。状態は、例えば、フォーカス、ホバー、選択、押下、チェック、訪問済みと未訪問、展開と折りたたみを含む。

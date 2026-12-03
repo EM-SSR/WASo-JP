@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.5 属性"
+---
+
+<!-- id: 3.5 | standard: ISO/IEC 11581-10 | kind: terms | words: 24 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 186–192 -->
+
+**3.5**
+
+**属性**
+
+アイコンのある側面を変更又は記述するデータ項目。
+
+注記 1：ISO/IEC TR 11580:2007 の定義 2.2 を基にした。

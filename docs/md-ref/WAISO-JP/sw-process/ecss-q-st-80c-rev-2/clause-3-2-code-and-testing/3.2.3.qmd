@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.3 コードカバレッジ"
+---
+
+<!-- id: 3.2.3 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 16 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 197–201 -->
+
+**3.2.3**
+
+**コードカバレッジ**
+
+テストスイートで実行した（網羅した）ソフトウェアの割合。

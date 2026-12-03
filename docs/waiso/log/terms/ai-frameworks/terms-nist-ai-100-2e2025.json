@@ -1,0 +1,447 @@
+[
+ {
+  "en": "Predictive AI (PredAI)",
+  "ja": "予測 AI",
+  "unit": "toc"
+ },
+ {
+  "en": "Generative AI (GenAI)",
+  "ja": "生成 AI",
+  "unit": "toc"
+ },
+ {
+  "en": "evasion attacks",
+  "ja": "回避攻撃",
+  "unit": "toc"
+ },
+ {
+  "en": "mitigations",
+  "ja": "緩和策",
+  "unit": "toc"
+ },
+ {
+  "en": "white-box、black-box",
+  "ja": "ホワイトボックス、ブラックボックス",
+  "unit": "toc"
+ },
+ {
+  "en": "transferability",
+  "ja": "転移可能性",
+  "unit": "toc"
+ },
+ {
+  "en": "availability poisoning",
+  "ja": "可用性のポイズニング",
+  "unit": "toc"
+ },
+ {
+  "en": "privacy attacks",
+  "ja": "プライバシーへの攻撃",
+  "unit": "toc"
+ },
+ {
+  "en": "supply chain attacks",
+  "ja": "サプライチェーン攻撃",
+  "unit": "toc"
+ },
+ {
+  "en": "vulnerabilities",
+  "ja": "ぜい弱性",
+  "unit": "toc"
+ },
+ {
+  "en": "trustworthy AI",
+  "ja": "信頼できる AI",
+  "unit": "toc"
+ },
+ {
+  "en": "adversarial robustness",
+  "ja": "敵対的ロバスト性",
+  "unit": "toc"
+ },
+ {
+  "en": "quantized models",
+  "ja": "量子化したモデル",
+  "unit": "toc"
+ },
+ {
+  "en": "Pareto optimality",
+  "ja": "パレート最適性",
+  "unit": "toc"
+ },
+ {
+  "en": "enterprise adoption",
+  "ja": "企業が導入する",
+  "unit": "toc"
+ },
+ {
+  "en": "Acknowledgments",
+  "ja": "謝辞",
+  "unit": "toc"
+ },
+ {
+  "en": "govern",
+  "ja": "統治",
+  "unit": "audience"
+ },
+ {
+  "en": "Information Technology Laboratory (ITL)",
+  "ja": "情報技術ラボラトリー（ITL）",
+  "unit": "trademark-information"
+ },
+ {
+  "en": "Trustworthy and Responsible AI",
+  "ja": "信頼でき責任ある AI",
+  "unit": "trademark-information"
+ },
+ {
+  "en": "informative reference",
+  "ja": "参考情報",
+  "unit": "trademark-information"
+ },
+ {
+  "en": "practical guidance",
+  "ja": "実践的なガイダンス",
+  "unit": "trademark-information"
+ },
+ {
+  "en": "recommended practices",
+  "ja": "推奨する実践",
+  "unit": "trademark-information"
+ },
+ {
+  "en": "proof of concept",
+  "ja": "概念実証",
+  "unit": "trademark-information"
+ },
+ {
+  "en": "callout boxes",
+  "ja": "囲み記事",
+  "unit": "how-to-read-this-document"
+ },
+ {
+  "en": "small caps",
+  "ja": "スモールキャピタル",
+  "unit": "how-to-read-this-document"
+ },
+ {
+  "en": "adversary、attacker",
+  "ja": "攻撃者",
+  "unit": "glossary-a"
+ },
+ {
+  "en": "misclassification",
+  "ja": "誤分類",
+  "unit": "glossary-a"
+ },
+ {
+  "en": "AML",
+  "ja": "AML",
+  "unit": "glossary-a"
+ },
+ {
+  "en": "sensitive",
+  "ja": "機微な",
+  "unit": "glossary-a"
+ },
+ {
+  "en": "feature detectors",
+  "ja": "特徴検出器",
+  "unit": "glossary-c"
+ },
+ {
+  "en": "kernels、filters",
+  "ja": "カーネル、フィルター",
+  "unit": "glossary-c"
+ },
+ {
+  "en": "object detection",
+  "ja": "物体検出",
+  "unit": "glossary-c"
+ },
+ {
+  "en": "image classification",
+  "ja": "画像分類",
+  "unit": "glossary-c"
+ },
+ {
+  "en": "end users",
+  "ja": "エンドユーザー",
+  "unit": "glossary-d"
+ },
+ {
+  "en": "latent variable generative models",
+  "ja": "潜在変数の生成モデル",
+  "unit": "glossary-d"
+ },
+ {
+  "en": "forward process、reverse process",
+  "ja": "順方向の過程、逆方向の過程",
+  "unit": "glossary-d"
+ },
+ {
+  "en": "diffusion process",
+  "ja": "拡散過程",
+  "unit": "glossary-d"
+ },
+ {
+  "en": "denoising、inpainting、super-resolution",
+  "ja": "ノイズ除去、インペインティング、超解像",
+  "unit": "glossary-d"
+ },
+ {
+  "en": "latency",
+  "ja": "遅延",
+  "unit": "glossary-e"
+ },
+ {
+  "en": "log-likelihood",
+  "ja": "対数ゆうど",
+  "unit": "glossary-e"
+ },
+ {
+  "en": "perturbations",
+  "ja": "摂動",
+  "unit": "glossary-e"
+ },
+ {
+  "en": "global model",
+  "ja": "グローバルモデル",
+  "unit": "glossary-f"
+ },
+ {
+  "en": "refusal behaviour",
+  "ja": "拒否の振る舞い",
+  "unit": "glossary-f"
+ },
+ {
+  "en": "safety interventions",
+  "ja": "安全の介入",
+  "unit": "glossary-f"
+ },
+ {
+  "en": "downstream tasks",
+  "ja": "下流のタスク",
+  "unit": "glossary-f"
+ },
+ {
+  "en": "zero-sum game",
+  "ja": "ゼロサムゲーム",
+  "unit": "glossary-g"
+ },
+ {
+  "en": "permutation invariance",
+  "ja": "置換不変性",
+  "unit": "glossary-g"
+ },
+ {
+  "en": "large language models",
+  "ja": "大規模言語モデル",
+  "unit": "glossary-g"
+ },
+ {
+  "en": "Markov process",
+  "ja": "マルコフ過程",
+  "unit": "glossary-h"
+ },
+ {
+  "en": "owner",
+  "ja": "所有者",
+  "unit": "glossary-m"
+ },
+ {
+  "en": "knowledge base",
+  "ja": "知識ベース",
+  "unit": "glossary-p"
+ },
+ {
+  "en": "weights",
+  "ja": "重み",
+  "unit": "glossary-p"
+ },
+ {
+  "en": "response variables",
+  "ja": "応答変数",
+  "unit": "glossary-r"
+ },
+ {
+  "en": "reward function",
+  "ja": "報酬関数",
+  "unit": "glossary-r"
+ },
+ {
+  "en": "fault-injection attack",
+  "ja": "フォールト注入の攻撃",
+  "unit": "glossary-r"
+ },
+ {
+  "en": "user-space",
+  "ja": "ユーザー空間",
+  "unit": "glossary-r"
+ },
+ {
+  "en": "attack model",
+  "ja": "攻撃モデル",
+  "unit": "glossary-s"
+ },
+ {
+  "en": "cryptographic keys",
+  "ja": "暗号鍵",
+  "unit": "glossary-s"
+ },
+ {
+  "en": "decision function、hyperplane",
+  "ja": "決定関数、超平面",
+  "unit": "glossary-s"
+ },
+ {
+  "en": "trigger",
+  "ja": "トリガー",
+  "unit": "glossary-t"
+ },
+ {
+  "en": "operating environment",
+  "ja": "運用環境",
+  "unit": "glossary-t"
+ },
+ {
+  "en": "example",
+  "ja": "敵対的サンプル",
+  "unit": "glossary-a",
+  "exception": true,
+  "reason": "adversarial example の行の訳語「敵対的サンプル」で訳した。example（規格の例）の行は、注記や本文の例を指す別の概念である。"
+ },
+ {
+  "en": "breakdown",
+  "ja": "侵害",
+  "unit": "glossary-a",
+  "exception": true,
+  "reason": "availability breakdown の行の訳語「可用性の侵害」で訳した。breakdown（ISO 10303-242 のブレークダウン）は、製品を親と子に分けた構造を指す別の概念である。"
+ },
+ {
+  "en": "service",
+  "ja": "ために",
+  "unit": "glossary-a",
+  "exception": true,
+  "reason": "原文は in service of a larger goal で、「目標のために」を表す句である。サービス（service）の概念ではない。"
+ },
+ {
+  "en": "record",
+  "ja": "レコード",
+  "unit": "glossary-a",
+  "exception": true,
+  "reason": "原文は training data record で、訓練データの 1 件のデータを指す。用語集の attribute inference attack の行も「訓練データのレコード」と書く。文書の記録（record）とは別の概念である。"
+ },
+ {
+  "en": "data record",
+  "ja": "レコード",
+  "unit": "glossary-a",
+  "exception": true,
+  "reason": "原文は training data record で、訓練データの 1 件のデータを指す。用語集の attribute inference attack の行の注記の「訓練データのレコード」に合わせた。"
+ },
+ {
+  "en": "object",
+  "ja": "物体",
+  "unit": "glossary-c",
+  "exception": true,
+  "reason": "原文は object detection で、画像の中の物体を検出するタスクを指す。ISO 29845 のオブジェクトとは別の概念である。"
+ },
+ {
+  "en": "stage",
+  "ja": "段階",
+  "unit": "glossary-d",
+  "exception": true,
+  "reason": "用語集の deployment stage の行の訳語「配備の段階」で訳した。ライフサイクルのステージ（ISO/IEC/IEEE 15288）とは別の行である。"
+ },
+ {
+  "en": "stage",
+  "ja": "段階",
+  "unit": "glossary-p",
+  "exception": true,
+  "reason": "用語集の training stage の行の訳語「訓練の段階」で訳した。"
+ },
+ {
+  "en": "stage",
+  "ja": "段階",
+  "unit": "glossary-t",
+  "exception": true,
+  "reason": "用語集の training stage の行の訳語「訓練の段階」で訳した。"
+ },
+ {
+  "en": "stage",
+  "ja": "段階",
+  "unit": "toc",
+  "exception": true,
+  "reason": "目次の Stages of Learning は、用語集の training stage と deployment stage の行（訓練の段階、配備の段階）と同じ概念なので、「学習の段階」と訳した。"
+ },
+ {
+  "en": "process",
+  "ja": "過程",
+  "unit": "glossary-d",
+  "exception": true,
+  "reason": "原文は forward process、reverse process、diffusion process で、確率過程を指す。用語集の diffusion model の行も「順方向の過程、逆方向の過程」と書く。"
+ },
+ {
+  "en": "process",
+  "ja": "処理する",
+  "unit": "glossary-g",
+  "exception": true,
+  "reason": "原文は動詞の process（GNN がデータを処理する）で、ライフサイクルのプロセスの概念ではない。"
+ },
+ {
+  "en": "process",
+  "ja": "過程",
+  "unit": "glossary-h",
+  "exception": true,
+  "reason": "原文は Markov process と observable process で、確率過程を指す。"
+ },
+ {
+  "en": "process",
+  "ja": "処理し",
+  "unit": "glossary-m-part2",
+  "exception": true,
+  "reason": "原文は動詞の process（モデルが情報を処理する）で、ライフサイクルのプロセスの概念ではない。"
+ },
+ {
+  "en": "trained model",
+  "ja": "事前学習した",
+  "unit": "glossary-f",
+  "exception": true,
+  "reason": "原文は pre-trained model で、用語集の pre-training の行の訳語「事前学習」で訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "glossary-f",
+  "exception": true,
+  "reason": "原文は data sources で、データを得る元を指す。用語の項目の SOURCE（出典）とは別の概念である。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "glossary-s",
+  "exception": true,
+  "reason": "原文は source code で、プログラムのソースコードを指す。用語集の source code control の行の訳語「ソースコードの制御」で訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "how-to-read-this-document",
+  "exception": true,
+  "reason": "原文は external sources で、参考文献のリンク先を指す。用語の項目の SOURCE（出典）とは別の概念である。"
+ },
+ {
+  "en": "support",
+  "ja": "サポートベクターマシン",
+  "unit": "glossary-s",
+  "exception": true,
+  "reason": "用語集の support vector machine の行の訳語「サポートベクターマシン」で訳した。support（支援）の概念ではない。"
+ },
+ {
+  "en": "adversarial example",
+  "ja": "ADVERSARIAL EXAMPLE",
+  "unit": "how-to-read-this-document",
+  "exception": true,
+  "reason": "原文は、本文のスモールキャピタルの表示の例として、英語の ADVERSARIAL EXAMPLE をそのまま示している。訳文も、表示の例として英語のまま示した。"
+ }
+]

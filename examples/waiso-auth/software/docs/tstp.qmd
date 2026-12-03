@@ -1,0 +1,110 @@
+---
+title: unitconv の単体と結合の試験計画
+type: 試験計画、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-TSTP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Test plan
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+この計画は、パッケージ unitconv の単体試験と結合試験を定める。単体試験は、コンポーネント VALIDATION と CONVERSION を一つずつ試験する。結合試験は、CONVERSION が VALIDATION を呼ぶ経路を試験する。この計画は、CDR に Baseline の成熟度で出す単体と結合の試験計画（成果物 TSTP）の版 A である。
+
+妥当性確認の試験は、UNITCONV-SVS にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SRS | unitconv のソフトウェア要求仕様 | 試験ケースが確認する要求 |
+| UNITCONV-SDD | unitconv のソフトウェア設計ドキュメント | 試験する関数と分岐 |
+| UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | 網羅率のしきい値 |
+| ISO/IEC/IEEE 29119-1 | Software and systems engineering — Software testing — Part 1: General concepts | 3.85（試験ケースの定義） |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| PDR、CDR | 基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review） |
+| JUnit XML、LCOV | 試験の結果と網羅率の記録の共通の形式 |
+| NaN | 数でない値を表す浮動小数点数（Not a Number） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| TSTP | 成果物の記号。単体と結合の試験計画を指す（docs/waiso-auth/software/process.md の成果物の表） |
+| ISO、IEC、IEEE | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission）、米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+| CONVERSION、VALIDATION | コンポーネントの識別子。CONVERSION は長さの値を換算するコンポーネント、VALIDATION は換算の入力を検証するコンポーネントを指す（UNITCONV-CRIT） |
+
+# 試験の方法
+
+試験は、pytest で書き、tests/test_validate.py と tests/test_convert.py に置く。試験の実行と網羅率の測定は、WAISO-Auth が Python 用に持つ言語のアダプターで行う。アダプターは、試験の結果を JUnit XML に、網羅率を LCOV に書く。
+
+合格の基準は、次の三つである。
+
+- 全ての試験ケースが、期待する結果のとおりに終わる
+- 各コンポーネントの命令網羅率が、UNITCONV-CRIT のしきい値 1 以上である
+- 分岐を持つ各コンポーネントの判定網羅率が、UNITCONV-CRIT のしきい値 1 以上である
+
+# 試験ケース
+
+全ての試験ケースの事前条件は、unitconv を import できることである。
+
+| ID | 対象 | 入力 | 期待する結果 | 要求 |
+|---|---|---|---|---|
+| UT-1 | check_value | 0、2.5 | 0.0、2.5 を返す | REQ-104 |
+| UT-2 | check_value | "1"、None、True | 3 個とも TypeError を送出する | REQ-104 |
+| UT-3 | check_value | 正の無限大、NaN | 2 個とも ValueError を送出する | REQ-106 |
+| UT-4 | check_value | −0.001 | ValueError を送出する | REQ-105 |
+| UT-5 | check_unit | mm、cm、m、km、in、ft | 受け取った記号を返す | REQ-107 |
+| UT-6 | check_unit | "yd"、"M"、""、1 | 4 個とも ValueError を送出する | REQ-107 |
+| UT-7 | convert | 1,500 mm を m に換算する。2 km を cm に換算する | 1.5 と 200,000 を、相対誤差 1 × 10^−12^ 以下で返す | REQ-101 |
+| UT-8 | convert | (1, in, mm)、(1, ft, in) | 25.4、12.0 を、相対誤差 1 × 10^−12^ 以下で返す | REQ-101、REQ-102 |
+| UT-9 | convert（結合） | (−1, m, mm)、(1, m, yd) | 2 個とも ValueError を送出する | REQ-108 |
+
+UT-9 は、CONVERSION が VALIDATION を呼ぶ経路の結合試験である。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | 試験ケースを書き、アダプターで実行する |
+| 2026-11-25 | 結果を試験の報告 UNITCONV-TSTR に書く |
+
+# 資源
+
+| 資源 | 版 |
+|---|---|
+| Python | 3.14.6（uv の一時的な環境） |
+| pytest | 9.2.0 |
+| coverage | 7.17.5 |
+| uv | 0.11.25 |
+
+# 責任
+
+| 役割 | 担当 |
+|---|---|
+| 試験ケースを書き、実行する | ライターのエージェント 例-2 |
+| 試験計画と結果を承認する | 人間 |
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| uv が別の版の Python を選び、結果が変わる | 試験の報告に、使った Python の版を書く |
+| 浮動小数点数の比較で、試験が誤って失敗する | 相対誤差で比べる（pytest.approx） |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

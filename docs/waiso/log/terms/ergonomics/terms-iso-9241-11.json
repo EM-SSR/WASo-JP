@@ -1,0 +1,407 @@
+[
+ {
+  "en": "Rationale",
+  "ja": "根拠",
+  "unit": "toc"
+ },
+ {
+  "en": "benefits",
+  "ja": "利点",
+  "unit": "toc"
+ },
+ {
+  "en": "concept",
+  "ja": "概念",
+  "unit": "toc"
+ },
+ {
+  "en": "specified",
+  "ja": "指定した",
+  "unit": "toc"
+ },
+ {
+  "en": "outcome",
+  "ja": "結果",
+  "unit": "toc"
+ },
+ {
+  "en": "use",
+  "ja": "使用",
+  "unit": "toc"
+ },
+ {
+  "en": "Time used",
+  "ja": "使った時間",
+  "unit": "toc"
+ },
+ {
+  "en": "Human effort expended",
+  "ja": "費やした人の労力",
+  "unit": "toc"
+ },
+ {
+  "en": "Financial resources expended",
+  "ja": "費やした財務資源",
+  "unit": "toc"
+ },
+ {
+  "en": "Materials expended",
+  "ja": "費やした材料",
+  "unit": "toc"
+ },
+ {
+  "en": "Physical responses",
+  "ja": "身体的な反応",
+  "unit": "toc"
+ },
+ {
+  "en": "Cognitive responses",
+  "ja": "認知的な反応",
+  "unit": "toc"
+ },
+ {
+  "en": "Emotional responses",
+  "ja": "感情的な反応",
+  "unit": "toc"
+ },
+ {
+  "en": "Avoidance of harm from use",
+  "ja": "使用による危害の回避",
+  "unit": "toc"
+ },
+ {
+  "en": "Reusable resources",
+  "ja": "再利用できる資源",
+  "unit": "toc"
+ },
+ {
+  "en": "Expendable resources",
+  "ja": "消費する資源",
+  "unit": "toc"
+ },
+ {
+  "en": "Technical environment",
+  "ja": "技術的な環境",
+  "unit": "toc"
+ },
+ {
+  "en": "Physical environment",
+  "ja": "物理的な環境",
+  "unit": "toc"
+ },
+ {
+  "en": "object of interest",
+  "ja": "関心の対象",
+  "unit": "toc"
+ },
+ {
+  "en": "procurement",
+  "ja": "調達",
+  "unit": "toc"
+ },
+ {
+  "en": "marketing and market research",
+  "ja": "マーケティングと市場調査",
+  "unit": "toc"
+ },
+ {
+  "en": "annex",
+  "ja": "附属書",
+  "unit": "toc"
+ },
+ {
+  "en": "Human-centred organization",
+  "ja": "人間中心の組織",
+  "unit": "toc"
+ },
+ {
+  "en": "Quality in use",
+  "ja": "利用時の品質",
+  "unit": "toc"
+ },
+ {
+  "en": "Product quality model",
+  "ja": "製品品質モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "Service quality",
+  "ja": "サービスの品質",
+  "unit": "toc"
+ },
+ {
+  "en": "Hardware quality",
+  "ja": "ハードウェアの品質",
+  "unit": "toc"
+ },
+ {
+  "en": "Usability measurement",
+  "ja": "ユーザビリティーの測定",
+  "unit": "toc"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "toc",
+  "exception": true,
+  "reason": "ユーザビリティーの有効さの正確さと完全さ（accuracy and completeness）を指す。用語集の effectiveness（ユーザビリティーの有効さ）の行の注記が「正確さと完全さ」と書く。completeness の行の「完成度」は、IPC のドキュメントの完成度を指し、概念が違う"
+ },
+ {
+  "en": "object",
+  "ja": "関心の対象",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の objects of interest に当たった。1 の注記が定義する、ユーザビリティーを考慮する対象のシステム、製品又はサービスを指し、用語集の object（ISO 29845 のオブジェクト）とは概念が違うので、「関心の対象」と訳した"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "ユーザビリティーの有効さの正確さと完全さ（accuracy and completeness）を指す。用語集の effectiveness（ユーザビリティーの有効さ）の行の注記が「正確さと完全さ」と書く。completeness の行の「完成度」は、IPC のドキュメントの完成度を指し、概念が違う"
+ },
+ {
+  "en": "consistent",
+  "ja": "整合させ",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "原文の consistent with は、ISO 9241 のほかの部などと適用範囲をそろえることを指す。用語集の consistent の行（内部に矛盾がない）とは意味が違うので、「整合させ」と訳した"
+ },
+ {
+  "en": "personal outcomes",
+  "ja": "個人にとっての結果",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "organizational outcomes",
+  "ja": "組織にとっての結果",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "framework",
+  "ja": "枠組み",
+  "unit": "1"
+ },
+ {
+  "en": "industrial and consumer products",
+  "ja": "工業製品と消費生活製品",
+  "unit": "1"
+ },
+ {
+  "en": "technical and personal services",
+  "ja": "技術的なサービスと個人へのサービス",
+  "unit": "1"
+ },
+ {
+  "en": "fundamentals",
+  "ja": "基本的な事項",
+  "unit": "1"
+ },
+ {
+  "en": "purchasers",
+  "ja": "購入者",
+  "unit": "1"
+ },
+ {
+  "en": "consumer organizations",
+  "ja": "消費者団体",
+  "unit": "1"
+ },
+ {
+  "en": "object",
+  "ja": "関心の対象",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の object of interest に当たった。ユーザビリティーを考慮する対象のシステム、製品又はサービスを指し、用語集の object（ISO 29845 のオブジェクト）とは概念が違うので、「関心の対象」と訳した"
+ },
+ {
+  "en": "organization",
+  "ja": "消費者団体",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の consumer organizations に当たった。消費者の団体を指す決まった言い方なので、「消費者団体」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格には",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の定型の文 For the purposes of this document の purpose に当たった。この文は、JIS の形「この規格には、次の用語及び定義を適用する。」で訳した。用語集の purpose（目的）の意味で使っていない"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "qualifier",
+  "ja": "修飾語",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "activities",
+  "ja": "活動",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "heuristic",
+  "ja": "ヒューリスティック",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "item",
+  "ja": "物品",
+  "unit": "3.1.2"
+ },
+ {
+  "en": "personnel",
+  "ja": "人員",
+  "unit": "3.1.4"
+ },
+ {
+  "en": "technical documentation",
+  "ja": "技術ドキュメンテーション",
+  "unit": "3.1.4"
+ },
+ {
+  "en": "user documentation",
+  "ja": "ユーザー向けのドキュメンテーション",
+  "unit": "3.1.5"
+ },
+ {
+  "en": "human-system interactions",
+  "ja": "人とシステムのインタラクション",
+  "unit": "3.1.6"
+ },
+ {
+  "en": "human-human interactions",
+  "ja": "人と人のインタラクション",
+  "unit": "3.1.6"
+ },
+ {
+  "en": "intended users",
+  "ja": "意図したユーザー",
+  "unit": "3.1.8"
+ },
+ {
+  "en": "activity",
+  "ja": "活動",
+  "unit": "3.1.9",
+  "exception": true,
+  "reason": "原文の decision or activity は、利害関係者に影響する決定と活動を指す。用語集の activity の行（ISO/IEC/IEEE 15288 のプロセスの中のアクティビティー）とは概念が違うので、「活動」と訳した。ISO 9241-11 の 3.1.1 と 3.1.11 の activities も「活動」と訳した"
+ },
+ {
+  "en": "activities",
+  "ja": "活動",
+  "unit": "3.1.11"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "3.1.12",
+  "exception": true,
+  "reason": "ユーザビリティーの有効さの正確さと完全さ（accuracy and completeness）を指す。用語集の effectiveness（ユーザビリティーの有効さ）の行の注記が「正確さと完全さ」と書く。completeness の行の「完成度」は、IPC のドキュメントの完成度を指し、概念が違う"
+ },
+ {
+  "en": "actual use",
+  "ja": "実際の使用",
+  "unit": "3.1.14",
+  "exception": true,
+  "reason": "原文の actual use は、予想した使用（anticipated use）と対になる、システムの実際の使用を指す。用語集の actual use の行（NASA-STD-7009B のモデルの実際の用途）とは概念が違うので、「実際の使用」と訳した"
+ },
+ {
+  "en": "anticipated use",
+  "ja": "予想した使用",
+  "unit": "3.1.14"
+ },
+ {
+  "en": "functionality",
+  "ja": "機能性",
+  "unit": "3.2.1"
+ },
+ {
+  "en": "Under preparation",
+  "ja": "作成中",
+  "unit": "3.2.1"
+ },
+ {
+  "en": "stage",
+  "ja": "段階",
+  "unit": "3.2.1",
+  "exception": true,
+  "reason": "原文の Stage at the time of publication は、規格の作成の段階（ISO/FDIS）を指す。用語集の stage の行（ライフサイクルのステージ）とは概念が違うので、「段階」と訳した"
+ },
+ {
+  "en": "assistive technologies",
+  "ja": "支援技術",
+  "unit": "3.2.2"
+ },
+ {
+  "en": "aspects",
+  "ja": "側面",
+  "unit": "3.2.3"
+ },
+ {
+  "en": "brand image",
+  "ja": "ブランドイメージ",
+  "unit": "3.2.3"
+ },
+ {
+  "en": "negative consequences",
+  "ja": "好ましくない結果",
+  "unit": "3.2.4"
+ },
+ {
+  "en": "well-being",
+  "ja": "幸福",
+  "unit": "3.2.5"
+ },
+ {
+  "en": "user-centred design",
+  "ja": "ユーザー中心設計",
+  "unit": "3.2.6"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3.2.6",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "commissioned",
+  "ja": "発注し",
+  "unit": "3.3.1"
+ },
+ {
+  "en": "system component",
+  "ja": "システムコンポーネント",
+  "unit": "3.3.2"
+ },
+ {
+  "en": "complete",
+  "ja": "完了できない",
+  "unit": "3.3.3",
+  "exception": true,
+  "reason": "原文の complete は、タスクを終える意味の動詞である。用語集の complete の行は、情報項目が完全であることを表す形容詞で、概念が違うので、「完了する」と訳した"
+ },
+ {
+  "en": "malfunction",
+  "ja": "誤作動",
+  "unit": "3.3.3"
+ },
+ {
+  "en": "medical device",
+  "ja": "医療機器",
+  "unit": "3.3.3"
+ }
+]

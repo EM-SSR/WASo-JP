@@ -1,0 +1,78 @@
+{
+  "identification_number": "SUMS-NUM",
+  "revision_index": "A",
+  "date": "2026-11-30",
+  "description": "SUMS-FRM の定理の式を、n = 100 の値で、binary64 で計算した記録。c1〜c5 は 1 個の演算の計算で、c6 は 3 個の演算を合成した計算である",
+  "computations": [
+    {
+      "id": "c1",
+      "expr": "a * b",
+      "inputs": {
+        "a": "100",
+        "b": "100"
+      },
+      "value": "10000",
+      "datatype": "binary64",
+      "op": "mul",
+      "note": "thm-sum-odd の右辺 n^2"
+    },
+    {
+      "id": "c2",
+      "expr": "a * b",
+      "inputs": {
+        "a": "100",
+        "b": "101"
+      },
+      "value": "10100",
+      "datatype": "binary64",
+      "op": "mul",
+      "note": "thm-sum-succ の右辺 n(n+1)"
+    },
+    {
+      "id": "c3",
+      "expr": "a / b",
+      "inputs": {
+        "a": "10100",
+        "b": "2"
+      },
+      "value": "5050",
+      "datatype": "binary64",
+      "op": "div",
+      "note": "1 から 100 までの整数の和"
+    },
+    {
+      "id": "c4",
+      "expr": "a + b",
+      "inputs": {
+        "a": "4950",
+        "b": "100"
+      },
+      "value": "5050",
+      "datatype": "binary64",
+      "op": "add",
+      "note": "定義の 2 個目の式で、k = 99 の和に f(99) = 100 を加えた値"
+    },
+    {
+      "id": "c5",
+      "expr": "a + b",
+      "inputs": {
+        "a": "9801",
+        "b": "199"
+      },
+      "value": "10000",
+      "datatype": "binary64",
+      "op": "add",
+      "note": "thm-sum-odd の帰納法の段。99^2 に 2 * 99 + 1 を加えた値"
+    },
+    {
+      "id": "c6",
+      "expr": "a * (a + 1) / 2",
+      "inputs": {
+        "a": "100"
+      },
+      "value": "5050",
+      "datatype": "binary64",
+      "note": "thm-sum-succ から求める、1 から 100 までの整数の和。加算、乗算、除算を合成した計算"
+    }
+  ]
+}

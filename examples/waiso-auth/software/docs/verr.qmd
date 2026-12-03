@@ -1,0 +1,120 @@
+---
+title: unitconv の検証の報告
+type: 検証報告、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-VERR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Report
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+この報告は、パッケージ unitconv の検証の結果をまとめる。検証の方法は、検証の計画 UNITCONV-VERP による。この報告は、CDR に Preliminary の成熟度で出す検証の報告（成果物 VERR）の版 A である。QR で Baseline にするまで、この報告は予備の版である。
+
+結論として、要求仕様 UNITCONV-SYRS の REQ-1〜REQ-6 と、ソフトウェア要求仕様 UNITCONV-SRS の REQ-101〜REQ-108 の検証は、全て合格した。ソースコードの検証では、MC/DC の網羅率と証明を除く量が、UNITCONV-VERP が定める合格の基準を満たした。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | コンポーネント CONVERSION と VALIDATION |
+| UNITCONV-SYRS | unitconv の要求仕様 | 検証した要求 REQ-1〜REQ-6 |
+| UNITCONV-SRS | unitconv のソフトウェア要求仕様 | 検証した要求 REQ-101〜REQ-108 と、その検証の方法 |
+| UNITCONV-VERP | unitconv の検証の計画 | 検証の方法と合格の基準 |
+| UNITCONV-TSTR | unitconv の試験の報告 | 試験の結果 |
+| UNITCONV-COV | unitconv の網羅率の検証の報告 | 網羅率 |
+| UNITCONV-SAN | 静的解析、型の検査、複雑度の結果の記録（unitconv、CDR） | 静的解析、型の検査、循環的複雑度 |
+| UNITCONV-TRC | トレース行列（unitconv、CDR） | 要求、設計、コード、試験のリンク |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.8.3.5（コードの検証） |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| SRR、PDR、CDR、QR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review）、適格性確認レビュー（Qualification Review） |
+| T、A、I | 検証の方法。試験（Test）、解析（Analysis）、検査（Inspection） |
+| MC/DC | 改良条件判定網羅（Modified Condition/Decision Coverage） |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| D | 設計の要素（Design element）の ID の接頭辞 |
+| VERR | 成果物の記号。検証の報告を指す（docs/waiso-auth/software/process.md の成果物の表） |
+| CONVERSION、VALIDATION | コンポーネントの識別子。CONVERSION は長さの値を換算するコンポーネント、VALIDATION は換算の入力を検証するコンポーネントを指す（UNITCONV-CRIT） |
+
+# 要求の検証の結果
+
+## UNITCONV-SYRS の要求
+
+| 要求 | 方法 | 結果 | 証拠 |
+|---|---|---|---|
+| REQ-1 | I、T、A | 合格。単位の表の 6 個の値は、定義の値と一致する。VT-1〜VT-3、UT-7、UT-8 が合格した。ほかの単位の組の換算も、m を経由する同じ式を使う | UNITCONV-TSTR、UNITCONV-SDD の D-3 |
+| REQ-2 | A、T | 合格。誤差の上限は約 5 × 2^−53^（約 5.6 × 10^−16^）で、1 × 10^−12^ 以下である。VT-2 が合格した | UNITCONV-SYRS の 9.5.19.1、UNITCONV-TSTR |
+| REQ-3 | T | 合格。UT-2 と VT-4 が合格した | UNITCONV-TSTR |
+| REQ-4 | T | 合格。UT-4 と VT-4 が合格した | UNITCONV-TSTR |
+| REQ-5 | T | 合格。UT-3 と VT-4 が合格した | UNITCONV-TSTR |
+| REQ-6 | T | 合格。UT-6 と VT-4 が合格した | UNITCONV-TSTR |
+
+## UNITCONV-SRS の要求
+
+方法は、UNITCONV-SRS の「検証」の節の方法である。
+
+| 要求 | 方法 | 結果 | 証拠 |
+|---|---|---|---|
+| REQ-101 | T | 合格。UT-7、UT-8、VT-1、VT-3 が合格した | UNITCONV-TSTR |
+| REQ-102 | I、T | 合格。unitconv/units.py の 6 個の値が REQ-102 の値と一致する。UT-8 が合格した | unitconv/units.py、UNITCONV-TSTR |
+| REQ-103 | A、T | 合格。誤差の上限は REQ-2 と同じで、VT-2 が合格した | UNITCONV-SYRS の 9.5.19.1、UNITCONV-TSTR |
+| REQ-104 | T | 合格。UT-1、UT-2、VT-4 が合格した | UNITCONV-TSTR |
+| REQ-105 | T | 合格。UT-4 と VT-4 が合格した | UNITCONV-TSTR |
+| REQ-106 | T | 合格。UT-3 と VT-4 が合格した | UNITCONV-TSTR |
+| REQ-107 | T | 合格。UT-5、UT-6、VT-4 が合格した | UNITCONV-TSTR |
+| REQ-108 | T | 合格。UT-9 が合格した | UNITCONV-TSTR |
+
+unitconv/ で始まるパスは、examples/waiso-auth/software/ からの相対パスである。
+
+# ソースコードの検証の結果
+
+| 量 | 結果 | 証拠 |
+|---|---|---|
+| 試験の結果 | 13 個の試験ケースが合格した | UNITCONV-TSTR |
+| 命令網羅率と判定網羅率 | CONVERSION の命令網羅率は 1 である。CONVERSION は、分岐を持たない。VALIDATION の命令網羅率と判定網羅率は 1 である | UNITCONV-COV |
+| MC/DC の網羅率 | 測れない | UNITCONV-COV |
+| 静的解析と型の検査 | 両方のコンポーネントで指摘は 0 件 | UNITCONV-SAN |
+| 循環的複雑度 | 最大は check_value の 5 | UNITCONV-SAN |
+| トレース | 欠けたリンクはない | UNITCONV-TRC |
+
+## 頑健性
+
+ソースコードの頑健性は、静的解析と型の検査で確認した。ruff は、未使用の名前や、定義のない名前などの誤りを指摘しなかった。mypy は、unitconv/ のファイルに、型の誤りを指摘しなかった。tests/ のファイルへの 2 件の指摘は、UNITCONV-SAN にある。誤った入力に対する振る舞いは、次の試験で確認した。
+
+- UT-2〜UT-4
+- UT-6
+- UT-9
+- VT-4
+
+## 網羅率の測り方
+
+網羅率は、試験の実行の結果から測った。網羅できなかった箇所はない。詳しくは、UNITCONV-COV の「測り方」と「網羅できなかった箇所」にある。
+
+# 結論
+
+UNITCONV-SYRS の REQ-1〜REQ-6 と、UNITCONV-SRS の REQ-101〜REQ-108 の検証は、全て合格した。ソースコードの検証では、MC/DC の網羅率と証明を除く量が、UNITCONV-VERP が定める合格の基準を満たした。UNITCONV-CRIT が書いた分類は、まだ案である。そのため、次の量を判定する規則の値は、人間が分類を承認した後に決まる。
+
+- 網羅率
+- 静的解析の指摘の数
+- 型の検査の指摘の数
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、SRR と PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

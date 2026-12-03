@@ -1,0 +1,128 @@
+---
+title: unitconv のソフトウェア設計ドキュメント
+type: 設計ドキュメント、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-SDD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Technical specification
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、パッケージ unitconv の構造と詳細設計を書く。このドキュメントは、CDR に Baseline の成熟度で出すソフトウェア設計ドキュメント（成果物 SDD）の版 A である。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SRS | unitconv のソフトウェア要求仕様 | 設計の要素に割り当てた要求 |
+| UNITCONV-ICD | unitconv のインターフェース管理ドキュメント | 関数の引数、戻り値、例外 |
+| UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | コンポーネントの分類 |
+| UNITCONV-SYRS | unitconv の要求仕様 | 9.5.19.1 の誤差の解析 |
+| 国際ヤード・ポンド協定（1959 年） | International Yard and Pound Agreement | in と ft をメートルで表した値 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| PDR、CDR | 基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| D | 設計の要素（Design element）の ID の接頭辞 |
+| CONVERSION、VALIDATION | コンポーネントの識別子。CONVERSION は長さの値を換算するコンポーネント、VALIDATION は換算の入力を検証するコンポーネントを指す（「構造」の節） |
+| NaN | 数でない値を表す浮動小数点数（Not a Number） |
+| SDD | 成果物の記号。ソフトウェア設計ドキュメントを指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 構造
+
+unitconv は、2 個のコンポーネントから成る。各コンポーネントのソースファイルは、UNITCONV-CRIT が units の欄に書いたファイルと同じである。
+
+| コンポーネント | ソースファイル | 役割 | 割り当てた要求 |
+|---|---|---|---|
+| CONVERSION | unitconv/__init__.py、unitconv/convert.py、unitconv/units.py | 長さの値を換算する | REQ-101、REQ-102、REQ-103、REQ-108 |
+| VALIDATION | unitconv/validate.py | 換算の入力を検証する | REQ-104、REQ-105、REQ-106、REQ-107 |
+
+CONVERSION の convert は、VALIDATION の check_value と check_unit を呼ぶ。VALIDATION の check_unit は、CONVERSION の単位の表の記号を読む。コンポーネントの間で関数を呼ぶ箇所は、ほかにない。
+
+# 設計の要素
+
+| ID | 設計の要素 | ソースファイル | 割り当てた要求 |
+|---|---|---|---|
+| D-1 | パッケージを import したときに読むモジュール。unitconv.convert を公開する | unitconv/__init__.py | REQ-101 |
+| D-2 | 単位の表 METRES_PER_UNIT | unitconv/units.py | REQ-102 |
+| D-3 | 関数 convert | unitconv/convert.py | REQ-101、REQ-103、REQ-108 |
+| D-4 | 関数 check_value | unitconv/validate.py | REQ-104、REQ-105、REQ-106 |
+| D-5 | 関数 check_unit | unitconv/validate.py | REQ-107 |
+
+## D-1 パッケージを import したときに読むモジュール
+
+unitconv/__init__.py は、unitconv.convert.convert を、unitconv.convert として公開する。__all__ は ["convert"] である。
+
+## D-2 単位の表
+
+単位の表は、単位の記号から、1 単位をメートルで表した値への対応である。
+
+| 記号 | 値（m） | 値の出典 |
+|---|---|---|
+| mm | 0.001 | 国際単位系の接頭語 m（10^−3^） |
+| cm | 0.01 | 国際単位系の接頭語 c（10^−2^） |
+| m | 1 | 国際単位系の基本単位 |
+| km | 1,000 | 国際単位系の接頭語 k（10^3^） |
+| in | 0.0254 | 1959 年の国際ヤード・ポンド協定の定義 |
+| ft | 0.3048 | 同上 |
+
+## D-3 関数 convert
+
+convert は、次の式で換算した値を返す。$f(u)$ は、単位の表で記号 $u$ に対応する値である。
+
+```math
+\mathrm{convert}(v, s, t) = \frac{\mathrm{check\_value}(v) \cdot f(\mathrm{check\_unit}(s))}{f(\mathrm{check\_unit}(t))}
+```
+
+検証の順は、次のとおりである。
+
+1. value
+2. source
+3. target
+
+式の値の誤差は、UNITCONV-SYRS の 9.5.19.1 で解析した。
+
+## D-4 関数 check_value
+
+check_value は、次の順に値を調べる。条件が最初に成り立った行の結果を返す。
+
+| 順 | 条件 | 結果 |
+|---|---|---|
+| 1 | 値が bool か、int でも float でもない | TypeError を送出する |
+| 2 | 値が有限でない（math.isfinite が偽） | ValueError を送出する |
+| 3 | 値が 0 未満 | ValueError を送出する |
+| 4 | ほか | float(value) を返す |
+
+順 2 を順 3 より先に置いた。NaN は、どの数と比べても偽になるので、順 3 では拒めないからである。
+
+## D-5 関数 check_unit
+
+check_unit は、記号が str で、単位の表の記号のどれかと一致するとき、記号をそのまま返す。ほかのときは ValueError を送出する。大文字と小文字は区別する。M（メガ）と m を取り違えないためである。
+
+# 設計の判断
+
+| 判断 | 選んだ案 | 比べた案 | 選んだ理由 |
+|---|---|---|---|
+| 単位の表の形 | 記号ごとに、1 単位をメートルで表した値を持つ | 単位の組ごとに、換算の係数を持つ | 6 個の単位で、表の行が 6 行で済む。組ごとの表は 36 行になり、値の誤りを見落としやすい |
+| 検証を置く場所 | VALIDATION を別のコンポーネントにし、CONVERSION が呼ぶ | convert の中で検証する | 検証の規則を、換算の式と分けて試験できる |
+| bool の扱い | TypeError で拒む | int として受け取る | True を 1 として換算すると、呼出し側の誤りを隠す |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

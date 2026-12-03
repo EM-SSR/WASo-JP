@@ -1,0 +1,261 @@
+[
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "基-2-(1)-ウ",
+  "quote": "2026-11-16 の回答では、和訳の残り（W3C-COGA-JP の 62 ユニット）はスキルができてからスキルで訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果が引き合う点",
+  "rule": "基-2-(1)-ア",
+  "quote": "mermaid のエッジの上限は既定で 500 である。（visualization「図の大きさ、配置の安定、LLM へのグラフの渡し方」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "基-2-(1)-ウ",
+  "quote": "電子制度は、役割、シーン（制度の中の一つの活動）、規範の規則を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲のルールの運用：レビューの基準のずれ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "強調の「だけ」のように用法で意味が変わる語は、弱いルールの校正者に回す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅰ-5-(1)-オ",
+  "quote": "指摘の追加はトレースへの注記に、一覧への追加は設定の変更に当たる。二つは画面に分けて置ける（visualization「これから確かめる問い」）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果が引き合う点",
+  "rule": "Ⅰ-6-ク",
+  "quote": "読む範囲を広げると、文の外の情報が要る誤りの F0.5 が上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果が引き合う点",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "次の表は、調査の結果どうしが引き合う点と、引き合いを解く案である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-2-ア",
+  "quote": "organization の仮説では、リードエージェントが自分で作業する利益は、制約を順に満たす作業と、ツールの多い作業で大きい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "送るのは MCP のツールで、受け取るのはフックの `additionalContext` かチャンネルである",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅱ-2-イ",
+  "quote": "直訳した語は、外来語との共起で比べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果が引き合う点",
+  "rule": "Ⅱ-2-イ",
+  "quote": "読む範囲を広げると、文の外の情報が要る誤りの F0.5 が上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果が引き合う点",
+  "rule": "Ⅱ-4-イ",
+  "quote": "透明性を上げても作業負荷は増えなかったので、状態は常に示す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の結果が引き合う点",
+  "rule": "Ⅱ-4-イ",
+  "quote": "最短経路の課題では、密度 6 で 50 ノード以上、密度 2 で 100 ノード超になると、正答した試行は半数を下回った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-2-イ",
+  "quote": "電子制度は、役割、シーン（制度の中の一つの活動）、規範の規則を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "頻度による方法は、語の難しさを推定する共有タスクで上位に入る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "依頼は、メインエージェントが書くファイルを少なめにすると書く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "変数、目的、制約",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "フックの設定とスクリプトを、`permissions.deny`、managed settings、ConfigChange のフックでサブエージェントの変更から守る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-シ",
+  "quote": "m = (\\mathit{id},\\ \\mathit{conv},\\ \\mathit{reply},\\ s,\\ r,\\ a,\\ c,\\ q,\\ \\hat V)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-シ",
+  "quote": "直訳した語は、外来語との共起で比べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "一般化した問題",
+  "rule": "Ⅲ-3-オ",
+  "quote": "状態と来歴は全て記録し、人間と LLM が同じ記録を読み書きする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組み立て",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "$h$ は人間、$o$ はメインエージェント、$W$ は書き手、$J$ は校正者である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組み立て",
+  "rule": "Ⅲ-3-キ",
+  "quote": "Mei らの $A = \\mathrm{Concat} \\circ \\mathrm{Format}$ の引数の並びに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-シ",
+  "quote": "メッセージの組は、四つのエージェント通信のプロトコルの項目に、検閲の結果 $\\hat V$ を足したものである",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-キ",
+  "quote": "四つのエージェント通信のプロトコルの項目",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅲ-3-シ",
+  "quote": "要件では、$\\kappa_j$ は「ルールとコンテクスト」の二つである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態と来歴",
+  "rule": "Ⅲ-3-シ",
+  "quote": "M = \\langle S, s_0, F, \\delta, \\Gamma, \\Omega \\rangle",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-シ",
+  "quote": "全件に一覧と形態素解析のチェックを掛ける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-オ",
+  "quote": "強いルールは語の一覧、弱いルールは語と句、近いルールは文と文、遠いルールはファイルとディレクトリーを担当する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-シ",
+  "quote": "同じ観点を重ねる数は測って決める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-オ",
+  "quote": "長さと見出しの数で、全てを詰め込んだファイル（神ファイル）の候補を出し、校正者が確かめる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-オ",
+  "quote": "ファイルの長さの上限は、強いルールと同じくフックで検出する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "要件ごとの帰結",
+  "rule": "Ⅲ-3-シ",
+  "quote": "人間とメインエージェントの指示は、管理システムが仲介する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-3-シ",
+  "quote": "シーンと遷移を有向の辺でつないだグラフ（performative structure）を、グラフと読む。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-4-エ",
+  "quote": "`ask`：人間が利益を判断する | 入力に `agent_type` がない Edit と Write の呼出しを、PreToolUse で見分けられる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-4-エ",
+  "quote": "言語モデルの値も加える | 5-gram の言語モデルは 2.72〜5.28 GB のメモリーを使う。lexical-check は、LLM が書いたジャーゴンは予測しやすい語として現れると推論した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ユーザーに決めてもらう点",
+  "rule": "Ⅲ-3-キ",
+  "quote": "強いルールの珍しさの仕組みに何を動かすか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲のルールの運用：レビューの基準のずれ",
+  "rule": "Ⅲ-3-シ",
+  "quote": "根拠が出典の記録か調査に書かれているかで判定する",
+  "action": "修正",
+  "decision": null
+ }
+]

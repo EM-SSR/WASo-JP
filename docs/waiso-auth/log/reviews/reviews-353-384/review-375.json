@@ -1,0 +1,662 @@
+{
+ "review": 375,
+ "owner": "ハーネスの設計 H1〜H5 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/software/languages-rocq.md",
+  "docs/waiso-auth/software/languages-isabelle.md",
+  "docs/waiso-auth/software/languages-smt.md",
+  "docs/waiso-auth/software/languages-lean.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Rocq のカーネルは、公理を持たない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ：「保持する」「有する」と書く。",
+     "reason": "「持つ」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アダプターは $\\mathrm{Thm}(\\delta)$ を読めない。このとき、判定の値は情報不足になる",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む：「参照する」「読み込む」と書く。",
+     "reason": "languages-rocq.md で「読む」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アダプターは $\\mathrm{Thm}(\\delta)$ を読めない。このとき、アダプターは proof の SARIF を記載しない",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む：「参照する」「読み込む」と書く。",
+     "reason": "languages-lean.md で「読む」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Init.Prelude の .olean を「incompatible header」で読めなかった",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む：「参照する」「読み込む」と書く。",
+     "reason": "「読む」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ツールチェーンの lean4lean が .olean を読めない原因",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む：「参照する」「読み込む」と書く。",
+     "reason": "「読む」を使用している（試験の表 L7 の「.olean を読めない」も同じ）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "証明書を読めない",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む：「参照する」「読み込む」と書く。",
+     "reason": "languages-smt.md の ruleId と試験 Q5 で「読む」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "プロジェクトのディレクトリーには、ファイルを書かない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く：「記載する」「記述する」と書く。コードを書く用法は使える。",
+     "reason": "ファイルへの出力に「書く」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Redirect は、出力をファイル `t_k.out` に書く",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く：「記載する」「記述する」と書く。コードを書く用法は使える。",
+     "reason": "ファイルへの出力に「書く」を使用している（表の「Redirect が書く `t_k.out`」も同じ）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "proof.sarif を書かない。produce() は、lint、type、proof を「ツールがない」と報告する",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く：「記載する」「記述する」と書く。コードを書く用法は使える。",
+     "reason": "languages-rocq.md の R7 と languages-isabelle.md の I7 で「書く」を使用している（R8、S7、L6 も同じ）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アダプターは、2 行目からの証明を `OUT/t.cpc` に書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く：「記載する」「記述する」と書く。コードを書く用法は使える。",
+     "reason": "ファイルへの出力に「書く」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "run_proof は、定理ごとの判定を `OUT/sos.json` に書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く：「記載する」「記述する」と書く。コードを書く用法は使える。",
+     "reason": "ファイルへの出力に「書く」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "leanexport は、モジュールの環境を NDJSON で標準出力に書く",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く：「記載する」「記述する」と書く。コードを書く用法は使える。",
+     "reason": "標準出力への出力に「書く」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "run_build は ToolMissing を送り",
+     "rule": "基-2-(2)-エ",
+     "basis": "送る：「送信する」と書く。",
+     "reason": "「送る」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "oops で中止した定理は、この場合に当たる。",
+     "rule": "基-2-(2)-エ",
+     "basis": "当たる：「該当する」「適用される」と書く。",
+     "reason": "「当たる」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "oops は、結果の定理を作らない",
+     "rule": "基-2-(2)-エ",
+     "basis": "作る：「作成する」と書く。",
+     "reason": "「作る」を使用している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "smt.py の置換と応答の読取り",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名の付け方は、「送り仮名の付け方」（昭和48年内閣告示第２号）に基づくものとする。",
+     "reason": "「読取り」は送り仮名を省く 186 語にも通則 7 の例にもなく、本則の「読み取り」と異なる（sos.py の行の「読取り」も同じ）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "（仮説：見出しは行の番号を有する）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "reason": "括弧の中の文が「有する」で終わり、句点がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NDJSON の形式",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "reason": "languages-lean.md で、NDJSON の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "全ての result の level は error である。file は定理の名前で、line は 1 である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "reason": "ここでは全ての result の file を定理の名前としている。一方、試験 R2 は（カーネルの検査の失敗、_CoqProject）を期待しており、e_build と e_chk の result の file と食い違う。",
+     "censor": "N"
+    },
+    {
+     "quote": "（カーネルの検査の失敗、_CoqProject）、（カーネルの検査の失敗、W.A.t）",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "R2 では、ビルドに失敗した後に rocqchk も失敗するので、e_chk ≠ 0 の result も加わるはずである。期待する result にはそれがない。",
+     "censor": "N"
+    },
+    {
+     "quote": "rocqchk は、Rocq のカーネルと同じ型の規則を実装する（仮説）。そのため、rocqchk は 2 本の枝の間の冗長にならない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "reason": "同じ型の規則を実装することが、なぜ冗長にならない理由になるのかを、読み手が推測しなければならない。",
+     "censor": "N"
+    },
+    {
+     "quote": "アダプターは、`Theorem`、`Lemma`、`Fact`、`Remark`、`Corollary`、`Proposition`、`Example` の宣言の名前と、その後の最初の `Qed.`、`Defined.`、`Admitted.` を照合して、この集合を作成する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "一文の中に、7 個の宣言の種類と 3 個の終了のコマンドを並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "ruleId は rocq、file はパス、line は行の番号、level は Error のとき error で、Warning のとき warning である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "一文の中に、result の 4 個のフィールドの値を並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "Isabelle/HOL のライブラリーの公理は、$B_i$ の部品「ライブラリー」に入る。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "reason": "枝の依存の集合の表では、「Isabelle/HOL の公理」を部品「公理」の行に置いており、この文と矛盾する。この表は REQ-11 の入力である。",
+     "censor": "N"
+    },
+    {
+     "quote": "2026-12-01 に、メインエージェントの指示でライターが Z3 5.3.3 で測定した値は、次のとおりである。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "reason": "誰の指示で誰が測定したかは、作業の経緯である。設計の文書に要る情報ではない。",
+     "censor": "N"
+    },
+    {
+     "quote": "nlqsat は、証明の出力を有効にすると unknown を返す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "reason": "1 個の入力で測った結果を、「（仮説）」を付けずに一般の性質として書いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、[languages.md](languages.md) の節「Lean の証明の検査」の内容である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "reason": "このファイルには、節「独立なカーネル」（変更 H5）も追加されている。範囲の記載がそれを含んでおらず、正確でない。",
+     "censor": "N"
+    },
+    {
+     "quote": "| カーネルの検査の失敗 | $e_{\\mathrm{build}} \\ne 0$、$e_{\\mathrm{nan}} \\ne 0$、$e_{\\mathrm{l4l}}(M) \\ne 0$、定理がエクスポートか $\\mathrm{Decl}_{\\mathrm{l4l}}$ にない | lakefile、モジュール $M$、定理の名前 |",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "4 個の条件と 3 個の file が、どれとどれに対応するのか分からない。特に、e_nan ≠ 0 のときの file が決まらない。",
+     "censor": "N"
+    },
+    {
+     "quote": "Lean 4.36.0 のツールチェーンの bin のディレクトリー",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「の」が 3 回続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "Isabelle2026 の Windows の版のディレクトリーの一覧",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「の」が 4 回続いている。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルは、[languages.md](languages.md) の節「Lean の証明の検査」の内容である。",
+     "rule": "Ⅲ-4-イ",
+     "severity": "Minor",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。",
+     "reason": "冒頭の範囲が、移した節のことしか述べていない。ファイルの半分以上を占める節「独立なカーネル」（変更 H5）が範囲に含まれず、ファイルの全体が最初に示されていない。",
+     "censor": "F"
+    },
+    {
+     "quote": "判定の値は情報不足になる（「ツールがないときの判定の値」の式の最後の行）。",
+     "rule": "基-2-(1)-エ",
+     "severity": "Minor",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "reason": "参照先の節は languages.md にあるのに、ファイル名もリンクも書かれていないので、読み手がこのファイルの中を探してしまう。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# Software の言語のアダプター：SMT と SOS の証明書",
+     "rule": "G-1",
+     "severity": "Minor",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "reason": "SMT の解決系のアダプター（変更 H3）と、SOS の証明書の検査器（変更 H4）という性格の違う二つの主題を、一つのファイルにまとめている。",
+     "censor": "F"
+    },
+    {
+     "quote": "software-languages「言語ごとの検査のツール」",
+     "rule": "基-2-(1)-エ",
+     "severity": "Minor",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。",
+     "reason": "ほかの参照には languages.md などへのリンクがあるが、ここではリンクを付けず、ディレクトリーにないファイルの名前で参照先を示しているので、読み手が参照先をたどれない。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "cvc5、veriT、Z3 の 3 個を使用すると見なす（仮説）",
+     "rule": "Ⅰ-1",
+     "basis": "その具体的な運用については「公用文における漢字使用等について」（平成22年内閣訓令第１号）の「１ 漢字使用について」及び「３ その他」に基づくものとする。",
+     "severity": "Minor",
+     "reason": "「みなす」は、公用文と法令では仮名で書く語（看做す→みなす）で、「見なす」と書いている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "（仮説：smt の再構成にも、SH 1 の metis と同じ性質がある）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "reason": "括弧の中が「同じ性質がある」で終わる文なのに、句点を打っていない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "SOS の証明書のアダプター（変更 H4）は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "languages-smt.md は節「略語」に SMT、NRA、CPC を挙げているが、SOS の元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathrm{role}_j(s)$ は、SMT の枝 $j$ でのソルバーの役割である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md は節「略語」に AFP と HOL を挙げているが、SMT の元の用語を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "`-T:1` と、変数が多い文",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "reason": "試験 S3 の入力の変数の数を「多い」と書いており、具体的な数を示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "`-T:1` と、変数が多い文",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7（知識）：Requirement language criteria。要求の文では、曖昧な語を避ける。",
+     "severity": "Minor",
+     "reason": "試験の条件を「多い」という曖昧な語で書いている。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この節の「測定」は、2026-12-01 にこの端末で行った測定である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md の節「範囲」。「測定」は節「アダプターの量」「Rocq の証明の検査」「試験の設計」にも出てくる。「この節」では、ほかの節の測定がこの説明に入るかどうかが分からない。",
+     "censor": "N"
+    },
+    {
+     "quote": "この節の「測定」は、2026-12-01 にこの端末で行った測定である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md の節「範囲」。「測定」は節「Isabelle の証明の検査」と「試験の設計」にも出てくる。「この節」が示す範囲が実際の範囲と合っていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "測定では、rocqchk の `-o` は、論理パスを含む公理の名前（`W.A.t3`、`W.A.ax`）と、検査を外した宣言（`W.A.f`）の要約を出力し、終了コードは 0 であった。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md。1 文の中で主語が「`-o` は」から「終了コードは」に変わり、出力の内容と終了コードの 2 個の論点が入っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "測定では、rocqchk の `-o` は、論理パスを含む公理の名前（`W.A.t3`、`W.A.ax`）と、検査を外した宣言（`W.A.f`）の要約を出力し、終了コードは 0 であった。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md。「要約」が「公理の名前と宣言」の両方に掛かるのか、「宣言」だけに掛かるのかが分からない。",
+     "censor": "N"
+    },
+    {
+     "quote": "存在しない名前の Print Assumptions は、誤り「The reference … was not found in the current environment」になり、同じファイルの後の行は実行されなかった。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md。中止法で、誤りの内容と後の行の扱いの 2 個の論点を 1 文にしている。文の途中で主語も変わる。",
+     "censor": "N"
+    },
+    {
+     "quote": "この行は、ガードの検査、正値性の検査、宇宙の検査を外した宣言である（RM-V）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md。主語の「この行」と述語の「宣言である」が対応していない。行は宣言を示すもので、宣言そのものではない。",
+     "censor": "N"
+    },
+    {
+     "quote": "cvc5 の枝では、$c(t) = \\texttt{incomplete}$ のとき cvc5 は信頼で、$c(t) = \\texttt{correct}$ のとき Ethos が証明を検査する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md。前半は cvc5 の役割を述べるが、後半は主語が Ethos に変わる。correct のときの cvc5 の役割は書いていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{Solv}_{\\mathrm{orc}}(\\delta)$ は、$\\bigcup_t \\mathrm{Orc}(t)$ の神託の名前がソルバーを示す集合である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md。この集合が、ソルバーを示す神託の名前の集合なのか、その名前が示すソルバーの集合なのかが分からない。",
+     "censor": "N"
+    },
+    {
+     "quote": "unknown の応答は、資源の制限かソルバーの不完全性で、探索が決着しなかったことである。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "reason": "languages-smt.md。「unknown の応答は、…資源の制限か…不完全性で」は、応答が原因であるとも読める。主語と述語の呼応が崩れている。",
+     "censor": "N"
+    },
+    {
+     "quote": "Alethe の形式は、等号と未解釈関数、線形算術、ビットベクトル、文字列の一部を扱う（ALE）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "languages-smt.md。「の一部」が文字列だけに掛かるのか、列挙した全ての理論に掛かるのかが分からない。",
+     "censor": "N"
+    },
+    {
+     "quote": "Alethe の形式は、等号と未解釈関数、線形算術、ビットベクトル、文字列の一部を扱う（ALE）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "languages-smt.md。4 個の理論を 1 文の中に並べており、区切り方も「と」と「、」が混ざっている。",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、Lean の言語のアダプターの証明の検査を規定する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "languages-lean.md。「の」が 4 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "ハーネスは、Rocq Platform と GeoCoq のディレクトリーを、データの tools.json の roots の下で探す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md。「データの tools.json の roots の下」で「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "rcf_satP（qe_rcf.v の決定手続きの正しさの補題）を適用する証明（RC）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md。「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "Isabelle/HOL は、Isabelle の上の HOL の形式化である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md。「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "2026-12-01 に、ライターは、Lean 4.36.0 のツールチェーンにある bin ディレクトリーを参照した。",
+     "rule": "C-4",
+     "basis": "ライターの作業の報告と弁明は、コミットメッセージとログに記載する。",
+     "severity": "Minor",
+     "reason": "languages-lean.md。保守者が参照する仕様の本文に、ライターの作業の報告が入っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "languages.md の字数が、構造の規則 F-1 の最大値（14,000 字）を超えたので、分割した。",
+     "rule": "C-4",
+     "basis": "ライターの作業の報告と弁明は、コミットメッセージとログに記載する。",
+     "severity": "Minor",
+     "reason": "languages-lean.md の節「範囲」。分割した経緯と理由は作業の報告で、本文に入っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "qe_rcf.vo があることを、メインエージェントが確認した",
+     "rule": "C-4",
+     "basis": "ライターの作業の報告と弁明は、コミットメッセージとログに記載する。",
+     "severity": "Minor",
+     "reason": "languages-rocq.md の節「確認する点」。誰が確認したかという作業の報告が入っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "メインエージェントの依頼で、節「証明が使用するソルバー」を追加し、インストールした Isabelle2026 で測定した結果を記載した",
+     "rule": "C-4",
+     "basis": "ライターの作業の報告と弁明は、コミットメッセージとログに記載する。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md の変更の履歴。「メインエージェントの依頼で」は作業の経緯で、変更の内容ではない。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### 公理の集合",
+     "rule": "Ⅲ-2-エ",
+     "severity": "Minor",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "reason": "languages-rocq.md のこの節には、公理の集合のほかに、判定の式 ψ と result の ruleId の表も入っている。見出しからは、判定と result がこの節にあることが分からない。languages-lean.md は同じ内容に「### 判定」の見出しを付けている。",
+     "censor": "F"
+    },
+    {
+     "quote": "### 手順",
+     "rule": "Ⅲ-2-エ",
+     "severity": "Minor",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "reason": "languages-isabelle.md のこの節には、手順のほかに、判定の式 ψ と result の ruleId の表も入っている。見出し「手順」からは、判定と result がこの節にあることが分からない。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "名前がない `smt` は、cvc5、veriT、Z3 の 3 個を使用するとみなす（仮説）",
+     "rule": "Ⅲ-1-エ",
+     "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md で、文語の名残の「とみなす」を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "枝「Isabelle（AFP Tarskis_Geometry）」",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md の節「範囲」で、AFP を使用している。元の用語は、後の節「略語」で初めて示している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "HOL のヒープはビルド済みである",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "languages-isabelle.md の節「範囲」で、HOL を使用している。元の用語（Higher-Order Logic）は、後の節「略語」で初めて示している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "CPC の証明の検査器 Ethos は、この端末にない。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "languages-smt.md の節「範囲」で、CPC を使用している。元の用語（Cooperating Proof Calculus）は、後の節「略語」で初めて示している。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "R2 では、rocqchk も A.vo を検査できない。そのため、$e_{\\mathrm{chk}}(\\delta) \\ne 0$ の result も加わる（仮説）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "reason": "節「確認する点」では R2 の rocqchk の終了コードを「測定していない」としている。それなのに、1 文目は「（仮説）」を付けずに事実として断定している。また、試験の表の R2 の期待する result は、この result を含まない。表と本文が一致していない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| S4 | cvc5 | 合格する証明 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "reason": "試験の番号が S2 から S4 に飛んでいて、S3 がない。欠けた理由も書いていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "（カーネルの検査の失敗、ROOT）、（定理がない、A.t） | なし |",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "reason": "「測定」の列は「同じ形の理論で得た結果」と定義されている。そのため、I2 と I6 の「なし」は、測定していないとも、測定して出力がなかったとも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| S2 | z3 | 失敗する証明 | $\\forall x.\\ x^2 > 0$ | （決定できない、error）。測定の値は unknown |\n| S4 | cvc5 | 合格する証明 |",
+     "rule": "Ⅰ-6-ウ",
+     "basis": "項目の細別と階層を適切に示す",
+     "reason": "試験の番号が S2 から S4 に飛び、S3 がない。読み手は、項目が抜けたのか番号を飛ばしたのかを判断できない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

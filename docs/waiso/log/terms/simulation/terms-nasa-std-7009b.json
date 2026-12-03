@@ -1,0 +1,1359 @@
+[
+ {
+  "en": "NASA Technical Standard",
+  "ja": "NASA の技術規格",
+  "unit": "cover"
+ },
+ {
+  "en": "Office of the NASA Chief Engineer",
+  "ja": "NASA チーフエンジニア室",
+  "unit": "cover"
+ },
+ {
+  "en": "NOT MEASUREMENT SENSITIVE",
+  "ja": "計量単位に依存しない",
+  "unit": "cover"
+ },
+ {
+  "en": "Document History Log",
+  "ja": "ドキュメントの履歴",
+  "unit": "history"
+ },
+ {
+  "en": "Interim",
+  "ja": "暫定",
+  "unit": "history"
+ },
+ {
+  "en": "Baseline Release",
+  "ja": "ベースラインの発行",
+  "unit": "history"
+ },
+ {
+  "en": "Approval Date",
+  "ja": "承認日",
+  "unit": "history"
+ },
+ {
+  "en": "Criticality",
+  "ja": "重要性",
+  "unit": "history"
+ },
+ {
+  "en": "Requirements Compliance Matrix",
+  "ja": "要件の適合マトリックス",
+  "unit": "history"
+ },
+ {
+  "en": "boilerplate",
+  "ja": "定型文",
+  "unit": "history"
+ },
+ {
+  "en": "Columbia Accident Investigation Board",
+  "ja": "コロンビア号事故調査委員会",
+  "unit": "foreword"
+ },
+ {
+  "en": "practices",
+  "ja": "慣行",
+  "unit": "foreword"
+ },
+ {
+  "en": "recommendations",
+  "ja": "推奨事項",
+  "unit": "foreword"
+ },
+ {
+  "en": "item",
+  "ja": "品目",
+  "unit": "foreword"
+ },
+ {
+  "en": "NASA Chief Engineer",
+  "ja": "NASA チーフエンジニア",
+  "unit": "foreword"
+ },
+ {
+  "en": "Applicability",
+  "ja": "適用性",
+  "unit": "toc"
+ },
+ {
+  "en": "Acronyms and Abbreviations",
+  "ja": "頭字語と略語",
+  "unit": "toc"
+ },
+ {
+  "en": "Programmatics",
+  "ja": "プログラム管理",
+  "unit": "toc"
+ },
+ {
+  "en": "Best Practices",
+  "ja": "ベストプラクティス",
+  "unit": "toc"
+ },
+ {
+  "en": "Requirements Identification Matrix",
+  "ja": "要件の識別マトリックス",
+  "unit": "toc"
+ },
+ {
+  "en": "Recommendations Adoption Matrix",
+  "ja": "推奨事項の採用マトリックス",
+  "unit": "toc"
+ },
+ {
+  "en": "M&S Influence",
+  "ja": "M&S の影響度",
+  "unit": "toc"
+ },
+ {
+  "en": "factor",
+  "ja": "因子",
+  "unit": "toc"
+ },
+ {
+  "en": "assessment",
+  "ja": "評価",
+  "unit": "toc"
+ },
+ {
+  "en": "Spider Plot or Radar Plot",
+  "ja": "スパイダープロット又はレーダープロット",
+  "unit": "toc"
+ },
+ {
+  "en": "delegated NASA Technical Authority",
+  "ja": "委任を受けた NASA の技術権限者",
+  "unit": "1"
+ },
+ {
+  "en": "discipline",
+  "ja": "分野",
+  "unit": "1"
+ },
+ {
+  "en": "phase",
+  "ja": "フェーズ",
+  "unit": "1"
+ },
+ {
+  "en": "contractors",
+  "ja": "契約者",
+  "unit": "1.2"
+ },
+ {
+  "en": "directives",
+  "ja": "指令",
+  "unit": "1.2"
+ },
+ {
+  "en": "office",
+  "ja": "部局",
+  "unit": "1.2"
+ },
+ {
+  "en": "Jet Propulsion Laboratory",
+  "ja": "ジェット推進研究所",
+  "unit": "1.2"
+ },
+ {
+  "en": "discretionary privilege",
+  "ja": "裁量の権利",
+  "unit": "1.2"
+ },
+ {
+  "en": "NASA Space Flight Program and Project Management Requirements",
+  "ja": "宇宙飛行のプログラムとプロジェクトを NASA が管理するための要件",
+  "unit": "1.3"
+ },
+ {
+  "en": "Government Documents",
+  "ja": "政府のドキュメント",
+  "unit": "2.2"
+ },
+ {
+  "en": "Non-Government Documents",
+  "ja": "政府以外のドキュメント",
+  "unit": "2.3"
+ },
+ {
+  "en": "Acronyms, Abbreviations, and Definitions",
+  "ja": "頭字語、略語及び定義",
+  "unit": "3"
+ },
+ {
+  "en": "Government-Off-The-Shelf",
+  "ja": "政府の既製品",
+  "unit": "3.1"
+ },
+ {
+  "en": "Modified-Off-The-Shelf",
+  "ja": "改修した既製品",
+  "unit": "3.1"
+ },
+ {
+  "en": "Modeling and Simulation Coordination Office",
+  "ja": "モデル化とシミュレーションの調整室",
+  "unit": "3.1"
+ },
+ {
+  "en": "NASA Engineering and Safety Center",
+  "ja": "NASA 技術安全センター",
+  "unit": "3.1"
+ },
+ {
+  "en": "Recommended Practices Guide",
+  "ja": "推奨手順の手引",
+  "unit": "3.1"
+ },
+ {
+  "en": "Analysis",
+  "ja": "解析",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "Criterion",
+  "ja": "基準",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "traceability",
+  "ja": "トレーサビリティー",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "precision",
+  "ja": "精密さ",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "Adapted from",
+  "ja": "から改変",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "tuning",
+  "ja": "チューニング",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "Use Assessment",
+  "ja": "用途の評価",
+  "unit": "3.2-01"
+ },
+ {
+  "en": "floating point precision",
+  "ja": "浮動小数点の精度",
+  "unit": "3.2-02"
+ },
+ {
+  "en": "deviations",
+  "ja": "逸脱",
+  "unit": "3.2-02"
+ },
+ {
+  "en": "component",
+  "ja": "構成要素",
+  "unit": "3.2-02"
+ },
+ {
+  "en": "responsible party",
+  "ja": "責任者",
+  "unit": "4"
+ },
+ {
+  "en": "Program and project management",
+  "ja": "プログラムとプロジェクトの管理者",
+  "unit": "4"
+ },
+ {
+  "en": "decision makers",
+  "ja": "意思決定者",
+  "unit": "4"
+ },
+ {
+  "en": "rationale",
+  "ja": "根拠",
+  "unit": "4.1.1"
+ },
+ {
+  "en": "Rationale",
+  "ja": "根拠",
+  "unit": "4.1.1"
+ },
+ {
+  "en": "technical reviews",
+  "ja": "技術レビュー",
+  "unit": "4.1.1"
+ },
+ {
+  "en": "defects",
+  "ja": "欠陥",
+  "unit": "4.1.1"
+ },
+ {
+  "en": "effort",
+  "ja": "取組",
+  "unit": "4.1.2"
+ },
+ {
+  "en": "legacy",
+  "ja": "従来からある",
+  "unit": "4.2.1"
+ },
+ {
+  "en": "vector coordinate frames",
+  "ja": "ベクトルの座標系",
+  "unit": "4.2.1"
+ },
+ {
+  "en": "obsolescence",
+  "ja": "陳腐化",
+  "unit": "4.2.1"
+ },
+ {
+  "en": "failure",
+  "ja": "障害",
+  "unit": "4.2.2"
+ },
+ {
+  "en": "test cases",
+  "ja": "テストケース",
+  "unit": "4.2.2"
+ },
+ {
+  "en": "testing",
+  "ja": "テスト",
+  "unit": "4.2.3"
+ },
+ {
+  "en": "finite-precision arithmetic",
+  "ja": "有限精度の演算",
+  "unit": "4.2.4"
+ },
+ {
+  "en": "empirical data",
+  "ja": "経験データ",
+  "unit": "4.2.5"
+ },
+ {
+  "en": "presentation",
+  "ja": "提示",
+  "unit": "foreword",
+  "exception": true,
+  "reason": "原文の presentation は M&S の結果を示すことを指し、用語集の presentation（寸法と単位の表記）とは別の概念である。そのため「表記」でなく「提示」と訳した。"
+ },
+ {
+  "en": "design",
+  "ja": "設計",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "3.1 の design は実験計画法（Design of Experiments）の一部としてだけ出る。用語集の design of experiments の行の訳語「実験計画法」を使ったので、短い design の行の訳語「設計」は訳文にない。"
+ },
+ {
+  "en": "organization",
+  "ja": "組織",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "3.1 の Organization は、機関の名前 International Organization for Standardization の一部である。用語集の organization の行の注記のとおり、機関の日本語の名前「国際標準化機構」で訳した。"
+ },
+ {
+  "en": "organization",
+  "ja": "組織",
+  "unit": "3.2-01",
+  "exception": true,
+  "reason": "3.2 の Organization は、機関の名前 International Organization for Standardization の一部である。用語集の organization の行の注記のとおり、機関の日本語の名前「国際標準化機構」で訳した。"
+ },
+ {
+  "en": "agreement",
+  "ja": "合意",
+  "unit": "3.2-01",
+  "exception": true,
+  "reason": "Calibration の定義の agreement は、M&S の結果と参照対象とが一致することを指し、用語集の agreement（当事者の間の合意）とは別の概念である。そのため「一致」と訳した。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "4.1.1",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "4.1.4",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "4.2.1",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "4.2.3",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "product",
+  "ja": "製品",
+  "unit": "4.1.2",
+  "exception": true,
+  "reason": "4.1.2 の product は work product の一部としてだけ出る。用語集の work product の行の訳語「作業成果物」を使ったので、短い product の行の訳語「製品」は訳文にない。"
+ },
+ {
+  "en": "concern",
+  "ja": "関心事",
+  "unit": "4.2.2",
+  "exception": true,
+  "reason": "4.2.2 の concerns は M&S についての懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "condition",
+  "ja": "条件",
+  "unit": "3.2-01",
+  "exception": true,
+  "reason": "Deterministic の定義の condition of something は、ものの状態を指し、用語集の condition（前提となる条件）とは別の概念である。レビュー 115 の指摘 4-14 を受けて「状態」と訳した。"
+ },
+ {
+  "en": "validation metrics",
+  "ja": "妥当性確認の指標",
+  "unit": "4.2.6"
+ },
+ {
+  "en": "studies",
+  "ja": "調査",
+  "unit": "4.2.6"
+ },
+ {
+  "en": "propagate",
+  "ja": "伝わる",
+  "unit": "4.2.7"
+ },
+ {
+  "en": "qualify",
+  "ja": "確からしさを限定して示す",
+  "unit": "4.2.7"
+ },
+ {
+  "en": "domain of M&S use",
+  "ja": "M&S の使用の領域",
+  "unit": "4.3.1"
+ },
+ {
+  "en": "setup",
+  "ja": "準備",
+  "unit": "4.3.1"
+ },
+ {
+  "en": "Placard",
+  "ja": "警告を付ける",
+  "unit": "4.3.1"
+ },
+ {
+  "en": "warning messages",
+  "ja": "警告のメッセージ",
+  "unit": "4.3.1"
+ },
+ {
+  "en": "error messages",
+  "ja": "エラーメッセージ",
+  "unit": "4.3.1"
+ },
+ {
+  "en": "revision numbers",
+  "ja": "改訂版の番号",
+  "unit": "4.3.2"
+ },
+ {
+  "en": "domain of calibration",
+  "ja": "キャリブレーションの領域",
+  "unit": "4.3.2"
+ },
+ {
+  "en": "use history",
+  "ja": "使用の履歴",
+  "unit": "4.3.2"
+ },
+ {
+  "en": "failure modes",
+  "ja": "障害の形態",
+  "unit": "4.3.2"
+ },
+ {
+  "en": "points of failure",
+  "ja": "障害の箇所",
+  "unit": "4.3.2"
+ },
+ {
+  "en": "post-processing",
+  "ja": "後処理",
+  "unit": "4.3.3"
+ },
+ {
+  "en": "key drivers",
+  "ja": "主な要因",
+  "unit": "4.3.5"
+ },
+ {
+  "en": "perturbations",
+  "ja": "摂動",
+  "unit": "4.3.5"
+ },
+ {
+  "en": "sufficiency threshold levels",
+  "ja": "十分さのしきい値のレベル",
+  "unit": "4.3.6"
+ },
+ {
+  "en": "developmental and operational factors",
+  "ja": "開発の因子と運用の因子",
+  "unit": "4.3.6"
+ },
+ {
+  "en": "findings",
+  "ja": "所見",
+  "unit": "4.3.6"
+ },
+ {
+  "en": "qualifications",
+  "ja": "資格",
+  "unit": "4.3.6"
+ },
+ {
+  "en": "releases",
+  "ja": "リリース",
+  "unit": "4.3.6"
+ },
+ {
+  "en": "best estimate",
+  "ja": "最良推定値",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "high-level synopsis",
+  "ja": "大まかな概要",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "outcome",
+  "ja": "成果",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "outstanding",
+  "ja": "未解決の",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "uncertainty intervals",
+  "ja": "不確かさの区間",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "confidence statements",
+  "ja": "信頼度の記述",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "compliance type",
+  "ja": "適合の形式",
+  "unit": "4.3.8"
+ },
+ {
+  "en": "concluding remarks",
+  "ja": "結びの所見",
+  "unit": "4.3.9"
+ },
+ {
+  "en": "backup material",
+  "ja": "補足の資料",
+  "unit": "4.3.9"
+ },
+ {
+  "en": "dissenting technical opinions",
+  "ja": "技術上の反対意見",
+  "unit": "4.3.9"
+ },
+ {
+  "en": "technical authority requirements",
+  "ja": "技術権限の要件",
+  "unit": "A.1-01"
+ },
+ {
+  "en": "Section",
+  "ja": "箇条",
+  "unit": "A.1-01"
+ },
+ {
+  "en": "Description",
+  "ja": "説明",
+  "unit": "A.1-01"
+ },
+ {
+  "en": "Applicable (Enter Yes or No)",
+  "ja": "適用（「はい」又は「いいえ」を記入）",
+  "unit": "A.1-01"
+ },
+ {
+  "en": "Comments",
+  "ja": "コメント",
+  "unit": "A.1-01"
+ },
+ {
+  "en": "Recommendation in this Standard",
+  "ja": "この規格の推奨事項",
+  "unit": "B.1"
+ },
+ {
+  "en": "Department of Defense",
+  "ja": "米国国防総省",
+  "unit": "C.2.1"
+ },
+ {
+  "en": "Defense Modeling and Simulation Office",
+  "ja": "国防モデル化とシミュレーション室",
+  "unit": "C.2.1"
+ },
+ {
+  "en": "Conformity Assessment",
+  "ja": "適合性評価",
+  "unit": "C.2.1"
+ },
+ {
+  "en": "NASA Technical Reports Server",
+  "ja": "NASA の技術報告書サーバー",
+  "unit": "C.2.1"
+ },
+ {
+  "en": "American Institute of Aeronautics and Astronautics",
+  "ja": "米国航空宇宙学会",
+  "unit": "C.2.2"
+ },
+ {
+  "en": "American Society of Mechanical Engineers",
+  "ja": "米国機械学会",
+  "unit": "C.2.2"
+ },
+ {
+  "en": "Institute of Electrical and Electronics Engineers",
+  "ja": "米国電気電子学会",
+  "unit": "C.2.2"
+ },
+ {
+  "en": "Sandia National Laboratories",
+  "ja": "サンディア国立研究所",
+  "unit": "C.2.2"
+ },
+ {
+  "en": "Los Alamos National Laboratory",
+  "ja": "ロスアラモス国立研究所",
+  "unit": "C.2.2"
+ },
+ {
+  "en": "Proceedings",
+  "ja": "予稿集",
+  "unit": "C.2.2"
+ },
+ {
+  "en": "Controlling",
+  "ja": "支配的",
+  "unit": "D.1"
+ },
+ {
+  "en": "Significant",
+  "ja": "重大",
+  "unit": "D.1"
+ },
+ {
+  "en": "Moderate",
+  "ja": "中程度",
+  "unit": "D.1"
+ },
+ {
+  "en": "Minor",
+  "ja": "軽微",
+  "unit": "D.1"
+ },
+ {
+  "en": "Negligible",
+  "ja": "無視できる程度",
+  "unit": "D.1"
+ },
+ {
+  "en": "Catastrophic",
+  "ja": "壊滅的",
+  "unit": "D.1"
+ },
+ {
+  "en": "breakpoints",
+  "ja": "区切り",
+  "unit": "D.2"
+ },
+ {
+  "en": "Personnel",
+  "ja": "人員",
+  "unit": "D.2"
+ },
+ {
+  "en": "Facilities",
+  "ja": "施設",
+  "unit": "D.2"
+ },
+ {
+  "en": "Operational Status",
+  "ja": "運用の状態",
+  "unit": "D.2"
+ },
+ {
+  "en": "occupational illness",
+  "ja": "職業性の疾病",
+  "unit": "D.2"
+ },
+ {
+  "en": "milestones",
+  "ja": "マイルストーン",
+  "unit": "D.2"
+ },
+ {
+  "en": "Cost overruns",
+  "ja": "コストの超過",
+  "unit": "D.2"
+ },
+ {
+  "en": "windows",
+  "ja": "ウィンドウ",
+  "unit": "D.2"
+ },
+ {
+  "en": "Real System in Real Environment",
+  "ja": "実際の環境での実際のシステム",
+  "unit": "D.3"
+ },
+ {
+  "en": "Similar System in Similar Environment",
+  "ja": "似た環境での似たシステム",
+  "unit": "D.3"
+ },
+ {
+  "en": "design",
+  "ja": "設計",
+  "unit": "4.2.6",
+  "exception": true,
+  "reason": "4.2.6 の design は experimental design の一部としてだけ出る。用語集の design of experiments、experimental design の行の訳語「実験計画法」を使ったので、短い design の行の訳語「設計」は訳文にない。"
+ },
+ {
+  "en": "metrics",
+  "ja": "メトリクス",
+  "unit": "4.2.6",
+  "exception": true,
+  "reason": "4.2.6 の metrics は validation metrics（妥当性確認の指標）である。用語集の metrics の行の注記のとおり、妥当性確認の metric は「指標」と訳した。"
+ },
+ {
+  "en": "design",
+  "ja": "設計",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "4.3 の design は Design of Experiments の一部としてだけ出る。用語集の design of experiments の行の訳語「実験計画法」を使ったので、短い design の行の訳語「設計」は訳文にない。"
+ },
+ {
+  "en": "actual use",
+  "ja": "実際の用途",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "4.3 の actual use (e.g., running) は、M&S を実際に動かす行為を指し、用語集の actual use（M&S を実際に使う用途）とは別の概念である。そのため「実際の使用」と訳した。"
+ },
+ {
+  "en": "concern",
+  "ja": "関心事",
+  "unit": "4.3.1",
+  "exception": true,
+  "reason": "4.3.1 の concern は警告やエラーのメッセージによる懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "4.3.1",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "list",
+  "ja": "リスト",
+  "unit": "4.3.8",
+  "exception": true,
+  "reason": "4.3.8 の lists は「表に並べる」という動詞で、用語集の list（表の形のドキュメント）とは別の語である。そのため「並べる」と訳した。"
+ },
+ {
+  "en": "concern",
+  "ja": "関心事",
+  "unit": "4.3.9",
+  "exception": true,
+  "reason": "4.3.9 の concerns は M&S についての懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "A.1-01",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "product",
+  "ja": "製品",
+  "unit": "B.1",
+  "exception": true,
+  "reason": "B.1 の product は work product の一部としてだけ出る。用語集の work product の行の訳語「作業成果物」を使ったので、短い product の行の訳語「製品」は訳文にない。"
+ },
+ {
+  "en": "concern",
+  "ja": "関心事",
+  "unit": "B.1",
+  "exception": true,
+  "reason": "B.1 の concerns は M&S についての懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "metrics",
+  "ja": "メトリクス",
+  "unit": "B.1",
+  "exception": true,
+  "reason": "B.1 の metrics は validation metrics（妥当性確認の指標）である。用語集の metrics の行の注記のとおり、妥当性確認の metric は「指標」と訳した。"
+ },
+ {
+  "en": "V&V",
+  "ja": "検証と妥当性確認",
+  "unit": "B.1",
+  "exception": true,
+  "reason": "用語集の verification and validation、V&V の行の注記のとおり、原文が略語だけで書く箇所は「V&V」と書いた。"
+ },
+ {
+  "en": "PB",
+  "ja": "プリント配線板",
+  "unit": "C.2.1",
+  "exception": true,
+  "reason": "C.2.1 の PB は、文書番号 PB2005-100968 の一部で、プリント配線板の略語ではない。番号は原文のとおり書いた。"
+ },
+ {
+  "en": "volume",
+  "ja": "体積",
+  "unit": "C.2.1",
+  "exception": true,
+  "reason": "C.2.1 の Vols. と Volume は報告書の巻を指し、用語集の volume（体積）とは別の概念である。そのため「巻」と訳した。"
+ },
+ {
+  "en": "introduction",
+  "ja": "序文",
+  "unit": "C.2.2",
+  "exception": true,
+  "reason": "C.2.2 の Introduction は書名の一部で「入門」を意味し、用語集の introduction（規格の序文）とは別の概念である。そのため「入門」と訳した。"
+ },
+ {
+  "en": "organization",
+  "ja": "組織",
+  "unit": "C.2.2",
+  "exception": true,
+  "reason": "C.2.2 の Organization は、機関の名前 International Organization for Standardization の一部である。用語集の organization の行の注記のとおり、機関の日本語の名前「国際標準化機構」で訳した。"
+ },
+ {
+  "en": "Office of Management and Budget",
+  "ja": "行政管理予算局",
+  "unit": "C.2.1"
+ },
+ {
+  "en": "consequence levels",
+  "ja": "決定の重大さのレベル",
+  "unit": "D.1"
+ },
+ {
+  "en": "partial credit",
+  "ja": "部分点",
+  "unit": "E.2"
+ },
+ {
+  "en": "discrete step function",
+  "ja": "離散的な階段関数",
+  "unit": "E.2"
+ },
+ {
+  "en": "level definitions",
+  "ja": "レベルの定義",
+  "unit": "E.2"
+ },
+ {
+  "en": "gold-standard",
+  "ja": "最高水準",
+  "unit": "E.2"
+ },
+ {
+  "en": "5-tier labeling system",
+  "ja": "5 段階のラベル付けの方式",
+  "unit": "E.2"
+ },
+ {
+  "en": "ordinal indexing system",
+  "ja": "順序を表す指標の方式",
+  "unit": "E.2"
+ },
+ {
+  "en": "general-purpose software package",
+  "ja": "汎用のソフトウェアパッケージ",
+  "unit": "E.2"
+ },
+ {
+  "en": "third-party tools",
+  "ja": "第三者のツール",
+  "unit": "E.2"
+ },
+ {
+  "en": "end-to-end",
+  "ja": "エンドツーエンド",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "Insufficient evidence",
+  "ja": "証拠が不十分である",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "compare favorably",
+  "ja": "よく一致する",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "peer review",
+  "ja": "ピアレビュー",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "independent peer review",
+  "ja": "独立したピアレビュー",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "formal internal peer review",
+  "ja": "正式な内部のピアレビュー",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "informal internal peer review",
+  "ja": "非公式な内部のピアレビュー",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "Independent Factor Evaluation",
+  "ja": "独立した因子の評価",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "controlled processes",
+  "ja": "管理したプロセス",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "process compliance",
+  "ja": "プロセスへの適合",
+  "unit": "E.3.1"
+ },
+ {
+  "en": "lineage or heritage",
+  "ja": "系統や由来",
+  "unit": "E.3.2"
+ },
+ {
+  "en": "transmission, storage, and processing",
+  "ja": "送信、保存及び処理",
+  "unit": "E.3.2"
+ },
+ {
+  "en": "development environment",
+  "ja": "開発環境",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "operational environment",
+  "ja": "運用環境",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "cross-compiling",
+  "ja": "クロスコンパイル",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "embedded real-time simulator",
+  "ja": "組込みのリアルタイムシミュレーター",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "tolerances for iterative convergence",
+  "ja": "反復の収束の許容差",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "discretization (resolution)",
+  "ja": "離散化（分解能）",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "run-time efficiency",
+  "ja": "実行時間の効率",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "trade-offs",
+  "ja": "トレードオフ",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "typographical errors",
+  "ja": "入力の打ち間違い",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "log file",
+  "ja": "ログファイル",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "couplings",
+  "ja": "結合",
+  "unit": "E.3.3"
+ },
+ {
+  "en": "surrogate models",
+  "ja": "代理モデル",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "higher-fidelity",
+  "ja": "忠実度のより高い",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "favorable comparison",
+  "ja": "良好な一致",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "domain of RWS operation",
+  "ja": "現実のシステムの運用の領域",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "independent variables",
+  "ja": "独立変数",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "dependent variables",
+  "ja": "従属変数",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "response quantities",
+  "ja": "応答量",
+  "unit": "E.3.4"
+ },
+ {
+  "en": "judgement",
+  "ja": "判断",
+  "unit": "E.3.5"
+ },
+ {
+  "en": "Timeliness/Currency",
+  "ja": "適時性と新しさ",
+  "unit": "E.3.5"
+ },
+ {
+  "en": "governing document",
+  "ja": "上位のドキュメント",
+  "unit": "E.3.5"
+ },
+ {
+  "en": "NASA Technical Authority",
+  "ja": "NASA の技術権限者",
+  "unit": "E.3.5"
+ },
+ {
+  "en": "agents",
+  "ja": "代理人",
+  "unit": "E.3.5"
+ },
+ {
+  "en": "process maturity models",
+  "ja": "プロセスの成熟度モデル",
+  "unit": "E.3.6"
+ },
+ {
+  "en": "maintenance",
+  "ja": "保守",
+  "unit": "E.3.6"
+ },
+ {
+  "en": "A Renewed Commitment to Excellence: An Assessment of the NASA Agencywide Applicability of the Columbia Accident Investigation Board Report",
+  "ja": "卓越への新たな誓約：コロンビア号事故調査委員会の報告書の、NASA 全体への適用性の評価",
+  "unit": "E.3.6"
+ },
+ {
+  "en": "sources of uncertainty",
+  "ja": "不確かさの要因",
+  "unit": "E.4.1"
+ },
+ {
+  "en": "application domain",
+  "ja": "適用の領域",
+  "unit": "E.4.2"
+ },
+ {
+  "en": "Fidelity",
+  "ja": "忠実度",
+  "unit": "E.4.2"
+ },
+ {
+  "en": "form, fit, or function",
+  "ja": "形状、取付け又は機能",
+  "unit": "E.4.2"
+ },
+ {
+  "en": "propagation",
+  "ja": "不確かさの伝わり方、不確かさを伝える計算",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "reduced order analysis",
+  "ja": "次数を減らした解析",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "interval analysis",
+  "ja": "区間解析",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "reduced dimension propagation",
+  "ja": "次元を減らして不確かさを伝える計算",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "evidence theory",
+  "ja": "証拠理論",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "fuzzy logic",
+  "ja": "ファジー論理",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "Monte Carlo sampling",
+  "ja": "モンテカルロ法によるサンプリング",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "statistical moments",
+  "ja": "統計的なモーメント",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "confidence intervals",
+  "ja": "信頼区間",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "ANOVA",
+  "ja": "分散分析",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "monotonic or boundary analysis",
+  "ja": "単調性の解析や境界の解析",
+  "unit": "E.4.4"
+ },
+ {
+  "en": "key sensitivities",
+  "ja": "主要な感度",
+  "unit": "E.4.5"
+ },
+ {
+  "en": "bar charts",
+  "ja": "棒グラフ",
+  "unit": "E.5"
+ },
+ {
+  "en": "gaps",
+  "ja": "ギャップ",
+  "unit": "E.5"
+ },
+ {
+  "en": "archiving",
+  "ja": "保管",
+  "unit": "F.1"
+ },
+ {
+  "en": "M&S initiation",
+  "ja": "M&S の開始",
+  "unit": "F.1"
+ },
+ {
+  "en": "concept development",
+  "ja": "概念の開発",
+  "unit": "F.1"
+ },
+ {
+  "en": "working M&S",
+  "ja": "動作する M&S",
+  "unit": "F.1"
+ },
+ {
+  "en": "reality of interest",
+  "ja": "対象とする現実",
+  "unit": "F.1"
+ },
+ {
+  "en": "placarding",
+  "ja": "警告",
+  "unit": "F.1"
+ },
+ {
+  "en": "waterfall",
+  "ja": "ウォーターフォール",
+  "unit": "F.1"
+ },
+ {
+  "en": "iterative, spiral, or agile",
+  "ja": "反復型、スパイラル型及びアジャイル型",
+  "unit": "F.1"
+ },
+ {
+  "en": "sprints",
+  "ja": "スプリント",
+  "unit": "F.1"
+ },
+ {
+  "en": "system",
+  "ja": "システム",
+  "unit": "E.2",
+  "exception": true,
+  "reason": "E.2 の system は、5-tier labeling system と ordinal indexing system の一部で、ラベルや指標の付け方を指し、用語集の system（要素を組み合わせたシステム）とは別の概念である。そのため「方式」と訳した。"
+ },
+ {
+  "en": "organization",
+  "ja": "組織",
+  "unit": "E.2",
+  "exception": true,
+  "reason": "E.2 の organization は、follows the same organization as the previous section の形で節の構成を指し、用語集の organization（人の集まりである組織）とは別の概念である。そのため「構成」と訳した。"
+ },
+ {
+  "en": "product",
+  "ja": "製品",
+  "unit": "E.2",
+  "exception": true,
+  "reason": "E.2 の product は、a product of the development phase の形で、フェーズの成果を指し、用語集の product（労働や過程の結果としての製品）の意味では使っていない。そのため「成果物」と訳した。"
+ },
+ {
+  "en": "general",
+  "ja": "一般",
+  "unit": "E.2",
+  "exception": true,
+  "reason": "E.2 の general は、general-purpose software package の一部としてだけ出る。この語は「汎用のソフトウェアパッケージ」と訳したので、見出しの General の訳語「一般」は訳文にない。"
+ },
+ {
+  "en": "purpose",
+  "ja": "目的",
+  "unit": "E.2",
+  "exception": true,
+  "reason": "E.2 の purpose は、general-purpose software package の一部としてだけ出る。この語は「汎用のソフトウェアパッケージ」と訳したので、用語集の purpose の訳語「目的」は訳文にない。"
+ },
+ {
+  "en": "technical process",
+  "ja": "テクニカルプロセス",
+  "unit": "E.3.1",
+  "exception": true,
+  "reason": "E.3.1 の Technical Process は、PDF から割れて抜き出された表の見出しの断片（Development Technical Review と Development Process/Product Management の列）で、用語集の technical process（ISO/IEC/IEEE 15288 のプロセスの群）ではない。"
+ },
+ {
+  "en": "scope",
+  "ja": "適用範囲",
+  "unit": "E.3.1",
+  "exception": true,
+  "reason": "E.3.1 の Scope は、レビューが扱う範囲を指し、用語集の scope（規格の箇条の見出しの適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "tolerance",
+  "ja": "公差",
+  "unit": "E.3.3",
+  "exception": true,
+  "reason": "E.3.3 の tolerances は、反復計算の収束の許容差を指し、用語集の tolerance（寸法や形体の公差）とは別の概念である。そのため「許容差」と訳した。"
+ },
+ {
+  "en": "scope",
+  "ja": "適用範囲",
+  "unit": "E.3.5",
+  "exception": true,
+  "reason": "E.3.5 の Scope は、レビューが扱う範囲を指し、用語集の scope（規格の箇条の見出しの適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "出典",
+  "unit": "E.4.1",
+  "exception": true,
+  "reason": "E.4.1 の sources は sources of uncertainty で、不確かさを生む要因を指す。3.2 の Uncertainty Characterization の定義の訳と同じく「不確かさの要因」と訳した。用語集の source（用語の項目の出典）とは別の概念である。"
+ },
+ {
+  "en": "scope",
+  "ja": "適用範囲",
+  "unit": "E.4.1",
+  "exception": true,
+  "reason": "E.4.1 の Scope は、レビューが扱う範囲を指し、用語集の scope（規格の箇条の見出しの適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "出典",
+  "unit": "E.4.4",
+  "exception": true,
+  "reason": "E.4.4 の sources は sources of uncertainty で、不確かさを生む要因を指す。3.2 の Uncertainty Characterization の定義の訳と同じく「不確かさの要因」と訳した。用語集の source（用語の項目の出典）とは別の概念である。"
+ },
+ {
+  "en": "dimension",
+  "ja": "寸法",
+  "unit": "E.4.4",
+  "exception": true,
+  "reason": "E.4.4 の dimension は reduced dimension propagation の一部で、計算で扱う変数の次元を指し、用語集の dimension（製図の寸法）とは別の概念である。そのため「次元」と訳した。"
+ },
+ {
+  "en": "scope",
+  "ja": "適用範囲",
+  "unit": "E.4.6",
+  "exception": true,
+  "reason": "E.4.6 の Scope は、レビューが扱う範囲を指し、用語集の scope（規格の箇条の見出しの適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "PB",
+  "ja": "プリント配線板",
+  "unit": "E.4.7",
+  "exception": true,
+  "reason": "E.4.7 の PB は、文書番号 NTRS-PB2005-100968 の一部で、プリント配線板の略語ではない。番号は原文のとおり書いた。"
+ },
+ {
+  "en": "chart",
+  "ja": "チャート",
+  "unit": "E.5",
+  "exception": true,
+  "reason": "E.5 の charts は bar charts の一部としてだけ出る。目次の図 2 と図 4 の題名（Bar Graph）の訳と同じく「棒グラフ」と訳した。"
+ },
+ {
+  "en": "general",
+  "ja": "一般",
+  "unit": "F.1",
+  "exception": true,
+  "reason": "F.1 の general は、has two general parts の形で、ライフサイクルを大きく分けた部分を指し、見出しの General（一般）の意味では使っていない。レビュー 128 の指摘 4-2 を受けて「大きく分けて」と訳した。"
+ }
+]

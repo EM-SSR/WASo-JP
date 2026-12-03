@@ -1,0 +1,5008 @@
+{
+ "recorded": "2026-11-25",
+ "target": "PCHK-MODL-FP16 A",
+ "tool": "partcheck.evaluate（onnx.reference.ReferenceEvaluator でモデルを動かす）",
+ "tool_version": "partcheck 1.0.0、onnx 1.23.2、numpy 2.5.5",
+ "items": [
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "A",
+   "label": 0,
+   "pred": 0
+  },
+  {
+   "group": "B",
+   "label": 1,
+   "pred": 1
+  },
+  {
+   "group": "B",
+   "label": 0,
+   "pred": 0
+  }
+ ]
+}

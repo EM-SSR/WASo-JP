@@ -1,0 +1,15 @@
+---
+pagetitle: "FDA-2013-D-1530 まえがき"
+---
+
+<!-- id: preface | standard: FDA-2013-D-1530 | kind: foreword | words: 104 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 12–16 -->
+
+### まえがき
+
+**パブリックコメント**
+
+電子的な意見と提案は、食品医薬品局（FDA）が検討するよう、いつでも http://www.regulations.gov に提出してもよい。書面の意見は、FDA のドケット管理部（5630 Fishers Lane, Room 1061, (HFA-305), Rockville, MD 20852）に提出する。全ての意見に、ドケット番号 FDA-2013-D-1530 を記す。FDA は、このガイダンスを次に改訂か更新するまで、意見に対応しないことがある。
+
+**追加の写し**
+
+追加の写しは、インターネットから入手可能である。このガイダンスの写しを受け取るために、CDRH-Guidance@fda.hhs.gov に電子メールで請求を送ってもよい。請求するガイダンスを特定するために、ドキュメント番号 1807 を使う。

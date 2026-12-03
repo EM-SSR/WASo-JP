@@ -1,0 +1,247 @@
+[
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Dodor & Lopes（2025、Checkstyle+）は、Java の 380 ファイルで、Google Java Style Guide のコメントと命名の 9 項目を調べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "基-2-(1)-ウ",
+  "quote": "値が下がるのは、冠詞の規則（適合率 32 %）のように、用法や文法の情報が要る規則である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/要件との対応",
+  "rule": "基-2-(1)-ウ",
+  "quote": "SECC と BSEC の全体の適合率と再現率は 79〜94 %。用法や文法の情報が要る規則で下がる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(2)-カ",
+  "quote": "著者らによると、一致、代名詞の指す先、時制の 3 種類の誤りの訂正は、多くの場合に文の外の情報を要する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(2)-カ",
+  "quote": "Guo ら（2024）は、計算機科学の研究者 11 名に",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "基-2-(2)-カ",
+  "quote": "Kobak ら：2021〜2022 年から予測した頻度（出典の記録 159〜163 行）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/処理時間とメモリー",
+  "rule": "基-2-(2)-カ",
+  "quote": "前の節の一覧にあるもの：Dodor & Lopes、Hans ら",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "基-2-(2)-カ",
+  "quote": "- $s(w_t)$：語 $w_t$ の surprisal（Kuribayashi ら 2021）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "出典から導くと、LLM が書いたジャーゴンは、言語モデルから見て予測しやすい語として現れる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "基-2-(1)-ウ",
+  "quote": "このスコアが表すのは分野の用語らしさで、読み手のなじみとは別の量である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "基-2-(1)-ウ",
+  "quote": "機能表現は、「について」のように複数の語で助詞や助動詞の働きをする表現である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "CWI 2018 の英語ニュース（2 値、macro F1）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "基-2-(1)-ウ",
+  "quote": "誤りの種類ごとの F0.5 の上げ幅は、主語と動詞の一致で +10.40、前置詞で +10.00 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "基-2-(1)-ウ",
+  "quote": "「日本語の語彙特性」の単語親密度（語にどの程度なじみがあるかを人が評定した値）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅰ-6-ク",
+  "quote": "LCP（Lexical Complexity Prediction）は、語の難しさを連続値で予測する課題である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check",
+  "rule": "Ⅱ-8-ウ",
+  "quote": "二つ目は、その判定を二つに分ける問題である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#語のなじみの近似",
+  "rule": "Ⅱ-8-ウ",
+  "quote": "GPT-4 はなじみのない語を出し過ぎた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#これから確かめる問い",
+  "rule": "Ⅱ-8-ウ",
+  "quote": "GPT-4 がなじみのない語を出し過ぎた結果",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "別の原語からの翻訳では、60 % を下回ることもあった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check#言語モデルの値と共起の強さ",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "101 位以下の語を 2.41 倍多く使う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/処理時間とメモリー",
+  "rule": "Ⅲ-3-サ",
+  "quote": "前の節の一覧にあるもの：Dodor & Lopes、Hans ら",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-キ",
+  "quote": "Ide らは、日本語の語の難しさのデータ（2023）で、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-キ",
+  "quote": "この値は、生の頻度のしきい値の F より低い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-サ",
+  "quote": "本人の評定で学習した Lasso",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/語のなじみの近似",
+  "rule": "Ⅲ-3-オ",
+  "quote": "理解する人が国民の 4 人に 3 人を超える段階を、定着した語とした。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一般語が分野の語になる場合と翻訳調",
+  "rule": "Ⅲ-3-オ",
+  "quote": "NTCIR-1 TMREC（情報処理の抄録 1,870 件、正解の用語 8,834 語）で比べると、上位 1,400 候補までは FLR のスコアが最良だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/言語モデルの値と共起の強さ",
+  "rule": "Ⅲ-3-サ",
+  "quote": "モデルが生成した文では、surprisal がこれより小さい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-3-シ",
+  "quote": "サポートベクターマシン（SVM）の検出器（形態素と、機能表現のまとまりを示すラベルの特徴量）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-3-シ",
+  "quote": "公用文に関係する textlint の規則と prh は、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/一覧と品詞のパターンによる検出",
+  "rule": "Ⅲ-3-シ",
+  "quote": "LanguageTool と prh は、足した項目の誤検出をコーパスでの試行と例文のテストで確かめていた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-サ",
+  "quote": "結果は次のとおりである。表の見出しは命名の 6 項目と書いており、本文の 9 項目と食い違う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "誤りの種類ごとの F0.5 の上げ幅は、主語と動詞の一致で +10.40、前置詞で +10.00 だった。名詞の単数と複数（+8.65）、冠詞などの限定詞（+8.57）、代名詞（+8.32）が続く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "一致、代名詞の指す先、時制の 3 種類の誤りの訂正は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-キ",
+  "quote": "誤りの種類ごとの F0.5 の上げ幅は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/lexical-check/ルールベースのチェックと LLM の分担",
+  "rule": "Ⅲ-3-オ",
+  "quote": "話題に合わせた語の選択も改善した。",
+  "action": "修正",
+  "decision": null
+ }
+]

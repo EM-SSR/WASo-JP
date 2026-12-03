@@ -1,0 +1,19 @@
+---
+pagetitle: "ISO 3864-4 3.6 輝度コントラスト"
+---
+
+<!-- id: 3.6 | standard: ISO 3864-4 | kind: terms | words: 37 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 119–131 -->
+
+**3.6**
+
+**輝度コントラスト**
+
+**$k$**
+
+対比色の輝度 $L_1$ を、安全色の輝度 $L_2$ で割った値。ここで、$L_1$ は $L_2$ より大きい。
+
+$$
+k = L_1 / L_2
+$$
+
+（出典：ISO 17724:2003 の定義 43）

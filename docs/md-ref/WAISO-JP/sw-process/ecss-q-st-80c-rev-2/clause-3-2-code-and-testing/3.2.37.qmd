@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.37 検証"
+---
+
+<!-- id: 3.2.37 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 49 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 61–67 -->
+
+**3.2.37**
+
+**検証**
+
+〈文脈：ソフトウェア〉どのアクティビティーにも適切な仕様と入力があることと、アクティビティーの出力が正しく、仕様と入力に一貫したものであることを確認するプロセス。
+
+注記 ソフトウェアレベルでの検証の定義は、システムレベルでの検証の定義と違う。

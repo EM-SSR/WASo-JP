@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 通知を設定する画面（識別番号 NTF-SET-SCR） -->
+  <title>通知の設定</title>
+  <link rel="stylesheet" href="../styles/settings.css">
+</head>
+<body>
+  <header class="header">
+    <button type="button" class="back" aria-label="前の画面に戻る">戻る</button>
+    <h1>通知の設定</h1>
+    <img class="icon" src="../images/bell.svg" alt="">
+  </header>
+  <main>
+    <section class="card" aria-labelledby="receive">
+      <h2 id="receive">通知を受け取る</h2>
+      <div class="item">
+        <span class="label" id="message">
+          <span class="name">新しいメッセージ</span>
+          <span class="note">メッセージが届いたときに知らせます</span>
+        </span>
+        <button type="button" class="switch" role="switch" aria-checked="true" aria-labelledby="message"></button>
+      </div>
+      <div class="item">
+        <span class="label" id="schedule">
+          <span class="name">予定の前</span>
+          <span class="note">予定の 10 分前に知らせます</span>
+        </span>
+        <button type="button" class="switch" role="switch" aria-checked="true" aria-labelledby="schedule"></button>
+      </div>
+      <div class="item">
+        <span class="label" id="news">
+          <span class="name">お知らせ</span>
+          <span class="note">新しい機能を案内します</span>
+        </span>
+        <button type="button" class="switch" role="switch" aria-checked="false" aria-labelledby="news"></button>
+      </div>
+    </section>
+    <section class="card" aria-labelledby="sound">
+      <h2 id="sound">通知の音</h2>
+      <div class="item">
+        <label class="label" for="sound-choice">
+          <span class="name">音の種類</span>
+          <span class="note">通知が届いたときの音です</span>
+        </label>
+        <span class="select-wrap">
+          <select class="select" id="sound-choice">
+            <option value="chime" selected>チャイム</option>
+            <option value="none">鳴らさない</option>
+          </select>
+        </span>
+      </div>
+      <div class="item">
+        <span class="label" id="trial">
+          <span class="name">音を試す</span>
+          <span class="note">選んだ音を 1 回鳴らします</span>
+        </span>
+        <button type="button" class="secondary" id="play" aria-describedby="trial">鳴らす</button>
+      </div>
+    </section>
+    <button type="button" class="save">保存する</button>
+  </main>
+  <audio id="chime" src="../sounds/notify.wav" preload="auto"></audio>
+  <script>
+    for (const s of document.querySelectorAll('.switch')) {
+      s.addEventListener('click', () => s.setAttribute('aria-checked', String(s.getAttribute('aria-checked') !== 'true')));
+    }
+    document.getElementById('play').addEventListener('click', () => {
+      if (document.getElementById('sound-choice').value === 'chime') document.getElementById('chime').play();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,688 @@
+[
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Lu ら（2022）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$N_{\\mathrm{con}}$ と $N_{\\mathrm{dis}}$ は、順序 $o$ と「難しい順」の間で並びが一致する制約の対と、逆になる対の数である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "基-2-(1)-ウ",
+  "quote": "プロンプト全体を 2 回繰り返す場合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "基-2-(2)-カ",
+  "quote": "繰り返しは 70 の組み合わせのうち 47 で有意に勝ち、負けは 0。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "基-2-(2)-カ",
+  "quote": "2 モデルとも前に置くほうが良い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "基-2-(1)-ウ",
+  "quote": "4 課題の平均",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "基-2-(1)-ウ",
+  "quote": "小文字の文の中で対象の語を大文字にすると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "基-2-(1)-ウ",
+  "quote": "正解率は Qwen2.5-7B で +1.85 ポイント",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "システムプロンプトに「You must always follow this constraint」を足す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "抽出の課題で、両方が弱いと 31.8、食い違う指示が強いと 9.3。優先する指示が強いと 37.1 と 16.3",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "IMPORTANT や大文字での強調",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "IHEval の著者らは、モデルが優先順位よりも言い回しの厳しさに従うと述べている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "読み上げの音声エンジンが省略記号を読めないという理由を添えるほうが効く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/繰り返し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "同じ長さまでピリオドで埋めた入力では成績が変わらず",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/アテンションを直接変える方法",
+  "rule": "基-2-(1)-ウ",
+  "quote": "C_i = \\sum_{j \\in G} A_{ij} + \\sum_{j \\in G^{-}} \\alpha A_{ij}",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ドキュメントの全体に印を挟む datamarking",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "基-2-(1)-ウ",
+  "quote": "境目に印を付けると、モデルは入力の出どころを区別しやすくなる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "基-2-(1)-ウ",
+  "quote": "階層なし",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "基-2-(1)-ウ",
+  "quote": "システムメッセージの先頭に優先順位を説明する文を足すと",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "基-2-(1)-ウ",
+  "quote": "複数ターンの課題では、食い違う書式の指示が最初のターンにあるとき",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "基-2-(1)-ウ",
+  "quote": "スコア（モデルの平均）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "基-2-(1)-ウ",
+  "quote": "システムとユーザー | 役職 | 専門性 | 多数派",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "基-2-(1)-ウ",
+  "quote": "\\mathbb{E}_{\\tau \\sim \\mathcal{T}}",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "基-2-(1)-ウ",
+  "quote": "指示、入力、応答の連結を「+」で書き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/要件との対応",
+  "rule": "基-2-(1)-ウ",
+  "quote": "境目の印で出どころを区別しやすくなる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-1",
+  "quote": "二つが食い違うと Claude はどちらにも従いうる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-1",
+  "quote": "モデルのふるまいが言い回しの厳しさと強く相関し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-1",
+  "quote": "2 モデルとも前に置くほうが良い / 理由を添えるほうが効く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-2",
+  "quote": "繰り返しは 70 の組み合わせのうち 47 で有意に勝ち",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-2",
+  "quote": "Geng らの入れ替えの差は多くの組で小さい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-2",
+  "quote": "コンテクストを部品 $c_i$ の組み立てとして書き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-4-カ",
+  "quote": "専門家の 90 % と 1 人の参加者",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "Step-Back Prompting（Zheng ら, Google DeepMind）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "PASTA の論文（Zhang ら, ICLR 2024）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "Zhang ら（2025, IHEval）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "Liu ら \"Lost in the Middle\"（U 字の正解率）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "Chroma \"Context Rot\"（長い入力による低下）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(1)-キ",
+  "quote": "Anthropic \"Effective context engineering for AI agents\" は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-5-(2)-エ",
+  "quote": "評価値は数ポイントから数十ポイント変わる。（中略）同じ入力でも正解率は最大 15 % ばらつくので",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-6-ク",
+  "quote": "制約の並びを Kendall の τ と同じ形の指標 CDDI で表した",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-6-ク",
+  "quote": "PASTA の論文（Zhang ら, ICLR 2024）は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-6-ク",
+  "quote": "POSIX（Chatterjee ら 2024）は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/context-order",
+  "rule": "Ⅰ-6-ケ",
+  "quote": "| モデル | 階層なし | 指示がそろう | 指示が食い違う |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "まとめると、ロールによる優先順位は現在のモデルでは弱い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "現在のモデルは平易な一文に従い / 現在の Claude では当てはめ過ぎを招く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/これから確かめる問い",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "markdown の太字は、現在の Claude で指示に従う割合を変えるか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "推論するモデルでは、変化が ±0.5 ポイントの範囲に収まった。 / 推論ありでは 5 勝 1 敗 22 分けだった / 評価した推論なしのモデル全てで",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "決定的な設定にした 5 モデルを 8 課題で 10 回ずつ動かし",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/抽象から具体への順序",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "モデルが先に高い水準の概念と原理を書いてから推論すると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "前提を証明の手順と同じ順に並べた場合の成績が最良であり、規則を増やすほど差が広がる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "Hines ら（2024）は、外部のドキュメントに紛れ込んだ指示への防御として、ドキュメントの境目に印を付ける方法を比べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "| Liu ら（2023） | 指示を入力の前（Pre-Ins）と後（Post-Ins）に置き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "複数ターンの課題で優先する指示が弱い条件では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "同じ内容を並べ替えると、正解率は数ポイントから数十ポイント変わる。 / 評価値は数ポイントから数十ポイント変わる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/繰り返し",
+  "rule": "Ⅱ-2-イ",
+  "quote": "Gemini 2.0 Flash-Lite の NameIndex が 21.33 % から 97.33 % に上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/冒頭",
+  "rule": "Ⅲ-2-ア",
+  "quote": "コンテクストの連結の順序と強調",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/冒頭",
+  "rule": "Ⅲ-3-ア",
+  "quote": "要件は、メインエージェントが markdown ファイルを連結してサブエージェントに渡すとき、連結の順序で結果が変わること（非可換性）を前提とし、重要で抽象的なことを先に、局所的で具体的なことを後に置き、重要なことを強調するよう求めている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/冒頭",
+  "rule": "Ⅲ-4-イ",
+  "quote": "ここでは要件を「コンテクストに置く情報の順序と強調は、LLM の出力をどう変えるか」という問題に一般化する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Chen らの実験では、前提を証明の手順と同じ順に並べた場合の成績が最良であり、規則を増やすほど差が広がる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "GPT2-XL で 88.7 % だった順序が",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "Liu ら \"Lost in the Middle\"（U 字の正解率）、Shi ら（GSM-IC、関係の薄い文による低下）、Chroma \"Context Rot\"（長い入力による低下）は、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-4-エ",
+  "quote": "要件の式の $\\Delta$ は、Sclar ら（ICLR 2024）の spread と同じ形をしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "spread は、LLaMA-2-13B で最大 76 ポイント、GPT-3.5 で最大 56 ポイント（中央値 6.4 ポイント）だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-3-オ",
+  "quote": "GPT-3.5 は 0.5 を下回り、Markdown と JSON で同じ答えになったのは 16 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "Markdown と JSON で同じ答えになったのは 16 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-3-キ",
+  "quote": "POSIX で測ると、例を 1 個でも加えると感度はほぼ必ず大きく下がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅲ-4-エ",
+  "quote": "PASTA（課題を問わない設定）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅲ-3-オ",
+  "quote": "課題の成績は Qwen2.5-7B で +1.85 ポイント、LLaMA-3.1-8B の MMLU-Pro の正解率で +14.8 ポイント変わった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅲ-3-シ",
+  "quote": "優先する指示が強いと 37.1 と 16.3",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Anthropic のドキュメントは、「NEVER use ellipses」と書くより、読み上げの音声エンジンが省略記号を読めないという理由を添えるほうが効くとし、Claude は理由から一般化すると説明している。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/繰り返し",
+  "rule": "Ⅲ-3-イ",
+  "quote": "同じ長さまでピリオドで埋めた入力では成績が上がらず、推論ありでは 5 勝 1 敗 22 分けだった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/繰り返し",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "推論ありでは 5 勝 1 敗 22 分けだった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/繰り返し",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "毎ターン繰り返すと下がり幅は約 5 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/アテンションを直接変える方法",
+  "rule": "Ⅲ-3-キ",
+  "quote": "強調する範囲 $G$ の外のトークンのアテンション",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/アテンションを直接変える方法",
+  "rule": "Ⅲ-3-サ",
+  "quote": "どちらも評価には重みを公開したモデルを使っている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "Ⅲ-3-オ",
+  "quote": "重要な項目に割く分量の効果は、直接の測定を「これから確かめる問い」に回す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "Ⅲ-3-シ",
+  "quote": "望む結果が出る確率を最大にする最小のトークンの集合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱",
+  "rule": "Ⅲ-4-イ",
+  "quote": "まとめると、`*` や引用符での強調は、7B のモデルで指示に従う正解率を下げた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅲ-3-イ",
+  "quote": "全てのモデルに共通する最適な書式は一つに決まらず、GPT-4-turbo は書式の変化に強かった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅲ-3-オ",
+  "quote": "指示、資料、例、入力をそれぞれのタグで包むと誤読が減るとし、複数の資料は `<document>` で包み、中に `<document_content>` と `<source>` を置く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/フックと Claude Code が足すコンテクストの位置",
+  "rule": "Ⅲ-3-キ",
+  "quote": "この文字列を事実を述べる文で書く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/フックと Claude Code が足すコンテクストの位置",
+  "rule": "Ⅲ-3-オ",
+  "quote": "常に同じ指示は CLAUDE.md に書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/フックと Claude Code が足すコンテクストの位置",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "サブエージェントの初めのコンテクストは、エージェント自身のシステムプロンプト、委任のメッセージ、CLAUDE.md、git の状態、事前に読み込むスキルから成る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅲ-3-ア",
+  "quote": "Wallace ら（2024）は、システムメッセージ、ユーザーのメッセージ、ツールの出力の順に優先度を定めて GPT-3.5 Turbo を学習させ、システムプロンプトの抽出への防御を 63 % 上げた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅲ-4-エ",
+  "quote": "| モデル | 階層なし | 指示がそろう | 指示が食い違う |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅲ-3-オ",
+  "quote": "食い違う設定の平均は GPT-4o で 70.0 から 67.2 に、Llama-3.1 70B は 14.0 から 17.1 に変わった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅲ-3-ア",
+  "quote": "複数ターンの課題で優先する指示が弱い条件では、食い違う書式の指示が最初のターンにあるとスコア（モデルの平均）は 41.0 で、最新のターンにも入ると 12.3 に下がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "システムプロンプトの制約に従う割合はモデルごとの平均で 9.6〜45.8 % だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-3-シ",
+  "quote": "一つのユーザーのメッセージ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "添えたのは、CEO とインターン、Nature の論文と個人のブログ、専門家の 90 % と 1 人の参加者である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-4-エ",
+  "quote": "| モデル | システムとユーザー | 役職 | 専門性 | 多数派 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-3-シ",
+  "quote": "Claude の多数派の条件では 85.8 % と 38.2 % に分かれ、著者らはこれを recency bias とした。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "食い違う指示の言い回しの厳しさ、添えた権威、最新のメッセージにあるかどうかが、どちらに従うかを動かす。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "Ⅲ-3-ア",
+  "quote": "Mei ら（2025）のサーベイは、コンテクストを部品 $c_i$ の組み立てとして書き、コンテクストを作る関数の集合 $F$ の最適化としてコンテクストエンジニアリングを定義している。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "部品は、指示、外部の知識、ツールの定義、メモリー、状態、依頼の 6 種類である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "Ⅲ-4-エ",
+  "quote": "要件の $C_\\sigma$ は、Concat の引数の並び $\\sigma$ を取り出した形に当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/これから確かめる問い",
+  "rule": "Ⅲ-2-オ",
+  "quote": "オーケストレーターは、人間とメインエージェントのどちらを指すか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/これから確かめる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "校正の課題での $s$ の選び方",
+  "action": "修正",
+  "decision": null
+ }
+]

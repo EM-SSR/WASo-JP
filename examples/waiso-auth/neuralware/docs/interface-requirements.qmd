@@ -1,0 +1,76 @@
+---
+title: 部品の良否判定モデルのインターフェース要求ドキュメント
+legal_owner: WASo-JP
+identification_number: PCHK-IRD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Requirement specification
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）と、その外のものとのインターフェースの要求（成果物 IRD）である。外のものは、測定器と、判定の結果を読む技術者である。この版 A は、SRR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | REQ-1、REQ-2、REQ-14 |
+| ONNX 1.23.2 | Open Neural Network Exchange の仕様 | テンソルの型と形 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| IR | ONNX の中間表現（Intermediate Representation） |
+| CSV | 値をコンマで区切ったテキストの形式（Comma-Separated Values） |
+| SRR | システム要求レビュー |
+| UT、IT、VT | 単体試験、結合試験、妥当性確認の試験の記号に付ける接頭辞 |
+| IF、IFR、REQ | インターフェース（interface）、インターフェースの要求（interface requirement）、システムの要求（requirement）の記号に付ける接頭辞 |
+| PCHK、IRD | システムと成果物の記号 |
+
+# インターフェースの一覧
+
+| 記号 | 相手 | 向き | 中身 |
+|---|---|---|---|
+| IF-1 | 測定器 | 測定器から PCHK | 1 個以上の部品の 4 個の測定値 |
+| IF-2 | 技術者 | PCHK から技術者 | 部品ごとの不良の確率 |
+| IF-3 | 技術者 | 技術者から PCHK | 学習と評価に使うデータの CSV |
+
+# インターフェースの要求
+
+| 記号 | 要求 | 基になった要求 |
+|---|---|---|
+| IFR-1 | PCHK のモデルは、IF-1 の入力として、名前が measurements で、形が N × 4、型が float32 のテンソルを受け取らなければならない | REQ-1 |
+| IFR-2 | PCHK のモデルは、IF-2 の出力として、名前が p_defect で、形が N × 1、型が float32 のテンソルを出さなければならない。値は、0 以上 1 以下の不良の確率である | REQ-1 |
+| IFR-3 | PCHK のモデルは、IR の版 10 と、演算子の集合の版 21 の ONNX のファイルでなければならない | REQ-14 |
+| IFR-4 | partcheck は、IF-3 の CSV として、見出しの行 line、diameter、thickness、warp、mass、label を持つファイルを読まなければならない。label は、不良が 1、良が 0 である | REQ-1、REQ-2 |
+| IFR-5 | PCHK のモデルは、measurements の列を、直径（mm）、厚さ（mm）、反り（mm）、質量（g）の順に読まなければならない | REQ-1 |
+
+# 検証
+
+各要求の検証の方法は、次のとおりである。
+
+| 要求 | 方法 | 検証 |
+|---|---|---|
+| IFR-1 | 試験 | 結合試験 IT-1 で、measurements に N × 4 の float32 の配列を与えて、モデルが動く |
+| IFR-2 | 試験 | IT-1 で、出力 p_defect の形が N × 1 で、値が 0 以上 1 以下にある |
+| IFR-3 | 検査 | 妥当性確認の試験 VT-6 で、onnx の検査が誤りを返さない |
+| IFR-4 | 試験 | 単体試験 UT-4 と UT-6 で、CSV を書いて読める |
+| IFR-5 | 試験 | IT-1 で、列の順に並べた測定値で、ONNX のモデルと Python の計算が一致する |
+
+試験は、単体と結合の試験計画（PCHK-TSTP）と、妥当性確認の仕様（PCHK-SVS）にある。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR に出す | 例-3 |

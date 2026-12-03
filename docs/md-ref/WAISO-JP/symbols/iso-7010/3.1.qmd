@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7010 3.1 図形の内容"
+---
+
+<!-- id: 3.1 | standard: ISO 7010 | kind: terms | words: 19 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 69–73 -->
+
+**3.1**
+
+**図形の内容**
+
+図記号又は安全標識の要素と、それらの相対的な配置の、文章による記述。

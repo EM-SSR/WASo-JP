@@ -1,0 +1,485 @@
+[
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-イ",
+  "quote": "AGDebugger では 14 名がメッセージを 24 回編集し、14 回が具体的な指示の追加だった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "介入の操作は、計画の編集、アクションの承認、中断と再開、途中からのやり直しの4種類にまとまり、どれも状態のチェックポイントを前提にしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "介入の操作は、状態のチェックポイントを土台にしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "人間は 50〜100 ノードで経路の誤答が半数を超える。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "22 名、25〜175 ノード、密度 $d = \\lvert E \\rvert / \\lvert V \\rvert \\in \\{2, 4, 6\\}$、最短経路",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "半数を超える試行で誤答した",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ノードリンク図と行列、7 種類の課題",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "classDef の適用先は、開始と終了を除く、複合状態の外の状態",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "28 名に、前の時点で示したノードの位置や経路を最後の時点で探させた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Kobsa（2004）は、48 名を 6 つのシステムに分け、ディレクトリーの階層について 15 問を解かせた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ア",
+  "quote": "Fatemi ら（ICLR 2024）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ア",
+  "quote": "Archambault & Purchase（2013）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "答え $A = f(g(G), q(Q))$ の精度を比べた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "更新による大きな変化を抑えるよう求めている",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "計画を持つ task ledger",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ツリーマップ（Johnson & Shneiderman 1991）は、入れ子の長方形で表示領域を 100 % 使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "T3 エージェントの間のやり取り",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "T6 行動の原因",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "Magentic-UI の参加者は、作業、ステップ、アクションの3段階で折り畳むパネルがあっても、長い履歴を追う作業を負担と感じた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 計画の承認と共同編集 | Magentic-UI の co-planning | 側面情報を持つ模擬ユーザーで、GAIA のタスク完了率が 30.3 % から 51.9 % に上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "渡した後の編集はチェックポイントからの fork で行い、前のほうの編集が効いた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "基-2-(2)-カ",
+  "quote": "AGDebugger では前のほうの編集が効いた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "StateFlow（Wu ら, COLM 2024）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "(6) 自動の機能を直接起動し、止められる、(9) 結果を共同で仕上げる、(11) 最近のやり取りを覚えておく",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-4-カ",
+  "quote": "5 つの問いに答えて作る progress ledger",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-4-カ",
+  "quote": "5 つの美的基準",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-4-カ",
+  "quote": "48 名を 6 つのシステムに分け",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-4-イ",
+  "quote": "テキストの上限 maxTextSize が 50000",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-2",
+  "quote": "作業の段階（待ち、執筆、校正、差し戻し、完了）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "Endsley の SAGAT",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "配置のアルゴリズムが ELK である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "使いやすさは SUS（Brooke 1996）で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "作業負荷は NASA-TLX で測る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "XES（IEEE 1849-2023）はイベントログの規格で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C の PROV-DM は、entity、activity、agent の三つで来歴を記録する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-2-ア",
+  "quote": "側面情報を持つ模擬ユーザーで、GAIA のタスク完了率が 30.3 % から 51.9 % に上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "出力関数 $\\omega$ は LLM、ツール、プロンプターのどれかである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "W3C の PROV-DM は、entity、activity、agent の三つで来歴を記録する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "トレースは一つのケースのイベントをまとめる",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-イ",
+  "quote": "支援エージェントの透明性を3段階で比べた",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "オーケストレーターの判断は ledger として明示できる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-2-イ",
+  "quote": "Endsley の SAGAT、Mercado らの透明性の実験",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-2-イ",
+  "quote": "抽象化階層で作業対象を表す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "二つを比べた研究は見つかった範囲の外にある",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-サ",
+  "quote": "候補ごとの表示と操作は前の節の表のとおり",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "Anthropic のマルチエージェントの調査システムは、本番のトレースで失敗の原因を調べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "このトピックは、スキルの要件のうち**状態の可視化**、**コンテクストの表示と編集**、**管理 GUI**、**人間による利用**、**監視の分担**に関わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "成功率は ReAct より InterCode SQL で 13 %、ALFWorld で 28 % 高く、費用は 1/5 と 1/3 だった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-2-エ",
+  "quote": "Magentic-One のオーケストレーターは、計画を持つ task ledger と、5 つの問いに答えて作る progress ledger を二重のループで更新する。遷移の契機に使えるフックの出力は、Official-ASIC-jp の docs/survey/04_verifiers_and_context.md の「6 Claude Code のフックの仕組み」にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "mermaid 12.3.0 の既定値は、テキストの上限 maxTextSize が 50000、エッジの上限 maxEdges が 500、配置のアルゴリズムが ELK である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "XES（IEEE 1849-2023）はイベントログの規格で、トレースは一つのケースのイベントをまとめる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "5〜20 ノードのグラフでつながったノードを答える課題",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ア",
+  "quote": "5〜20 ノードのグラフでつながったノードを答える課題の正答率は、エッジの一覧（adjacency）で 19.8 %、ノードごとの隣接（incident）で 53.8 % だった（PaLM 62B）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Herbst ら（2025）では、Qwen-7B は JSON で一番良く（34 %、49 課題中 24 課題）、gpt-oss-120B は PyG 以外の書式で同じ程度だった（88 %）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "Qwen-7B は JSON で一番良く（34 %、49 課題中 24 課題）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "スパンの属性は、名前、開始時刻、所要時間、入出力、エラー、メトリクス、イベント、Parent ID、Links である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "監視の対象は判断のパターンとやり取りの構造で、会話の中身は対象の外に置いた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "derivation は既存の entity から新しい entity を作る関係、delegation は代理として activity を行う権限と責任を agent に与える関係である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "連結の前の markdown ファイルは entity、連結したコンテクストは derivation で作る entity、サブエージェントの1回の実行は activity、メインエージェントからの依頼は delegation に当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "結果を選ぶと関係する計画をほかのビューが表示する画面",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "助けを求めたのは 10 % のタスク",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "関与は認知負荷を増やし、計画の質を下げる場面もあった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-2-エ",
+  "quote": "AutoGen Studio は、エージェントを JSON の宣言的な仕様で表す。Magentic-UI のセッションの一覧は、入力待ち、実行中、答えありの3種類の印を表示する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "介入の操作は、計画の編集、アクションの承認、中断と再開、途中からのやり直しの4種類にまとまり、どれも状態のチェックポイントを前提にしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "SUS の項目 $k$ の回答を $s_k \\in \\{1, \\dots, 5\\}$、NASA-TLX の尺度 $i$ の評価を $r_i \\in \\{0, 5, \\dots, 100\\}$、15 通りの一対比較で選ばれた回数を $w_i$ とする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "まとめると、管理 GUI の指針は、概要から詳細へ進む階層、状態の常時の表示、直接操作、修正と取消しの出口の四つにまとまる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "mermaid は subgraph と `--` で両方を描け、エッジの上限は 500。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "渡した後の編集はチェックポイントからの fork で行い、前のほうの編集が効いた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "監視の課題と、ELK の配置が更新で動く量の測定はこれから",
+  "action": "修正",
+  "decision": null
+ }
+]

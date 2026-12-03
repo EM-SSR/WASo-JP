@@ -1,0 +1,24 @@
+[
+ {
+  "en": "conceptual framework",
+  "ja": "概念のフレームワーク",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "VVUQ program",
+  "ja": "VVUQ のプログラム",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "glossary of terms",
+  "ja": "用語集",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "規格の名前の V&V 10 に当たった。規格の名前は英字のまま書いた"
+ }
+]

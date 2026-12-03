@@ -1,0 +1,51 @@
+---
+pagetitle: "CAx-IF PMI 4.1 8.2 テセレーションによる表示"
+---
+
+<!-- id: 8.2 | standard: CAx-IF PMI 4.1 | kind: body | words: 454 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2384–2416 -->
+
+### 8.2 テセレーションによる表示
+
+AP242 の DIS から、テセレーションした形状の新しいデータモデルを使えるようになり、このデータモデルが図形による表示の別の方法を与える。実装の構造そのものは、上で記述したポリラインの方法とよく似ている。ただし、塗り潰した要素と塗り潰さない要素の区別は不要で、この点ではポリラインの方法より単純である。これらの要素は、一つのテセレーションしたアノテーションの中に混ぜることが可能だからである。一般的な考え方では、特に塗り潰した文字に対して、テセレーションした要素を使うと、8.1.2 で記述した元の方法よりはるかに効率がよい。
+
+STEP AP242 でテセレーションした形状を使う一般的な方法は、3D のテセレーションした形状の推奨手順で記述している。
+
+**図 82：テセレーションによる表示の定義**
+
+テセレーションしたアノテーションを作るときは、次の規則を適用する。
+
+- テセレーションした各アノテーションの起点は、draughting_callout でなければならない。こうすると、ほかの機能がどこからでも draughting_callout を参照できる
+
+- draughting_callout.name と tessellated_annocation_occurrence.name は、アノテーションの「ユーザー向けの名前」を持つ（ポリラインと同じ）
+
+- tessellated_geometric_set.name は、表示する PMI の型を示す。詳しくは、下の箇条 8.4 を参照する。
+
+- アノテーションの塗り潰した要素は、全て tessellated_surface_set でまとめる。
+
+◦ 注記：以前は、complex_triangulated_surface_set に限っていた。古い STEP のインターフェースの実装は、塗り潰した要素について、この型だけに対応することがある。
+
+- アノテーションのストロークの要素とアウトラインの要素は、全て tessellated_curve_set でまとめる。
+
+- 全ての coordinates_list は、3D の座標を含む。
+
+- tessellated_geometric_set と repositioned_tessellated_item の複合インスタンスを作り（図 82 で強調したエンティティーを参照）、参照する coordinates_list の全ての座標で、3 番目の座標を 0 にすることが望ましい。こうすると、データの大きさの点で実装の効率がよくなる。この推奨の根拠は、各アノテーションの中の幾何要素が全て同一平面にあることである。
+
+重要な注記：テセレーションした項目の coordinate_lists は、REAL の要素の集合として定義されている。一方、cartesian_point などの幾何の項目の座標は、length_measure の要素のリストとして定義されている。つまり、テセレーションした座標を正しく解釈するには、全体の単位の定義が必要である。全体の単位の定義は、tessellated_annotation_occurrence の全てのインスタンスを、tessellated_shape_representation の項目の集合に含めれば実現が可能である。
+
+AP242 の第 1 版では、この tessellated_shape_representation を独立したエンティティーとして作らなければならないとされている。その集合には、tessellated_item だけが許されるからである。
+
+AP242 の第 2 版からは、全体の draughting_model（下の箇条 9.2 を参照）と tessellated_shape_representation の複合エンティティーを作ることで、この構成の単純化が可能である。要件が緩められたからである。集合には少なくとも一つの tessellated_item があればよく、ほかの要素（annotation_plane や axis2_placement_3d など）も含めてよくなった。
+
+**Part 21 の例**
+
+`#42 = DRAUGHTING_CALLOUT('pmi.2',(#43));`
+
+`#43 = TESSELLATED_ANNOTATION_OCCURRENCE('pmi.2',(#62),#44);`
+
+`#44 = (REPOSITIONED_TESSELLATED_ITEM(#46) REPRESENTATION_ITEM('linear dimension') TESSELLATED_GEOMETRIC_SET((#45)) TESSELLATED_ITEM());`
+
+`#45 = TESSELLATED_CURVE_SET(#47,([…]));`
+
+`#46 = AXIS2_PLACEMENT_3D('',#63,#64,#65);`
+
+`#47 = COORDINATES_LIST('',[…]);`

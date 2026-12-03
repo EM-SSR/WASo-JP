@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (23) 実質的な変更"
+---
+
+<!-- id: article-3-23 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 77 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 37–37 -->
+
+- (23) 「実質的な変更」とは、上市又は使用開始の後の AI システムの変更で、次の両方に当たるものをいう。一つは、提供者が行った最初の適合性評価で、予見されず、計画もされていなかったことである。もう一つは、その変更の結果、第 III 章第 2 節に定める要件への AI システムの適合が影響を受けるか、AI システムを評価したときの意図した目的が変わることである。

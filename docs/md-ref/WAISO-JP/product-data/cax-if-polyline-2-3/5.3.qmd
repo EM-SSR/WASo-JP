@@ -1,0 +1,77 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 5.3 アノテーションとほかの要素のリンク"
+---
+
+<!-- id: 5.3 | standard: CAx-IF Polyline 2.3 | kind: body | words: 941 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 305–385 -->
+
+### 5.3 アノテーションとほかの要素のリンク
+
+アノテーションは、それだけでも、モデルのユーザーに多くの価値ある情報を与える。それでも、アノテーションを文脈の中に置く、つまりファイルの中のほかの要素とリンクすることで、その有用性を大きく高めることが可能である。
+
+特に、二つの「対象」が重要である。
+
+1\. アノテーションと形状のリンク（「クロスハイライト」）
+
+2\. アノテーションとほかのアノテーションのリンク（グループ化）
+
+なお、AP242 の範囲では、三つ目の「対象」は、アノテーションと、意味を持つ PMI の表現のデータとのリンクである。
+
+**5.3.1 アノテーションと形状のリンク（「クロスハイライト」）** 一般の 3D のアノテーション、特に PMI の要素は、通常、形状、つまり幾何形状の特定の部分とリンクする。ユーザーは、通常、次のことでこのリンクが分かる。モデルの面か辺を選択する（ハイライトする）と、関連付けた全てのアノテーションもハイライトされる。その逆も成り立つ。そのため、この機能を「クロスハイライト」と呼ぶ。
+
+これには、二つの段階が必要である。まず、形状を識別する。次に、アノテーションをその形状にリンクする。
+
+**形状の識別**
+
+アノテーションが関係する形状の部分を定めるには、まず、対応する幾何要素を識別しなければならない。下の図 11 の例では、この幾何要素は advanced_face である。この advanced_face は、幾何形状を定める advanced_brep_shape_representation に、要素の連なりを通してリンクしている。次に、その面を参照するために、shape_aspect を定める。shape_aspect と advanced_face の間のリンクは、geometric_item_specific_usage の型のエンティティーで作る。
+
+**図 11：形状のうちの関係する部分の識別**
+
+**Part 21 の例**
+
+`#15=PRODUCT_DEFINITION_SHAPE('','',#14); #21=(GEOMETRIC_REPRESENTATION_CONTEXT(3)GLOBAL_UNCERTAINTY_ASSI GNED_CONTEXT((#20))GLOBAL_UNIT_ASSIGNED_CONTEXT((#16,#17,#19))R EPRESENTATION_CONTEXT('','')); #24=ADVANCED_BREP_SHAPE_REPRESENTATION('NONE',(#26),#21); #25=SHAPE_DEFINITION_REPRESENTATION(#15,#24); #26=MANIFOLD_SOLID_BREP('PartBody',#35); #35=CLOSED_SHELL('Closed Shell',(#75,#124,#136,#180,#211,#266, #290,#350,#410,#432,#439,#461,#468,#492,#509,#526,#543)); #350=ADVANCED_FACE('PartBody',(#313,#331,#349),#295,.T.); #1180=SHAPE_ASPECT('','GDT',#15,.F.); #1181=ID_ATTRIBUTE('PartBody for Simple Datum.1',#1180); #1182=GEOMETRIC_ITEM_SPECIFIC_USAGE('','GDT',#1180,#24,#350);`
+
+**AP242 での shape aspect の識別**
+
+AP242 では、shape_aspect、dimensional_location、dimensional_size と shape_aspect_relationship のそれぞれに、一意性の規則がある。この規則は、ID の属性があるときに、属性の組（id, of_shape）が一意であることを求める。また、ID の属性があるときに、上のエンティティーの型を集めたインスタンス全体で、ID の属性が一意であることを求める大域の規則もある。これらの規則は、意味を持つ製品製造情報（PMI）の表現の機能と、外部の要素の参照（EER）の文脈で導入した。2 番目の規則は、幾つかのエンティティーの型の間の調整を求めるので、より制約が強い。後方互換性の理由で、AP242 は、ID の属性があることを求めない。
+
+ID の属性は誘導属性なので、id_attribute のインスタンスを加えなければならないとされている。id_attribute は、attribute_value に ID の文字列を持ち、identified_item に上のエンティティーの型のどれかを持つ。
+
+AP242 の正式のドキュメントは、id_attribute を加えることを許すが、求めてはいない。それでも、AP242 のファイルで id_attribute を省くと、意味を持つ PMI と EER についての業務上の合意に反する。また、shape_aspect を何の目的で使うかを決める必要がないように、上のエンティティーの全てのインスタンスに id_attribute を加えることが望ましい。その attribute_value の文字列は、それぞれの product_definition_shape の文脈で、id_attribute の全てのインスタンスの間で一意にすることが望ましい。例えば、id_attribute が 8 個あり、それぞれが上の型のどれかのインスタンスを参照するとする。それらのインスタンスの全てが of_shape の属性で同じ product_definition_shape を参照するときは、attribute_value に 8 個の異なる値がなければならない。
+
+AP203e2 や AP214 のファイルには、id_attribute を加える業務上の要件はない。意味を持つ PMI と EER は、これらの AP の適用範囲の外だからである。ただし、技術的には、加えてもよい。
+
+**アノテーションのリンク**
+
+次の段階では、アノテーションの draughting_callout を、識別した形状にリンクする。これは、draughting_model_item_association を使って行う。draughting_model_item_association は、「全体の」draughting_model と、識別した項目と、上で定めた shape_aspect を参照する。この shape_aspect は、アノテーションが関係する形状の部分に関係する。
+
+図 12 は、形状のうちの関係する部分を識別し、アノテーションをそれにリンクする完全な構造を示す。リンクの経路の全体を、強調して示す。
+
+**Part 21 の例**
+
+`#566=DRAUGHTING_MODEL('',(#572,#887),#21);`
+
+`#572=ANNOTATION_PLANE('Front View.1',(#573),#571,(#581,#614));`
+
+`#581=ANNOTATION_OCCURRENCE('Simple Datum.1',(#582),#577);`
+
+`#614=ANNOTATION_OCCURRENCE('Circularity.1',(#615),#611);`
+
+`#1180=SHAPE_ASPECT('','GDT',#15,.F.);`
+
+`#1182=DRAUGHTING_MODEL_ITEM_ASSOCIATION('','',#1180,#566,#580);`
+
+**図 12：アノテーションと形状の関連付け**
+
+**5.3.2 アノテーションとほかのアノテーションのリンク** アノテーション同士を関係付けると役立つシナリオがある。例えば、上に書いた「クロスハイライト」の機能のためには、データムの参照を表示するアノテーションから、そのデータムを表示するアノテーションへのリンクが可能でなければならない。
+
+AP203e2 と AP214e3 の範囲では、事前に定めた特別な文字列を持つ annotation_occurrence_relationship のインスタンスを使って、これを行うことが考えられる。ただし、この型のエンティティーは、アノテーションの部分集合をまとめるのに既に使われている。そちらの用途の方が重要である。CAx-IF は、アノテーションとほかのアノテーションのリンクにも annotation_occurrence_relationship を使うと、曖昧さのリスクが高くなりすぎると判断した。そのため、AP203e2 と AP214e3 では、この機能には対応しない。
+
+なお、draughting_callout がアノテーションの「アンカー」のエンティティーである AP242 では、draughting_callout_relationship を使って、この機能に対応する（包括的な PMI の推奨手順のバージョン 3.6 以降を参照）。
+
+**5.3.3 アノテーション平面によるアノテーションのグループ化** 上の箇条 5.1 に書いたとおり、図形による表示の各アノテーションは、一つの annotation_plane に結び付ける。この関係の主な目的は、アノテーションの位置と向きについての情報を与えることである。CAx のシステムには、同じ annotation_plane の上に定めたアノテーションのエンティティーを、データをグループ化する手段としても解釈するものがある。
+
+**図 13：annotation_plane を使った、annotation_occurrence の一部のグループ化**
+
+その結果、次の規約がある。annotation_plane が draughting_model の items の集合に入るときは、その annotation_plane の elements の集合に入る全ての要素も、その draughting_model に入る（見える）。
+
+annotation_plane を使って annotation_occurrence をグループ化する方法を、上の図 13 に示す。この方法は、モデルの全体の定義（5.2 を参照）か、保存ビューの定義（5.4.2 を参照）に適する。

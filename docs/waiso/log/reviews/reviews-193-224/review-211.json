@@ -1,0 +1,41 @@
+{
+ "review": 211,
+ "owner": "和訳-7",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.17.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.18.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.19.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-6/toc.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-6/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-6/1.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-6/3.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-6/README.md"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

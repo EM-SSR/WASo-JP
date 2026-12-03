@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.1 色領域"
+---
+
+<!-- id: 3.1 | standard: ISO 3864-4 | kind: terms | words: 26 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 83–87 -->
+
+**3.1**
+
+**色領域**
+
+色名ごとに定めた、CIE 2° 測色用標準観測者の色度座標 $x$、$y$ の境界の値と、輝度率又は輝度の境界の値。

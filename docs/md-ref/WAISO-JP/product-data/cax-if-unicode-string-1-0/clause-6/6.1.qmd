@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.1 寸法（DIM）"
+---
+
+<!-- id: 6.1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 20 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 464–467 -->
+
+### 6.1 寸法（DIM）
+
+寸法のアノテーションを表す。内容の前後に専用の区切り文字を付けなくてもよい。
+
+DIM\w25.4±0.1
+
+TXT\w6X\wDIMØ1.0

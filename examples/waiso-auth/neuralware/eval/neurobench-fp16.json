@@ -1,0 +1,17 @@
+{
+ "recorded": "2026-11-25",
+ "target": "PCHK-MODL-FP16 A",
+ "tool": "partcheck.evaluate（onnx.reference.ReferenceEvaluator でモデルを動かす）",
+ "tool_version": "partcheck 1.0.0、onnx 1.23.2、numpy 2.5.5",
+ "model": "../model/part-check-fp16.onnx",
+ "layers": [
+  {
+   "weight": "W1",
+   "inputs": "arrays/inputs-layer1.npy"
+  },
+  {
+   "weight": "W2",
+   "inputs": "arrays/inputs-layer2.npy"
+  }
+ ]
+}

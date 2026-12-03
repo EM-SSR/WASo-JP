@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7731 3.7 信号受信領域"
+---
+
+<!-- id: 3.7 | standard: ISO 7731 | kind: terms | words: 44 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 153–159 -->
+
+**3.7**
+
+**信号受信領域**
+
+人が信号を認識し、信号に反応することを想定した領域。
+
+注記 1：この規格は、危険信号が信号受信領域の外から聞こえた場合に起こり得る問題を扱わない。

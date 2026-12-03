@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO 2768 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 2768 | kind: foreword-changes | words: 71 | source: docs/sources/standards/mechanical/gps/iso-2026-2768-general-size-tolerances-preview.md 行 50–57 -->
+
+この第 2 版は、第 1 版（ISO 2768-1:1989）を技術的に改訂したもので、第 1 版を取り消して置き換える。
+
+主な変更点は、次のとおりである。
+
+- 箇条 6 を削除した。
+
+- ISO 14405 シリーズとそろえるため、適用範囲を見直し、長さに関わるサイズ及び角度サイズへ限定した。
+
+- かどの丸み及び面取り（外側の半径及び面取りの高さ）の公差限界を削除した。
+
+- 適用の分野を、材料及び製造方法によらない部品へ広げた。

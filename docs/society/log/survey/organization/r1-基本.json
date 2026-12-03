@@ -1,0 +1,194 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "organization#仲介する仕組みを通すやり取り",
+      "quote": "トークンが3分の1以下になった",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "organization#要件との対応",
+      "quote": "中央で次のエージェントを選ぶとトークンが3分の1以下",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "organization#メッセージに持たせる項目",
+      "quote": "四つのプロトコルは、行為の種類、送り手と宛先、内容、会話の識別子、状態か失敗を共通に持つ",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Major"
+    },
+    {
+      "unit": "organization#スウォームとエージェント・ソサエティ",
+      "quote": "中央の governor も、分散した執行もある（Noriega ら）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "organization#LLM のマルチエージェントシステムでの比較",
+      "quote": "正答率は 72.60 % で最高",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#仲介する仕組みを通すやり取り",
+      "quote": "成功率を保ったまま",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#LLM のマルチエージェントシステムでの比較",
+      "quote": "Salemi ら 2025（データ探索）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#LLM のマルチエージェントシステムでの比較",
+      "quote": "直接の送信と比べた実験はない。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#ログと検査の段階",
+      "quote": "返事を依頼者に戻す",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#仲介する仕組みを通すやり取り",
+      "quote": "受け取った時点で返事の宛先のために行い",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#仲介する仕組みを通すやり取り",
+      "quote": "Erman ら 1980 と Nii 1986（Han・Zhang と Salemi らの記述による）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#構成の形と誤りの広がり",
+      "quote": "誤りの増幅 $A_e^{\\mathrm{trace}}$",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#構成の形と誤りの広がり",
+      "quote": "順に制約を満たす PlanCraft",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#リードエージェントが自分で行う作業",
+      "quote": "順に制約を満たすタスクで全ての MAS が下がった",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#構成の形と誤りの広がり",
+      "quote": "平ら A↔B↔C で 10.5 %、直線 A→B→C で 23.7 %",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#構成の形と誤りの広がり",
+      "quote": "互いの出力に異議を唱える Challenger",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#構成の形と誤りの広がり",
+      "quote": "王が答えを選ぶ構成",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#失敗の分類",
+      "quote": "終了条件に気付かない 12.4 %",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#失敗の分類",
+      "quote": "推論と行動の食い違い 13.2 %",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#失敗の分類",
+      "quote": "確かめずに誤った前提で進む 6.8 %",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#リードエージェントが自分で行う作業",
+      "quote": "Stojanovska ら（NeurIPS 2026）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#リードエージェントが自分で行う作業",
+      "quote": "[Stojanovska ら, NeurIPS 2026]",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#リードエージェントが自分で行う作業",
+      "quote": "委任の正答率は大きく下がった",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#規範、役割、制度、制裁",
+      "quote": "禁止された行為と義務の不履行に対する制裁と、その執行の方針",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#送り先ごとの検査の位置",
+      "quote": "読み手を user と assistant で指定する",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#メッセージに持たせる項目",
+      "quote": "JSON-RPC の id",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#スウォームとエージェント・ソサエティ",
+      "quote": "どちらの説明にも、自己組織化と個体の均質さは出てこない。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

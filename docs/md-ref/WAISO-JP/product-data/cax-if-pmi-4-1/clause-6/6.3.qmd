@@ -1,0 +1,19 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.3 公差と部品の関連付け（全面の公差／デフォルトの公差）"
+---
+
+<!-- id: 6.3 | standard: CAx-IF PMI 4.1 | kind: body | words: 192 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1128–1135 -->
+
+### 6.3 公差と部品の関連付け（全面の公差／デフォルトの公差）
+
+次に示す「全面」の概念に対応する方法は、二つある。どちらを適用するかは、適用する寸法記入の規格と表題欄の文言で決まる。場合によっては、CAD システムでも決まる。「全面」の公差を、図 29 に示すとおり、3D モデルの上に公差記入枠で表示する場合がある。
+
+**図 29：部品に付けた公差の例（全面）**<br>ほかの場合は、図 30 の項目番号 4 が示すとおり、情報を表題欄か、モデルの上の同様のテキスト形式の情報で与える。図 30 は、NIST の FTC-06 のテストモデル（箇条 1.3 を参照）から取った。
+
+**図 30：表題欄でのデフォルトの公差の定義**
+
+STEP での実装は、次のとおりである。
+
+- 文言が「全ての面に適用する」（applies to all surfaces）のときは、公差を部品の水準で適用しなければならない。つまり、geometric_tolerance のエンティティーは、該当する product_definition_shape を指す。
+
+- 文言が「公差のない全ての面に適用する」（applies to all untoleranced surfaces）か「特に指定がない限り」（unless otherwise specified）のときは、次のとおりにしなければならない。同じ種類のほかの公差を定めていない全ての面を、composite_group_shape_aspect に集める。集め方は、後の箇条 6.4 で述べる、複数の形体の公差設定と同じである。

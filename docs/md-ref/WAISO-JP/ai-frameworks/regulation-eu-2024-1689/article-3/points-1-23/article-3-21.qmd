@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (21) 適合性評価機関"
+---
+
+<!-- id: article-3-21 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 18 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 35–35 -->
+
+- (21) 「適合性評価機関」とは、テスト、認証及び検査を含む、第三者の適合性評価の活動をする機関をいう。

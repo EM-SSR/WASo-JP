@@ -1,0 +1,21 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 5.2 図形の中の文字"
+---
+
+<!-- id: 5.2 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 113 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 361–368 -->
+
+### 5.2 図形の中の文字
+
+円で囲んだ 1 文字、又は長円で囲んだ複数の文字。
+
+#### 5.2.1 円
+
+最大実体状態のように、幾何の修飾記号として使う、円の中の 1 文字。円の中の 1 文字は、全て Unicode の表現がある。円の中の文字のうちよく使うもの（例えば、Unicode 文字列 24C2 で表す Ⓜ）については、CAx-IF の推奨手順「PMI の表現と表示（AP242）」の 6.9.3 の定義を参照する。
+
+FCF\u⌓\u4.5Ⓤ1.5\uA\uBⓂ\uCⓂ
+
+#### 5.2.2 六角形
+
+六角形の中の文字を表す。この文字は、寸法の修飾記号として使い、CAx-IF の推奨手順「PMI の表現と表示（AP242）」の 5.3 で定める。
+
+\<CF>FCF\w⌓\w0.4\wA\wB

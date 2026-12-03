@@ -1,0 +1,212 @@
+[
+ {
+  "unit": "glossary/glossary#Support Adaptation and Personalization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "適応とパーソナライズをサポートする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Related User Story",
+  "rule": "基-2-(1)-ア",
+  "quote": "パターンの末尾に置く見出しである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#User Need",
+  "rule": "基-2-(1)-ア",
+  "quote": "§3 と §4 の見出しに使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Help Users Understand What Things are and How to Use Them",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ユーザーが、物事の意味と使い方を理解できるようにする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#cognitive disability",
+  "rule": "基-2-(2)-エ",
+  "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#learning disability",
+  "rule": "基-2-(2)-エ",
+  "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Cognitive and Learning Disabilities",
+  "rule": "基-2-(2)-エ",
+  "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Easy to Understand Language",
+  "rule": "基-2-(2)-ウ",
+  "quote": "別名に easy reading、easy to read、plain language がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C COGA（Making Content Usable for People with Cognitive and Learning Disabilities）を訳すときの用語集である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "WCAG（Web Content Accessibility Guidelines）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "WAIC（ウェブアクセシビリティ基盤委員会）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C WAI（Web Accessibility Initiative）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Anxiety Disorders",
+  "rule": "Ⅰ-6-ク",
+  "quote": "DSM-5（精神疾患の診断・統計マニュアル 第5版）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#intro",
+  "rule": "Ⅰ-1",
+  "quote": "カタカナで定着した語はカタカナで、英字で書くのが普通の語は英字で書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Mental Health",
+  "rule": "Ⅰ-1",
+  "quote": "日本でもカタカナで定着している語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Neurodiversity",
+  "rule": "Ⅰ-1",
+  "quote": "日本でもカタカナで使われている語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Pattern",
+  "rule": "Ⅰ-1",
+  "quote": "技術者がデザインパターンの意味で使う、定着したカタカナ語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Design Guide",
+  "rule": "Ⅰ-1",
+  "quote": "カタカナで定着した語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Scenario",
+  "rule": "Ⅰ-1",
+  "quote": "カタカナで定着した語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Use Case",
+  "rule": "Ⅰ-1",
+  "quote": "カタカナで定着した語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#critical path",
+  "rule": "Ⅰ-1",
+  "quote": "技術者に定着したカタカナ語を当て、初出で説明を付ける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#cognitive stress",
+  "rule": "Ⅰ-1",
+  "quote": "stress には定着したカタカナ語の「ストレス」を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/support-adaptation-and-personalization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "適応とパーソナライズをサポートする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/learning-disability",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/cognitive-and-learning-disabilities",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/autistic",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "別名のうち、autism spectrum disorder は「自閉スペクトラム症」、ASD は「自閉スペクトラム症（ASD）」、autism は「自閉症」、asperger syndrome は「アスペルガー症候群」、pervasive developmental disorder は「広汎性発達障害」と訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/cognitive-and-learning-disabilities",
+  "rule": "Ⅲ-3-オ",
+  "quote": "COGA の learning disability は、日本の学習障害より広い。英国では、知的障害に近い意味で使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/mild-cognitive-impairment",
+  "rule": "Ⅲ-1-エ",
+  "quote": "MCI を加齢に伴う物忘れと認知症の間の段階とみなすことがあるとしている",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/voice-user-interfaces",
+  "rule": "Ⅲ-3-ク",
+  "quote": "user の訳語「ユーザー」と、docs/translation/standard/review.md の「ルール」の表（Ⅱ-3-ア、イ の行）にある「インターフェース」の表記に合わせた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/anxiety-disorders",
+  "rule": "Ⅲ-3-キ",
+  "quote": "米国精神医学会の DSM-5（精神疾患の診断・統計マニュアル 第5版）の日本語版は",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,73 @@
+[
+ {
+  "en": "structuring",
+  "ja": "構造化",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "reference designation",
+  "ja": "参照指定",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "component",
+  "ja": "コンポーネント",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "horizontal publication",
+  "ja": "水平刊行物",
+  "unit": "catalog-abstract",
+  "note": "用語集の注記の案：IEC Guide 108 による、多くの技術委員会の規格が共通に使う基本的な事項を定めた刊行物を指す。"
+ },
+ {
+  "en": "technical committee",
+  "ja": "技術委員会",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "type aspect",
+  "ja": "型のアスペクト",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "information model",
+  "ja": "情報モデル",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "reference designation system",
+  "ja": "参照指定システム",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "metadata",
+  "ja": "メタデータ",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "design structure management",
+  "ja": "設計の構造の管理",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "recommendation",
+  "ja": "推奨事項",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "sector-specific part",
+  "ja": "分野別の部",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "sub-object",
+  "ja": "サブオブジェクト",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "normative text",
+  "ja": "規定の本文",
+  "unit": "catalog-abstract"
+ }
+]

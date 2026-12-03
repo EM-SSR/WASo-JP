@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6 GD&T の用語と区切り文字"
+---
+
+<!-- id: 6 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 46 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 462–463 -->
+
+### 6 GD&T の用語と区切り文字
+
+GD&T は、部品の形体の形状とサイズに許す変動と、形体の間の変動を伝える記号の一式である。この記号は、2 次元の図面に書くか、CAD モデルのアノテーションとして持つことが可能である。

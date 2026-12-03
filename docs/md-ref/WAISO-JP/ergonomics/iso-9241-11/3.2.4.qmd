@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-11 3.2.4 使用による危害"
+---
+
+<!-- id: 3.2.4 | standard: ISO 9241-11 | kind: terms | words: 41 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 203–211 -->
+
+**3.2.4**
+
+**使用による危害**
+
+システムの使用から生じる、健康、安全、財務又は環境についての好ましくない結果。
+
+注記 1：好ましくない結果は、ユーザーに生じることも、ほかのどの利害関係者に生じることもある。
+
+（出典：ISO 9241-220:— の 3.9）

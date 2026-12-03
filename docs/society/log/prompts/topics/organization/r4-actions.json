@@ -1,0 +1,37 @@
+[
+ {
+  "unit": "prompts/topics/organization/調べる問い/規範と制度",
+  "rule": "基-2-(1)-ウ",
+  "quote": "先行研究は、送り先ごとに、メッセージを検査する位置と基準を変えているか。検閲を受ける三つの対象と、それぞれの送り先は、次のとおりである。\n  - 通信：ほかのエージェント\n  - 管理システムへの記載：管理システム",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/作業の分担",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "メインエージェントが自分で書くファイルは、少なめにする。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/仲介する仕組みを通すやり取り",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "タプルスペース",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/規範と制度",
+  "rule": "Ⅱ-8-ウ",
+  "quote": "それぞれ、どの条件で成り立つか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-4-イ",
+  "quote": "担当するのは、docs/society/prompts/surveyor.md の「スキルの要件」のうち、次の四つの項目である。",
+  "action": "修正",
+  "decision": null
+ }
+]

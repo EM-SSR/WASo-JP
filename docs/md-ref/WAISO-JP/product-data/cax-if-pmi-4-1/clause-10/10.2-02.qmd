@@ -1,0 +1,160 @@
+---
+pagetitle: "CAx-IF PMI 4.1 10.2 図形による PMI の表示の検証用のプロパティー（2）"
+---
+
+<!-- id: 10.2#02 | standard: CAx-IF PMI 4.1 | kind: body | words: 1266 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 3670–3851 -->
+
+#### 10.2.3 図形のアノテーションの検証用のプロパティー
+
+図形のアノテーションは、その性質から、情報の内容の検証が限られる。いったん描画すると、内容についての情報が全て失われるからである。そのため、図形による表示のために与える検証用のプロパティーは、主に幾何的な性質のものである。内容の検証の情報は、特定の Unicode 文字列を使って与えることが可能である。図形のアノテーションでは、アンカーになるエンティティーは draughting_callout である。そのため、アノテーションの全体に当てはまる検証用のプロパティーは、全てこの水準に付けなければならない。特に、アノテーションが幾つかの部分集合からなる場合は、部分集合の水準、つまり annotation_occurrence の該当する下位の型にも、検証用のプロパティーを付けることが可能である。例えば、ポリラインのアノテーションを二つの部分集合に分けるときは、「曲線の長さ」の検証用のプロパティーは、部分集合ごとの曲線の長さを、対応する annotation_curve_occurrence に格納する。一方、draughting_callout には、両方の部分集合を合わせた曲線の長さを格納する。
+
+特定の representation の文脈で representation_item に検証用のプロパティーを定めるために、AP242 は、新しい中間のエンティティー characterized_item_within_representation を導入した。このエンティティーの使い方は、下の図 119 に示す。
+
+なお、このエンティティーの型は、AP203 と AP214 にはない。以前は、annotation_occurrence と characterized_object からなる複合エンティティーを使う方法を提案していた。これは、上でビューごとに検証用のプロパティーを定めるのに使った方法と似ている。しかし、この方法は、同じ EXPRESS の規則に反する。詳しくは、[1] の箇条 6.3 を参照する。
+
+#### 10.2.3.1 ポリラインによる表示の検証用のプロパティー
+
+**10.2.3.1.1 ポリラインの曲線の長さ** 描画したアノテーションの一部が失われないことを確かめるために、曲線の長さの合計を持つ検証用のプロパティーを定める。曲線の長さの合計は、ポリラインのアノテーションを構成する全ての線分と円弧の長さの和である。
+
+**Part 21 の例**
+
+`#100=DRAUGHTING_MODEL('',(#150,#160,#170,#180), #80));`
+
+`#150=ANNOTATION_PLANE('',(#151),#155,(#200,#220,#240));`
+
+`#200=ANNOTATION_OCCURRENCE('linear dimension',(#201),#202);`
+
+`#202=GEOMETRIC_CURVE_SET('linear dimension',(#206,#207,#208,#209));`
+
+`#205=CHARACTERIZED_ITEM_WITHIN_REPRESENTATION('','',#200,#100);`
+
+`#210=PROPERTY_DEFINITION('pmi validation property','',#205);`
+
+`#211=PROPERTY_DEFINITION_REPRESENTATION(#210,#212);`
+
+`#212=REPRESENTATION('',(#213),#80);`
+
+`#213=MEASURE_REPRESENTATION_ITEM('polyline curve length', POSITIVE_LENGTH_MEASURE(25.4),#50);`
+
+**図 119：ポリラインの曲線の長さの PMI の検証用のプロパティー**
+
+#### 10.2.3.1.2 ポリラインの重心
+
+ポリラインのアノテーションの位置を確かめるために、次のアルゴリズムに基づいて、その重心を計算しなければならない。
+
+- 各ポリラインのアノテーションは、線分と円弧からなる。
+
+- 線分の「重心」は、線の中点である。
+
+- 円弧の「重心」は、円弧の中心を通る半径の上の、次の位置にある。radius * sin( arc _ angle) * 2 p=
+
+2
+arc _ angle
+
+- 線分と円弧の集合の「重心」は、各線分か円弧の長さを重みにして、全ての要素の重心を合成して得る（ソリッドや曲面の集合と同様）。
+
+なお、ポリラインの重心の合成では、線分と円弧の長さを重みとして使う。そのため、ポリラインの曲線の長さと重心の二つの検証用のプロパティーを同時に計算すると、非常に効率がよい。
+
+使う方法とファイルの構造は、箇条 10.2.3.1 でポリラインの曲線の長さに定めたものと似ている。違いは、representation に含める項目が cartesian_point であることで、その名前は 'polyline centre point' にしなければならない。
+
+**属性／property_definition.name／representation.name／cartesian_point.name**
+
+**推奨する値／'pmi validation property'／''／'polyline centre point'**
+
+**表 31：PMI の検証用のプロパティー「poyline centroid」の属性の値**
+
+**10.2.3.2 テセレーションによる表示の検証用のプロパティー** テセレーションによる表示に使う検証用のプロパティーは、実装の構造がポリラインによる表示と同じである。tessellated_geometric_set（箇条 8.2 の図 82 を参照）が曲線と曲面のどちらを含むかによって、違う検証用のプロパティーを適用する。
+
+- テセレーションした曲線：セグメントの数、テセレーションした曲線の長さ、重心
+
+- テセレーションした曲面：ファセットの数、テセレーションした曲面の表面積、重心
+
+もちろん、tessellated_geometric_set は、両方の種類の形状を含むことがある。例えば、塗り潰したフォントのテキストを持つ公差記入枠を表示するときである。この場合、上に挙げた全てのプロパティーを適用し、重心は組み合わせたものにする。
+
+テセレーションした形状と、対応する検証用のプロパティーの詳細は、「3D のテセレーションした形状の推奨手順」に記述がある。
+
+テセレーションによる表示の検証用のプロパティーは、次のものに付けなければならない。
+
+- draughting_callout。値は、アノテーションの全体の値とする。
+
+- tessellated_annotation_occurrence。アノテーションの部分集合を定めるときに付ける。
+
+この箇条の検証用のプロパティーは、全て図 119 で定めた形に従う。そのため、ここでは繰り返さない。
+
+なお、どの場合も、property_definition の名前は 'pmi validation property' で、'tessellated validation property' ではない。これによって、部品の形状に適用する検証用のプロパティーと、アノテーションに適用する検証用のプロパティーをはっきり区別する。
+
+#### 10.2.3.2.1 セグメントの数
+
+テセレーションした形状は、全て、幾つかの基本の幾何的なオブジェクトからなる。曲線かワイヤーの場合は、これらのオブジェクトは、つながった線分の集合で表す。各曲線かワイヤーのセグメントの数は不変なので、検証用のプロパティーに使うことが可能である。
+
+**属性／property_definition.name**
+
+**推奨する値／'pmi validation property'／representation.name**
+
+**''／integer_representation_item.name**
+
+**'number of segments'／integer_representation_item.the_value（セグメントの数）**
+
+**表 32：PMI の検証用のプロパティー「number of segments」の属性の値**
+
+#### 10.2.3.2.2 テセレーションした曲線の長さ
+
+テセレーションした曲線か曲線の集合の、全てのセグメントの長さの合計を検証して、転送の間に情報が失われなかったことを確かめることが可能である。この値は、個々の直線のセグメントの長さの和であり、計算は簡単である。
+
+**属性／property_definition.name**
+
+**推奨する値／'pmi validation property'／representation.name**
+
+**''／measure_representation_item.name／'tessellated curve length'／measure_representation_item. value_component**
+
+**(positive_length_measure(value))**
+
+**表 33：PMI の検証用のプロパティー「tessellated curve length」の属性の値**
+
+#### 10.2.3.2.3 テセレーションした曲線／曲面の重心
+
+重心は、幾何的な広がりの中心である。テセレーションによる表示の場合、この広がりは、曲面（重心は釣合いの点）か、線分（重心は線分の中点）で定めることが可能である。線分の集合では、各線分の長さを重みにして、全ての要素の重心を合成して重心を得る（曲面の集合と同様）。
+
+違う種類の形状（曲面と曲線）の重心を一つの点にまとめると、評価のときに食い違いの起こることがある。そのため、重心を分けたままにし、実際に二つの点を定めることに合意した。一つは曲面の内容の点、もう一つは曲線の内容の点である。もちろん、各点は、それぞれのアノテーションで対応する種類の形状を使うときだけ定めなければならない。
+
+なお、重心の合成では、線分の長さと曲面の面積を重みとして使う。そのため、テセレーションした曲線の長さと曲面の表面積を、重心と同時に計算すると、非常に効率がよい。
+
+**属性／property_definition.name**
+
+**推奨する値／'pmi validation property'／representation.name**
+
+**''／cartesian_point.name**
+
+**'tessellated surface centre point'／cartesian_point.name**
+
+**'tessellated curve centre point'**
+
+**表 34：PMI の検証用のプロパティー「tessellated centroid」の属性の値**
+
+#### 10.2.3.2.4 ファセットの数
+
+テセレーションした形状は、全て、幾つかの基本の幾何的なオブジェクトからなる。曲面の場合、これらのファセットは、通常、三角形である。位相を持つ厳密な形状と違って、テセレーションした形状では、ボディーの要素の数は不変である。そのため、要素の数を検証用のプロパティーに使うことが可能である。
+
+**属性／property_definition.name**
+
+**推奨する値／'pmi validation property'／representation.name**
+
+**''／integer_representation_item.name**
+
+**'number of facets'／integer_representation_item.the_value（ファセットの数）**
+
+**表 35：PMI の検証用のプロパティー「number of facets」の属性の値**
+
+#### 10.2.3.2.5 テセレーションした曲面の表面積
+
+テセレーションした形状では、この値は、検証用のプロパティーを定めるアノテーションの曲面の集合に含まれる、全てのファセットの面積の値を足し合わせるだけで計算する。
+
+**属性／property_definition.name**
+
+**推奨する値／'pmi validation property'／representation.name**
+
+**''／measure_representation_item.name／'tessellated surface area'／measure_representation_item. value_component**
+
+**(area_measure(value))**
+
+**表 36：PMI の検証用のプロパティー「tessellated surface area」の属性の値**

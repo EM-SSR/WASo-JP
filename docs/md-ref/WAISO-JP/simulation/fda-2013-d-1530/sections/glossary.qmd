@@ -1,0 +1,43 @@
+---
+pagetitle: "FDA-2013-D-1530 用語集"
+---
+
+<!-- id: glossary | standard: FDA-2013-D-1530 | kind: terms | words: 584 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 120–137 -->
+
+### 用語集
+
+このガイダンスの目的のために、次の用語を定義する。
+
+精度（Accuracy）：モデル、シミュレーション又は実験の中のパラメーター、変数又は導出量（又はパラメーターや変数の組）と、真の値又は真と仮定した値との差。
+
+解析（Analysis）：シミュレーションから得た一つ一つの値、配列、データのファイル又は一連の実行に対する、あらゆる後処理又は解釈。
+
+計算の検証（Calculation Verification）：特定の計算の解の精度を求めるプロセス。
+
+コードの検証（Code Verification）：数値アルゴリズムがコンピューターのコードに正しく実装されていることを確かめ、ソフトウェアの誤りを特定するプロセス。
+
+比較対象（Comparator）：妥当性確認に使う、実験の方法論。比較対象のデータは、実験室のベンチ試験、動物試験、イメージング試験又は臨床試験から取ることが可能である。比較対象は、使用の文脈に基づいて選ぶことが望ましい。
+
+計算領域（Computational domain）：解析の対象とした、空間的及び／又は時間的な領域。システムの離散化（System Discretization）も参照する。
+
+計算モデル（Computational model）：コンピューターによって行う、数学モデルの数値の実装。
+
+構成則（Constitutive law）：特定の材料又は物質について、生物学的、化学的又は物理的な量と外部からの刺激との関係を表す式（例えば、フックの法則）。
+
+使用の文脈（Context of use）：計算モデル及び／又はシミュレーションの研究の目的又は意図。特に、規制上の申請での CM&S の研究の役割。
+
+収束解析（Convergence analysis）：離散化を細かくするにつれて、解が関心のある物理を解像し、解の変化があらかじめ指定した範囲の中にとどまることを確かめるプロセス。
+
+支配方程式（Governing equation）：関心のある現象を表す、数学的な関係。
+
+数学モデル（Mathematical model）：概念モデルを表すのに必要な、数学の方程式、境界値、初期条件及びモデル化のデータ。
+
+モデル（Model）：システム、エンティティー、現象又はプロセスの記述又は表現（Banks, J., ed. (1998). Handbook of Simulation. New York: John Wiley & Sons から改変）。モデルに入るデータは、全てモデルの一部とみなす。モデルは、システム、エンティティー、現象又はプロセスの、数学的、物理的又は論理的な表現である場合がある。必要なら、モデルは、シミュレーションで将来の状態の予測に使用可能である。\
+関心のある量（Quantity of Interest）：計算モデルから得たい出力。特定の使用の文脈には、複数の関心のある量を置く場合がある。\
+感度（Sensitivity）：特定の入力が出力に影響する度合い。\
+シミュレーション（Simulation）：計算モデルを使って、システム、エンティティー、現象又はプロセスの特性を模倣すること。一組のパラメーターで行うモデルの特定の「実行」で、関心のある量を一つ又は複数もたらすもの。\
+対象分野（Subject matter）：計算によるモデル化の方法論に関する、特定の技術分野、システム又はプロセス。\
+システムの離散化（System discretization）：数値の実装のために、システムの計算領域を離散的な部分に分けること。\
+不確かさ（Uncertainty）：観測した値又は計算した値が、真の値と異なることがある量又は割合の推定値（The American Heritage Dictionary of the English Language, 4th ed.）。\
+妥当性確認（Validation）：モデル又はシミュレーションの意図した用途の観点から、モデル又はシミュレーションが現実の世界をどの程度正確に表すかを判断するプロセス（American Society of Mechanical Engineering Verification &Validation Guide – ASME V&V 10-1-2012）。\
+検証（Verification）：モデル化とシミュレーションの意図した用途の観点から、計算モデルが、基礎となる数学モデル及びその解を正確に表すことを判断するプロセス（American Society of Mechanical Engineering Verification &Validation Standard – ASME V&V 20-2009）。コードの検証（Code Verification）と計算の検証（Calculation Verification）も参照する。

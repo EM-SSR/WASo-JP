@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-1 3.11 安全マーキング"
+---
+
+<!-- id: 3.11 | standard: ISO 3864-1 | kind: terms | words: 27 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 133–137 -->
+
+**3.11**
+
+**安全マーキング**
+
+安全メッセージを伝えるため、又は物若しくは場所を目立たせるために、安全色と安全対比色を使うマーキング。

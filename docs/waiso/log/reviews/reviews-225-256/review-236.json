@@ -1,0 +1,112 @@
+{
+ "review": 236,
+ "owner": "和訳-9",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-303/toc.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-303/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-303/1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-303/3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-303/README.md",
+  "docs/md-ref/WAISO-JP/ergonomics/README.md"
+ ],
+ "state": "完了",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ただし、高齢者の視力の側面は考慮している。そのため、この規格は、視覚の機能障害の課題を扱う人の役に立つ場合がある。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は「takes into account ... and could be of value」と二つの事柄を並べるだけで、「そのため」の因果関係は原文にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "その結果から、適切な解決策を特定する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は「so that appropriate solutions can be identified」で目的と可能を表すが、訳文は解決策を特定すると言い切っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "そのため、この規格は、視覚の機能障害の課題を扱う人の役に立つ場合がある。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "その結果から、適切な解決策を特定する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "障害のある人には、視力が弱い人、視力が低下している人及び視力がない人を含む。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "そのため、この規格は、視覚の機能障害の課題を扱う人の役に立つ場合がある。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は and でつなぐだけで、因果を表していない。訳文では、原文にない「そのため」が因果関係を足している。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "その結果から、適切な解決策を特定する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は so that appropriate solutions can be identified（特定できるように）で可能を表す。訳文は、原文にない「その結果から」を足し、特定すると言い切っているので意味が変わる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

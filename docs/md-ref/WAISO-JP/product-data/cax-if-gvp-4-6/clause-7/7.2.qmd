@@ -1,0 +1,39 @@
+---
+pagetitle: "CAx-IF GVP 4.6 7.2 仮想のソリッドの重心の位置"
+---
+
+<!-- id: 7.2 | standard: CAx-IF GVP 4.6 | kind: body | words: 502 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 631–653 -->
+
+### 7.2 仮想のソリッドの重心の位置
+
+このプロパティーは、各下位のアセンブリーについて位置を表すプロパティーを定める点で、形状の検証用のプロパティー「重心」（箇条 4.7.3 を参照）に似ている。ただし、この場合、プロパティーは、その製品に定めた実際の形状に基づいて計算しない。
+
+製品構造の最上位のノードと各中間のノードについて、次のように仮定する。そのノードの子のインスタンスごとに、インスタンスが指す子のノードの中に、仮想のソリッドが一つある。各子のインスタンスの位置と姿勢の関係を使って、子のインスタンスの組の中の仮想のソリッドを合わせた組について、重心の位置を計算可能である。
+
+仮想のソリッドは、サイズ 10 x 10 x 10 の立方体である。仮想のソリッドは、子のノードの座標系の (10.0, 10.0, 10.0) に重心が来るように配置する。なお、仮想のソリッドの実際のサイズと形は、全体の結果には影響しない。重要なデータは、重心の位置と、各子のノードの仮想のソリッドの体積が同じであるという仮定である。数学的には、計算した点は、子のノードの中の (10.0, 10.0, 10.0) にある点の組の平均である。
+
+なお、実際のソリッドと違い、仮想のソリッドそのものは STEP のファイルの中にない。仮想のソリッドは、取決めにすぎない。そのため、単位の正しい適用を保証するために、仮想のソリッドの重心の位置には、正しい幾何の文脈を使うことを確かめなければならない。
+
+子のノードは、アセンブリー全体の末端のノードのことも、下位のアセンブリーの中の別の中間のノードのこともある。どちらの場合も、同じように扱う。子のノードが、実際の形状を定めていない中間のノードであっても、この計算の目的で、仮想のソリッドがあると仮定する。
+
+各下位のアセンブリーの仮想の重心は、直接インスタンス化した子のノードのそれぞれの中の、仮想のソリッドだけから影響を受ける。
+
+このプロパティーは、STEP のエンティティーで次のように定める。
+
+- PRODUCT_DEFINITION のエンティティーを、一つ以上の NEXT_ASSEMBLY_USAGE_OCCURRENCE のエンティティーが RELATING_PRODUCT_DEFINITION として使うときは、その PRODUCT_DEFINITION は PROPERTY_DEFINITION を持つ。この PROPERTY_DEFINITION の名前は、'assembly validation property' である。
+
+- PROPERTY_DEFINITION の description は、'notional solids centroid' である。
+
+- PROPERTY_DEFINITION_REPRESENTATION で PROPERTY_DEFINITION にリンクする REPRESENTATION の名前は、'notional solids centroid' である。
+
+- この REPRESENTATION のただ一つの REPRESENTATION_ITEM の名前は、'centre point' である。この REPRESENTATION_ITEM は CARTESIAN_POINT で、各子のノードに仮定した仮想のソリッドについて計算した重心を定める。子のノードは、NEXT_ASSEMBLY_USAGE_OCCURRENCE のエンティティーで RELATED_PRODUCT_DEFINITION として定めた PRODUCT_DEFINITIONS である。ここで、その NEXT_ASSEMBLY_USAGE_OCCURRENCE の RELATING_PRODUCT_DEFINITION は、このプロパティーを付けた PRODUCT_DEFINITION である。
+
+**図 20：検証用のプロパティー「仮想のソリッドの重心の位置」**
+
+**Part 21 の例**
+
+`#40=PRODUCT('part44_nutbolt','part44_nutbolt',$,(#8)); #44=PRODUCT_DEFINITION_FORMATION('v0','v0 for part44_nutbolt',#40); #45=PRODUCT_DEFINITION('design',$,#44,#9); #286=PRODUCT_DEFINITION_SHAPE('',$,#45); #345=PROPERTY_DEFINITION('assembly validation property', 'notional solids centroid',#286); #346=CARTESIAN_POINT('centre point',(10.,10.,12.)); #347=REPRESENTATION('notional solids centroid',(#346),#172); #348=PROPERTY_DEFINITION_REPRESENTATION(#345,#347);`
+
+STEP のファイルの中に、#45 を RELATING_PRODUCT_DEFINITION とする、次のインスタンスの定義があるとする。
+
+`#300=NEXT_ASSEMBLY_USAGE_OCCURRENCE('PART44_BOLT','','PART44_BOLT',#45, #33,'PART44_BOLT'); #303=NEXT_ASSEMBLY_USAGE_OCCURRENCE('PART44_NUT_1','','PART44_NUT',#45, #39,'PART44_NUT');`

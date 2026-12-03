@@ -1,0 +1,19 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "design-guide/objective-2",
+      "quote": "分かりやすく単純なレイアウトを使い",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "ごちゃごちゃしたページや文字の詰まったページを",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

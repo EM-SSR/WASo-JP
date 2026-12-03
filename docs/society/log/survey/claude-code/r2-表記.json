@@ -1,0 +1,37 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code#フックのイベントと出力",
+      "quote": "| ConfigChange | 設定の変更を止める（policy_settings を除く） | なし | なし | なし |",
+      "rule": "Ⅰ-5-(2)-イ",
+      "basis": "これらの用い方について特に定めはないが慣用に倣い、文書内での用法を統一するとともに、むやみに多用しない。",
+      "severity": "Minor",
+      "note": "ほかの設定値や項目名（`async_launched`、`subagent_completed`、`omitClaudeMd` など）はバッククォートで囲んでいるが、policy_settings だけ囲んでいない。"
+    },
+    {
+      "unit": "society/survey/claude-code#通信と設定の保護",
+      "quote": "既存の調査：additionalContext の位置は docs/society/survey/context-order.md の",
+      "rule": "Ⅰ-5-(2)-イ",
+      "basis": "これらの用い方について特に定めはないが慣用に倣い、文書内での用法を統一するとともに、むやみに多用しない。",
+      "severity": "Minor",
+      "note": "本文と表では `additionalContext` とバッククォートで囲んでいるが、出典の箇条だけ囲んでいない。"
+    },
+    {
+      "unit": "society/survey/claude-code#管理 GUI からの指示と停止",
+      "quote": "| 送り方 | 届く先 | 届く時点 |",
+      "rule": "Ⅰ-6-ケ",
+      "basis": "グラフや表を作成する際には、示している内容を一言で表現する標題（タイトル）や簡潔な説明（キャプション）を分かりやすい位置に付ける。",
+      "severity": "Minor",
+      "note": "ほかの表は見出しの直後に置くか「このスキルに関わるものを挙げる。」のような導入の文を付けているが、この表はチャンネルの説明の段落の後に、何の送り方を並べた表かを示す標題も説明もなく置かれている。"
+    },
+    {
+      "unit": "society/survey/claude-code#通信と設定の保護",
+      "quote": "| 守る方法 | 効果 |",
+      "rule": "Ⅰ-6-ケ",
+      "basis": "グラフや表を作成する際には、示している内容を一言で表現する標題（タイトル）や簡潔な説明（キャプション）を分かりやすい位置に付ける。",
+      "severity": "Minor",
+      "note": "agent teams の段落の直後に標題も説明もなく置かれ、何を守る方法の表か（設定とフックの保護）が表から読み取れない。"
+    }
+  ]
+}

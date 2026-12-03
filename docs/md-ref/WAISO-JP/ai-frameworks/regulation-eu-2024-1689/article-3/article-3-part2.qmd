@@ -1,0 +1,9 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 定義（続き）"
+---
+
+<!-- id: article-3-part2 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 3 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 9–11 -->
+
+## 第 3 条
+
+**定義**

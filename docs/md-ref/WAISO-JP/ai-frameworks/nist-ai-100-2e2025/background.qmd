@@ -1,0 +1,7 @@
+---
+pagetitle: "NIST AI 100-2e2025 背景"
+---
+
+<!-- id: background | standard: NIST AI 100-2e2025 | kind: body | words: 28 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-1.md 行 100–100 -->
+
+**背景** このドキュメントは、広い範囲の文献調査、敵対的機械学習の専門家との対話、著者らが敵対的機械学習で行った研究の結果である。

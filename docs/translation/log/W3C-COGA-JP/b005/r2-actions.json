@@ -1,0 +1,128 @@
+[
+ {
+  "unit": "personas/alison",
+  "rule": "基-2-(1)-ウ",
+  "quote": "電話の音声メニューも分かりにくく、電話でサポート担当者につながるのも難しい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "基-2-(1)-ウ",
+  "quote": "読めるのは、文がとても短く、言葉が理解しやすい指示だけである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "基-2-(1)-ウ",
+  "quote": "短い箇条書と、何をすればよいかを示す分かりやすい図や画像もあるとよい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "基-2-(1)-ウ",
+  "quote": "これまで、タイプミスに気付かないまま入力を終えたことが何度もあった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅰ-1",
+  "quote": "これで、普段使う項目に集中できる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/amy",
+  "rule": "Ⅰ-1",
+  "quote": "初めから分かりやすいテキストを使ってくれる方がよい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅰ-1",
+  "quote": "ジョージにとって最もよいのは",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅰ-1",
+  "quote": "よい例かツールチップがあればよいのに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "アリソンは、新しいデザインパターンやアプリケーションのような新しい技術を、覚えにくく、以前ほど直感的に使えないと感じる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "数字を含むプレゼンテーションをするときは、前もって準備する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "電子レンジが壊れたときは、前のものと似たコントロールの新しい電子レンジを買った。コントロールが使い慣れたものなので",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅲ-3-シ",
+  "quote": "コントロールではない画像や、装飾された見出しを押してしまうこともある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅲ-3-ス",
+  "quote": "また、ウェブで検索したとき、一度に表示される項目の数を絞るよう、設定を変えるのを手伝った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/amy",
+  "rule": "Ⅲ-3-シ",
+  "quote": "そうしたサイトは避けるか、余計なものを取り除き、セクションを隠すことを選んで、パーソナライズしようとする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/amy",
+  "rule": "Ⅲ-3-ア",
+  "quote": "自分でアプリケーションやウェブサイトを設計するときは、アニメーションするオブジェクトや動画のコントロールを分かりやすく表示し、ユーザーが再生を決めるまで始まらないようにしている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-イ",
+  "quote": "商品をスキャンするときの指示が、分かりやすいステップの一覧になっていて、隣に絵と理解しやすい言葉が添えてある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "こうした難しさがあっても、ジョージは動画を見たり、画像を探したり、音楽を聴いたり、オンラインでゲームをしたりするのが好きである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅲ-3-シ",
+  "quote": "開始と停止を押すだけで、計算をせずに働いた時間が分かるツールを使っている。",
+  "action": "修正",
+  "decision": null
+ }
+]

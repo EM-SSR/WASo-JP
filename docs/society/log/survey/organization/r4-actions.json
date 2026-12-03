@@ -1,0 +1,184 @@
+[
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ほかの三つのルールは、ルールベースでは判定できず、LLM の校正者が判定する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/宛先と、読めるメッセージの範囲",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| MetaGPT | 役割のプロファイルで購読する | 購読した役割の成果物 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/ログと検査の段階",
+  "rule": "基-2-(1)-ウ",
+  "quote": "FIPA（Foundation for Intelligent Physical Agents）の仲介（brokering）では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/これから確かめる問い",
+  "rule": "基-2-(1)-ウ",
+  "quote": "依頼の「部下からも監視される」の主語が誰かを、ユーザーに確かめる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#仲介する仕組みを通すやり取り",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "Han・Zhang 2025（LLM の黒板の MAS、LbMAS。MATH）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#仲介する仕組みを通すやり取り",
+  "rule": "Ⅰ-4-エ",
+  "quote": "トークンは 472 万で2番目に少ない／ほかの MAS 6種／1ノードへの送信／3 データセット",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#組織と役割",
+  "rule": "Ⅰ-4-エ",
+  "quote": "1,642 件の実行記録を／次の4種の失敗を報告した／失敗の約 4 割は／1回の試行の推論トークン",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "Ⅰ-1",
+  "quote": "| 行為の種類 | performative（ask-one など） | performative（22種） | なし | method |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+  "rule": "Ⅱ-4-イ",
+  "quote": "実行記録で測る誤りの増幅 $A_e^{\\mathrm{trace}}$ は、エージェント間の調整に失敗して増えた計算量である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/ログと検査の段階",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "シーンマネージャーは、発言をシーンの仕様で検査する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/冒頭",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "黒板の構成は、名前で任せる構成より成功率が高い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/冒頭",
+  "rule": "Ⅱ-4-イ",
+  "quote": "黒板の構成は、名前で任せる構成より成功率が高い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/宛先と、読めるメッセージの範囲",
+  "rule": "Ⅱ-4-イ",
+  "quote": "宛先にないノードは告知を読み飛ばせる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/役割を分けた構成と単一のエージェント",
+  "rule": "Ⅱ-4-イ",
+  "quote": "人の修正 10 対 2.5",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+  "rule": "Ⅱ-4-イ",
+  "quote": "Finance Agent では、集中の相対の改善が +80.8 % である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#エージェントの組織と通信：先行研究の調査",
+  "rule": "Ⅲ-4-エ",
+  "quote": "最後に、swarm と agent society の違いを、文献で確かめる。検閲は、送る前の文章を校正者が読み、違反を挙げて差し戻す仕組みである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#LLM のマルチエージェントシステムでの比較",
+  "rule": "Ⅲ-3-オ",
+  "quote": "制御ユニットのない構成に対するトークンの比は、3 データセットで 0.22〜0.34 である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#宛先と、読めるメッセージの範囲",
+  "rule": "Ⅲ-3-オ",
+  "quote": "発言は全員にブロードキャストし、コンテクストを共有する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#宛先と、読めるメッセージの範囲",
+  "rule": "Ⅲ-3-オ",
+  "quote": "全てのヘルパーが読み、応答を使うかは主エージェントが決める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#ログと検査の段階",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "FIPA（Foundation for Intelligent Physical Agents）の仲介（brokering）では、仲介するエージェントが、受け取ったメッセージの conversation-id、reply-with、sender などを記録する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#ログと検査の段階",
+  "rule": "Ⅲ-3-オ",
+  "quote": "次に動くエージェントを中央で選んだ構成は、正答率の差を 1 ポイント未満に保った。トークンは 0.22〜0.34 倍になった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-3-シ",
+  "quote": "設定は、六つのベンチマークと三つのモデルの系統にわたる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#構成の形と誤りの広がり",
+  "rule": "Ⅲ-4-エ",
+  "quote": "単一のエージェントのシステムを SAS と書く。$P$ は成功率、$T$ はターン数である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-コ",
+  "quote": "校正を通らない文章は、送り先に届かない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-イ",
+  "quote": "この三つのルールの検閲は、効果が監視の精度で決まり、enforcement と同じ性質を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization#スウォームと「エージェント・ソサエティ」",
+  "rule": "Ⅲ-3-シ",
+  "quote": "agent society は、役割と明示した規範を持つ開いた系を指す。",
+  "action": "修正",
+  "decision": null
+ }
+]

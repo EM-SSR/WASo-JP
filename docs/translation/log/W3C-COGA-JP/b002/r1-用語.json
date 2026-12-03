@@ -1,0 +1,40 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "usability-testing/finding-people-to-include",
+      "quote": "組織により正式なプロセスがある場合は",
+      "rule": "Ⅱ-5-イ-(ア)",
+      "basis": "「より」は、比較を示す意味もあるため、紛らわしい。",
+      "severity": "Major"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "認知障害及び学習障害のある人にとってのそうした障壁を避けるように作った",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。強調したい言葉であってもむやみに繰り返さない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#01",
+      "quote": "このドキュメントは幾つかの部分に分かれている。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "introduction#02",
+      "quote": "記憶と注意、又は視覚的な思考、言語的な思考、数的な思考",
+      "rule": "Ⅱ-1",
+      "basis": "それぞれ同格の三つ以上の物事の中から一つを選ぶ。最後に示す物事の前にだけ「又は」を用い、他は「、」とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities",
+      "quote": "数の情報に苦労するディスカリキュリアの人",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+      "severity": "Minor"
+    }
+  ]
+}

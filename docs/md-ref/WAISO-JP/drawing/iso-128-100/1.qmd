@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 128-100 1 適用範囲"
+---
+
+<!-- id: 1 | standard: ISO 128-100 | kind: scope | words: 24 | source: docs/sources/standards/mechanical/drawing/iso-2020-128-100-index-preview.md 行 34–36 -->
+
+### 1 適用範囲
+
+この規格は、ISO 128 シリーズで使う用語の索引を、英語、フランス語、ドイツ語、中国語、ロシア語及び日本語で示す。

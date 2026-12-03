@@ -1,0 +1,61 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "例えば、リンクに下線がなく、文字が青や紫でもないと、（フォーカスが当たったときにはそう表示されるとしても）そこにリンクがあると分からないユーザーがいる。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Major"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "プラットフォーム（オペレーティングシステム）ごとに決まった、ナビゲーションの仕組みとアイコンのユーザーインターフェースデザイン",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "コントロールとボタンとリンクの見た目",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "一貫したデザインのテーマ。見出しのスタイル、フォントの選び方、アイコン、色、コントロールとボタンとリンクの見た目を含む。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "標準的なボタンのデザイン（立体的な長方形）を使い、ユーザーの標準的なアクションに対応し、押されたときにそれが分かりやすいボタン。",
+      "rule": "Ⅲ-3-カ",
+      "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-purpose-of-your-page-clear",
+      "quote": "ユーザーが今どこにいるのかを示さないページの見出し。例えば、「サービスは利用できません」という見出しのページである。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-each-step-clear",
+      "quote": "例えば、次のものである。\n\n   - 完了したステップを、前のページに置く。\n   - 選んだ内容を、コンテンツを隠したり表示したりするコントロール（アコーディオンなど）の中に置く。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "リンクに見えるリンクと、ボタンに見えてボタンのように動くボタン。例えば、次のものである。\n\n  - ページ全体で、リンクに標準のスタイルで下線を引く",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.12 メトリクス"
+---
+
+<!-- id: 3.2.12 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 21 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 261–267 -->
+
+**3.2.12**
+
+**メトリクス**
+
+システム、コンポーネント、プロセスが、ある属性を持つ度合いの定量的な測度。
+
+[ISO/IEC/IEEE 24765:2017]

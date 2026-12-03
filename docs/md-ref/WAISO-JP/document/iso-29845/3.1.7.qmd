@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.7 モデル"
+---
+
+<!-- id: 3.1.7 | standard: ISO 29845 | kind: terms | words: 14 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 80–82 -->
+
+### 3.1.7
+
+**モデル**
+
+オブジェクトの理想の形状を表す、3 次元の物理的又はデジタルの記述。

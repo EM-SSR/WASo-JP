@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 5 表示の構成"
+---
+
+<!-- id: 5 | standard: CAx-IF Polyline 2.3 | kind: body | words: 50 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 276–277 -->
+
+### 5 表示の構成
+
+どの表示の方法（ポリライン／テセレーション／意味を持つもの）を使っても、表示するデータは、様々な方法での構成が可能である。主な方法は、次の三つである。一つ目はアノテーション平面の使用、二つ目は保存ビューの使用である。三つ目は、アノテーションを、関連付けた形状とリンクする機能である。この形状は、アノテーションが情報を与える対象である。

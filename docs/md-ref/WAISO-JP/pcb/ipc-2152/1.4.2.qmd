@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.2 基材"
+---
+
+<!-- id: 1.4.2 | standard: IPC-2152 | kind: terms | words: 33 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 525–527 -->
+
+### 1.4.2 基材
+
+上に導体パターンを形成することがある絶縁材料。（基材は、リジッド、フレキシブル又はその両方のどれであってもよい。誘電体のシート又は絶縁した金属のシートでもよい。）

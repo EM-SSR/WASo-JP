@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3.3 有効マスキングしきい値"
+---
+
+<!-- id: 3.3 | standard: ISO 7731 | kind: terms | words: 43 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 121–125 -->
+
+**3.3**
+
+**有効マスキングしきい値**
+
+暗騒音の中でちょうど聞こえる、聴覚の危険信号のレベル。このレベルを決めるときは、信号受信領域にある暗騒音の音響パラメーターと、聞き取りの障害（聴覚保護具、難聴、ほかのマスキングの効果）の両方を考慮する。

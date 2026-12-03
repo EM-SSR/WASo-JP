@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 8015 3.5 ISO 標準 GPS 指定演算子"
+---
+
+<!-- id: 3.5 | standard: ISO 8015 | kind: terms | words: 22 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 114–118 -->
+
+### 3.5
+
+**ISO 標準 GPS 指定演算子**
+
+標準指定操作だけを標準の順序で含み、ISO の規格で定めた指定演算子。

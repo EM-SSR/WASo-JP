@@ -1,0 +1,9 @@
+[
+ {"en": "presentation of information", "ja": "情報を表す", "unit": "catalog-abstract"},
+ {"en": "electrotechnology", "ja": "電気技術", "unit": "catalog-abstract"},
+ {"en": "wireless interconnection", "ja": "無線の相互接続", "unit": "catalog-abstract"},
+ {"en": "reference designation", "ja": "参照指定", "unit": "catalog-abstract"},
+ {"en": "normative references", "ja": "引用規格", "unit": "catalog-abstract"},
+ {"en": "technical revision", "ja": "技術的な改訂", "unit": "catalog-abstract"},
+ {"en": "horizontal standard", "ja": "水平規格", "unit": "catalog-abstract"}
+]

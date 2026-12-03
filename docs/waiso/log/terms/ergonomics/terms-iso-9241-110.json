@@ -1,0 +1,176 @@
+[
+ {
+  "en": "Interaction principles",
+  "ja": "インタラクションの原則",
+  "unit": "toc"
+ },
+ {
+  "en": "Overview",
+  "ja": "概要",
+  "unit": "toc"
+ },
+ {
+  "en": "recommendations",
+  "ja": "推奨事項",
+  "unit": "toc"
+ },
+ {
+  "en": "Suitability for the user's tasks",
+  "ja": "ユーザーのタスクへの適合性",
+  "unit": "toc"
+ },
+ {
+  "en": "defaults",
+  "ja": "既定値",
+  "unit": "toc"
+ },
+ {
+  "en": "Conformity with user expectations",
+  "ja": "ユーザーの期待への適合",
+  "unit": "toc"
+ },
+ {
+  "en": "discovery",
+  "ja": "発見",
+  "unit": "toc"
+ },
+ {
+  "en": "exploration",
+  "ja": "探索",
+  "unit": "toc"
+ },
+ {
+  "en": "retention",
+  "ja": "記憶の保持",
+  "unit": "toc"
+ },
+ {
+  "en": "individualization",
+  "ja": "個別化",
+  "unit": "toc"
+ },
+ {
+  "en": "Use error robustness",
+  "ja": "使用エラーへのロバスト性",
+  "unit": "toc"
+ },
+ {
+  "en": "use error tolerance",
+  "ja": "使用エラーの許容",
+  "unit": "toc"
+ },
+ {
+  "en": "use error recovery",
+  "ja": "使用エラーからの回復",
+  "unit": "toc"
+ },
+ {
+  "en": "Checklist",
+  "ja": "チェックリスト",
+  "unit": "toc"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の use error tolerance は、使用エラーが起きても意図した結果を得られるようにすることを指す。用語集の tolerance の行（寸法の公差）とは概念が違うので、「許容」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "substantially technically revised",
+  "ja": "大きく技術的に改訂した",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "guidance",
+  "ja": "指針",
+  "unit": "1"
+ },
+ {
+  "en": "style guides",
+  "ja": "スタイルガイド",
+  "unit": "1"
+ },
+ {
+  "en": "safety critical systems",
+  "ja": "安全が重要なシステム",
+  "unit": "1"
+ },
+ {
+  "en": "collaborative work",
+  "ja": "共同作業",
+  "unit": "1"
+ },
+ {
+  "en": "artificial intelligence features",
+  "ja": "人工知能のフィーチャー",
+  "unit": "1"
+ },
+ {
+  "en": "aesthetics",
+  "ja": "美しさ",
+  "unit": "1"
+ },
+ {
+  "en": "aspect",
+  "ja": "側面",
+  "unit": "1"
+ },
+ {
+  "en": "corporate identity",
+  "ja": "コーポレートアイデンティティー",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格には",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の定型の文 For the purposes of this document の purpose に当たった。この文は、JIS の形「この規格には、次の用語及び定義を適用する。」で訳した。用語集の purpose（目的）の意味で使っていない"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "complete",
+  "ja": "完了できない",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "原文の complete は、タスクを終える意味の動詞である。用語集の complete の行は、情報項目が完全であることを表す形容詞で、概念が違うので、「完了する」と訳した"
+ },
+ {
+  "en": "controls",
+  "ja": "コントロール",
+  "unit": "3.10"
+ },
+ {
+  "en": "complete",
+  "ja": "完了する",
+  "unit": "3.11",
+  "exception": true,
+  "reason": "原文の complete は、タスクを終える意味の動詞である。用語集の complete の行は、情報項目が完全であることを表す形容詞で、概念が違うので、「完了する」と訳した"
+ },
+ {
+  "en": "human-system interaction",
+  "ja": "人とシステムのインタラクション",
+  "unit": "3.11"
+ }
+]

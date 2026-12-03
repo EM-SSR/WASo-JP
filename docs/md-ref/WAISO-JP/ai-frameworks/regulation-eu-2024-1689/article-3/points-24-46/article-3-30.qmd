@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (30) 検証データ"
+---
+
+<!-- id: article-3-30 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 34 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 44–44 -->
+
+- (30) 「検証データ」とは、訓練した AI システムを評価し、その学習可能でないパラメーターと学習のプロセスを調整するのに使うデータをいう。その目的の一つは、未学習又は過学習を防ぐことである。

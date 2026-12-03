@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 16792 3.1.4 ユーザー定義座標系"
+---
+
+<!-- id: 3.1.4 | standard: ISO 16792 | kind: terms | words: 24 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 46–50 -->
+
+### 3.1.4
+
+**ユーザー定義座標系**
+
+絶対座標系に加えて、ユーザーが CAD モデルに作成するモデル座標系。

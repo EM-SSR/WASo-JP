@@ -1,0 +1,9 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集"
+---
+
+<!-- id: glossary | standard: NIST AI 100-2e2025 | kind: terms | words: 24 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 11–13 -->
+
+## 附属書 A 用語集
+
+定義の最後にあるページ番号をクリックすると、その用語を使ったページに移る。

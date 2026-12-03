@@ -1,0 +1,97 @@
+{
+ "review": 207,
+ "owner": "和訳-7",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/toc.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/1.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.1.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.2.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.3.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.4.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.5.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/3.6.qmd",
+  "docs/md-ref/WAISO-JP/color/iso-cie-11664-1/README.md",
+  "docs/md-ref/WAISO-JP/color/README.md"
+ ],
+ "state": "完了",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この版は、ISO 11664-1:2007 | CIE S 014-1:2006 の小規模な改訂版で",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。（直前の文と同じ規格番号をそのまま繰り返している。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO/CIE 11664-1 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO/CIE 11664-1 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-1"
+   },
+   "reason": "pagetitle は、translation.md の「訳文のファイルの書き方」が「規格の名前 箇条の番号と見出し」と定める形で、目次のユニットは既訳の docs/md-ref/WAISO-JP/document/iso-7200/toc.qmd と同じ「ISO 7200 目次」の形にそろえている。本文は原文の目次の項目だけで、標題と本文の主題（ISO/CIE 11664-1 の目次）は一致している。指摘は、どの見出しが標題と呼応しないかを示していない。",
+   "decision": "認める",
+   "judge_reason": "標題「ISO/CIE 11664-1 目次」が示す主題と本文の原文の目次の項目は一致しており、指摘はどの見出しが標題と呼応しないかを示していないので、Ⅲ-2-オ の違反は認められない。"
+  }
+ ]
+}

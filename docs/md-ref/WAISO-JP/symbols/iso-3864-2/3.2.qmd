@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.2 組合せ製品安全ラベル"
+---
+
+<!-- id: 3.2 | standard: ISO 3864-2 | kind: terms | words: 35 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 95–101 -->
+
+**3.2**
+
+**組合せ製品安全ラベル**
+
+製品安全標識、補足安全情報及びハザードの重大度パネルのうち、任意のものの組合せを、一つの長方形のラベルに置いたもの。
+
+注記 1：組合せ製品安全ラベルは、一つの安全メッセージを伝える。

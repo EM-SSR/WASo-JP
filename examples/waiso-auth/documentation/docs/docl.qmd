@@ -1,0 +1,80 @@
+---
+title: charcount のドキュメントの一覧
+type: 記録
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-DOCL
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 記録
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: examples/waiso-auth/documentation の成果物
+tool: なし（ライターが各ヘッダーの値を写した。）
+tool_version: なし
+result: 14 個のドキュメントの版 A と、除外した 1 個の成果物を記録した
+---
+
+# 範囲
+
+この一覧は、`charcount` の成果物である各ドキュメントについて、次の値を記録する。
+
+- ファイル
+- 題名
+- 改訂の記号
+- 成熟度
+
+この一覧は、詳細設計レビューに Baseline の成熟度で提出するドキュメントの一覧の版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-IMP`（`imp.qmd`） | charcount の情報管理の計画 | 識別番号と改訂の記号の付け方 |
+| `CHARCOUNT-HDR`（`hdr.qmd`） | charcount の各ドキュメントのヘッダー | ヘッダーの欄の値 |
+| `docs/waiso-auth/documentation/process.md` | Docs の工程と成果物の表 | 成果物の記号 |
+
+`docs/waiso-auth/` を先頭に有するパスは、リポジトリーのルートからの相対パスである。「ドキュメント」の表のパスは、`examples/waiso-auth/documentation/` からの相対パスである。「参照するドキュメント」の表の括弧の中のパスは、このファイルのディレクトリーからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ARCH | 成果物の記号。システムの構造と参照指定の表を指す |
+
+# ドキュメント
+
+| 記号 | ファイル | 題名 | 改訂の記号 | 成熟度 |
+|---|---|---|---|---|
+| SYRS | `docs/syrs.qmd` | charcount の要求仕様 | A | Updated |
+| SDP | `docs/sdp.qmd` | charcount のドキュメントの開発の計画 | A | Updated |
+| REVP | `docs/revp.qmd` | charcount のレビューの計画 | A | Updated |
+| VERP | `docs/verp.qmd` | charcount の検証の計画 | A | Updated |
+| IMP | `docs/imp.qmd` | charcount の情報管理の計画 | A | Updated |
+| STYP | `docs/styp.qmd` | charcount のドキュメントの書き方の方針 | A | Updated |
+| IMPR | `docs/impr.qmd` | charcount の情報管理の手順 | A | Updated |
+| USRD | `docs/usrd.qmd` | charcount の取扱説明書 | A | Preliminary |
+| VERR | `docs/verr.qmd` | charcount の検証の報告 | A | Preliminary |
+| DEVR | `docs/devr.qmd` | charcount の取扱説明書の評価の報告 | A | Preliminary |
+| DOCL | `docs/docl.qmd` | charcount のドキュメントの一覧 | A | Baseline |
+| HDR | `docs/hdr.qmd` | charcount の各ドキュメントのヘッダー | A | Baseline |
+| REVM | `docs/records/revm-cdr.qmd` | charcount のレビューの議事録 | A | Baseline |
+| CHK | `docs/records/chk-cdr.qmd` | charcount のテストの結果の記録 | A | Baseline |
+
+表の記号は、`docs/waiso-auth/documentation/process.md` の成果物の表の記号である。
+
+# 除外した成果物
+
+| 記号 | 除外の理由 |
+|---|---|
+| ARCH | `charcount` は、Python で記載した 1 個のスクリプトである。`charcount` は、ハードウェアを有しない。そのため、参照指定を付ける物理的な構成要素がない |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

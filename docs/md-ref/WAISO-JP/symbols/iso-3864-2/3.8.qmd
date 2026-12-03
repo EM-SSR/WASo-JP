@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.8 複合製品安全ラベル"
+---
+
+<!-- id: 3.8 | standard: ISO 3864-2 | kind: terms | words: 32 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 145–149 -->
+
+**3.8**
+
+**複合製品安全ラベル**
+
+二つ以上の安全標識を同じ長方形のラベルに含む製品安全ラベル。補足安全情報とハザードの重大度パネルを使う場合は、その一方又は両方も含む。

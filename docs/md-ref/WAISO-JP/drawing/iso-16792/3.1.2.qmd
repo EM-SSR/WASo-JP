@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 16792 3.1.2 階段断面"
+---
+
+<!-- id: 3.1.2 | standard: ISO 16792 | kind: terms | words: 62 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 30–36 -->
+
+### 3.1.2
+
+**階段断面**
+
+一直線の切断面にない形体を含むように、段を付けた切断面。
+
+注記 1：2D の階段断面の投影図は、段が一つの平面にあるかのように描き、断面の投影図には段を一切示さない。3D の階段断面の投影図では、部品を段の付いた面で切って示す。

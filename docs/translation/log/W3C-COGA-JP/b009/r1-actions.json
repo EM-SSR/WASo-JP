@@ -1,0 +1,233 @@
+[
+ {
+  "unit": "design-guide/objective-3/keep-text-succinct",
+  "rule": "基-2-(1)-ウ",
+  "quote": "カルガリーでは、今週末に大量の雪とひょうが予想される。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+  "rule": "Ⅰ-1",
+  "quote": "ユーザーに直接語りかけ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "「電源ボタンを押す」（現在形と能動態）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/keep-text-succinct",
+  "rule": "Ⅰ-1",
+  "quote": "心がける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/keep-text-succinct",
+  "rule": "Ⅰ-3",
+  "quote": "ユーザビリティテストで確かめる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/keep-text-succinct",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "雪や氷の状況での移動を避けるようお願いしたい」とドウ長官は述べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-literal-language",
+  "rule": "Ⅰ-3",
+  "quote": "重要な箇所のユーザビリティを高められる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅰ-1",
+  "quote": "書いている言語のきまりのとおりに使う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+  "rule": "Ⅰ-3",
+  "quote": "ヴァヴ（ו）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+  "rule": "Ⅰ-1",
+  "quote": "文字を単色で塗りつぶす",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "コンテンツの作り手は、次の方法で助けられる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/avoid-double-negatives-or-nested-clauses",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "言葉が分かりやすく、理解しやすければ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "コンテンツを読み上げるテキスト読み上げである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-white-spacing",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "余白を使うと、ページの中のナビゲーションを助け、ページを読む助けになる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅲ-3-ケ",
+  "quote": "コンテンツの作り手は、次の方法で助けられる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+  "rule": "Ⅲ-3-シ",
+  "quote": "一番単純な動詞の形と文の構造を使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-literal-language",
+  "rule": "Ⅲ-3-オ",
+  "quote": "しかし、それはユーザーを混乱させ、ユーザーは必要な仕事をこなせなくなる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-literal-language",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "まず、見出し、ラベル、ナビゲーションの要素、指示、エラーメッセージ、ユーザーの権利や健康と暮らしに関わるおそれのあるコンテンツに、分かりやすく文字どおりのテキストを使う。",
+  "action": "反論",
+  "decision": "却下"
+ },
+ {
+  "unit": "design-guide/objective-3/keep-text-succinct",
+  "rule": "Ⅲ-3-シ",
+  "quote": "処理速度や言語に関わる学習障害や認知障害のある人",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅲ-3-キ",
+  "quote": "コンテンツの負担を大きすぎると感じると、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅲ-3-オ",
+  "quote": "例えば、コンテンツを読み上げるテキスト読み上げである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅲ-3-オ",
+  "quote": "しかし、コンテンツ、特に数字や記号が誤って読まれたり、飛ばされたりして、理解できないこともある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "rule": "Ⅲ-3-キ",
+  "quote": "区切り記号がその音声の言語の形式で使われていると見なす。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+  "rule": "Ⅲ-3-キ",
+  "quote": "同じ文字の並びの語の多くに、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+  "rule": "Ⅲ-3-オ",
+  "quote": "語を読み解けて、正しい意味のとおりに発音できる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media",
+  "rule": "Ⅲ-3-シ",
+  "quote": "理解しやすく短い要約か、理解しやすい言葉の版を選べることが必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-white-spacing",
+  "rule": "Ⅲ-3-オ",
+  "quote": "余白を使うと、ページの中のナビゲーションを助け、ページを読む助けになる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-white-spacing",
+  "rule": "Ⅲ-3-オ",
+  "quote": "余白は読みの困難を和らげ、コンテンツの理解を高めることが示されている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-white-spacing",
+  "rule": "Ⅲ-3-キ",
+  "quote": "オブジェクトとテキストの周りの余白の量を調整できるようにもする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/use-white-spacing",
+  "rule": "Ⅲ-3-キ",
+  "quote": "ウェブページのコンテンツの中から重要な要素を見分ける力をサポートする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+  "rule": "Ⅲ-3-キ",
+  "quote": "音声のコンテンツの後ろの背景雑音を取り除く選択肢を用意する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+  "rule": "Ⅲ-3-キ",
+  "quote": "前景の音声のコンテンツの後ろに、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+  "rule": "Ⅲ-3-シ",
+  "quote": "伝統的な文字と音の対応に当てはまらない語",
+  "action": "修正",
+  "decision": null
+ }
+]

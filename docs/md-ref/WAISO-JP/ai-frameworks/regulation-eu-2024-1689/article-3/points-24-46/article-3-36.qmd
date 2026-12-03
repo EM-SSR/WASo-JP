@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (36) 生体検証"
+---
+
+<!-- id: article-3-36 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 26 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 14–14 -->
+
+- (36) 「生体検証」とは、自然人の生体データを前に提供された生体データと比べて、その自然人の身元を 1 対 1 で自動的に検証することをいう。この検証には、認証を含む。

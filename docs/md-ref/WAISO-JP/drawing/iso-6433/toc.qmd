@@ -1,0 +1,20 @@
+---
+pagetitle: "ISO 6433 目次"
+---
+
+<!-- id: toc | standard: ISO 6433 | kind: toc | words: 39 | source: docs/sources/standards/mechanical/drawing/iso-2012-6433-part-references-preview.md 行 10–23 -->
+
+- まえがき
+- 1 適用範囲
+- 2 引用規格
+- 3 一般要件
+- 4 表記
+  - 4.1 識別子
+  - 4.2 外観
+  - 4.3 同じ部品
+  - 4.4 位置
+  - 4.5 配置
+  - 4.6 関係する部品
+  - 4.7 番号の順序
+- 5 例
+- 附属書 A 部品の数を添えて示した照合番号

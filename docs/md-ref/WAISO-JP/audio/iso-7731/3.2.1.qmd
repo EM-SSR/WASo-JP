@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3.2.1 聴覚の緊急信号"
+---
+
+<!-- id: 3.2.1 | standard: ISO 7731 | kind: terms | words: 20 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 99–103 -->
+
+**3.2.1**
+
+**聴覚の緊急信号**
+
+危険な状況の始まりと、必要な場合には、その継続時間と終わりを示す信号。

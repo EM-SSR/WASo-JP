@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 5.1 丸括弧の中の文字"
+---
+
+<!-- id: 5.1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 52 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 357–360 -->
+
+### 5.1 丸括弧の中の文字
+
+寸法の中で丸括弧の内側に表示する情報は、特別なマッピングをしなくてもよい。寸法の情報の一部でないテキストとして丸括弧を表示したい場合は、その前に TXT の指示子を置くことが望ましい。
+
+DIM\w(Ø1.000±.005) は、公差付きの参考寸法である。
+
+DIM\w30 f7 (\u-0,020\n-0,041\u)

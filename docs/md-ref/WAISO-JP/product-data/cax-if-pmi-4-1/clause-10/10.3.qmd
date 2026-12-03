@@ -1,0 +1,25 @@
+---
+pagetitle: "CAx-IF PMI 4.1 10.3 効率よく実装するための PMI の検証用のプロパティーの組合せ"
+---
+
+<!-- id: 10.3 | standard: CAx-IF PMI 4.1 | kind: body | words: 235 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 3893–3919 -->
+
+### 10.3 効率よく実装するための PMI の検証用のプロパティーの組合せ
+
+上で記述した PMI の検証用のプロパティーは、どれも、全く同じ形で定める。property_definiton ← property_definition_representation → representation → representatation_item の形である。大きなファイルで検証用のプロパティーが多いときは、エンティティー、特に表現の数が非常に多くなることがある。特に、PMI のアノテーションが多く、各アノテーションがそれぞれのプロパティーの組を持つときである。その結果、エンティティーの数がシステムの性能に影響することがある。
+
+そのため、特定の状況では、幾つかの検証用のプロパティーを組み合わせることが可能であることに合意した。組み合わせたプロパティーには、同じ property_definition、property_definition_representation と respresentation を共有させる。その結果の構造を、図 121 に示す。
+
+検証用のプロパティーは、次の条件を満たすときに、この方法で組み合わせることが可能である。
+
+- 同じ型（property_definition.name）である。
+
+- 同じモデルの要素（property_definition.definition）に付けている。
+
+なお、representation.name は空でなければならないとされている。個々の検証用のプロパティーは、それぞれの representation_item.name で区別が可能である。各検証用のプロパティーはモデルの要素ごとに多くても 1 回しかインスタンス化しないので、これによって曖昧さは生じない。
+
+図 121 の例が扱うのは、図形による PMI の表示に使う検証用のプロパティーであるが、この方法は、意味を持つ PMI の表現の検証用のプロパティーにも全く同じように当てはまる。
+
+**図 121：一つの property_definition での幾つかの検証用のプロパティーの組合せ**
+
+**Part 21 の例** `#100=DRAUGHTING_MODEL('',(#150,#160,#170,#180),#80));` `#150=ANNOTATION_PLANE('',(#151),#155,(#200,#220,#240));` `#200=TESSELLATED_ANNOTATION_OCCURRENCE('linear dimension',(#201),#202);` `#205=CHARACTERIZED_ITEM_WITHIN_REPRESENTATION('','',#200,#100);` `#210=PROPERTY_DEFINITION('pmi validation property','',#205);` `#211=PROPERTY_DEFINITION_REPRESENTATION(#210,#212);` `#212=REPRESENTATION('',(#213,#214,#215,#216,#217),#80);` `#213=INTEGER_REPRESENTATION_ITEM('number of segments',42);` `#214=MEASURE_REPRESENTATION_ITEM('tessellated curve length', POSITIVE_LENGTH_MEASURE(25.4),#50);` `#215=CARTESIAN_POINT('tessellated curve centre point', (2.4185923,0.0582896,12.492895));` `#216=INTEGER_REPRESENTATION_ITEM('number of facets',17);` `#217=MEASURE_REPRESENTATION_ITEM('tessellated surface area', AREA_MEASURE(47.168146),#51);`

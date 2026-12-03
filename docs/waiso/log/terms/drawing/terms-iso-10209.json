@@ -1,0 +1,136 @@
+[
+ {
+  "en": "General terms",
+  "ja": "一般的な用語",
+  "unit": "toc"
+ },
+ {
+  "en": "Graphics",
+  "ja": "図形",
+  "unit": "toc"
+ },
+ {
+  "en": "Symbology",
+  "ja": "記号体系",
+  "unit": "toc"
+ },
+ {
+  "en": "Digital practices",
+  "ja": "デジタルの手法",
+  "unit": "toc"
+ },
+ {
+  "en": "Document management",
+  "ja": "ドキュメント管理",
+  "unit": "toc"
+ },
+ {
+  "en": "Writing and marking instruments",
+  "ja": "筆記具と記入具",
+  "unit": "toc"
+ },
+ {
+  "en": "end-of-life processing",
+  "ja": "使用後の処理",
+  "unit": "toc"
+ },
+ {
+  "en": "Information and instructions for use",
+  "ja": "使用のための情報と指示",
+  "unit": "toc"
+ },
+ {
+  "en": "deprecated terms",
+  "ja": "非推奨の用語",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "subcommittees",
+  "ja": "分科委員会",
+  "unit": "1"
+ },
+ {
+  "en": "working groups",
+  "ja": "作業グループ",
+  "unit": "1"
+ },
+ {
+  "en": "vocabulary maintenance team",
+  "ja": "用語の保守チーム",
+  "unit": "1"
+ },
+ {
+  "en": "amendments",
+  "ja": "追補",
+  "unit": "1"
+ },
+ {
+  "en": "procedure",
+  "ja": "手順",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "organization units",
+  "ja": "組織の単位",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "power plant",
+  "ja": "発電所",
+  "unit": "3.1.4"
+ },
+ {
+  "en": "information model",
+  "ja": "情報モデル",
+  "unit": "3.1.5"
+ },
+ {
+  "en": "function viewpoint",
+  "ja": "機能の観点",
+  "unit": "3.1.7"
+ },
+ {
+  "en": "product viewpoint",
+  "ja": "製品の観点",
+  "unit": "3.1.7"
+ },
+ {
+  "en": "location viewpoint",
+  "ja": "位置の観点",
+  "unit": "3.1.7"
+ },
+ {
+  "en": "privileges",
+  "ja": "特権",
+  "unit": "3.1.9"
+ },
+ {
+  "en": "design proposals",
+  "ja": "設計案",
+  "unit": "3.1.11"
+ },
+ {
+  "en": "computer-aided design",
+  "ja": "コンピューター支援設計",
+  "unit": "3.1.13"
+ },
+ {
+  "en": "device",
+  "ja": "機器",
+  "unit": "3.1.14"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ }
+]

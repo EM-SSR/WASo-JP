@@ -1,0 +1,476 @@
+[
+ {
+  "en": "role of datums",
+  "ja": "データムの役割",
+  "unit": "toc"
+ },
+ {
+  "en": "general concepts",
+  "ja": "一般的な概念",
+  "unit": "toc"
+ },
+ {
+  "en": "intrinsic characteristics",
+  "ja": "固有特性",
+  "unit": "toc"
+ },
+ {
+  "en": "datum feature indicator",
+  "ja": "データム形体指示記号",
+  "unit": "toc"
+ },
+ {
+  "en": "datum feature identifier",
+  "ja": "データム形体識別子",
+  "unit": "toc"
+ },
+ {
+  "en": "datum target frame",
+  "ja": "データムターゲット記入枠",
+  "unit": "toc"
+ },
+ {
+  "en": "graphical language",
+  "ja": "図示の言語",
+  "unit": "toc"
+ },
+ {
+  "en": "associated features of size",
+  "ja": "当てはめサイズ形体",
+  "unit": "toc"
+ },
+ {
+  "en": "variable size",
+  "ja": "可変サイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "fixed size",
+  "ja": "固定サイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "degrees of freedom",
+  "ja": "自由度",
+  "unit": "toc"
+ },
+ {
+  "en": "locked or released",
+  "ja": "拘束した、開放した",
+  "unit": "toc"
+ },
+ {
+  "en": "geometrical modifiers",
+  "ja": "幾何の修飾記号",
+  "unit": "toc"
+ },
+ {
+  "en": "datum section",
+  "ja": "データムの区画",
+  "unit": "toc"
+ },
+ {
+  "en": "datum indicator",
+  "ja": "データム指示記号",
+  "unit": "toc"
+ },
+ {
+  "en": "filtration",
+  "ja": "フィルタリング",
+  "unit": "toc"
+ },
+ {
+  "en": "drawing-default specification operator",
+  "ja": "図面標準指定演算子",
+  "unit": "toc"
+ },
+ {
+  "en": "association methods",
+  "ja": "当てはめの方法",
+  "unit": "toc"
+ },
+ {
+  "en": "default association criteria",
+  "ja": "標準の当てはめ基準",
+  "unit": "toc"
+ },
+ {
+  "en": "complex surface",
+  "ja": "複合の表面",
+  "unit": "toc"
+ },
+ {
+  "en": "three jaw chuck",
+  "ja": "三つ爪チャック",
+  "unit": "toc"
+ },
+ {
+  "en": "datum coordinate system",
+  "ja": "データム座標系",
+  "unit": "toc"
+ },
+ {
+  "en": "datum coordinate system indicator",
+  "ja": "データム座標系指示記号",
+  "unit": "toc"
+ },
+ {
+  "en": "datum coordinate system identifier",
+  "ja": "データム座標系識別子",
+  "unit": "toc"
+ },
+ {
+  "en": "nesting index",
+  "ja": "入れ子指数",
+  "unit": "toc"
+ },
+ {
+  "en": "orientation and location constraints",
+  "ja": "姿勢拘束と位置拘束",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、データムや当てはめ形体の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "Information about the document and its use",
+  "ja": "この規格とその使い方に関する情報",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の見出し Information about the document and its use の the document は、この規格自体を指す。そのため、用語集の this document（規格）の行に合わせて「この規格」と訳した"
+ },
+ {
+  "en": "single datum target indicator",
+  "ja": "単一データムターゲット指示記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "moveable datum target indicator",
+  "ja": "可動データムターゲット指示記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "restricted datum feature",
+  "ja": "限定したデータム形体",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "datum coordinate system indicator",
+  "ja": "データム座標系指示記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "terminology",
+  "ja": "用語",
+  "unit": "1"
+ },
+ {
+  "en": "verification operator",
+  "ja": "検証演算子",
+  "unit": "1"
+ },
+ {
+  "en": "specification operator",
+  "ja": "指定演算子",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の specification の行の訳語「仕様」で訳さない。原文の specification operator に当たった。gps.md の specification operator の行の「指定演算子」で訳した。この行の注記のとおり、和訳の例外として書く"
+ },
+ {
+  "en": "maximum and least material requirements",
+  "ja": "最大実体公差方式及び最小実体公差方式",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の requirement の行の訳語「要件」で訳さない。原文の maximum and least material requirements は、ISO 2692 の公差の指示の方式を指す。そのため、幾何公差の語として「最大実体公差方式及び最小実体公差方式」と訳した"
+ },
+ {
+  "en": "datum systems",
+  "ja": "データム系",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "For the purposes of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」と「ドキュメント」で訳さない。原文の決まった文 For the purpose(s) of this document に当たった。この文は、JIS の形の「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "terminology databases",
+  "ja": "用語のデータベース",
+  "unit": "3"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "helix",
+  "ja": "つる巻線",
+  "unit": "3.1"
+ },
+ {
+  "en": "real (non-ideal) integral feature",
+  "ja": "実際の（理想でない）外殻形体",
+  "unit": "3.2"
+ },
+ {
+  "en": "other components",
+  "ja": "ほかの部品",
+  "unit": "3.3"
+ },
+ {
+  "en": "real integral features",
+  "ja": "実外殻形体",
+  "unit": "3.4"
+ },
+ {
+  "en": "theoretically exact reference",
+  "ja": "理論的に正確な基準",
+  "unit": "3.4"
+ },
+ {
+  "en": "maximum material condition (MMC)",
+  "ja": "最大実体状態（MMC）",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "用語集の condition の行の訳語「条件」で訳さない。原文の maximum material condition（MMC）は、形体の実体の状態を指すので、幾何公差の語として「最大実体状態」と訳した"
+ },
+ {
+  "en": "least material condition (LMC)",
+  "ja": "最小実体状態（LMC）",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "用語集の condition の行の訳語「条件」で訳さない。原文の least material condition（LMC）は、形体の実体の状態を指すので、幾何公差の語として「最小実体状態」と訳した"
+ },
+ {
+  "en": "datum identifier",
+  "ja": "データム識別子",
+  "unit": "3.4"
+ },
+ {
+  "en": "plane",
+  "ja": "平面",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "constraints",
+  "ja": "拘束",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、データムや当てはめ形体の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "orientation constraint",
+  "ja": "姿勢拘束",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、データムや当てはめ形体の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "constraints",
+  "ja": "拘束",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、データムや当てはめ形体の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "complex",
+  "ja": "複合",
+  "unit": "3.8"
+ },
+ {
+  "en": "prismatic",
+  "ja": "角柱",
+  "unit": "3.8"
+ },
+ {
+  "en": "helical",
+  "ja": "らせん",
+  "unit": "3.8"
+ },
+ {
+  "en": "cylindrical",
+  "ja": "円筒",
+  "unit": "3.8"
+ },
+ {
+  "en": "revolute",
+  "ja": "回転",
+  "unit": "3.8"
+ },
+ {
+  "en": "planar",
+  "ja": "平面",
+  "unit": "3.8"
+ },
+ {
+  "en": "spherical",
+  "ja": "球",
+  "unit": "3.8"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "3.10",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "line segment",
+  "ja": "線分",
+  "unit": "3.11",
+  "exception": true,
+  "reason": "用語集の segment の行の訳語「セグメント」で訳さない。原文の line segment は幾何の線分を指すので、「線分」と訳した。documents.md の segment の行は、ISO 7200 のドキュメントの一部分を指す"
+ },
+ {
+  "en": "datum target point",
+  "ja": "データムターゲット点",
+  "unit": "3.11"
+ },
+ {
+  "en": "datum target line",
+  "ja": "データムターゲット線",
+  "unit": "3.11"
+ },
+ {
+  "en": "datum target area",
+  "ja": "データムターゲット領域",
+  "unit": "3.11"
+ },
+ {
+  "en": "controlled motion",
+  "ja": "制御した動き",
+  "unit": "3.12"
+ },
+ {
+  "en": "datum systems",
+  "ja": "データム系",
+  "unit": "3.13",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "planes",
+  "ja": "平面",
+  "unit": "3.13",
+  "exception": true,
+  "reason": "用語集のバージョン 3 の plane の行の訳語「プレーン」で訳さない。ここの plane は幾何の平面を指すので、「平面」と訳した。「プレーン」は、プリント配線板の導体の層を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "input feature",
+  "ja": "入力形体",
+  "unit": "3.14"
+ },
+ {
+  "en": "maximum inscribed",
+  "ja": "最大内接",
+  "unit": "3.14"
+ },
+ {
+  "en": "minimum zone",
+  "ja": "最小領域",
+  "unit": "3.14"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3.14",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "constraint",
+  "ja": "拘束",
+  "unit": "3.15",
+  "exception": true,
+  "reason": "用語集の constraint の行の訳語「制約」で訳さない。ここの constraint は、データムや当てはめ形体の姿勢と位置を限る GPS の拘束を指す。そのため、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した。「制約」は、システムに外から課す制限を指す"
+ },
+ {
+  "en": "optimization process",
+  "ja": "最適化のプロセス",
+  "unit": "3.15"
+ },
+ {
+  "en": "material constraint",
+  "ja": "実体拘束",
+  "unit": "3.15"
+ },
+ {
+  "en": "intrinsic characteristic constraint",
+  "ja": "固有特性拘束",
+  "unit": "3.15"
+ },
+ {
+  "en": "association constraint",
+  "ja": "当てはめ拘束",
+  "unit": "3.15"
+ },
+ {
+  "en": "size constraint",
+  "ja": "サイズ拘束",
+  "unit": "3.15"
+ }
+]

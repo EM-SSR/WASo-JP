@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.19 品質モデル（ソフトウェア）"
+---
+
+<!-- id: 3.2.19 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 26 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 313–319 -->
+
+**3.2.19**
+
+**品質モデル（ソフトウェア）**
+
+定めた特性と、特性の間の関係とを合わせた集合。この集合は、品質要件を指定し、品質を評価するためのフレームワークを与える。
+
+[ISO/IEC 25000:2014]

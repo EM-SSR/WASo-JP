@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.39 ウォークスルー"
+---
+
+<!-- id: 3.2.39 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 45 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 75–81 -->
+
+**3.2.39**
+
+**ウォークスルー**
+
+静的解析の技法の一つ。設計者かプログラマーが、開発チームのメンバーとほかの関係者を導いて、ソフトウェア製品を順に見ていく。参加者は、起こり得る誤り、開発標準への違反、ほかの問題について、質問し、意見を述べる。
+
+[IEEE 1028-1997]

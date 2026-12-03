@@ -1,0 +1,1295 @@
+[
+ {
+  "en": "Reporting of Computational Modeling Studies in Medical Device Submissions",
+  "ja": "医療機器の申請における計算モデル化研究の報告",
+  "unit": "cover"
+ },
+ {
+  "en": "Guidance for Industry and Food and Drug Administration Staff",
+  "ja": "産業界と食品医薬品局の職員向けのガイダンス",
+  "unit": "cover"
+ },
+ {
+  "en": "Food and Drug Administration",
+  "ja": "食品医薬品局",
+  "unit": "cover"
+ },
+ {
+  "en": "U.S. Department of Health and Human Services",
+  "ja": "米国保健福祉省",
+  "unit": "cover"
+ },
+ {
+  "en": "Center for Devices and Radiological Health",
+  "ja": "医療機器・放射線保健センター",
+  "unit": "cover"
+ },
+ {
+  "en": "Office of Device Evaluation",
+  "ja": "医療機器評価室",
+  "unit": "cover"
+ },
+ {
+  "en": "Office of Science and Engineering Laboratories",
+  "ja": "科学・工学研究所室",
+  "unit": "cover"
+ },
+ {
+  "en": "Division of Applied Mechanics",
+  "ja": "応用力学部",
+  "unit": "cover"
+ },
+ {
+  "en": "Document issued on",
+  "ja": "ドキュメントの発行日",
+  "unit": "cover"
+ },
+ {
+  "en": "Public Comment",
+  "ja": "パブリックコメント",
+  "unit": "preface"
+ },
+ {
+  "en": "Division of Dockets Management",
+  "ja": "ドケット管理部",
+  "unit": "preface"
+ },
+ {
+  "en": "docket number",
+  "ja": "ドケット番号",
+  "unit": "preface"
+ },
+ {
+  "en": "Additional Copies",
+  "ja": "追加の写し",
+  "unit": "preface"
+ },
+ {
+  "en": "Table of Contents",
+  "ja": "目次",
+  "unit": "toc"
+ },
+ {
+  "en": "Outline of the CM&S Report",
+  "ja": "CM&S の報告書の構成",
+  "unit": "toc"
+ },
+ {
+  "en": "Executive Report Summary",
+  "ja": "報告書の要旨",
+  "unit": "toc"
+ },
+ {
+  "en": "Background",
+  "ja": "背景",
+  "unit": "toc"
+ },
+ {
+  "en": "Results",
+  "ja": "結果",
+  "unit": "toc"
+ },
+ {
+  "en": "Discussion",
+  "ja": "考察",
+  "unit": "toc"
+ },
+ {
+  "en": "Conclusions",
+  "ja": "結論",
+  "unit": "toc"
+ },
+ {
+  "en": "References",
+  "ja": "参考文献",
+  "unit": "toc"
+ },
+ {
+  "en": "Glossary",
+  "ja": "用語集",
+  "unit": "toc"
+ },
+ {
+  "en": "Mass Transport",
+  "ja": "物質輸送",
+  "unit": "toc"
+ },
+ {
+  "en": "Computational Electromagnetics and Optics",
+  "ja": "電磁気学及び光学の計算",
+  "unit": "toc"
+ },
+ {
+  "en": "Computational Ultrasound",
+  "ja": "超音波の計算",
+  "unit": "toc"
+ },
+ {
+  "en": "Computational Heat Transfer",
+  "ja": "伝熱の計算",
+  "unit": "toc"
+ },
+ {
+  "en": "sponsors",
+  "ja": "スポンサー",
+  "unit": "introduction"
+ },
+ {
+  "en": "medical device submissions",
+  "ja": "医療機器の申請",
+  "unit": "introduction"
+ },
+ {
+  "en": "guidance document",
+  "ja": "ガイダンスドキュメント",
+  "unit": "introduction"
+ },
+ {
+  "en": "title page",
+  "ja": "タイトルページ",
+  "unit": "introduction"
+ },
+ {
+  "en": "ventricular assist devices",
+  "ja": "補助人工心臓",
+  "unit": "introduction"
+ },
+ {
+  "en": "hip implant",
+  "ja": "人工股関節",
+  "unit": "introduction"
+ },
+ {
+  "en": "magnetic resonance imaging",
+  "ja": "磁気共鳴画像法",
+  "unit": "introduction"
+ },
+ {
+  "en": "therapeutic ultrasound",
+  "ja": "治療用超音波",
+  "unit": "introduction"
+ },
+ {
+  "en": "ablation devices",
+  "ja": "アブレーション装置",
+  "unit": "introduction"
+ },
+ {
+  "en": "FDA or Agency",
+  "ja": "FDA 又は当局",
+  "unit": "introduction"
+ },
+ {
+  "en": "regulatory submission",
+  "ja": "規制上の申請",
+  "unit": "scope"
+ },
+ {
+  "en": "valid scientific evidence",
+  "ja": "有効な科学的証拠",
+  "unit": "scope"
+ },
+ {
+  "en": "modality",
+  "ja": "手法",
+  "unit": "scope"
+ },
+ {
+  "en": "multiphysics modeling",
+  "ja": "マルチフィジックスのモデル化",
+  "unit": "scope"
+ },
+ {
+  "en": "study",
+  "ja": "研究",
+  "unit": "scope"
+ },
+ {
+  "en": "nonclinical in vivo studies",
+  "ja": "非臨床の in vivo 試験",
+  "unit": "scope"
+ },
+ {
+  "en": "keywords",
+  "ja": "キーワード",
+  "unit": "I"
+ },
+ {
+  "en": "device product code",
+  "ja": "機器の製品コード",
+  "unit": "I"
+ },
+ {
+  "en": "finite element analysis",
+  "ja": "有限要素解析",
+  "unit": "I"
+ },
+ {
+  "en": "radiofrequency dosimetry",
+  "ja": "高周波の線量評価",
+  "unit": "I"
+ },
+ {
+  "en": "semantic text mining",
+  "ja": "セマンティックテキストマイニング",
+  "unit": "I"
+ },
+ {
+  "en": "software quality assurance",
+  "ja": "ソフトウェア品質保証",
+  "unit": "III"
+ },
+ {
+  "en": "numerical code verification",
+  "ja": "数値コードの検証",
+  "unit": "III"
+ },
+ {
+  "en": "off-the-shelf",
+  "ja": "既製品",
+  "unit": "III"
+ },
+ {
+  "en": "modified-off-the-shelf",
+  "ja": "改変した既製品",
+  "unit": "III"
+ },
+ {
+  "en": "bench-mark solutions",
+  "ja": "ベンチマーク解",
+  "unit": "III"
+ },
+ {
+  "en": "Details",
+  "ja": "詳細",
+  "unit": "III"
+ },
+ {
+  "en": "Assumptions, simplifications and rationale",
+  "ja": "仮定、単純化及び根拠",
+  "unit": "III"
+ },
+ {
+  "en": "rationale",
+  "ja": "根拠",
+  "unit": "III"
+ },
+ {
+  "en": "computer aided design",
+  "ja": "コンピューター支援設計",
+  "unit": "IV"
+ },
+ {
+  "en": "image segmentation",
+  "ja": "画像セグメンテーション",
+  "unit": "IV"
+ },
+ {
+  "en": "imaging modality",
+  "ja": "撮像の方法",
+  "unit": "IV"
+ },
+ {
+  "en": "mesh refinement study",
+  "ja": "メッシュ細分化の検討",
+  "unit": "VIII"
+ },
+ {
+  "en": "refinement",
+  "ja": "細分化",
+  "unit": "VIII"
+ },
+ {
+  "en": "resolve",
+  "ja": "解像する",
+  "unit": "VIII"
+ },
+ {
+  "en": "solver",
+  "ja": "ソルバー",
+  "unit": "IX"
+ },
+ {
+  "en": "relaxation",
+  "ja": "緩和",
+  "unit": "IX"
+ },
+ {
+  "en": "geometric and dynamic similarity",
+  "ja": "幾何学的相似と力学的相似",
+  "unit": "appendix-i-01"
+ },
+ {
+  "en": "wall functions",
+  "ja": "壁関数",
+  "unit": "appendix-i-01"
+ },
+ {
+  "en": "blood damage models",
+  "ja": "血液損傷モデル",
+  "unit": "appendix-i-01"
+ },
+ {
+  "en": "turbulence modeling",
+  "ja": "乱流のモデル化",
+  "unit": "appendix-i-01"
+ },
+ {
+  "en": "constitutive relationships",
+  "ja": "構成関係",
+  "unit": "appendix-i-01"
+ },
+ {
+  "en": "manufacturing tolerance",
+  "ja": "製造公差",
+  "unit": "appendix-i-01"
+ },
+ {
+  "en": "pulsatile",
+  "ja": "拍動流",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "frame of reference",
+  "ja": "座標系",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "nondimensional numbers",
+  "ja": "無次元数",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "aspect ratios",
+  "ja": "アスペクト比",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "production mesh",
+  "ja": "本番のメッシュ",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "adaptive meshing",
+  "ja": "適応メッシュ",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "upwind",
+  "ja": "風上法",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "preconditioners",
+  "ja": "前処理",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "hemolysis",
+  "ja": "溶血",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "worst-case",
+  "ja": "最悪の場合",
+  "unit": "appendix-i-02"
+ },
+ {
+  "en": "Bibliography",
+  "ja": "参考文献一覧",
+  "unit": "appendix-i-03"
+ },
+ {
+  "en": "finite element analysis (FEA)",
+  "ja": "有限要素解析（FEA）",
+  "unit": "appendix-ii-01"
+ },
+ {
+  "en": "hyperelastic",
+  "ja": "超弾性",
+  "unit": "appendix-ii-01"
+ },
+ {
+  "en": "ultimate tensile strength",
+  "ja": "引張強さ",
+  "unit": "appendix-ii-01"
+ },
+ {
+  "en": "endurance limit",
+  "ja": "疲労限度",
+  "unit": "appendix-ii-01"
+ },
+ {
+  "en": "stent struts",
+  "ja": "ステントのストラット",
+  "unit": "appendix-ii-01"
+ },
+ {
+  "en": "this document",
+  "ja": "このガイダンス",
+  "unit": "cover",
+  "exception": true,
+  "reason": "FDA のガイダンスは規格ではなく、拘束力のない推奨であるので、this document を「このガイダンス」と訳した。用語集の this document の行の訳語「この規格」は、規格自体を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "このガイダンス",
+  "unit": "scope",
+  "exception": true,
+  "reason": "FDA のガイダンスは規格ではなく、拘束力のない推奨であるので、this document を「このガイダンス」と訳した。用語集の this document の行の訳語「この規格」は、規格自体を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "service",
+  "ja": "米国保健福祉省",
+  "unit": "cover",
+  "exception": true,
+  "reason": "service は、機関の名前 U.S. Department of Health and Human Services の一部としてだけ出る。機関の日本語の名前で訳したので、用語集の service の行の訳語「サービス」は訳文にない。"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "introduction",
+  "exception": true,
+  "reason": "formatting, organization, and content の organization は、報告書の内容の並べ方を指し、用語集の organization（組織）とは別の概念である。そのため「構成」と訳した。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "scope",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "I",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "II",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "III",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "X",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "XII",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "XIII",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "glossary",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-i-01",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-ii-01",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "outline-of-the-cm-s-report",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "I",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "III",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "XI",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "XII",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "XIV",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "XV",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "glossary",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容誤差",
+  "unit": "IX",
+  "exception": true,
+  "reason": "tolerance は、ソルバーの収束の許容誤差を指し、用語集の tolerance（寸法の公差）とは別の概念である。そのため「許容誤差」と訳した。"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容誤差",
+  "unit": "appendix-i-02",
+  "exception": true,
+  "reason": "tolerance は、ソルバーの収束の許容誤差を指し、用語集の tolerance（寸法の公差）とは別の概念である。そのため「許容誤差」と訳した。"
+ },
+ {
+  "en": "agreement",
+  "ja": "一致",
+  "unit": "X",
+  "exception": true,
+  "reason": "agreement は、計算モデルの結果と比較対象や実験の結果とが一致することを指し、用語集の agreement（当事者の間の合意）とは別の概念である。そのため「一致」と訳した。"
+ },
+ {
+  "en": "agreement",
+  "ja": "一致",
+  "unit": "appendix-i-02",
+  "exception": true,
+  "reason": "agreement は、計算モデルの結果と比較対象や実験の結果とが一致することを指し、用語集の agreement（当事者の間の合意）とは別の概念である。そのため「一致」と訳した。"
+ },
+ {
+  "en": "agreement",
+  "ja": "一致",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "appendix-i-03 の agreement は、参考文献の題名 Measures of agreement between computation and experiment の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "glossary",
+  "exception": true,
+  "reason": "V&V は、出典の題名 Verification &Validation Guide – ASME V&V 10-1-2012 と Verification &Validation Standard – ASME V&V 20-2009 の一部としてだけ出る。出典の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "source",
+  "ja": "オープンソース",
+  "unit": "appendix-i-02",
+  "exception": true,
+  "reason": "source は open-source の一部としてだけ出る。ソフトウェアの種類を表す語なので、用語集の source の行の訳語「出典」でなく「オープンソース」と訳した。"
+ },
+ {
+  "en": "calibration",
+  "ja": "校正",
+  "unit": "appendix-i-02",
+  "exception": true,
+  "reason": "instrumentation and calibration の calibration は、計測機器の校正を指す。用語集の calibration の行の注記は、キャリブレーションを計測器の校正とは別の概念とする。そのため「校正」と訳した。"
+ },
+ {
+  "en": "metrics",
+  "ja": "指標",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "metrics は、参考文献の題名 Validation metrics の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。そのため、用語集の訳語「メトリクス」は訳文にない。"
+ },
+ {
+  "en": "modeling modality",
+  "ja": "モデル化の手法の種類",
+  "unit": "I"
+ },
+ {
+  "en": "validation",
+  "ja": "妥当性確認",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "appendix-i-03 の validation は、参考文献一覧の題名（ASME V&V20-2009 と Oberkampf の論文）の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。そのため、用語集の訳語「妥当性確認」は訳文にない。"
+ },
+ {
+  "en": "verification",
+  "ja": "検証",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "appendix-i-03 の verification は、参考文献一覧の題名（ASME V&V20-2009 と Oberkampf の論文）の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。そのため、用語集の訳語「検証」は訳文にない。"
+ },
+ {
+  "en": "verification and validation",
+  "ja": "検証と妥当性確認",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "appendix-i-03 の verification and validation は、参考文献一覧の題名（ASME V&V20-2009 と Oberkampf の論文）の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。そのため、用語集の訳語「検証と妥当性確認」は訳文にない。"
+ },
+ {
+  "en": "heat transfer",
+  "ja": "伝熱",
+  "unit": "appendix-i-03",
+  "exception": true,
+  "reason": "appendix-i-03 の heat transfer は、参考文献一覧の題名（ASME V&V20-2009 と Oberkampf の論文）の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。そのため、用語集の訳語「伝熱」は訳文にない。"
+ },
+ {
+  "en": "mesh density",
+  "ja": "メッシュの密度",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "principal stress",
+  "ja": "主応力",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "custom subroutines",
+  "ja": "独自のサブルーチン",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "implicit or explicit",
+  "ja": "陰解法か陽解法か",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "mass scaling",
+  "ja": "質量スケーリング",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "delivery system",
+  "ja": "デリバリーシステム",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "load cell",
+  "ja": "ロードセル",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "strain gauges",
+  "ja": "ひずみゲージ",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "hip stem",
+  "ja": "人工股関節のステム",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "pedicle screw",
+  "ja": "椎弓根スクリュー",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "total disc replacement device",
+  "ja": "人工椎間板全置換の機器",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "wear scar",
+  "ja": "摩耗痕",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "von Mises",
+  "ja": "フォン・ミーゼス",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "integration points",
+  "ja": "積分点",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "nodes",
+  "ja": "節点",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "contact map",
+  "ja": "接触マップ",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "monotonic loading",
+  "ja": "単調な負荷",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "failure criterion",
+  "ja": "破壊の基準",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "Mohr-Coulomb",
+  "ja": "モール・クーロン",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "safety factors",
+  "ja": "安全率",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "mean and alternating stresses/strains",
+  "ja": "平均の応力／ひずみと変動の応力／ひずみ",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "Goodman",
+  "ja": "グッドマン",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "Soderberg",
+  "ja": "ゾーダーバーグ",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "point cloud graph",
+  "ja": "点群のグラフ",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "superposition",
+  "ja": "重ね合わせ",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "buckling",
+  "ja": "座屈",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "predictive capability",
+  "ja": "予測能力",
+  "unit": "appendix-ii-02"
+ },
+ {
+  "en": "electrophysiology monitoring devices",
+  "ja": "電気生理学的なモニタリングの機器",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "optical coherence tomography",
+  "ja": "光干渉断層撮影",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "fluorescence spectroscopy",
+  "ja": "蛍光分光",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "photobiological safety",
+  "ja": "光生物学的な安全性",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "penetration depth",
+  "ja": "到達深さ",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "Monte Carlo simulation",
+  "ja": "モンテカルロシミュレーション",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "finite difference time domain",
+  "ja": "時間領域差分法",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "radiofrequency coils",
+  "ja": "高周波コイル",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "rungs",
+  "ja": "ラング",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "sources",
+  "ja": "励振源",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "lumped elements",
+  "ja": "集中定数素子",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "tuning/matching elements",
+  "ja": "同調／整合素子",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "phantom",
+  "ja": "ファントム",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "landmark positions",
+  "ja": "ランドマークの位置",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "indications of use",
+  "ja": "使用の適応",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "Gaussian beam",
+  "ja": "ガウスビーム",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "static field magnet",
+  "ja": "静磁場の磁石",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "gradient field coil",
+  "ja": "傾斜磁場コイル",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "Radiative Transport",
+  "ja": "放射輸送方程式",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "metaplastic",
+  "ja": "化生",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "neoplastic",
+  "ja": "腫瘍性",
+  "unit": "appendix-iii-01"
+ },
+ {
+  "en": "conductivity",
+  "ja": "導電率",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "permittivity",
+  "ja": "誘電率",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "numerical aperture",
+  "ja": "開口数",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "scattering coefficient",
+  "ja": "散乱係数",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "quantum yield",
+  "ja": "量子収率",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "phase function",
+  "ja": "位相関数",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "irradiance",
+  "ja": "放射照度",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "coherence",
+  "ja": "コヒーレンス",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "polarization",
+  "ja": "偏光",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "blood perfusion rate",
+  "ja": "血液のかん流率",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "Arrhenius thermal damage coefficients",
+  "ja": "アレニウスの熱損傷の係数",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "boundary element method",
+  "ja": "境界要素法",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "methods of moments",
+  "ja": "モーメント法",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "B1 field",
+  "ja": "B1 磁場",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "analytical closed-form equation",
+  "ja": "閉じた形の解析的な式",
+  "unit": "appendix-iii-02"
+ },
+ {
+  "en": "histotripsy",
+  "ja": "ヒストトリプシー",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "acoustic radiation force impulse",
+  "ja": "音響放射力インパルス",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "Sommerfeld integral",
+  "ja": "ゾンマーフェルト積分",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "Rayleigh integral",
+  "ja": "レイリー積分",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "Westervelt",
+  "ja": "ウェスターベルト",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "spherical bowl",
+  "ja": "球面ボウル型",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "phasedarray transducer",
+  "ja": "フェーズドアレイのトランスデューサー",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "shear-wave",
+  "ja": "せん断波",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "apodization",
+  "ja": "アポダイゼーション",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "full-wave",
+  "ja": "全波",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "parabolic",
+  "ja": "放物型",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "acoustic streaming",
+  "ja": "音響流",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "small signal sound speed",
+  "ja": "小振幅の音速",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "coefficient of nonlinearity",
+  "ja": "非線形係数",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "perfusion rate",
+  "ja": "かん流率",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "absorbing boundaries",
+  "ja": "吸収境界",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "evolution variable",
+  "ja": "発展変数",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "thermal dose",
+  "ja": "熱線量",
+  "unit": "appendix-iv-01"
+ },
+ {
+  "en": "adaptive time-stepping",
+  "ja": "適応的な時間刻み",
+  "unit": "appendix-iv-02"
+ },
+ {
+  "en": "harmonics",
+  "ja": "高調波",
+  "unit": "appendix-iv-02"
+ },
+ {
+  "en": "conserved quantities",
+  "ja": "保存量",
+  "unit": "appendix-iv-02"
+ },
+ {
+  "en": "thermal diffusivity",
+  "ja": "熱拡散率",
+  "unit": "appendix-v-01"
+ },
+ {
+  "en": "thermal ablation",
+  "ja": "熱アブレーション",
+  "unit": "appendix-v-01"
+ },
+ {
+  "en": "bioeffects",
+  "ja": "生体への影響",
+  "unit": "appendix-v-01"
+ },
+ {
+  "en": "phase change",
+  "ja": "相変化",
+  "unit": "appendix-v-01"
+ },
+ {
+  "en": "thermal damage",
+  "ja": "熱損傷",
+  "unit": "appendix-v-01"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-ii-02",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-iii-01",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-iii-02",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-iv-01",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-iv-02",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-v-01",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "appendix-v-02",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "appendix-ii-02",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "appendix-iii-02",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "appendix-iv-02",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "appendix-v-02",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。CM&S report は、用語集の CM&S report の行の訳語「CM&S の報告書」で訳した。"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "appendix-iii-01",
+  "exception": true,
+  "reason": "formatting, organization, and content の organization は、報告書の内容の並べ方を指し、用語集の organization（組織）とは別の概念である。そのため「構成」と訳した。"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "appendix-iv-01",
+  "exception": true,
+  "reason": "formatting, organization, and content の organization は、報告書の内容の並べ方を指し、用語集の organization（組織）とは別の概念である。そのため「構成」と訳した。"
+ },
+ {
+  "en": "organization",
+  "ja": "構成",
+  "unit": "appendix-v-01",
+  "exception": true,
+  "reason": "formatting, organization, and content の organization は、報告書の内容の並べ方を指し、用語集の organization（組織）とは別の概念である。そのため「構成」と訳した。"
+ },
+ {
+  "en": "agreement",
+  "ja": "一致",
+  "unit": "appendix-ii-02",
+  "exception": true,
+  "reason": "agreement は、妥当性確認のモデルの結果と実験の結果とが一致することを指し、用語集の agreement（当事者の間の合意）とは別の概念である。そのため「一致」と訳した。"
+ },
+ {
+  "en": "interface",
+  "ja": "界面",
+  "unit": "appendix-ii-02",
+  "exception": true,
+  "reason": "interface は、物と物の境目（device-bone interface、機器と骨の界面）を指す。用語集の interface（物の境目）の行の訳語「界面」で訳した。用語集の interface の行の訳語「インターフェース」は、システムの境界を指す別の概念である。"
+ },
+ {
+  "en": "interface",
+  "ja": "界面",
+  "unit": "appendix-iii-01",
+  "exception": true,
+  "reason": "interface は、物と物の境目（flat interface between two layers、2 層の間の平らな界面）を指す。用語集の interface（物の境目）の行の訳語「界面」で訳した。用語集の interface の行の訳語「インターフェース」は、システムの境界を指す別の概念である。"
+ },
+ {
+  "en": "verification and validation",
+  "ja": "検証と妥当性確認",
+  "unit": "appendix-ii-02",
+  "exception": true,
+  "reason": "appendix-ii-02 の verification and validation は、参考文献一覧の題名（ASME V&V10-2006）の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書き、訳を足していない。そのため、用語集の訳語「検証と妥当性確認」は訳文にない。"
+ },
+ {
+  "en": "source",
+  "ja": "励振源、光源、源",
+  "unit": "appendix-iii-01",
+  "exception": true,
+  "reason": "appendix-iii-01 の source は、コイルの励振源（number of sources）、光源（light source）及び EM／光の源（EM/optical sources）を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため、用語集の訳語「出典」は訳文にない。"
+ },
+ {
+  "en": "condition",
+  "ja": "MR Conditional",
+  "unit": "appendix-iii-01",
+  "exception": true,
+  "reason": "appendix-iii-01 の condition は、機器の表示の区分 MR Conditional の一部としてだけ出る。この区分の名前は、原文のとおり英語で書いた。そのため、用語集の訳語「条件」は訳文にない。"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容誤差",
+  "unit": "appendix-iii-02",
+  "exception": true,
+  "reason": "tolerance は、ソルバーのパラメーターとしての収束の許容誤差を指し、用語集の tolerance（寸法の公差）とは別の概念である。そのため「許容誤差」と訳した。"
+ },
+ {
+  "en": "sub-components",
+  "ja": "下位の構成部品",
+  "unit": "appendix-ii-02"
+ }
+]

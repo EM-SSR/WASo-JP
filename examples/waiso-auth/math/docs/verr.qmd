@@ -1,0 +1,88 @@
+---
+title: 有限和の公式の検証の報告
+type: 報告、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-VERR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-2
+document_type: Report
+document_status: Preliminary
+maturity: Preliminary
+---
+
+# 範囲
+
+この報告は、有限和の公式の例の検証の結果を記載する。検証の方法は、SUMS-VERP による。この報告は、CDR に Preliminary の成熟度で提出する検証の報告（成果物 VERR）の版 A である。
+
+SUMS-SYRS の 7 個の要求のうち、REQ-1〜REQ-3 と REQ-5〜REQ-7 の検証は合格した。REQ-4 は、人間が 3 個の定理の文を承認するまで合格しない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| SUMS-SYRS | 有限和の公式の要求仕様 | 検証した要求 REQ-1〜REQ-7 |
+| SUMS-VERP | 有限和の公式の検証の計画 | 検証の方法と合格の条件 |
+| SUMS-THM | 有限和の公式の定理と証明の対応の記録 | 定理ごとの受理の条件 |
+| SUMS-SAN | 有限和の公式の証明のテスト結果（CDR） | sw-proof の結果 |
+| SUMS-NUM | 有限和の公式の数値計算の記録 | math-recompute の入力 |
+| SUMS-MML | 有限和の公式の数式の MathML | math-mathml の入力 |
+| math/checks.md | Math のテストと規則の候補を規定するファイル（docs/waiso-auth/math/checks.md） | テストが出力する指摘の種類 kind |
+
+math/checks.md は、WASo-JP のリポジトリーの docs/waiso-auth/ の下にある。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| GUI | グラフィカルユーザーインターフェース（Graphical User Interface） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| MathML | 数式のマークアップ言語（Mathematical Markup Language） |
+| SARIF | 静的解析の結果を交換する形式（Static Analysis Results Interchange Format） |
+| VERR | 成果物の記号。検証の報告を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 対象
+
+| 項目 | 値 |
+|---|---|
+| 検証した日 | 2026-11-30 |
+| 対象 | SUMS-DOCL に列挙した成果物の版 A |
+| ツール | Lean 4.36.0、lake 5.0.0、Lean の言語のアダプター、管理システムの waiso_check（プロファイル Math） |
+
+# 結果
+
+| 要求 | テストか検査 | 結果 | 判定 |
+|---|---|---|---|
+| REQ-1 | math-theorems | 3 個の定理の全てに、SUMS-THM の行がある。no-record の行はない | 合格 |
+| REQ-2 | sw-proof、math-theorems | out/proof.sarif の result は 0 件である。proof-rejected の行はない。3 個の定理が依存する公理は propext と Quot.sound で、Lean の標準の公理である | 合格 |
+| REQ-3 | 検査 | lean/lakefile.toml に require の行がない | 合格 |
+| REQ-4 | math-theorems | 3 個の定理で not-approved の行がある。定理の文の状態は案である | 不合格 |
+| REQ-5 | math-symbols | SUMS-FRM と SUMS-SYM で、undefined-symbol と duplicate-symbol の行はない | 合格 |
+| REQ-6 | math-mathml | mml/sums.mml について、math-mathml が出力した指摘の行は 0 件である | 合格 |
+| REQ-7 | math-recompute | 1 個の演算の行 c1〜c5 で、mismatch-op の行はない | 合格 |
+
+REQ-4 の不合格は、人間の承認を待つ状態である。人間が管理 GUI のビュー「定理の文」で 3 個の文を承認した後に、REQ-4 の検証を再び実施する。
+
+# 合成した計算の精度
+
+SUMS-NUM の行 c6 は、3 個の演算を合成した計算である。規則 WT-17 は、相対誤差の最大値が、成果物の記載した許容幅以下であることを求める。SUMS-FRM は、許容幅を $3.4 \times 10^{-16}$ と記載した。テスト math-recompute が計算した相対誤差の最大値は 0 である。この値は、SUMS-FRM が欄 results に記載した値 0 と一致する。
+
+# 判定できなかった規則
+
+次の規則の判定の値は、情報不足である。扱いは注意である。
+
+| 規則 | 成果物 | 理由 |
+|---|---|---|
+| WI-38 | 全ての qmd | 読みやすさのテスト docs-readability は、jReadability の記録を読み込む。この例は、jReadability の記録を作成していない |
+| WT-26 | SUMS-FRM | math-theorems は、定理と証明の対応の記録の欄を読み込む。SUMS-FRM は、その欄を有しない。SUMS-FRM の定理は、SUMS-THM で判定した |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-2 |

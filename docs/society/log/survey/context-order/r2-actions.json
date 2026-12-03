@@ -1,0 +1,226 @@
+[
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "基-2-(1)-ア",
+  "quote": "同じ内容を並べ替えたときの $\\Delta$ は、次の表で約 5〜40 ポイントである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "基-2-(1)-ウ",
+  "quote": "問題文の文（R-GSM、220 問）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 方法 | JSON 形式の正解率 | 代名詞の置き換えの正解率 | 4 課題の平均 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "「CRITICAL: You MUST use this tool when...」",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "基-2-(2)-カ",
+  "quote": "大文字はアテンションを集め、成績の変化はモデルと課題で大きく違う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/フックと Claude Code が足すコンテクストの位置",
+  "rule": "基-2-(1)-ウ",
+  "quote": "システムへの命令の形の文は、プロンプトインジェクションへの防御を働かせることがある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "基-2-(1)-ア",
+  "quote": "「システムとユーザー」の列は、前の項の配置での値である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅰ-6-ク",
+  "quote": "Zhang ら（2025、IHEval）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "質問を末尾に置くと、応答の質が最大 30 % 上がった。複数の資料を扱う複雑な入力で効く ／ 繰り返しは 70 の組合せのうち 47 で有意に勝ち、負けは 0。選択肢を先に置く設定で改善が大きい ／ 先頭と末尾が内容によらず高いアテンションを受ける（U 字）。補正で最大 15 ポイント上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "抽出の課題。優先する指示が弱いとき、食い違う指示が弱いと 31.8、強いと 9.3。優先する指示が強いとき、同じ順に 37.1、16.3 ／ Claude Opus 4.5 と 4.6 はツールを使い過ぎることがある。普通の言い回しを勧める ／ 取得時点のモデルは平易な一文に従い、強調を重ねるとルールを当てはめ過ぎる。例外のないルールはフックか deny のルールにする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/要件との対応",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "約 5〜40 ポイント。良い順序はモデルで違う ／ 資料が前。原理や難しい制約は先が良い ／ 印は逆効果の例がある。強い言い回しは当てはめ過ぎを招く ／ 印を減らし、重要なルールに理由を添える。例外のないルールはフックで強制する ／ 書式で数十ポイント変わる。境目の印が効く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅱ-4-イ",
+  "quote": "繰り返しは 70 の組合せのうち 47 で有意に勝ち、負けは 0。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅱ-4-イ",
+  "quote": "推論ありでは、5 勝 1 敗 22 分けであった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "まとめると、書式の違いで評価値は数十ポイント変わり、良い書式はモデルごとに違う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "書式で数十ポイント変わる。境目の印が効く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/フックと Claude Code が足すコンテクストの位置",
+  "rule": "Ⅲ-3-サ",
+  "quote": "フックの文字列は、イベントの時点でその操作の隣に入る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/これから確かめる問い",
+  "rule": "Ⅲ-3-ス",
+  "quote": "PASTA の `*`、大文字の効果は推論するモデルで ±0.5 ポイント",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅲ-3-ス",
+  "quote": "優先する指示と、食い違う指示の厳しさを変える",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-4-イ",
+  "quote": "結論は三つである。並べ替えで正解率は最大で約 40 ポイント変わる。末尾の情報は出力に強く効く。強調の印の効果は小さいか、逆に働く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-オ",
+  "quote": "強調の印の効果は小さいか、逆に働く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅲ-3-サ",
+  "quote": "Chen らの実験では、前提（premise）を証明の手順と同じ順に並べた場合の成績が最良であった。この差は、規則を増やすほど広がる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅲ-3-シ",
+  "quote": "順序 $o$ と「難しい順」の間で並びが一致する制約の対と、逆になる対の数である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "Ⅲ-3-オ",
+  "quote": "評価者の LLM が最初の位置を好む偏り（Zheng ら 2023）は、docs/survey/04_verifiers_and_context.md（Official-ASIC-jp）の「2 評価者としての LLM の偏り」にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "使う順に並べた前提、先に置いた難しい制約、先に書かせた原理は成績を上げた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-3-シ",
+  "quote": "資料と指示では資料が前である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅲ-4-カ",
+  "quote": "PASTA（Post-hoc Attention STeering Approach、Zhang ら、ICLR 2024）は、アテンションを直接変える方法である（後の項）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅲ-3-ア",
+  "quote": "Dillitzer ら（2026）は、小文字の文の中で対象の語を大文字にすると、評価した推論（reasoning）なしのモデル全てで、その語にアテンションが集まることを示した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅲ-3-ク",
+  "quote": "Anthropic のドキュメントは、「NEVER use ellipses」より、読み上げの音声エンジンが省略記号を読めないという理由を添えた指示を勧める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/アテンションを直接変える方法",
+  "rule": "Ⅲ-3-イ",
+  "quote": "SpotLight（Venkateswaran & Contractor）は、強調する範囲が受けるアテンションの割合を目標値に保つよう動的に補正し、IFEval のプロンプト単位の正解率を平均 26 % 上げた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "Ⅲ-3-イ",
+  "quote": "大文字はアテンションを集め、成績の変化はモデルと課題で大きく違う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/ロールの違う指示",
+  "rule": "Ⅲ-3-シ",
+  "quote": "システム、ユーザー、ツールの出力の順に従うよう GPT-3.5 Turbo を学習させ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-3-キ",
+  "quote": "二つの指示が矛盾すると Claude はどちらかを任意に選ぶことがあるとある。",
+  "action": "修正",
+  "decision": null
+ }
+]

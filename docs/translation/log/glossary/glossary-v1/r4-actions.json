@@ -1,0 +1,142 @@
+[
+ {
+  "unit": "glossary/help-users-understand-what-things-are-and-how-to-use-them",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ユーザーが、ページの要素の意味と使い方を理解できるようにする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/support-adaptation-and-personalization",
+  "rule": "基-2-(1)-ウ",
+  "quote": "コンテンツの適応とパーソナライズをサポートする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/neurodiversity",
+  "rule": "基-2-(1)-ウ",
+  "quote": "脳の働き方や情報の受け取り方の違いを、人の自然な多様性として捉える考え方を指す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/help",
+  "rule": "基-2-(1)-ア",
+  "quote": "（Provide Human Help、Make It Easy to Find Help）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/help",
+  "rule": "基-2-(1)-ア",
+  "quote": "動詞の help は「助ける」と訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C の Cognitive and Learning Disabilities Accessibility Task Force が作った文書",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/undo",
+  "rule": "Ⅰ-6-ク",
+  "quote": "OS やアプリケーションのメニューで使われている語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/api",
+  "rule": "Ⅰ-6-ク",
+  "quote": "英字で書くのが普通の語なので、英字のまま書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/related-user-story",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "「Related User Story: …」の形をとる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/related-user-story",
+  "rule": "Ⅰ-1",
+  "quote": "の形をとる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/autistic",
+  "rule": "Ⅰ-5-(2)-ウ",
+  "quote": "<br>・autism spectrum disorder：自閉スペクトラム症<br>・ASD：自閉スペクトラム症（ASD）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/page",
+  "rule": "Ⅰ-4-エ",
+  "quote": "page は 219 回出る。そのうち web page は 27 回である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/alternative-and-augmentative-communication-system-aac",
+  "rule": "Ⅱ-2-イ",
+  "quote": "拡大・代替コミュニケーション ／ 初出では「拡大・代替コミュニケーション（AAC）」と書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/executive-function",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "実行機能 ／ 経営の「エグゼクティブ」とは関係がない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅲ-3-ア",
+  "quote": "W3C の Cognitive and Learning Disabilities Accessibility Task Force が作った文書 Making Content Usable for People with Cognitive and Learning Disabilities（以下「COGA」という。）を訳すときの用語集である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Early Stage Dementia",
+  "rule": "Ⅲ-3-オ",
+  "quote": "認知症と診断される前に、症状が出ていることもある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Mild Cognitive Impairment、MCI",
+  "rule": "Ⅲ-3-イ",
+  "quote": "COGA の定義は、MCI を加齢に伴う物忘れと認知症の間の段階とする見方があると書いている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Voice User Interfaces、VUI",
+  "rule": "Ⅲ-3-キ",
+  "quote": "docs/translation/standard/review.md の「ルール」の表（Ⅱ-3-ア、イ の行）にある「インターフェース」の表記と、user の訳語「ユーザー」に合わせた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/control",
+  "rule": "Ⅲ-3-ア",
+  "quote": "stay in control のように、ユーザーが自分で判断して決められることを指す箇所は、「自分で決められる」のように句全体を文脈に合わせて訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/distraction",
+  "rule": "Ⅲ-3-シ",
+  "quote": "COGA の distraction は、Limit Interruptions や Distractions (User Story) で、通知や広告のように注意をそらす物事を指す。",
+  "action": "修正",
+  "decision": null
+ }
+]

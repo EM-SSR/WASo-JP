@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 29845 3.1.2 ドキュメンテーション"
+---
+
+<!-- id: 3.1.2 | standard: ISO 29845 | kind: terms | words: 14 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 53–56 -->
+
+### 3.1.2
+
+**ドキュメンテーション**
+
+ある主題に関係するドキュメントの集まり。
+
+（出典：IEC 82045-1、2001）

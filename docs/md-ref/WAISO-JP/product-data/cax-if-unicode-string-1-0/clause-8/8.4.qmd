@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.4 現場溶接／旗（F）"
+---
+
+<!-- id: 8.4 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 34 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 626–629 -->
+
+### 8.4 現場溶接／旗（F）
+
+WLD の指示子の後に付け、工場の外で行う溶接を示す。
+
+WLDFNN\w\w\w⩗ 溶接、旗あり、全周でない、反転しない。
+
+WLDNNN\w\w\w⩗ 溶接、旗なし、全周でない、反転しない。

@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2013-D-1530 CM&S の報告書の構成"
+---
+
+<!-- id: outline-of-the-cm-s-report | standard: FDA-2013-D-1530 | kind: body | words: 25 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 41–42 -->
+
+### CM&S の報告書の構成
+
+次の節では、規制上の申請に含める CM&S の報告書について、推奨する見出しと詳細を示す。

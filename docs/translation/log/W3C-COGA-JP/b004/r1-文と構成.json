@@ -1,0 +1,138 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "user-stories/objective-1/clear-purpose",
+      "quote": "記憶障害、注意障害、実行機能（計画や時間の管理などを行う認知の働き）の障害のあるユーザー、又はシンボルを使うコミュニケーション障害のあるユーザーとして、コンテンツの目的を知る必要がある。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-purpose",
+      "quote": "シンボルを使うコミュニケーション障害のあるユーザー",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-operation",
+      "quote": "又は実行機能の障害のあるユーザーとして、新しいインターフェースのデザインパターンを覚えるのは難しい。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-operation",
+      "quote": "シンボルを使うコミュニケーション障害",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-2/media",
+      "quote": "区切りには、その区切りを説明するテキスト又はラベルがあり、そこからナビゲートできる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "長いコンテンツには、理解しやすい短い要約か、理解しやすい言葉で書いた版を選ぶ手段が必要である。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "アラビア語やヘブライ語などの言語の音声合成や、発音どおりに読み上げるツールでは",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "考えを理解するのに役立つ、（多くの言葉よりも）画像、図、動画のクリップが必要である。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-4/assistance-and-support",
+      "quote": "作業を進めながら保存するか、作業が全て自動で保存されることを確かめられる必要がある。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-5/distractions",
+      "quote": "タスクに集中できるよう、注意の切り替えを助けるために、タスクの始まりと終わりの位置を知る必要がある。",
+      "rule": "Ⅲ-3-ク",
+      "basis": "複数の修飾節が述部に掛かるときには、長いものから示した方が理解しやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-6/accessible-authentication",
+      "quote": "安全なウェブサイトの認証方法",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-6/voice-menus",
+      "quote": "記憶障害と言語処理能力の障害のあるユーザーとして、複雑なメニューシステム（VoiceXML [voicexml21]）や、記憶と実行機能に頼る複雑な音声認識のメニューシステムを通らずに、人によるヘルプを受ける必要がある。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-6/voice-menus",
+      "quote": "選択肢が限られていて自分にとって筋の通った、ナビゲートしやすい音声メニューのシステムが必要である。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/help",
+      "quote": "次のようにして、フィードバックを送り、質問し、フィードバックを受ける必要がある。／状況に応じたヘルプやツールチップなどから、ヘルプや情報の得方が分かる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/support",
+      "quote": "ヘルプとサポートのコンテンツには、シンボルが入っているか、自分のシンボルを使ってコンテンツをパーソナライズできる必要がある。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/cognitive-stress",
+      "quote": "コンテンツに影響されやすい敏感さ（例えば、ごちゃごちゃしたコンテンツ、混乱させるコンテンツ、気分を落ち込ませるコンテンツ、大きな音のあるコンテンツへの敏感さ）のあるユーザーとして、自分で対処できるコンテンツが必要である。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/task-management",
+      "quote": "タスクの始め方と、次のような、タスクに含まれることを知る必要がある。／始める前に、どんな制限も自分に分かること",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-8/adapt",
+      "quote": "画面の中の自分が予想する位置",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-8/adapt",
+      "quote": "短期と中期の記憶障害と、実行機能の障害のあるユーザー",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    }
+  ]
+}

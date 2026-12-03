@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-125 3.20 ウィンドウ"
+---
+
+<!-- id: 3.20 | standard: ISO 9241-125 | kind: terms | words: 34 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 271–277 -->
+
+**3.20**
+
+**ウィンドウ**
+
+表示画面上の独立して制御可能な領域で、オブジェクトを提示するか、ユーザーと対話するか、その両方に使うもの。
+
+注記 1：ウィンドウは、通常、長方形で、境界線で区切られている。

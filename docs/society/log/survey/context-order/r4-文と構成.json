@@ -1,0 +1,138 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "survey/context-order",
+      "quote": "要件は、連結の順序で結果が変わること（非可換性）を前提とし、重要で抽象的なことを先に置き、重要なことを強調するよう求めている。",
+      "rule": "Ⅲ-3-カ",
+      "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "並べ替えで正解率は約 9〜40 ポイント変わり、末尾の情報が強く効く。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "C(P_a, P_b) = \\frac{1}{N}\\sum_{i=1}^{N} \\mathbb{1}\\bigl(A_{P_a}(x_i) = A_{P_b}(x_i)\\bigr), \\qquad",
+      "rule": "Ⅲ-4-エ",
+      "basis": "書き方の決まっていない文書では、読み手が情報を円滑に受け取れるように提示していく。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "$M$ はモデル、$X$ は意味の同じプロンプト $x_1, \\dots, x_N$ の集合、$L_{y_j}$ は応答 $y_j$ のトークン数である。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "まとめると、例、前提、制約の並べ方を変えると、評価値は約 9〜40 ポイント変わる。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "推論（reasoning）なしのモデルでは、評価した全てのモデルでその語にアテンションが集まった。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "Gemini 2.0 Flash-Lite の NameIndex（50 人の名前から 25 番目を答える課題）が 21.33 % から 97.33 % に上がった。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "推論ありでは、有意に良い組が 5、悪い組が 1、差のない組が 22 であった。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "## 書式とファイルの境目",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "まとめると、書式の違いで評価値は最大 76 ポイント（Sclar ら）変わり、良い書式はモデルごとに違う。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "## フックと Claude Code が足すコンテクストの位置",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "まとめると、Claude Code は範囲の広い指示を先に、作業の場所に近い指示を後に連結する。",
+      "rule": "Ⅲ-4-エ",
+      "basis": "書き方の決まっていない文書では、読み手が情報を円滑に受け取れるように提示していく。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "## 指示が食い違うときの扱い",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "Wallace ら（2024）は、システム、ユーザー、ツールの出力の優先順位に従うよう GPT-3.5 Turbo を学習させ",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "IHEval（Instruction Hierarchy Evaluation、Zhang ら 2025）は、優先度をシステム、ユーザー、会話の履歴、ツールの出力の順とし、9 課題 3,538 例で測った。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "システムメッセージの先頭に優先順位を説明する文を足すと、食い違う設定の平均スコアは、GPT-4o で 70.0 から 67.2、Llama-3.1 70B で 14.0 から 17.1 になった。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "最大は Claude の多数派の条件の 85.8 % と 38.2 % であった。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "著者らはこれを recency bias とした。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "$\\tau$ は課題の分布 $\\mathcal{T}$ から取った課題、$Y^{*}_{\\tau}$ は理想の出力、$L_{\\max}$ はコンテクストの長さの上限である。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    }
+  ]
+}

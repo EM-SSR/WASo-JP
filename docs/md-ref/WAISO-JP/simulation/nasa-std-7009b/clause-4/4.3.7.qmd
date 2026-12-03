@@ -1,0 +1,9 @@
+---
+pagetitle: "NASA-STD-7009B 4.3.7 M&S の結果の評価の推奨事項"
+---
+
+<!-- id: 4.3.7 | standard: NASA-STD-7009B | kind: body | words: 24 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 471–472 -->
+
+### 4.3.7 M&S の結果の評価の推奨事項
+
+責任者は、[M&S 31] で参照した各因子について、M&S の結果の評価の正当性を示し、その評価を記録することが望ましい。

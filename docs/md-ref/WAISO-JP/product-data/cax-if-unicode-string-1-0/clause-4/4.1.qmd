@@ -1,0 +1,21 @@
+---
+pagetitle: 'CAx-IF Unicode String 1.0 4.1 区画（記号：\w）'
+---
+
+<!-- id: 4.1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 107 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 313–320 -->
+
+### 4.1 区画（記号：\w）
+
+この区切り文字は、区画を表す。Unicode のテキストの文字列は、文字の組 \w で区切った幾つかのフィールドで構成する。区画に分けたデータを持つアノテーションのエンティティーでは、各フィールドをマッピングして、アノテーションのエンティティーの対応する区画に合わせる。区画の終わりを表すために、Unicode 文字列の終わりにこの区切り文字を付けなくてもよい。情報を含まない残りの区画を示すためにも、この区切り文字を付けなくてもよい。キーワードの後には、常に区画の区切り文字がある。
+
+DIM\wØ1.000 ±.005
+
+FCF\w \w 2.75\wA
+
+\w は、公差記入枠を区切った各欄を表す。
+
+FCF\w \w4.5\wA\wB\wC\n2.2\wA\wB
+
+DIM\wØ79.4±0.1\nFCF\w \wØ1.4 \wA\wB\wC\nDTM\wD\wTXT6X INDIVIDUALLY
+
+DIM\w30 f7(\u29,980\n29,595\u)

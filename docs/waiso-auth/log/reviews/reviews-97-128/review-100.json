@@ -1,0 +1,1229 @@
+{
+ "review": 100,
+ "owner": "アドオンの実装-2",
+ "kind": "document",
+ "paths": [
+  "src/FreeCAD-WAISO/xcaf_writer/part21_text.py",
+  "src/FreeCAD-WAISO/xcaf_writer/part21_patch.py",
+  "src/FreeCAD-WAISO/xcaf_writer/views.py",
+  "src/FreeCAD-WAISO/xcaf_writer/step_file.py",
+  "src/FreeCAD-WAISO/xcaf_writer/__main__.py",
+  "src/FreeCAD-WAISO/xcaf_writer/README.md",
+  "src/FreeCAD-WAISO/tests/read_back.py",
+  "src/FreeCAD-WAISO/tests/run_test.py",
+  "src/FreeCAD-WAISO/tests/sfa_counts.py",
+  "src/FreeCAD-WAISO/tests/box_with_hole.py",
+  "src/FreeCAD-WAISO/tests/README.md",
+  "src/FreeCAD-WAISO/README.md",
+  "src/FreeCAD-WAISO/freecad_waiso/gui/commands.py",
+  "src/FreeCAD-WAISO/freecad_waiso/export/step_export.py",
+  "docs/waiso-auth/cad/addon.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "SFA 5.54 は、第 1 版のファイルの MODEL_GEOMETRIC_VIEW を、新しい版の実体として示す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "交換のファイルから OCCT の XCAF のドキュメントを組み、STEP AP242 を書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "立体のラベルの GVP の属性",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA の CSV から、PMI の型ごとの数、GVP の数、CAMERA_MODEL_D3 の数を数える。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "OCCT 7.8.1 の STEPCAFControl_Reader で STEP を XCAF に読み戻し、ビューごとの立体と PMI を数える",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA 5.54 は、第 1 版のファイルの",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "スキーマを AP242 にして、PMI と GVP を含めて書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAx-IF の PMI の推奨手順（版 4.1）の 9.4 節の CAMERA_MODEL_D3 と DRAUGHTING_MODEL",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA：NIST の STEP File Analyzer and Viewer",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "OCCT は、どの版でも保存したビューを STEP に書かない。そのため、$W_{242}$ は",
+     "rule": "基-2-(2)-カ",
+     "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OCCT は、どの版でも、保存したビューを STEP に書かない。",
+     "rule": "基-2-(2)-カ",
+     "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OCCT は、どの版でも保存したビューを STEP に書かないからである。",
+     "rule": "基-2-(2)-カ",
+     "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、例の実体は、複合の実体でないと書けない。",
+     "rule": "Ⅲ-3-コ",
+     "basis": "二重否定やそれに類する表現を用いると、否定しているのか肯定しているのか分かりにくくなることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA 5.54 は、窓の位置を AXIS2_PLACEMENT_2D で書くと、カメラを読めない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "窓（PLANAR_BOX）は、回さずに、左下の角を置いて中心を (0, 0) にし、ビューの平面に置く。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ビュー {view['label']} のカメラは、立体の中心を後ろに見る。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Excel のない端末では、SFA は実体の型ごとの CSV を書く。この CSV の行を数える。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アドオンを入れ、モデルを書き出し、SFA の数と読み戻しの数と比べる",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての回の結果が同じで、数が一致すれば、終了コードは 0 である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "PMI の推奨手順（版 4.1）の 9.4 節による",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。part21_patch.py では、PMI、STEP、AP242 の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA（NIST の STEP File Analyzer and Viewer）5.54",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。SFA の説明の中の NIST の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "保存したビュー w を、XCAF の XCAFView_Object にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。views.py では、XCAF、OCCT、STEP の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "XCAF のドキュメントを STEP AP242 に書き",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。step_file.py では、PMI と GVP は展開しているが、XCAF、STEP、AP242、OCCT は展開していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "STEP のファイルを、OCCT 7.8.1 の STEPCAFControl_Reader で XCAF に読み戻し",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。read_back.py では、STEP、OCCT、XCAF、PMI の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PMI の型ごとの数と GVP の数を数える",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。sfa_counts.py では、SFA は展開しているが、PMI、GVP、CSV は展開していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "穴のある直方体に PMI とビューを付けて書き出す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。box_with_hole.py では、PMI の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PMI のコマンドは、3D ビューで選んだ面と辺を参照にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。commands.py では、PMI、GVP、XCAF の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "立体と、ドキュメントの全ての PMI とビューを XCAF に書き、STEP AP242 で書き出す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。step_export.py では、PMI、XCAF、STEP、OCCT、BREP の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "表示の PMI $a(p)$ の平面と引出線",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。xcaf_writer/README.md では、PMI、CAx-IF（「CAx-IF の PMI の推奨手順」）、JSON の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA は、NIST の STEP File Analyzer and Viewer である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。run_test.py では、NIST、STEP、PMI、OCCT、XCAF の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "AP242 の書き出し $W_{242}$",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。addon.md の略語の一覧に、STEP、AP242、JSON、API がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "### GUI",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。README.md は GUI の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "uv が PyPI から cadquery-ocp 7.8.1.1.post1（約 50 MB）を取る",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。PyPI の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "交換のファイルから STEP AP242 を書く",
+     "rule": "Ⅱ-4-イ",
+     "basis": "意味がよく知られていない語は、内容を明確にする。「交換のファイル」が何のファイル（FreeCAD の中で書く JSON と BREP）かを、__main__.py にも xcaf_writer/README.md にも書いていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO 10303-21 は、そのような実体を内部の写像で書くことを求める",
+     "rule": "Ⅱ-2-イ",
+     "basis": "日常語に言い換えられない専門用語は、分かりやすい説明を添えて使う。part21_patch.py は「内部の写像」「外部の写像」を説明しないまま使い、同じファイルで REPRESENTATION_MAP の意味でも「写像」を使っている（「写像は恒等の変換になる」）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "OCCT の最新のユーザーガイド",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "程度や時期、期間を表す言葉に注意する。「最新」は読む時期によって指すものが変わる。版か確かめた日付を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "OCCT の最新のユーザーガイドにも、同じことが書いてある",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "程度や時期、期間を表す言葉に注意する。「最新」は読む時期によって指すものが変わる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA 5.54 は、名前が長い CSV を",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "程度を表す言葉は意味が曖昧になりがちで、数や量に関わるものは、できる限り具体的な数字を示す。名前が何文字を超えるとホームに書くのかを示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "from .dimtol import DimensionToleranceWriter",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。モジュール名 dimtol は dimension と tolerance の省略形で、クラス名は単語で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分け方：XCAF のドキュメントを組む段ごとに、1 ファイルを置く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（「STEP を書く」の段は step_file.py と model_fixes.py、最後の段は part21_text.py と part21_patch.py の 2 ファイルを持ち、表と合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "段は次のとおりで、[addon.md](../../../docs/waiso-auth/cad/addon.md)「AP242 の書き出し」の表の行に当たる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（addon.md のその表の行は、FreeCAD のプロパティーと XCAF のオブジェクトと AP242 の実体の対応で、8 個の段に当たらない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "最後の段は、STEPCAFControl_Writer の後で、ファイルのテキストを書き換える。OCCT 7.8.1 は、保存したビューを STEP に書かないからである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（最後の段は RUNOUT_ZONE_DEFINITION と外部の写像も直すが、理由にはビューのことしか書いていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA（NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer）の版 5.54 は、第 1 版のファイルの MODEL_GEOMETRIC_VIEW を、新しい版の実体として示す。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（MODEL_GEOMETRIC_VIEW を足さない理由を直接は書いておらず、事実を並べて読み手に推し量らせている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA（NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer）の版 5.54 は、第 1 版のファイルの MODEL_GEOMETRIC_VIEW を、新しい版の実体として示す。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "一文が長くなると、その構造は複雑になりやすい。（括弧を入れ子にして、一文が長い）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "- 推奨手順の model_geometric_view は、足さない。この実体は AP242 の第 2 版で入った。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（足さない理由を事実の並びから察させる書き方である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "交換のファイルから OCCT（Open CASCADE Technology）の XCAF（Extended Common Application Framework）のドキュメントを組み、STEP（ISO 10303）の AP242 を書く。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "representations は、立体の番号から、STEP の形状の表現の実体の番号を引く並びである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ビューごとに、CAx-IF の PMI の推奨手順（版 4.1）の 9.4 節の実体を足す",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAx-IF の PMI の推奨手順（版 4.1）の 9.4 節の CAMERA_MODEL_D3 と DRAUGHTING_MODEL",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの幾何公差では、RUNOUT_ZONE_DEFINITION と、それだけが参照する RUNOUT_ZONE_ORIENTATION と角度の値を消す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「それだけが参照する」が角度の値にも掛かるのか、「それ」が何を指すのかがはっきりしない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 10303-21 は、そのような実体を内部の写像で書くことを求め、SFA 5.54 は外部の写像に警告を出す。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この型の実体では、3 個の型が 1 個の型にまとまる。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「この型」が 8 個の型と GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE のどちらを指すかが分かりにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 回の結果で、FreeCAD の数と GVP の値と、SFA と読み戻しの結果が同じかを返す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「と」が続き、何と何を比べるかの区切りが分かりにくい。また、比べるキーの views が書いていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "XCAFDoc_View::Set は、ラベルが既に持つ属性を返す。OCP の FindAttribute は、引数の属性を差し替えないので使わない。",
+     "rule": "C-3",
+     "basis": "コメントには、コードが何をするかと、なぜそうするかを書く。（関数 view_entry が何を返すかが書いていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "user_data が None なら、FreeCAD が普段使うユーザーのデータのディレクトリーを使う。",
+     "rule": "C-3",
+     "basis": "コメントには、コードが何をするかと、なぜそうするかを書く。（run_once が 1 回の試験を実行して結果を返すことが書いていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA（NIST STEP File Analyzer and Viewer）で STEP を読み、PMI の型ごとの数と GVP の数を数える。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（このモジュールは CAMERA_MODEL_D3 の数と、構文の検査の誤りと警告も数える）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "入れた先の Mod から読んだことを確かめる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（コードは場所を結果に記録するだけで、確かめる処理はない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "選んだオブジェクトのうち、立体を持つものを書き出す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（立体を持つものがないときは、最終の結果である立体を全て書き出すことが抜けている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ビューの数と、各ビューに出す立体と PMI の数は一致する。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（直後の式は PMI の数しか比べず、立体の数が式にない。w の定義にも、ビューに出す立体がない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アドオンは src/FreeCAD-WAISO に置き、ライターが書く（決定 27、29）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ビューの向きと上の向きが平行か、長さが 0 である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（長さが 0 であるものが何かが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の 3 種類のオブジェクトを、FreeCAD のドキュメントに持つ。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（アドオンがドキュメントに持つという主語と述語の呼応が不自然である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 10303-21 の文字列では、引用符は '' と書き、括弧と # と ; は文字列の中では区切りでない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## メッシュと結果の読み込み",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-24 に、次の 2 点を確かめた（[bootstrap.md](../bootstrap.md) のフェーズ 6）。",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### OCCT 7.8.1 の誤りと直し方",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### OCCT 7.8.1 の誤りと直し方",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになり、おのずから標題と関連し対応するものとなる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# tests",
+     "rule": "Ⅲ-2-ア",
+     "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# xcaf_writer",
+     "rule": "Ⅲ-2-ア",
+     "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "src/FreeCAD-WAISO/freecad_waiso/export/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "NIST の試験のファイル（nist_ctc_01_asme1_ap242-e1）の形である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。part21_patch.py は NIST の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "{value} は、STEP の実数に書けない。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。part21_text.py は STEP の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "立体の形状は、交換のファイルの横の BREP のファイル（OCCT の形状のファイル）にある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。__main__.py は OCCT と XCAF（「XCAF のドキュメントを組む」）の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA で STEP のファイルを読み、PMI の型ごとの数、GVP の数、CAMERA_MODEL_D3 の数を数える。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。sfa_counts.py は STEP の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "結果は、標準出力の最後の行に JSON で書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。read_back.py は JSON の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "# 書いたファイルで数える実体。キーは結果の JSON の名前である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。step_file.py は JSON の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "結果の JSON では、回ごとの checks に 3 点の真偽がある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。tests/README.md の略語の一覧に JSON がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PMI とビューと GVP を JSON のファイルに書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。src/FreeCAD-WAISO/README.md は JSON の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "XCAF に書いた数：",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。commands.py はユーザーに出すこの文の XCAF の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$R_{\\mathrm{fmt}}$ は、inp、frd、VTK のファイルを読み、次のものを返す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は、略語は元になった用語を示してから用いるとする。addon.md の略語の一覧に VTK がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "1 個目は、OCCT 7.8.1 が保存したビューを STEP に書かないことである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "形状の表現の番号は、part21_patch.py が保存したビューに形状を入れるときに使う。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "presented_types は、表示の名前から表示する PMI の型の名前を引く辞書である（model_fixes.py）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの幾何公差では、RUNOUT_ZONE_DEFINITION と、\n  それだけが参照する RUNOUT_ZONE_ORIENTATION と角度を消す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分け方：FreeCAD の中で動くコードと、外の Python で動くコードを、ディレクトリーで分ける。外のコードが FreeCAD の中のコードから読むのは、freecad_waiso/pmi/vocabulary.py だけである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の 3 点も確かめる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA は、NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer である。SFA の版 5.54 も、第 1 版のファイルの MODEL_GEOMETRIC_VIEW を、新しい版の実体として示す。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、アドオンは、書いた後のファイルにビューの実体を足す。試験のモデルでは、SFA の誤りと警告は 0 件で、CAMERA_MODEL_D3 は 1 個である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "保存したビュー $w \\in V(M)$ は、カメラの向きと位置、ビューに出す立体の集合 $S(w) \\subseteq S(M)$、ビューに出す PMI の集合 $P(w) \\subseteq P(M)$ を持つ。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "名前が空の DRAUGHTING_MODEL（推奨手順 9.4.4 節の全体の DRAUGHTING_MODEL）の番号を返す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "REPRESENTATION_MAP の原点と MAPPED_ITEM の先には、形状の表現の同じ AXIS2_PLACEMENT_3D を使う。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "最初の表現の GEOMETRIC_REPRESENTATION_CONTEXT の参照を返す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### アドオンが直す OCCT 7.8.1 の誤り",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。OCCT の誤りを直す話が、見出し「書き出せる範囲」の下位の見出しになっているが、書き出せる範囲の話ではない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "下の 2 件は、書く前のモデルでは直さない。Python で作った実体を StepData_StepModel に足すと、cadquery-ocp 7.8.1 は異常終了するからである。",
+     "rule": "A-1",
+     "basis": "プロジェクトの概要は README.md に書く。アドオンの README.md に、xcaf_writer の内部の直し方とその理由（実装の詳細）まで書いてあり、xcaf_writer/README.md と part21_patch.py の docstring と同じ主題を重ねて持っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# FreeCAD-WAISO",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。標題がアドオンの名前だけで、文書の性格を示す言葉がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## PMI と GVP のプロパティー",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。この節は保存したビュー V(M) と w の定義も持つが、見出しからはそれが読み取れない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# アドオン FreeCAD-WAISO の定式化",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（水準：知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。addon.md には、参照するドキュメントの節も変更の履歴の節もない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "src/FreeCAD-WAISO/freecad_waiso/export/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。src/FreeCAD-WAISO/freecad_waiso/export と gui は 4 階層で、基準を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "交換のファイルから STEP AP242 を書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "交換のファイルは、FreeCAD の中のアドオン（freecad_waiso/export/payload.py）が書く JSON のファイルである。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "立体の形状は、交換のファイルの横の BREP のファイル（OCCT の形状のファイル）にある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "xcaf_writer は、交換のファイルから XCAF のドキュメントを組み、STEP の AP242 のファイルを書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA が数えた PMI、GVP、CAMERA_MODEL_D3 の数が",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "入れた先の Mod から読んだことを、結果の JSON で確かめられるように書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "結果は xcaf_writer の JSON である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "XCAF（OCCT のドキュメント）に書いた数",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "印字できる ASCII の外の文字は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "FreeCAD の外の Python で、cadquery-ocp 7.8.1.1.post1 を使って動かす（run_test.py が uv で起動する）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "モデルの中の位置（1 から数える）を",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "XCAFView_Object（STEPCAFControl_Writer は書かない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "文字列の中の括弧と # と ; は、区切りでない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文。何であるかを肯定の文で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- ビューに出す PMI の集合 $P(w) \\subseteq P(M)$\nGVP は、立体ごとの体積、表面積、重心である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アドオンは、FreeCAD のユーザー用の Mod ディレクトリーに入れて使い、FreeCAD のインストール先のファイルを編集しない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OCP の FindAttribute は、引数の属性を差し替えないので使わない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "前と後ろの平面で切らないので、その距離には、ビューの平面までの距離を書く。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OCCT は、ビューを読む処理を、推奨手順の 9.4.1〜9.4.4 節に従って作った（OCCT のユーザーガイドの同じファイル）。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "係る語とそれを受ける語、指示語と指示される語は近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "立体の形状は、交換のファイルの横の BREP のファイル（OCCT の形状のファイル）にある。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "窓の左下の角の位置は、窓の中心が (0, 0) になる位置である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OCCT のユーザーガイド（GitHub の Open-Cascade-SAS/OCCT の dox/user_guides/step/step.md）に、「Saved Views are not exported by OCCT.」とある。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "カメラから、ビューに出す立体のバウンディングボックスの中心までの、見る向きの距離（mm）を返す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "1 個の型にまとまる幾何公差の複合の実体を、内部の写像にする。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA で STEP のファイルを読み、PMI の型ごとの数、GVP の数、CAMERA_MODEL_D3 の数を数える。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "比べるのは、FreeCAD の結果（counts、gvp、views）、SFA の結果、読み戻しの結果である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アドオンを入れ、試験のモデルを書き出し、書き出した STEP を 3 点で確かめる。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのとき、SFA 5.54 が出すのは「Some CSV files are saved in the home directory.」の 1 行だけで、どの CSV をホームに書くかの条件は出ない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "1 個のビューの DRAUGHTING_MODEL と、その中のカメラ、形状、PMI の表示を足す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "    python src/FreeCAD-WAISO/tests/run_test.py --freecad-cmd D:/Programs/FreeCAD/bin/FreeCADCmd.exe\n        --sfa-cl D:/Programs/SFA/sfa-cl.exe [--user-mod]",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "足す実体と、直す理由は、[../README.md](../README.md)「書き出せる範囲」の節にある。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。（参照先の「書き出せる範囲」の節には直す理由がなく、直す理由は「アドオンが直す OCCT 7.8.1 の誤り」の節にある。また、その節は理由を xcaf_writer/README.md に戻しており、参照が循環する）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "OCCT 7.8.1 は、ビューを STEP に書かない。xcaf_writer が、書いた後のファイルにビューを足す（README.md「書き出せる範囲」）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。（step_export.py と同じ freecad_waiso/export/ に README.md があるため、「README.md」がどのファイルを指すか決まらない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- ビューに出す PMI の集合 $P(w) \\subseteq P(M)$\nGVP は、立体ごとの体積、表面積、重心である。",
+     "rule": "基-2-(2)-オ",
+     "basis": "文書のレイアウトを工夫する（解説 基-2-(2)-オ）。（リストの直後に空行がないため、markdown では GVP の段落が、保存したビューのリストの最後の項目に入る）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "試験のモデルでの結果は、次のとおりである。",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。（addon.md は入力と出力の型を定める定式化のファイルであるが、試験の結果の記録も持ち、その結果は src/FreeCAD-WAISO/README.md の「試験」の節と重なる）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# アドオン FreeCAD-WAISO の定式化",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（addon.md には範囲の節がない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# FreeCAD-WAISO：FreeCAD のアドオンの説明書",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（範囲、参照するドキュメント、変更の履歴の節がなく、日付のある試験の結果を持つが、変更の履歴がない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# xcaf_writer：STEP AP242 を書く部分",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（範囲、参照するドキュメント、変更の履歴の節がない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# FreeCAD-WAISO の試験",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（範囲、参照するドキュメント、変更の履歴の節がない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# xcaf_writer：STEP AP242 を書く部分",
+     "rule": "Ⅲ-2-ア",
+     "basis": "報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。（標題が対象の部分を示すだけで、説明書などの文書の性格を示さない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# FreeCAD-WAISO の試験",
+     "rule": "Ⅲ-2-ア",
+     "basis": "報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。（試験の手順の説明か結果の報告かが、標題から分からない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "分け方：STEP を書く段ごとに、ファイルを分ける。段とファイルの対応は、次のとおりである。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "複数の論点があるとき、文書の分量が多いときには、内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。（xcaf_writer/README.md は、略語、ファイルの一覧、分け方、最後の段の理由、part21_patch.py の関数の表を、最初の見出しの前に見出しなしで並べる。そのため、見出しだけを追っても、これらの内容がつかめない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "RUNOUT_ZONE_DEFINITION：推奨手順 6.9.2 節の図 51 は、",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。（「アドオンが直す OCCT 7.8.1 の誤り」の節の「RUNOUT_ZONE_DEFINITION：」と「外部の写像：」は、段落の頭の文字列で、小見出しとして示されていない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "src/FreeCAD-WAISO/freecad_waiso/export/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。（freecad_waiso/export/ と freecad_waiso/gui/ は、リポジトリーのルートから 4 階層である）",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "from .dimtol import DimensionToleranceWriter",
+    "rule": "N-4",
+    "basis": "名前には、省略形や1文字より単語を使う。モジュール名 dimtol は dimension と tolerance の省略形で、クラス名は単語で書いている。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-20"
+   },
+   "reason": "dimtol は、この作業で足した名前でなく、前のライターが付けたモジュールの名前である。この作業の範囲（書いた後の STEP を直す段の追加）の外である。また、DimTol は OCCT 自身の名前（XCAFDoc_DimTolTool、XCAFDimTolObjects、STEPCAFControl_Writer::SetDimTolMode）で、OCCT の利用者には分野の標準の語である。モジュールの名前を、それが包む OCCT の API の名前に合わせている。改名は import を全て変えるので、別の作業で扱う。",
+   "decision": "認める",
+   "judge_reason": "対象の step_file.py の SetDimTolMode と addon.md の XCAFDimTolObjects が示すとおり DimTol は包む OCCT の API 自身の名前であり、モジュール名 dimtol はその API 名に合わせた名前で、任意の省略形を避けるという N-4 の趣旨に反するとまでは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "2026-11-24 に、次の 2 点を確かめた（[bootstrap.md](../bootstrap.md) のフェーズ 6）。",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-46"
+   },
+   "reason": "メインエージェントの指示は、「docs/waiso-auth/cad/addon.md の「まだ確かめていない」の 2 点は、確かめた結果に直す」である。2 点は、addon.md の主題（アドオンの入力と出力の型）のうち、W_242 がビューを書けるかという前提で、式の成り立ちに直接かかわる。前の版も同じ場所に 2 点を置いていた。確かめた結果は、その前提の答えとして同じ節に置くのが、指示どおりの直し方である。",
+   "decision": "認める",
+   "judge_reason": "確かめた 2 点（バインディングが OCCT 7.8.1 であることと、STEPCAFControl_Writer がビューを書かないので書いた後のファイルに足すこと）は、addon.md の同じ節にある W_242 の定義と表の前提であり、addon.md の主題であるアドオンの入力と出力の型から外れた別の主題とは言えないので、G-1 の違反にはならない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "### OCCT 7.8.1 の誤りと直し方",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-47"
+   },
+   "reason": "この節は、アドオンが書き出す STEP の中身のうち、アドオンが直す OCCT 7.8.1 の誤りを書く。README.md の主題（アドオン FreeCAD-WAISO の使い方と、書き出せる範囲）の一部であり、別の主題ではない。見出しは「アドオンが直す OCCT 7.8.1 の誤り」に直し、アドオンの動作の節であることを見出しで示した。前の版も、同じ表を「書き出せる範囲」の節に置いていた。",
+   "decision": "認める",
+   "judge_reason": "README.md の節は見出しが「アドオンが直す OCCT 7.8.1 の誤り」に変わり、「書き出せる範囲」の下で、xcaf_writer（model_fixes.py、part21_patch.py）が書き出す STEP で直す誤りを書いているので、アドオンの使い方と書き出せる範囲という主題の一部であり、F-3 に反する別の主題ではない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "src/FreeCAD-WAISO/freecad_waiso/export/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-51"
+   },
+   "reason": "src/FreeCAD-WAISO/freecad_waiso/export/ は、この作業で作ったディレクトリーでなく、前のライターが作った構造である。この作業では、その中の step_export.py の docstring を 2 か所直しただけである。また、D-1 は「2 段を基準にする」で、上限でない。freecad_waiso は FreeCAD が import するパッケージで、export、gui、pmi は役割で分けた下位のパッケージである。深さを変えると、FreeCAD の Init.py と InitGui.py の import が変わるので、この作業の範囲の外である。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで上限ではなく、アドオンのルートからは freecad_waiso/export/ が 2 階層に収まっており、この構造に依存していることも対象のファイルに書かれている（Init.py が step_export を登録すること、gui/commands.py の ..export からの import、run_test.py の freecad_waiso.export.runner の import、README.md の「分け方」）ので、深さを変えさせる指摘は根拠が足りない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "src/FreeCAD-WAISO/freecad_waiso/export/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。src/FreeCAD-WAISO/freecad_waiso/export と gui は 4 階層で、基準を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-28"
+   },
+   "reason": "前の回の同じ指摘 2-51 への反論 869 は、ジャッジが認めた。G-3 は 2 階層を「基準」とするだけで上限ではない。アドオンのルート src/FreeCAD-WAISO からは、freecad_waiso/export/ と gui/ は 2 階層に収まる。この構造には、Init.py の step_export の登録、gui/commands.py の ..export からの import、tests/run_test.py の freecad_waiso.export.runner の import が依存している。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで上限ではなく、Mod に写すアドオンのルート src/FreeCAD-WAISO から freecad_waiso/export と gui は 2 階層に収まり、対象のファイルにもこの構造への依存が書かれている（step_export.py の docstring にある Init.py の登録、commands.py の ..export.step_export の import、run_test.py の freecad_waiso.export.runner の import、README.md「分け方」）。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# FreeCAD-WAISO：FreeCAD のアドオンの説明書",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（範囲、参照するドキュメント、変更の履歴の節がなく、日付のある試験の結果を持つが、変更の履歴がない）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-35"
+   },
+   "reason": "このファイルは、ディレクトリー src/FreeCAD-WAISO の README.md である。docs/organize/rules.md の D-3 は、README.md に「中身の一覧と分け方」を書くことを求め、このファイルはその節（「ディレクトリーの中身」）を持つ。README.md は、アドオンの利用者が読む説明書で、成果物の文書の様式（ISO/IEC/IEEE 15289 の範囲、参照、変更の履歴の節）を当てる対象でない。範囲は冒頭の段落が示し、参照する文書は本文の中のリンク（addon.md、tests/README.md、xcaf_writer/README.md）で示す。版の記録は、成果物の文書である docs/waiso-auth/cad/addon.md の「変更の履歴」の節に書いた。日付のある試験の結果は、変更の履歴ではなく、試験の結果の記録である。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は「各ドキュメント」に範囲、参照するドキュメント、変更の履歴の節を求めて README を除いておらず、D-3 は中身の一覧を足す規則であって WD-13 を外す根拠にならず、同じアドオンの xcaf_writer/README.md が「範囲」の節を持つことからも README は様式の対象であり、冒頭の段落や本文のリンクは節の代わりにならず、addon.md の変更の履歴はこのファイル src/FreeCAD-WAISO/README.md の版（2026-11-24 の試験の結果などの追記）を記録していないので、指摘は正しい。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# xcaf_writer：STEP AP242 を書く部分",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（範囲、参照するドキュメント、変更の履歴の節がない）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-36"
+   },
+   "reason": "このファイルは、ディレクトリー xcaf_writer の README.md で、docs/organize/rules.md の D-3 が求める「中身の一覧と分け方」を書く文書である。範囲の節は、今回足した（「## 範囲」）。参照する文書は、本文の中のリンク（../README.md の 2 個の節）で示す。README.md は成果物の文書でなく、ディレクトリーの説明である。変更の履歴は、成果物の文書 docs/waiso-auth/cad/addon.md の「変更の履歴」の節に書いた。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は README.md を含む各ドキュメントに範囲、参照するドキュメント、変更の履歴の節を求めているが、xcaf_writer/README.md が足したのは「範囲」の節だけで、ほかの 2 節は今もなく、README.md を対象から外す根拠に挙げた docs/organize/rules.md の D-3 も対象と参照された資料の中に書かれておらず、addon.md の「変更の履歴」にもこの README の変更は書かれていない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# FreeCAD-WAISO の試験",
+    "rule": "WD-13",
+    "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。（範囲、参照するドキュメント、変更の履歴の節がない）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-37"
+   },
+   "reason": "このファイルは、ディレクトリー tests の README.md で、docs/organize/rules.md の D-3 が求める「中身の一覧と分け方」を書く文書である。範囲は冒頭の文（アドオンの試験であること）が示し、参照する文書は本文の中のリンク（addon.md の「AP242 の書き出し」）で示す。README.md は成果物の文書でなく、ディレクトリーの説明である。変更の履歴は、成果物の文書 docs/waiso-auth/cad/addon.md の「変更の履歴」の節に書いた。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は各ドキュメントに範囲、参照するドキュメント、変更の履歴の節を求めるが、tests/README.md にはこの 3 個の節がなく、README.md を対象から外す根拠とする docs/organize/rules.md の D-3 は対象のファイルにも参照された資料にも含まれず、addon.md の変更の履歴にも tests/README.md の変更は書かれていないため。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "src/FreeCAD-WAISO/freecad_waiso/export/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。（freecad_waiso/export/ と freecad_waiso/gui/ は、リポジトリーのルートから 4 階層である）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-42"
+   },
+   "reason": "同じ指摘（2-51、3-28）への反論 869 と 870 は、ジャッジが認めた。G-3 は 2 階層を「基準」とするだけで上限でない。アドオンのルート src/FreeCAD-WAISO から見ると、freecad_waiso/export/ と gui/ は 2 階層に収まる。この構造には、Init.py の step_export の登録、gui/commands.py の ..export からの import、tests/run_test.py の freecad_waiso.export.runner の import が依存している。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルによると、アドオンは src/FreeCAD-WAISO を自分のルートにして Mod に写す単位であり（addon.md、README.md の「入れ方」と「ディレクトリーの中身」）、そのルートから freecad_waiso/export/ と gui/ は 2 階層で G-3 の基準に収まり、さらにこの構造に Init.py の登録（step_export.py のコメント）、commands.py の ..export からの import、run_test.py の freecad_waiso.export.runner の import が依存しているので、指摘は当たらない。"
+  }
+ ]
+}

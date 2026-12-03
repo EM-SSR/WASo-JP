@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 1101 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 1101 | kind: terms | words: 62 | source: docs/sources/standards/mechanical/gps/iso-2017-1101-geometrical-tolerancing-preview-2.md 行 28–35 -->
+
+### 3 用語及び定義
+
+この規格で用いる用語及び定義は、ISO 8015、ISO 16610 規格群、ISO 17450-1、ISO 17450-2、ISO 17450-3、ISO 22432 及び ISO 25378 によるほか、次による。
+
+ISO 及び IEC は、標準化に使う用語のデータベースを、次のアドレスで管理している。
+
+- http://www.electropedia.org/ にある IEC Electropedia
+
+- https://www.iso.org/obp/ にある ISO Online browsing platform

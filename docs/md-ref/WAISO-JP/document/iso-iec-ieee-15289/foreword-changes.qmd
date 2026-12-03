@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO/IEC/IEEE 15289 | kind: foreword-changes | words: 61 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-1.md 行 23–28 -->
+
+この第 4 版は、第 3 版（ISO/IEC/IEEE 15289:2017）を技術的に改訂したもので、第 3 版を取り消して置き換える。
+
+前の版からの主な変更点は、次のとおりである。
+
+- ISO/IEC 12207:2008 を置き換えた ISO/IEC/IEEE 12207:2017 を反映するよう変更した。
+
+- ISO/IEC 20000-1:2011 と ISO/IEC 20000-2:2012 への参照を削除した。この 2 本は ISO/IEC JTC 1/SC 7 の対象範囲から外れ、既に新しい規格に置き換わっている。

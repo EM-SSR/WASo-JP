@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "既存の調査（docs/translation/survey/review.md の「評価者の独立性」）の後に出た、LLM の評価者の独立性についての結果",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "また、時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/oversight/担当する要件/校正者",
+      "quote": "この構成で、校正者の独立性を保つ条件を調べる。",
+      "rule": "Ⅱ-5-ア-(ア)",
+      "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/弱い側による監督",
+      "quote": "弱い側による監督：監視する側が監視される側より弱いとき、どこまで監督できたか。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/指示を受ける側からの監視",
+      "quote": "two-person rule（重要な操作に二人の承認を求める決まり）、相互監査",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    }
+  ]
+}

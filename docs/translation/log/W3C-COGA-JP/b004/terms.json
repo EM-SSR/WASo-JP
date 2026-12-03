@@ -1,0 +1,331 @@
+[
+ {
+  "en": "User Story (heading suffix)",
+  "ja": "（ユーザーストーリー）",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Related Personas、Related Persona",
+  "ja": "関連するペルソナ",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "This user story also includes the following user needs",
+  "ja": "このユーザーストーリーには、次のユーザーニーズも含まれる",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Alison",
+  "ja": "アリソン",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "Amy",
+  "ja": "エイミー",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "George",
+  "ja": "ジョージ",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "Gopal",
+  "ja": "ゴパール",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Jonathan",
+  "ja": "ジョナサン",
+  "unit": "user-stories/objective-3/math-concepts"
+ },
+ {
+  "en": "Kwame",
+  "ja": "クワメ",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Maria",
+  "ja": "マリア",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Sam",
+  "ja": "サム",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "Tal",
+  "ja": "タル",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "Yuki",
+  "ja": "ユキ",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Clear Purpose",
+  "ja": "分かりやすい目的",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "Clear Operation",
+  "ja": "分かりやすい操作",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "Findable",
+  "ja": "見つけられる",
+  "unit": "user-stories/objective-2/findable"
+ },
+ {
+  "en": "Clear Navigation",
+  "ja": "分かりやすいナビゲーション",
+  "unit": "user-stories/objective-2/clear-navigation"
+ },
+ {
+  "en": "Clear Language (Written or Audio)",
+  "ja": "分かりやすい言葉（書き言葉又は音声）",
+  "unit": "user-stories/objective-3/clear-language-written-or-audio"
+ },
+ {
+  "en": "Visual Presentation",
+  "ja": "視覚的な表示",
+  "unit": "user-stories/objective-3/visual-presentation"
+ },
+ {
+  "en": "Math Concepts",
+  "ja": "数学の概念",
+  "unit": "user-stories/objective-3/math-concepts"
+ },
+ {
+  "en": "Assistance and Support",
+  "ja": "支援とサポート",
+  "unit": "user-stories/objective-4/assistance-and-support"
+ },
+ {
+  "en": "Remembering from Previous Steps",
+  "ja": "前のステップの内容を思い出すこと",
+  "unit": "user-stories/objective-6/remembering-from-previous-steps"
+ },
+ {
+  "en": "Accessible Authentication",
+  "ja": "アクセシブルな認証",
+  "unit": "user-stories/objective-6/accessible-authentication"
+ },
+ {
+  "en": "Task Management",
+  "ja": "タスク管理",
+  "unit": "user-stories/objective-7/task-management"
+ },
+ {
+  "en": "Use Cases / Personas",
+  "ja": "ユースケース／ペルソナ",
+  "unit": "personas"
+ },
+ {
+  "en": "attention impairment",
+  "ja": "注意障害",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "executive function impairment、impaired executive function",
+  "ja": "実行機能の障害",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "communication disability",
+  "ja": "コミュニケーション障害",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "language impairment",
+  "ja": "言語障害",
+  "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts"
+ },
+ {
+  "en": "impaired language processing skills",
+  "ja": "言語処理能力の障害",
+  "unit": "user-stories/objective-2/findable"
+ },
+ {
+  "en": "complex communication needs",
+  "ja": "複雑なコミュニケーションニーズ",
+  "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts"
+ },
+ {
+  "en": "multi-step process",
+  "ja": "複数のステップからなるプロセス",
+  "unit": "user-stories/objective-1/clear-purpose"
+ },
+ {
+  "en": "activate (a control)",
+  "ja": "操作する",
+  "unit": "user-stories/objective-1/clear-operation"
+ },
+ {
+  "en": "transcript",
+  "ja": "トランスクリプト",
+  "unit": "user-stories/objective-2/media"
+ },
+ {
+  "en": "diacritics",
+  "ja": "発音区別符号",
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "note": "注記の案：文字の上下などに付けて、発音や読み方を示す記号を指す（アラビア語の母音記号、ヘブライ語のニクダーなど）。"
+ },
+ {
+  "en": "speech synthesis",
+  "ja": "音声合成",
+  "unit": "user-stories/objective-3/clear-language-written-or-audio"
+ },
+ {
+  "en": "phonetic readers",
+  "ja": "発音どおりに読み上げるツール",
+  "unit": "user-stories/objective-3/clear-language-written-or-audio"
+ },
+ {
+  "en": "white space",
+  "ja": "余白",
+  "unit": "user-stories/objective-3/visual-presentation"
+ },
+ {
+  "en": "metric (unit of measure)",
+  "ja": "単位",
+  "unit": "user-stories/objective-4/assistance-and-support"
+ },
+ {
+  "en": "error message",
+  "ja": "エラーメッセージ",
+  "unit": "user-stories/objective-4/assistance-and-support"
+ },
+ {
+  "en": "timeout",
+  "ja": "タイムアウト",
+  "unit": "user-stories/objective-4/assistance-and-support"
+ },
+ {
+  "en": "social security number",
+  "ja": "社会保障番号",
+  "unit": "user-stories/objective-4/assistance-and-support"
+ },
+ {
+  "en": "disorientation",
+  "ja": "方向を見失うこと",
+  "unit": "user-stories/objective-5/distractions"
+ },
+ {
+  "en": "human help",
+  "ja": "人によるヘルプ",
+  "unit": "user-stories/objective-6/voice-menus"
+ },
+ {
+  "en": "voice recognition、speech recognition",
+  "ja": "音声認識",
+  "unit": "user-stories/objective-6/voice-menus"
+ },
+ {
+  "en": "usability best practices",
+  "ja": "ユーザビリティーのベストプラクティス",
+  "unit": "user-stories/objective-6/voice-menus"
+ },
+ {
+  "en": "context-sensitive help",
+  "ja": "状況に応じたヘルプ",
+  "unit": "user-stories/objective-7/help"
+ },
+ {
+  "en": "tooltip",
+  "ja": "ツールチップ",
+  "unit": "user-stories/objective-7/help"
+ },
+ {
+  "en": "text-to-speech",
+  "ja": "テキスト読み上げ",
+  "unit": "user-stories/objective-7/support"
+ },
+ {
+  "en": "synchronized highlighting",
+  "ja": "読み上げ箇所を同期してハイライトする",
+  "unit": "user-stories/objective-7/support"
+ },
+ {
+  "en": "reminder",
+  "ja": "リマインダー",
+  "unit": "user-stories/objective-7/support"
+ },
+ {
+  "en": "sequencing",
+  "ja": "順序立て",
+  "unit": "user-stories/objective-7/directions"
+ },
+ {
+  "en": "mental fatigue",
+  "ja": "精神的な疲労",
+  "unit": "user-stories/objective-7/cognitive-stress"
+ },
+ {
+  "en": "trigger",
+  "ja": "つらい記憶や反応を呼び起こすきっかけ",
+  "unit": "user-stories/objective-7/cognitive-stress",
+  "note": "注記の案：メンタルヘルスの文脈の triggers を指す。技術者がイベントやデータベースのトリガーと取り違えないよう、片仮名の「トリガー」は使わない。"
+ },
+ {
+  "en": "mode (of content)",
+  "ja": "形態",
+  "unit": "user-stories/objective-8/adapt"
+ },
+ {
+  "en": "alternative access",
+  "ja": "代替のアクセス手段",
+  "unit": "user-stories/objective-8/adapt"
+ },
+ {
+  "en": "cognitive overload",
+  "ja": "認知負荷（too much cognitive overload は「認知負荷が大きすぎる」）",
+  "unit": "user-stories/objective-8/adapt"
+ },
+ {
+  "en": "add-on",
+  "ja": "アドオン",
+  "unit": "user-stories/objective-8/extensions-and-apis"
+ },
+ {
+  "en": "assistive technology",
+  "ja": "支援技術",
+  "unit": "user-stories/objective-8/extensions-and-apis"
+ },
+ {
+  "en": "widget",
+  "ja": "ウィジェット",
+  "unit": "user-stories/objective-8/extensions-and-apis"
+ },
+ {
+  "en": "password manager",
+  "ja": "パスワードマネージャー",
+  "unit": "user-stories/objective-8/extensions-and-apis"
+ },
+ {
+  "en": "toolbar",
+  "ja": "ツールバー",
+  "unit": "user-stories/objective-8/extensions-and-apis"
+ },
+ {
+  "en": "target audience",
+  "ja": "対象者",
+  "unit": "personas"
+ },
+ {
+  "en": "processing impairment",
+  "ja": "認知処理の障害",
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "note": "注記の案：「情報処理の障害」は、技術者が IT の情報処理やシステムの障害と読みやすいので避けた。"
+ },
+ {
+  "en": "change of context、changing the context",
+  "ja": "コンテキストの変化",
+  "unit": "user-stories/objective-1/clear-operation",
+  "note": "WAIC の WCAG 2.2 の訳 change of context「コンテキストの変化」に合わせた。"
+ }
+]

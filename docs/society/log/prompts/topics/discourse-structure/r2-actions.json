@@ -1,0 +1,121 @@
+[
+  {
+    "unit": "prompts/topics/discourse-structure/担当する要件/ルールの種類と分担",
+    "rule": "基-2-(1)-ア",
+    "quote": "各校正者が読む文章の範囲も、ここで扱う。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/担当する要件/近いルール",
+    "rule": "基-2-(1)-ア",
+    "quote": "まとまりのない散文を検出する方法と、検出の精度と再現率も対象にする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "弱いルールの校正者は、近くの語のつながりを読み、文脈の飛躍を許す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "精度と再現率",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/文章のまとまり",
+    "rule": "Ⅱ-5-イ-(イ)",
+    "quote": "英語の文章の結束性を、多数の指標で測るツール",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/モジュール分割",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "近いルールは、関係する内容を集める。遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/ディレクトリーの階層",
+    "rule": "Ⅱ-3-ア",
+    "quote": "同じディレクトリーにファイルを平らに並べる形",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/担当する要件",
+    "rule": "Ⅲ-3-キ",
+    "quote": "分け方の評価の仕方",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-ス",
+    "quote": "段落や節の境目と、話題の切れ目のずれを測る方法を探す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-キ",
+    "quote": "近いルールの万有引力の例えに当たる先例",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-イ",
+    "quote": "遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅲ-4-オ",
+    "quote": "近いルールは、関係する内容を集める。遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/手掛かり",
+    "rule": "Ⅲ-3-ア",
+    "quote": "京都大学ウェブ文書リードコーパス（KWDLC）の談話関係（文と文の間の、理由や対比のような意味の関係）と、岸本ら 2020 の日本語の談話関係解析",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-オ",
+    "quote": "git のインデックスにあり、surveyor.md の「先に読むもの」に書いた方法で読む。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-シ",
+    "quote": "制限語彙を、ドキュメントの構造と内容の要素に対応させた。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-キ",
+    "quote": "その文章の文の順を入れ替えると",
+    "action": "修正",
+    "decision": null
+  }
+]

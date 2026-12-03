@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.11 開発者"
+---
+
+<!-- id: 3.1.11 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 47 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 137–141 -->
+
+### 3.1.11
+
+**開発者**
+
+システム又はソフトウェアのライフサイクルプロセスの間に、開発のアクティビティー（要件分析、設計、受入れまでのテストを含む。）を行う個人又は組織。
+
+注記 1：開発者は、利害関係者（3.1.28）の一部である。
+
+（出典：ISO/IEC 25000:2014 の 4.6 を変更した。注記 1 を追加した。）

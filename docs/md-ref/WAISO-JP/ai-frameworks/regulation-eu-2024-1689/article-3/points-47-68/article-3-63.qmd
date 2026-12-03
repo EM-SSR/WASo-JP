@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (63) 汎用目的 AI モデル"
+---
+
+<!-- id: article-3-63 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 85 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 52–52 -->
+
+- (63) 「汎用目的 AI モデル」とは、大きな汎用性を示す AI モデルをいう。このモデルは、上市の方法を問わず、幅広い別個のタスクを有能に実行でき、様々な川下のシステム又はアプリケーションに組み込める。大量のデータを使い、大規模な自己教師ありの手法で訓練した AI モデルも含む。ただし、上市の前の研究、開発又は試作の活動に使う AI モデルは除く。

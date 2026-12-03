@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 6433 1 適用範囲"
+---
+
+<!-- id: 1 | standard: ISO 6433 | kind: scope | words: 32 | source: docs/sources/standards/mechanical/drawing/iso-2012-6433-part-references-preview.md 行 39–41 -->
+
+### 1 適用範囲
+
+この規格は、アセンブリーを表すもの（例えば、組立図）での照合番号の表記の規則を示す。照合番号は、関係する部品リストの構成部品を識別するために使う。

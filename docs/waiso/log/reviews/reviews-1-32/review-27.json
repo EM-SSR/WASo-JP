@@ -1,0 +1,431 @@
+{
+ "review": 27,
+ "owner": "対応表-1",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/forms.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "1 行に 1 つの形を書く。",
+     "rule": "Ⅰ-4-カ",
+     "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "古い版の原文でこの形を見つけたら",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要素に置けない種類の文を見つけたら",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要求と区別がつかないので",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要求でない文の文末と区別がつかないためである",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Directives 7.2 表 3（日本語の形は資料にない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "（2021 年版で削除。日本語の形は資料にない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規定の種類は、要求、推奨、許容、可能、外部の制約の 5 種類である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この表は、規格の英語の文の形を、日本語の文末の形に対応させる。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "原文の文の規定の種類をこの表で決め",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC Directives Part 2:2021（第 9 版）の箇条 7 の表 3〜表 7 にある形である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「JIS Z 8301」は JIS Z 8301:2019 を指し、箇条 7 は「記述事項の表現形式」である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "二つの文末は、「…ては」と「…なくても」の違いしかない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "事実を述べる文（規定の種類が「情報」の文）には、この表の形を使わない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "shall、only … is permitted ほか、shall と同じ行",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「てはならない」と「ではならない」の水準は知識なので、この 2 個に当たる規則の指摘は、根拠の水準が上がるまで「注意」になる。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "水準は、行の根拠のうち低いほうである。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\kappa(j(x)) = \\kappa(x)$",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "英語の形は、全て Directives の本文から取った。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "事実を述べる文（規定の種類が「情報」の文）には、要求、推奨、許容、可能、外部の制約の文末を使わず、「…である」や動詞の終止形で終える。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/forms.md",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "$\\kappa(j(x)) = \\kappa(x)$",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 規定の種類と日本語の文末の形の対応表（V）",
+     "rule": "Ⅲ-2-ア",
+     "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "must は外部の制約で、規格の要求ではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "「ではない」は否定で説明する文に当たり、何であるかを肯定の文で書く（用法で判定する語「ではない」）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "# 規定の種類と日本語の文末の形の対応表（V）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "事実を述べる文（規定の種類が「情報」の文）は、「…である」や動詞の終止形で終える。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "読んだ写しでは、この行の 1 列目は may not と書かれており、need not の字は確かめていない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Directives Part 2 は、2 列目の形を、言語の理由で 1 列目の形を使えない場合に限る。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "最初の形が既定である。",
+     "rule": "Ⅱ-5-ア-(ア)",
+     "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "英語の形は、ISO/IEC Directives Part 2:2021（第 9 版）箇条 7 にある、表 3〜表 7 から取った。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS Z 8301 の本文は読んでいない。プレビューにあるのは、目次と適用範囲までである。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "行の水準には、その行の根拠の水準のうち、一番低いものを書く。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "英語の形は、need not を除き、Directives の本文の表 3〜表 7 と、表 3 の後の例から取った。need not は、2021 年版で削除した表 5 の否定の行に当たる形である。読んだ写しでは、この行の 1 列目は may not と書かれている。need not の字は確かめていない。",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "may not は、Directives が禁止の形にも否定の許容にも使わないとする形である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "古い版に従う原文にあれば、許容の否定のまま訳す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「…することは望ましくない」と訳すと、否定の及ぶ範囲が変わる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 2 個に当たる規則の指摘は、根拠の水準が上がるまで「注意」になる。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要素に置けない種類の文を見付けたら、訳文は変えず、ログに書く。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "遠回しな書き方を避け、主旨を明確に示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "事実を述べる文（規定の種類が「情報」の文）は、常体の平叙文の文末（「…である」、動詞の終止形など）で終える。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/forms.md",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-5"
+   },
+   "reason": "このファイルのパスは、docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」で docs/md-ref/WAISO-JP/forms.md と決まっており、メインエージェントの指示もこのパスである。管理システムと要求の文の検査（requirement.py の docstring）もこのパスを参照する。ライターがパスを変えると、決まった構成と参照が壊れる。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで例外を許し、このパスは対象が参照する docs/waiso/translation.md と requirement.py が前提にする決まった構成なので、ライターがパスを変えると参照が壊れるという反論は、対象と参照先に根拠がある。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "# 規定の種類と日本語の文末の形の対応表（V）",
+    "rule": "Ⅲ-2-ア",
+    "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-7"
+   },
+   "reason": "題名は、取り上げる事柄（規定の種類と日本語の文末の形の対応）をそのまま名指しており、具体的である。題名はメインエージェントの指示で「# 規定の種類と日本語の文末の形の対応表（V）」と決まっており、管理システムと docs/waiso/formalization.md の記号 V もこの題名で参照する。",
+   "decision": "認める",
+   "judge_reason": "題名は対象のファイルの主題（規定の種類と日本語の文末の形の対応）を名指しし、「対応表」で文書の性格も示しているので、解説が改めるよう求める「…について」のような漠然とした標題には当たらず、Ⅲ-2-ア の「取り上げる事柄を特定できる」具体性を満たしている。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-12"
+   },
+   "reason": "指摘 2-5 と同じ点である。このディレクトリーは、docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」で docs/md-ref/WAISO-JP/ と決まっており、メインエージェントの指示も、要求の文の検査（requirement.py の docstring）もこのパスを参照する。G-3 は 2 階層を基準とするだけで、決まった構成を変えると参照が壊れる。2-5 への反論 128 は認められている。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで、このパスは対象が参照する docs/waiso/translation.md と requirement.py が前提とする決まった構成なので、同じ点についての反論 128 と同じく指摘は当たらない。"
+  }
+ ]
+}

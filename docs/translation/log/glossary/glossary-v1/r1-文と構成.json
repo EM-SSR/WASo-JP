@@ -1,0 +1,89 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "glossary/title",
+      "quote": "# 用語集",
+      "rule": "Ⅲ-2-ア",
+      "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/intro",
+      "quote": "既存の訳がない語には、日本の技術者や医療の分野で使われている語を当てる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Anxiety Disorders",
+      "quote": "日本精神神経学会の DSM-5 の病名は「不安症／不安障害」で、COGA が Disorder を名前に残しているので「障害」の形をとった。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Autistic",
+      "quote": "形容詞で、Autistic people は「自閉スペクトラム症の人」と訳す。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Cognitive and Learning Disabilities",
+      "quote": "COGA の learning disability はこれより広く、英国の用法では知的障害に近い。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/dyslexia",
+      "quote": "reading disability とは訳し分ける。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Mild Cognitive Impairment、MCI",
+      "quote": "初出では「軽度認知障害（MCI）」と書き、正常な加齢と認知症の間の段階を指すことを示す。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/Help Users Understand What Things are and How to Use Them",
+      "quote": "それぞれが何で、どう使うかをユーザーが理解できるようにする",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/user",
+      "quote": "技術者が設計書で使う語で、User Story と User Need の訳語ともそろうので、「ユーザー」を当てた。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/interruptions",
+      "quote": "WCAG 2.1 の訳は「割り込み」と書く",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/interruptions",
+      "quote": "公用文の送り仮名の付け方では、複合語の名詞は送り仮名を省いた「割込み」の形になる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/directions",
+      "quote": "instructions（指示）と取り違えやすい。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    }
+  ]
+}

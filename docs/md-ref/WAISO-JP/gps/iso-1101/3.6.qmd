@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 1101 3.6 集合平面"
+---
+
+<!-- id: 3.6 | standard: ISO 1101 | kind: terms | words: 34 | source: docs/sources/standards/mechanical/gps/iso-2017-1101-geometrical-tolerancing-preview-2.md 行 93–99 -->
+
+### 3.6
+
+**集合平面**
+
+加工物の形体から設定した平面であって、閉じた複合連続形体を定義するもの。
+
+注記 1：集合平面は、「全周」の記号を適用するとき、常に使う。

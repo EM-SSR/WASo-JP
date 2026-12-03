@@ -1,0 +1,128 @@
+[
+ {
+  "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+  "rule": "基-2-(1)-ウ",
+  "quote": "人間が確かめられる件数には、上限（auditing budget）がある。この上限の中で、誤った指摘を確かめる手間をどう抑えたか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/校正者",
+  "rule": "Ⅰ-1",
+  "quote": "書き手を WASo-JP の基準から逸らさないことである",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "Multidimensional Quality Metrics（MQM）を中心に5種類を比べた |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/調べる問い",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "精度：監視する側の指摘のうち、実際に誤りだった指摘の割合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/担当する要件、調べる問い",
+  "rule": "Ⅱ-8-エ",
+  "quote": "人間が持つ判断",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/既存の調査で扱ったもの",
+  "rule": "Ⅱ-2-イ",
+  "quote": "自己選好と選好の漏れ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/調べる問い",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "航空の Crew Resource Management（CRM）で、副操縦士が機長の操作を確かめ、誤りを指摘する訓練と、その効果",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/担当する要件",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "校正者が返す違反の一覧の形は、既存の調査で扱った。直し方を考えて直すのは書き手であるという分担も、既存の調査で扱った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/オーケストレーションの担当",
+  "rule": "Ⅲ-3-ス",
+  "quote": "人間が持つ判断と、大規模言語モデル（LLM）に任せる判断の分け方を調べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/監視の分担",
+  "rule": "Ⅲ-3-キ",
+  "quote": "監視される状態を指示を出す側に強制する方法も調べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/校正者",
+  "rule": "Ⅲ-3-シ",
+  "quote": "この方針で出る誤った指摘の量と、それを確かめる手間を調べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/校正者",
+  "rule": "Ⅲ-3-ス",
+  "quote": "監視を増やしたときのコストと、見つかる誤りの数の関係を調べる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "各問いの先頭には、「：」の前に問いの名前を付けた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い",
+  "rule": "Ⅲ-2-カ",
+  "quote": "人間と機械の判断の分け方：オーケストレーションを人間が行う前提で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-3-キ",
+  "quote": "次の二つの現象の大きさ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+  "rule": "Ⅲ-3-シ",
+  "quote": "誤った指摘の量と、それを確かめる手間。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+  "rule": "Ⅲ-3-オ",
+  "quote": "この上限の中で、誤った指摘を確かめる手間をどう抑えたか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/指示を受ける側からの監視",
+  "rule": "Ⅲ-3-キ",
+  "quote": "管理 GUI を通して、監視される状態を指示を出す側に強制する方法",
+  "action": "修正",
+  "decision": null
+ }
+]

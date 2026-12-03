@@ -1,0 +1,23 @@
+[
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅱ-3-ア",
+  "quote": "生成型の人工知能（AI）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/コンテクストの表示と編集",
+  "rule": "Ⅱ-4-イ",
+  "quote": "LangGraph のドキュメント：interrupt と time travel",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/管理 GUI",
+  "rule": "Ⅲ-3-シ",
+  "quote": "管理システムは、人間と管理 GUI でやり取りする。",
+  "action": "修正",
+  "decision": null
+ }
+]

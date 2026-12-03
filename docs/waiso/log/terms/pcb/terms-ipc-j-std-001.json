@@ -1,0 +1,917 @@
+[
+ {
+  "en": "General",
+  "ja": "一般",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Measurement Units and Applications",
+  "ja": "計量単位とその適用",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Verification of Dimensions",
+  "ja": "寸法の検証",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hardware Defects",
+  "ja": "ハードウェアの欠陥",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Process Indicators",
+  "ja": "プロセス指標",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Nonconformance",
+  "ja": "不適合",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Specialized Technologies",
+  "ja": "特殊な技術",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Magnetic Windings",
+  "ja": "磁気巻線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "High Frequency Applications",
+  "ja": "高周波の用途",
+  "unit": "toc#01"
+ },
+ {
+  "en": "High Voltage",
+  "ja": "高電圧",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Process Control",
+  "ja": "プロセス管理",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Opportunities Determination",
+  "ja": "機会の決定",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Statistical Process Control",
+  "ja": "統計的プロセス管理",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Order of Precedence",
+  "ja": "優先順位",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Appendices",
+  "ja": "附属書",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bubble",
+  "ja": "気泡",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bridging Bubble",
+  "ja": "ブリッジ状の気泡",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Circumferential Solder Separation",
+  "ja": "円周方向のはんだの分離",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Area Void of Solder",
+  "ja": "はんだのない領域",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductor Diameter",
+  "ja": "導体の直径",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wire Diameter",
+  "ja": "電線の直径",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Disposition",
+  "ja": "処置",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Engineering Documentation",
+  "ja": "技術ドキュメンテーション",
+  "unit": "toc#01"
+ },
+ {
+  "en": "FOD (Foreign Object Debris)",
+  "ja": "FOD（異物）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Manufacturer",
+  "ja": "製造業者",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Objective Evidence",
+  "ja": "客観的証拠",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Proficiency",
+  "ja": "技能",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Destination Side",
+  "ja": "はんだの到達側",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Source Side",
+  "ja": "はんだの供給側",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Void",
+  "ja": "はんだボイド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tempered Leads",
+  "ja": "焼き戻ししたリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terminal Wrap Overlap",
+  "ja": "端子への巻付けの重なり",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terminal Wrap Overwrap",
+  "ja": "端子への巻付けの重ね巻き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Requirements Flowdown",
+  "ja": "要件のフローダウン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Personnel Proficiency",
+  "ja": "要員の技能",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Acceptance Requirements",
+  "ja": "受入れの要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Minimum Electrical Clearance (MEC)",
+  "ja": "最小の電気的なクリアランス（MEC）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Inspection Methodology",
+  "ja": "検査の方法論",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Visual Inspection",
+  "ja": "目視検査",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Magnification Aids",
+  "ja": "拡大補助具",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Facilities",
+  "ja": "施設",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Field Assembly Operations",
+  "ja": "現場での組立て作業",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Health and Safety",
+  "ja": "安全衛生",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electrostatic Discharge (ESD)",
+  "ja": "静電気放電（ESD）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Aerospace Industries Association",
+  "ja": "米国航空宇宙工業会",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Equipment",
+  "ja": "装置",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pb-Free",
+  "ja": "鉛フリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Pot",
+  "ja": "はんだ槽",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flux",
+  "ja": "フラックス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Chemical Strippers",
+  "ja": "化学的な剝離剤",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Seal",
+  "ja": "シール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Coating Meniscus",
+  "ja": "コーティングメニスカス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tools",
+  "ja": "工具",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Exemptions",
+  "ja": "免除",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Thermal Shock",
+  "ja": "熱衝撃",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Nonsolderable",
+  "ja": "はんだ付け性のない",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Preprocessing",
+  "ja": "処理前",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Cleanliness",
+  "ja": "清浄度",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lead Deformation",
+  "ja": "リードの変形",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hole Obstruction",
+  "ja": "穴の閉塞",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Metal-Cased",
+  "ja": "金属ケース",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Isolation",
+  "ja": "絶縁",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Contact Areas",
+  "ja": "接触領域",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Preheating",
+  "ja": "予熱",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Drying/Degassing",
+  "ja": "乾燥／脱ガス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Holding Devices and Materials",
+  "ja": "保持具と保持材",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Machine Soldering",
+  "ja": "機械はんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Bath",
+  "ja": "はんだ浴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Intrusive Soldering (Paste-in-Hole)",
+  "ja": "イントルーシブはんだ付け（ペーストインホール）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Connection",
+  "ja": "はんだ接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Anomalies",
+  "ja": "異常",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Heat Shrinkable Soldering Devices",
+  "ja": "熱収縮はんだ付けデバイス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Threaded Fasteners",
+  "ja": "ねじ締結部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fasteners",
+  "ja": "締結部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Torque",
+  "ja": "トルク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wire",
+  "ja": "電線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Insulation",
+  "ja": "絶縁被覆",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Strand",
+  "ja": "素線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stranded Wire",
+  "ja": "より線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tinning",
+  "ja": "予備はんだ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wicking",
+  "ja": "ウィッキング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Build-Up",
+  "ja": "盛り上がり",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Terminals",
+  "ja": "はんだ付け端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bifurcated Terminal",
+  "ja": "二又端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Turret Terminal",
+  "ja": "タレット端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Slotted Terminal",
+  "ja": "スロット端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Shank",
+  "ja": "シャンク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flared Flange",
+  "ja": "フレアフランジ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Service Loops",
+  "ja": "サービスループ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stress Relief",
+  "ja": "ストレスリリーフ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wire Wrap",
+  "ja": "電線の巻付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Insulation Sleeving",
+  "ja": "絶縁スリーブ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductor End Extension",
+  "ja": "導体の端の突き出し",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Terminal Base",
+  "ja": "端子の根元",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Straight Pin Terminals",
+  "ja": "ストレートピン端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "American Wire Gauge (AWG)",
+  "ja": "米国ワイヤーゲージ（AWG）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Side Route",
+  "ja": "サイドルート",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Top and Bottom Route",
+  "ja": "トップルートとボトムルート",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hook Terminals",
+  "ja": "フック端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Pierced or Perforated Terminals",
+  "ja": "ピアス端子又は穴あき端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Cup and Hollow Cylindrical Terminals",
+  "ja": "カップ端子と中空円筒端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductor Placement",
+  "ja": "導体の配置",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wire Routing",
+  "ja": "電線の引き回し",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Staking",
+  "ja": "ステーキング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Unpopulated Land",
+  "ja": "部品のないランド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lap Soldered",
+  "ja": "ラップはんだ付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Castellation",
+  "ja": "キャスタレーション",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Lead Forming",
+  "ja": "リードの成形",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clinching",
+  "ja": "クリンチ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Trimming",
+  "ja": "トリミング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Application",
+  "ja": "はんだの供給",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flat Pack Parallelism",
+  "ja": "フラットパックの平行度",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flattened Leads",
+  "ja": "平たんにしたリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Leaded Component",
+  "ja": "リード付き部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Butt/I Lead",
+  "ja": "バット／I リード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Misaligned Components",
+  "ja": "位置がずれた部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bottom Only Terminations",
+  "ja": "底面だけの端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Rectangular or Square End Chip Components",
+  "ja": "長方形又は正方形の端面を持つチップ部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Side Termination(s)",
+  "ja": "面の端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flat Gull Wing Leads",
+  "ja": "フラットガルウィングリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Modified Through-Hole",
+  "ja": "変更したスルーホール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Charged",
+  "ja": "はんだチャージ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tall Profile Components",
+  "ja": "背の高い部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Inward Formed L-Shaped Ribbon Leads",
+  "ja": "内側に成形した L 字形のリボンリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Ball Grid Array",
+  "ja": "ボールグリッドアレイ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Collapsing Balls",
+  "ja": "潰れるボール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Noncollapsing Balls",
+  "ja": "潰れないボール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bottom Termination Components (BTC)",
+  "ja": "底面端子部品（BTC）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bottom Thermal Pads",
+  "ja": "底面のサーマルパッド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flattened Post Leads",
+  "ja": "平たんにしたポストリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "P-Style Leads",
+  "ja": "P スタイルのリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Vertical Cylindrical Cans",
+  "ja": "縦形の円筒缶",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Wrapped Terminals",
+  "ja": "巻付け端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flat Unformed Leads",
+  "ja": "成形しない平らなリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Center and Lateral Terminations",
+  "ja": "中央の端子と側面の端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flat Leaded Surface Mount Connectors",
+  "ja": "平らなリードの表面実装コネクター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Residue",
+  "ja": "残さ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Qualified Manufacturing Process",
+  "ja": "認定した製造プロセス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Cleaning Designator",
+  "ja": "洗浄の指定記号",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Ionic Process Monitoring",
+  "ja": "イオン性のプロセス監視",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Sampling Plan",
+  "ja": "サンプリング計画",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Control Limits",
+  "ja": "管理限界",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Re-qualification",
+  "ja": "再認定",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Foreign Object Debris (FOD)",
+  "ja": "異物（FOD）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Ultrasonic Cleaning",
+  "ja": "超音波洗浄",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Guidance Documents",
+  "ja": "手引のドキュメント",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Blistering",
+  "ja": "ブリスター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Delamination",
+  "ja": "デラミネーション",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Weave Exposure",
+  "ja": "織り目の露出",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Haloing",
+  "ja": "ハローイング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Measles",
+  "ja": "ミーズリング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Crazing",
+  "ja": "クレージング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Burns",
+  "ja": "焼損",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Edge Contacts",
+  "ja": "エッジ接点",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Warpage",
+  "ja": "ワーページ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Depanelization",
+  "ja": "パネルからの分割",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Encapsulation",
+  "ja": "封止",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Encapsulant",
+  "ja": "封止材",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Touchup",
+  "ja": "タッチアップ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Witness (Torque/Anti-Tampering) Stripe",
+  "ja": "ウィットネス（トルク／改ざん防止）ストライプ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Repair",
+  "ja": "リペア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Acceptability",
+  "ja": "受入れ可能性",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Contaminant",
+  "ja": "汚染物質",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Protrusion",
+  "ja": "突き出し",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Dimensional Criteria",
+  "ja": "寸法の基準",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Solder Depression",
+  "ja": "はんだのくぼみ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Vertical Fill",
+  "ja": "垂直充塡",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Wetting Angles",
+  "ja": "ぬれ角",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Hardware Sequence and Orientation",
+  "ja": "ハードウェアの順序と向き",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Rosin",
+  "ja": "ロジン",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Torque Stripe",
+  "ja": "トルクストライプ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Acceptance Criteria",
+  "ja": "受入れ基準",
+  "unit": "1.1"
+ },
+ {
+  "en": "Rigid Flex Board",
+  "ja": "リジッドフレキシブル基板",
+  "unit": "1.1"
+ },
+ {
+  "en": "Board Type",
+  "ja": "基板のタイプ",
+  "unit": "1.1"
+ },
+ {
+  "en": "Amendment",
+  "ja": "追補",
+  "unit": "1.2"
+ },
+ {
+  "en": "Revision",
+  "ja": "改訂版",
+  "unit": "1.2"
+ },
+ {
+  "en": "Dedicated Service Electronic Products",
+  "ja": "専用サービス電子製品",
+  "unit": "1.3"
+ },
+ {
+  "en": "High Performance/Harsh Environment Electronic Products",
+  "ja": "高性能／過酷な環境の電子製品",
+  "unit": "1.3"
+ },
+ {
+  "en": "Performance-on-Demand",
+  "ja": "オンデマンドの性能",
+  "unit": "1.3"
+ },
+ {
+  "en": "Manufacturability",
+  "ja": "製造容易性",
+  "unit": "1.3"
+ },
+ {
+  "en": "Imperial English equivalent units",
+  "ja": "相当するヤード・ポンド法の単位",
+  "unit": "1.4"
+ },
+ {
+  "en": "Foot-candles",
+  "ja": "フートキャンドル",
+  "unit": "1.4"
+ },
+ {
+  "en": "SI Prefixes",
+  "ja": "SI 接頭語",
+  "unit": "1.4"
+ }
+]

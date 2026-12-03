@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.9 線図"
+---
+
+<!-- id: 3.1.9 | standard: ISO 29845 | kind: terms | words: 19 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 89–91 -->
+
+### 3.1.9
+
+**線図**
+
+システムを構成するオブジェクトの機能と、オブジェクト間の相互関係を、図記号を用いて示す技術ドキュメント。

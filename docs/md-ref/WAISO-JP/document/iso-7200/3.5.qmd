@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7200 3.5 シート"
+---
+
+<!-- id: 3.5 | standard: ISO 7200 | kind: terms | words: 7 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 53–55 -->
+
+### 3.5
+
+**シート**
+
+技術図面のセグメント。

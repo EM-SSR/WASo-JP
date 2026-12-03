@@ -1,0 +1,11 @@
+---
+pagetitle: 'CAx-IF Unicode String 1.0 4.4 連結した表現（記号：\x）'
+---
+
+<!-- id: 4.4 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 54 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 341–343 -->
+
+### 4.4 連結した表現（記号：\x）
+
+複数の文字列を、スーパーストリングにつなぐ。例では、個別の行をそれぞれ別の Unicode 文字列にマッピングし、これらの文字列を、より大きな Unicode 文字列に連結する。\x がない場合は、4 個の Unicode 文字列を、それぞれ個別の文字列として扱う。
+
+DIM\w10XØ.281\u+.006\n-.001\u\x\n DIM\w↧2.25±.03\x\n FCF\w⌖\wØ.025Ⓜ\wA\wB\w\C\x\n TXT\wSIM REQT 1

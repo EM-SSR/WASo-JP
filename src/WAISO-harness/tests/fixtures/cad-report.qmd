@@ -1,0 +1,57 @@
+---
+title: 試験用の解析の報告書
+type: 解析の報告書
+records:
+  qoi: ブラケットの最大の変位
+  geometry: FreeCAD 1.1.4 で作った 3D モデル
+  assumptions: 線形の弾性。接触は扱わない。
+  equations: 静的なつり合いの式と、等方性の線形の弾性の構成則
+  materials: アルミニウム合金 A5052。ヤング率 70.6 GPa
+  boundary_conditions: 穴の面を固定し、上の面に 100 N を与える
+  units: mm、N、MPa
+  mesh: 10 節点の四面体。3 個の格子で細分を検討した
+  solver: CalculiX 2.22。既定の収束の判定基準
+  messages: 警告もエラーもない
+  code_verification: CalculiX の検証の例題を流した
+  validation: 試験片の変位の測定と比べた
+  uncertainty: V&V 20 の式で求めた
+  sensitivity: ヤング率を ±5 % 変えた
+  limitations: 塑性の領域では使えない
+  review: 技術レビューを受けた
+gci:
+  r21: "1.5"
+  r32: "1.3333"
+  phi: ["6.063", "5.972", "5.863"]
+  p: "1.53"
+  gci: "0.022"
+  residuals: ["1.0", "1.0e-4"]
+vv20:
+  S: "10.0"
+  D: "9.5"
+  gci: "0.2"
+  k_h: "2"
+  u_it: "0.01"
+  u_ro: "0.0"
+  u_input: "0.05"
+  u_D: "0.1"
+  k_cov: "2"
+  E: "0.50"
+  u_val: "0.157"
+  delta_model: ["0.19", "0.81"]
+inputs:
+  - name: 荷重
+    value: "100"
+    range: ["0", "200"]
+    unit: N
+quantities:
+  - name: 最大の変位
+    value: "0.42"
+    unit: mm
+steps:
+  "1": 関心のある質問
+  "2": 使用の文脈
+  "3": モデルのリスク
+  "4": 信頼性の証拠
+---
+
+試験用の解析の報告書である。

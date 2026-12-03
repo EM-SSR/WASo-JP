@@ -1,0 +1,159 @@
+{
+ "review": 217,
+ "owner": "和訳-6",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/toc.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.2.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.4.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ユーザー、目標とタスク、資源、及び環境の組合せ。",
+     "rule": "Ⅱ-1",
+     "basis": "最後のつながり部分にのみ「及び」を用い、他は「、」とする。この文では「及び」の前に読点を打っているが、同じ文書の「ハードウェア、ソフトウェア、サービス及び人」は読点を打っていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この規格は、ユーザーとシステムの間のインタラクションの原則であって、一般的な言葉で（すなわち、使用の状況、アプリケーション、環境又は技術から独立して）定式化したものを記述する。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規格は、全ての種類のインタラクティブシステムに適用するが、全ての適用分野に特有の事項（例えば、安全が重要なシステム、共同作業、人工知能のフィーチャー）までは扱わない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 9241-110 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。（標題は「目次」だが、ファイルの見出しは「翻訳の手順」「準備」「翻訳」で、標題と呼応しない。）",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この規格は、ユーザーとインタラクティブシステムの間のインタラクションの設計に関係するインタラクションの原則に焦点を当てる。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 9241-110 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "pagetitle: \"ISO 9241-110 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。（標題は「目次」だが、ファイルの見出しは「翻訳の手順」「準備」「翻訳」で、標題と呼応しない。）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-4"
+   },
+   "reason": "訳文 docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/toc.qmd には、「翻訳の手順」「準備」「翻訳」という見出しはない。本文は ISO 9241-110 の目次の箇条だけで、標題「ISO 9241-110 目次」と呼応している。指摘の箇所は訳文に存在しない。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には指摘が挙げた「翻訳の手順」「準備」「翻訳」という見出しはなく、本文は ISO 9241-110 の目次の箇条だけで標題「ISO 9241-110 目次」と呼応しているため、Ⅲ-2-オ の違反は成り立たない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "pagetitle: \"ISO 9241-110 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "3-1"
+   },
+   "reason": "訳文 docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/toc.qmd の本文は、ISO 9241-110 の目次の箇条（まえがきから参考文献まで）だけで、ほかの見出しはない。標題「ISO 9241-110 目次」は本文の主題と呼応している。1 回目の同じ指摘（1-4）への反論も認められた。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd の本文は ISO 9241-110 の目次の箇条を並べたものだけで、ほかに見出しはなく、標題「ISO 9241-110 目次」は本文の主題と合っているので、Ⅲ-2-オ の「標題と見出しを呼応させる」には反していない。"
+  }
+ ]
+}

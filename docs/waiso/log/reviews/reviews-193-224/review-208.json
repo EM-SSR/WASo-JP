@@ -1,0 +1,244 @@
+{
+ "review": 208,
+ "owner": "和訳-5",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-1.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-2.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-3.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-4.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-5.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-6.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-7.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-8.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-9.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-10.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-11.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/article-3-12.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-1-23/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「提供者」とは、AI システム若しくは汎用目的 AI モデルを開発するか、又はそれらを開発させ、自らの名前若しくは商標で、それらを上市するか AI システムを使用開始する、自然人若しくは法人、公的当局、専門機関又はその他の団体をいう。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「認定代理人」とは、EU の域内に所在するか設立された自然人又は法人で、AI システム又は汎用目的 AI モデルの提供者から書面の委任を受けて受諾し、この規則が定める義務と手続を、それぞれ提供者に代わって履行し実施する者をいう。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "AI システム又は汎用目的 AI モデルを開発するか開発させるものをいう。提供者は、それを自らの名前又は商標で上市するか、AI システムを使用開始する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "AI システム又は汎用目的 AI モデルを開発するか開発させるものをいう。提供者は、それを自らの名前又は商標で上市するか、AI システムを使用開始する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（原文では、自らの名前か商標で上市するか使用開始することが定義の条件である。訳文はこの条件を定義の文から外し、別の文の事実の記述にしたので、開発するだけの者も定義に入る。）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "書面の委任を受けて受諾した者をいう。認定代理人は、この規則が定める義務と手続を、提供者に代わってそれぞれ履行し実施する。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（原文の to perform and carry out … は委任の内容である。訳文は、委任の内容を定義から外して認定代理人の行為の記述にしたので、委任の範囲が義務と手続の履行であるという限定が失われている。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "販促又は販売の資料と表明、及び技術ドキュメンテーション",
+     "rule": "Ⅱ-1",
+     "basis": "・Ａ、Ｂ、Ｃ及びＤ 等しく扱うべき三つ以上の物事を結び付けたり、同時に取り上げたりする。最後のつながり部分にのみ「及び」を用い、他は「、」とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"Regulation (EU) 2024/1689 第 3 条 (1) AI システム\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は AI システムの定義を示すが、ファイルの見出しは「検閲について」「検閲の回」「差戻し」で、標題と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "それを自らの名前又は商標で上市するか、AI システムを使用開始することである",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基-2-(1)-ウ：基となる情報の内容や意味を損なわないようにする。原文の under its own name or trademark は places it on the market と puts the AI system into service の両方に掛かるが、訳文では「自らの名前又は商標で」が「上市する」だけに掛かるように読め、使用開始に名前か商標の条件が付かない意味に変わっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "もう一つは、それを自らの名前又は商標で上市するか、AI システムを使用開始することである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ただし、個人の職業でない活動の中で AI システムを使う場合は除く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "提供者と輸入者のほかに、AI システムを EU の市場で提供する者をいう。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この用途は、提供者が、使用説明書、販促又は販売の資料及び表明並びに技術ドキュメンテーションで与えた情報に示されたものである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "それを自らの名前又は商標で上市するか、AI システムを使用開始することである。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。原文の under its own name or trademark は、places it on the market と puts the AI system into service の両方に掛かる。訳文では「自らの名前又は商標で」が「上市する」だけに掛かると読め、使用開始にも名前か商標の条件が付くという意味が損なわれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Regulation (EU) 2024/1689 の訳文：第 3 条 定義 (1)〜(23)",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。このファイルはユニットのファイルの一覧であるが、標題は「訳文」としか書いておらず、一覧であるという文書の性格を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 3,
+   "finding": {
+    "quote": "pagetitle: \"Regulation (EU) 2024/1689 第 3 条 (1) AI システム\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は AI システムの定義を示すが、ファイルの見出しは「検閲について」「検閲の回」「差戻し」で、標題と呼応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-2"
+   },
+   "reason": "article-3-1.qmd には、「検閲について」「検閲の回」「差戻し」の見出しはない。このファイルは、pagetitle の YAML のヘッダー、ユニットの ID を書いた HTML コメント、第 3 条 (1) の定義の 1 個の箇条だけでできている。見出しを持たないので、標題と見出しが呼応しない箇所はない。標題「第 3 条 (1) AI システム」は、ファイルの内容である AI システムの定義と一致している。",
+   "decision": "認める",
+   "judge_reason": "article-3-1.qmd の中身は pagetitle、ID のコメント、第 3 条 (1) の定義の箇条 1 個だけで、指摘が挙げた「検閲について」「検閲の回」「差戻し」の見出しはないため、Ⅲ-2-オ が求める標題と見出しの呼応に反する箇所はなく、標題「第 3 条 (1) AI システム」も内容と一致している。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "この用途は、提供者が、使用説明書、販促又は販売の資料及び表明並びに技術ドキュメンテーションで与えた情報に示されたものである。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "4-5"
+   },
+   "reason": "並べたのは、情報を示す場所の 3 個（使用説明書、販促又は販売の資料及び表明、技術ドキュメンテーション）で、それぞれ短い名詞句である。原文の第 3 条 (12) は、この 3 個を一つの文に並べた 1 個の箇条で、訳文で入れ子の箇条書にすると原文の形が変わり、検査「形が同じ」（structure.py）が外れとして出す（基-2-(1)-ウ）。3 回目の指摘 3-1（Ⅱ-1）を受けて、「及び」と「並びに」で語の組を示したので、3 個の区切りは読み取れる。Ⅲ-3-ウ の解説は「箇条書を利用するなどして」と書き、ほかの示し方も許す。",
+   "decision": "認める",
+   "judge_reason": "並べたのは短い名詞句の 3 個で、「及び」「並びに」で組の区切りが読み取れ、Ⅲ-3-ウ の解説も「箇条書を利用するなどして」と書いて箇条書以外の示し方を許しており、原文では 1 個の箇条なので入れ子の箇条書にすると形が変わる（基-2-(1)-ウ）ため、反論を認める。"
+  }
+ ]
+}

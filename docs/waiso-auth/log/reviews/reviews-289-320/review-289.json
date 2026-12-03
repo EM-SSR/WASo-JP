@@ -1,0 +1,190 @@
+{
+ "review": 289,
+ "owner": "一般化と質問-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/profiles/docs-management-math/generalization.md",
+  "docs/waiso-auth/profiles/docs-management-math/judgment.md",
+  "docs/waiso-auth/profiles/docs-management-math/operator-gui.md",
+  "docs/waiso-auth/profiles/docs-management-math/questions.md",
+  "docs/waiso-auth/profiles/docs-management-math/README.md",
+  "docs/waiso-auth/profiles/README.md"
+ ],
+ "state": "対応中",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "（仮説。調査は名前を挙げていない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "打上げ準備",
+     "rule": "Ⅰ-2",
+     "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。送り仮名を省く「許容」を当てる複合の語の名詞は186語で、「打上げ」はその中にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LCB は、大文字で始まる語を語の判定から外した。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Command R の LPR は 69 % であった",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2.5 億ドルを超えるプロジェクトの KDP C の値である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "管理 GUI の SAGAT で使う設問",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。operator-gui.md の記号と略語の表は SUS、TLX、SA を挙げるが、SAGAT を挙げていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "定数を 1 個変えるだけで",
+     "rule": "基-2-(2)-ウ",
+     "basis": "「だけ」は範囲を示す用法には使えるが、強調には使わない。この「だけで」は変更が小さいことを強調する用法である。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "大半を 11 個のうち 7 個以上とする値は、仮説である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。「大半」が何の大半かがこのドキュメントに書かれておらず、読み手は文の意味を取れない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "和文の技術ドキュメントで $E(\\delta)$ が誤って数える語の割合は、まだ測っていない。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。$E(\\delta)$ はこのドキュメントでも generalization.md の記号の表でも定義されておらず、依存の辺 $E$ とも紛れる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個のプロファイルの判定の式。次の事項を書く。<br>・メモ書きと成果物を分ける条件<br>・計画の式<br>・出典にしきい値がない量<br>・正しさと美しさ<br>・英語の用語と Language Confusion",
+     "rule": "基-2-(1)-オ",
+     "basis": "文書の目的に照らして必要となる情報の範囲を正確に示す。judgment.md の範囲は六つの対象を挙げ、「ISO 以外の発行元の資料の許諾」の節を持つが、一覧はそれを欠く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "LLMCompiler は、作業の非巡回グラフで、ReAct と比べて費用を最大 6.7 倍減らした",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。「6.7 倍減らした」は量の関係として成り立たず、どれだけ減ったかが正確に伝わらない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "質問 45 は A を推奨する。依頼は操作しやすさを強く求め、80 は既にある研究のシステムより高い基準である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "質問 40 は B を推奨する。依頼の言葉と因子分析の結果に合い、評定は所見として残る。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。中止法で、推奨の理由と帰結の二つの論点をつないでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NUREG-0700 の表 2.4 の、簡単な状態の問合せの最大の応答時間",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| 記号と略語 | 意味 |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このドキュメントで足す記号は、次のとおりである。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "3 個のプロファイルの判定の式。次の事項を書く。<br>・メモ書きと成果物を分ける条件<br>・計画の式<br>・出典にしきい値がない量<br>・正しさと美しさ<br>・英語の用語と Language Confusion",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# profiles のファイルの一覧：3 個のプロファイルの一般化、質問、計画",
+     "rule": "Ⅲ-2-ア",
+     "basis": "鍵となる言葉は、できるだけ具体的なものとし、取り上げる事柄を特定できるようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/profiles/docs-management-math/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/waiso-auth/profiles/docs-management-math/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-19"
+   },
+   "reason": "指摘が引いた文「docs/waiso-auth/profiles/docs-management-math/」は、レビューの対象のファイルのどれにもない。ファイルの中にあるのは、相対パスの「docs-management-math/」だけである。また、このディレクトリーの場所は、メインエージェントの指示で決まっている。指示は、置き場を docs/waiso-auth/profiles/docs-management-math/ とし、形の手本を同じ profiles/ のファイルとした。",
+   "decision": "却下",
+   "judge_reason": "指摘が引いたのは対象のファイルの置き場のパスで、深さは 4 階層あり、G-3 の 2 階層の基準を超えるうえ、反論が根拠にするメインエージェントの指示は、対象のファイルにも参照された資料にも書かれていない。"
+  }
+ ]
+}

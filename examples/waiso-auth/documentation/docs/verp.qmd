@@ -1,0 +1,82 @@
+---
+title: charcount の検証の計画
+type: 計画
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-VERP
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 計画
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、`charcount` と取扱説明書が要求仕様を満たすかの検証を規定する。この計画は、詳細設計レビューに Updated の成熟度で提出する検証の計画の版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-SYRS`（`syrs.qmd`） | charcount の要求仕様 | 検証する要求 R-1〜R-7 |
+| `CHARCOUNT-USRD`（`usrd.qmd`） | charcount の取扱説明書 | 検証する例 |
+| `CHARCOUNT-STYP`（`styp.qmd`） | charcount のドキュメントの書き方の方針 | R-7 の方針 |
+| `CHARCOUNT-VERR`（`verr.qmd`） | charcount の検証の報告 | 検証の結果を記載するドキュメント |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| R | 要求の識別子の接頭辞 |
+| CR、LF | 改行の制御文字。復帰（Carriage Return）と改行（Line Feed） |
+
+# 目的
+
+この計画の目的は、要求 R-1〜R-7 の全てについて、検証の方法と合格の基準を規定することである。
+
+# 活動
+
+| 要求 | 検証の活動 | 合格の基準 |
+|---|---|---|
+| R-1〜R-4 | 試験 `charcount/test_charcount.py` を実行する | 名前の末尾に R-1〜R-4 の番号を有する試験が、全て合格する |
+| R-5 | 取扱説明書の節を、R-1〜R-4 と比較する | 全ての要求の動作に、取扱説明書の節がある |
+| R-6 | 取扱説明書の例のコマンドを、試験で実行する | 例の出力と、試験が比較する出力が一致する |
+| R-7 | 取扱説明書に `waiso_check` を実行し、`waso_review` を受ける | 差戻しの所見がなく、レビューが完了か確認待ちである |
+
+# 日程
+
+全ての活動は、2026-11-30 に行う。結果は、検証の報告 `CHARCOUNT-VERR` に記載する。
+
+# 方法
+
+試験のコマンドは、次のとおりである。このコマンドは、`examples/waiso-auth/documentation/charcount/` で実行する。
+
+```
+python -m unittest -v test_charcount
+```
+
+試験は、`charcount/samples/` のファイルを入力にする。
+
+# 責任
+
+ライターの Docs の例-1 が、全ての活動を担当する。人間は、検証の報告を承認する。
+
+# 資源
+
+検証には、Python 3.12 と管理システムを使用する。
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 入力のファイルの改行が CR と LF の 2 文字であると、文字数が改行ごとに 1 個増える | 試験が入力にするファイルは、LF の改行で作成する。取扱説明書に、CR と LF の計数の方法を記載する |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

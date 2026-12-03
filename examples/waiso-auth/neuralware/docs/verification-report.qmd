@@ -1,0 +1,92 @@
+---
+title: 部品の良否判定モデルの検証の報告
+legal_owner: WASo-JP
+identification_number: PCHK-VERR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Report
+document_status: レビュー中
+maturity: Preliminary
+type: 検証報告、ドキュメント
+domain: NW
+---
+
+# 範囲
+
+この報告は、部品の良否判定モデル（以下、PCHK）の検証の報告（成果物 VERR）である。要求仕様（PCHK-SYRS）の全ての要求の検証の結果と、ソースの静的解析の結果を書く。結論は、次のとおりである。16 個の要求のうち、REQ-8（MCE）だけを満たさない。静的解析と型の検査の指摘はない。この版 A は、CDR に Preliminary の成熟度で出す。SRR には Initial、PDR には Preliminary として、同じ版を出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | REQ-1〜REQ-16 |
+| PCHK-VERP | 部品の良否判定モデルの検証の計画 | 検証の方法 |
+| PCHK-TSTR | 部品の良否判定モデルの試験の報告 | 試験の結果 |
+| PCHK-COV | 部品の良否判定モデルの網羅率の検証の報告 | 網羅率 |
+| PCHK-EVLR | 部品の良否判定モデルの評価の報告書 | 評価の値 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| SARIF | 静的解析の結果の交換の形式（Static Analysis Results Interchange Format） |
+| ONNX | ニューラルネットワークのモデルの交換の形式 |
+| CWE | ソフトウェアの弱点の一覧（Common Weakness Enumeration） |
+| MCE | 区間ごとの校正の誤差の最大値 |
+| UT、IT、VT | 単体試験、結合試験、妥当性確認の試験の記号に付ける接頭辞 |
+| SRR、PDR、CDR | システム要求レビュー、基本設計レビュー、詳細設計レビュー |
+| ISO、IEC | 国際標準化機構、国際電気標準会議 |
+| REQ | システムの要求（requirement）の記号に付ける接頭辞 |
+| PCHK と、SYRS ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 要求の検証の結果
+
+| 要求 | 検証 | 結果 |
+|---|---|---|
+| REQ-1 | IT-1 | 合格。出力の形は N × 1、値は 0〜1 |
+| REQ-2 | IT-3、評価の記録 | 合格。予測は、確率 0.5 以上で 1 |
+| REQ-3 | VT-1 | 合格。0.941 |
+| REQ-4 | VT-1 | 合格。0.911 |
+| REQ-5 | VT-1 | 合格。0.950 |
+| REQ-6 | VT-1 | 合格。0.840 |
+| REQ-7 | VT-2 | 合格。0.0129 |
+| REQ-8 | VT-2 | 不合格。0.3748 で、0.35 を超える |
+| REQ-9 | VT-3 | 合格。0.0586 |
+| REQ-10 | VT-4 | 合格。1.0 |
+| REQ-11 | VT-4 | 合格。59.96 dB |
+| REQ-12 | VT-5 | 合格。178 バイト |
+| REQ-13 | VT-5 | 合格。1,000 回で 60,000（1 回で 60） |
+| REQ-14 | VT-6 | 合格 |
+| REQ-15 | VT-7 | 合格。2.95 秒 |
+| REQ-16 | UT-1、VT-8 | 合格 |
+
+# 静的解析の結果
+
+Software のアダプターは、ソースに次の 3 個の解析を掛け、結果を SARIF に書いた。
+
+| 解析 | ツール | ファイル | 結果 |
+|---|---|---|---|
+| 静的解析 | ruff 0.17.6 | ../src/verification/lint.sarif | 指摘 0 件 |
+| 型の検査 | mypy 2.4.1 | ../src/verification/type.sarif | 指摘 0 件 |
+| 循環的複雑度 | radon 6.0.1 | ../src/verification/complexity.sarif | 84 個の関数とメソッドの最大は 9 |
+
+最初の解析では、ruff が、効いていない noqa の指示を 1 件指摘した。mypy は、学習の設定の型の誤りを 5 件指摘した。設定を dataclass にし、noqa を除いて、解析をやり直した。SARIF の次の 3 個の結果は、どれも CWE の番号を持たない。
+
+- ruff の結果
+- mypy の結果
+- radon の結果
+
+そのため、ISO/IEC 5055 の検査 sw-5055 が数える弱点は 0 件である。ruff の規則は CWE の一部の弱点にも当たるが、その対応は、この報告では確かめていない。
+
+# 結論
+
+16 個の要求のうち、15 個を満たした。REQ-8（MCE）は満たさない。静的解析と型の検査の指摘はない。網羅率は、PCHK-COV のとおり、しきい値を満たす。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR、PDR、CDR に出す | 例-3 |

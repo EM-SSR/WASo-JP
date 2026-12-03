@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.30 テストケース"
+---
+
+<!-- id: 3.2.30 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 33 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 17–21 -->
+
+**3.2.30**
+
+**テストケース**
+
+特定の目的のために作った、テストの入力、実行の条件、期待結果の集合。目的の例は、プログラムの特定のパスを実行することや、指定した要件への適合を検証することである。

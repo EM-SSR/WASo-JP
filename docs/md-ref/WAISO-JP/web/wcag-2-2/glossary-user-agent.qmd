@@ -1,0 +1,13 @@
+---
+pagetitle: "WCAG 2.2 用語集 ユーザーエージェント"
+---
+
+<!-- id: glossary-user-agent | standard: WCAG 2.2 | kind: terms | words: 36 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-2.md 行 151–157 -->
+
+**ユーザーエージェント**
+
+ユーザーのためにウェブコンテンツを取得して提示する、全てのソフトウェア。
+
+**例**
+
+ウェブブラウザー、メディアプレーヤー、プラグイン、ほかのプログラム（支援技術を含む。）で、ウェブコンテンツの取得、描画、インタラクションを助けるもの。

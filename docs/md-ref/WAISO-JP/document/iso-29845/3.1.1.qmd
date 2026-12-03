@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 29845 3.1.1 ドキュメント"
+---
+
+<!-- id: 3.1.1 | standard: ISO 29845 | kind: terms | words: 25 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 48–51 -->
+
+### 3.1.1
+
+**ドキュメント**
+
+一つの単位として管理し、ユーザーとシステムの間でやり取りできる、決まった量と構成を持つ情報。
+
+（出典：ISO 11442:2006 の 3.10）

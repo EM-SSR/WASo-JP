@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.17 翻訳"
+---
+
+<!-- id: 3.17 | standard: ISO/IEC 11581-10 | kind: terms | words: 24 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 288–292 -->
+
+**3.17**
+
+**翻訳**
+
+アイコンの、言語に依存する構成要素の代わりのバージョンで、特定の文化と言語の対象者に合わせたもの。このとき、本質的な内容と弁別性は保つ。

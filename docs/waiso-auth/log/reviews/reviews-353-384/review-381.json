@@ -1,0 +1,63 @@
+{
+ "review": 381,
+ "owner": "語彙の修正 H1〜H5 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/software/languages-rocq.md",
+  "docs/waiso-auth/software/languages-isabelle.md",
+  "docs/waiso-auth/software/languages-smt.md",
+  "docs/waiso-auth/software/languages-sos.md",
+  "docs/waiso-auth/software/languages-lean.md"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/waiso-auth/software/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "reason": "対象のファイルは、docs、waiso-auth、software の 3 階層の深さにあり、基準の 2 階層を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/waiso-auth/software/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "reason": "対象のファイルは、docs、waiso-auth、software の 3 階層の深さにあり、基準の 2 階層を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-1"
+   },
+   "reason": "引いた文字列「docs/waiso-auth/software/」は、対象の 5 本のファイルの本文にありません。これはファイルの保存先のパスです。この作業は、内容を変更せずに語彙と文だけを修正する作業で、ディレクトリーの階層の変更は範囲にありません。",
+   "decision": "認める",
+   "judge_reason": "引いた「docs/waiso-auth/software/」は対象の 5 本のファイルの本文にも、そこで参照された資料にもない保存先のパスなので、本文の記述を根拠にした指摘として成り立たない。"
+  }
+ ]
+}

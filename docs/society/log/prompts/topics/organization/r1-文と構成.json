@@ -1,0 +1,96 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/organization",
+      "quote": "# エージェントの組織と通信",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "対象は、docs/society/prompts/surveyor.md の「スキルの要件」のうち、次の四つの項目である。",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "管理 GUI のように、エージェントのやり取りを仲介する仕組みを通す通信と、エージェントどうしが直接メッセージを送る通信を比べた研究を調べる。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "次の三つが、結果とトークンの消費に与える効果を調べる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "スウォームと「エージェント・ソサエティ」の違いを、先行研究での使われ方を調べて確かめるとある。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "## 調べる問い",
+      "rule": "Ⅲ-2-ウ",
+      "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "やり取りを仲介する仕組みを通す通信と、エージェントどうしが直接メッセージを送る通信を比べると、課題の成功率とトークンの消費はどう違うか。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "全てのメッセージが仲介する仕組みを通る構成では",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "メッセージのログと内容の検査を、どの段階で行っているか。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "階層の深さを変えたとき、また中央でまとめる構成と分散した構成を比べたとき、次の値はどう変わるか。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "メインエージェントに当たるエージェントが自分でも作業する構成と、割り振りと取りまとめに専念する構成を比べると、結果はどう違うか。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "三つの検閲の対象を送る前に検閲し",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/手掛かり",
+      "quote": "## 手掛かり",
+      "rule": "Ⅲ-2-イ",
+      "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+      "severity": "Minor"
+    }
+  ]
+}

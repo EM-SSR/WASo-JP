@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "コンテンツの作り手は、次の方法で助けられる。",
+      "rule": "Ⅱ-5-ア-(ア)",
+      "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "design-guide/objective-3/avoid-double-negatives-or-nested-clauses",
+      "quote": "言葉が分かりやすく、理解しやすければ",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "コンテンツを読み上げるテキスト読み上げである。",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/use-white-spacing",
+      "quote": "余白を使うと、ページの中のナビゲーションを助け、ページを読む助けになる。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+[
+ {
+  "en": "exchange file",
+  "ja": "交換のファイル",
+  "unit": "1"
+ },
+ {
+  "en": "finite element method、FEM",
+  "ja": "有限要素法",
+  "unit": "6.1"
+ },
+ {
+  "en": "false error",
+  "ja": "偽のエラー",
+  "unit": "4.6"
+ },
+ {
+  "en": "computer-aided technologies、CAx",
+  "ja": "コンピューター支援技術",
+  "unit": "4.4"
+ },
+ {
+  "en": "application protocol、AP",
+  "ja": "アプリケーションプロトコル",
+  "unit": "4.5"
+ },
+ {
+  "en": "validation property、VP",
+  "ja": "検証用のプロパティー",
+  "unit": "history"
+ },
+ {
+  "en": "external references",
+  "ja": "外部参照",
+  "unit": "1"
+ },
+ {
+  "en": "face（B-Rep の面）",
+  "ja": "面",
+  "unit": "1"
+ },
+ {
+  "en": "edge（B-Rep の辺）",
+  "ja": "辺",
+  "unit": "1"
+ },
+ {
+  "en": "deviate、deviation",
+  "ja": "ずれる、ずれ",
+  "unit": "1"
+ },
+ {
+  "en": "child instance",
+  "ja": "子のインスタンス",
+  "unit": "2"
+ },
+ {
+  "en": "intermediate node",
+  "ja": "中間のノード",
+  "unit": "2"
+ },
+ {
+  "en": "Composite Structures",
+  "ja": "複合材の構造",
+  "unit": "2"
+ },
+ {
+  "en": "User Defined Attributes",
+  "ja": "ユーザー定義属性",
+  "unit": "2"
+ },
+ {
+  "en": "sender、receiver",
+  "ja": "送り手、受け手",
+  "unit": "4.1"
+ },
+ {
+  "en": "level（検証用のプロパティーを付ける水準）",
+  "ja": "水準",
+  "unit": "4.1"
+ },
+ {
+  "en": "sampling points",
+  "ja": "サンプリング点",
+  "unit": "4.1"
+ },
+ {
+  "en": "reference elements",
+  "ja": "参照要素",
+  "unit": "4.2"
+ },
+ {
+  "en": "uniqueness rule",
+  "ja": "一意性の規則",
+  "unit": "4.5"
+ },
+ {
+  "en": "External Element References、EER",
+  "ja": "外部要素参照",
+  "unit": "4.5"
+ },
+ {
+  "en": "Semantic PMI",
+  "ja": "意味を持つ PMI",
+  "unit": "4.5"
+ },
+ {
+  "en": "business agreement",
+  "ja": "業務上の合意",
+  "unit": "4.5"
+ },
+ {
+  "en": "independent surface",
+  "ja": "独立したサーフェス",
+  "unit": "4.6"
+ },
+ {
+  "en": "class of geometry",
+  "ja": "形状の種類",
+  "unit": "4.6"
+ },
+ {
+  "en": "wetted area",
+  "ja": "ぬれ面積",
+  "unit": "4.7"
+ },
+ {
+  "en": "magic strings",
+  "ja": "決まった文字列",
+  "unit": "4.8"
+ },
+ {
+  "en": "instantiation",
+  "ja": "インスタンス化",
+  "unit": "4.8"
+ },
+ {
+  "en": "independent points",
+  "ja": "独立した点",
+  "unit": "4.10"
+ },
+ {
+  "en": "vertex",
+  "ja": "頂点",
+  "unit": "4.10"
+ },
+ {
+  "en": "space diagonal",
+  "ja": "空間対角線",
+  "unit": "4.11"
+ },
+ {
+  "en": "model size",
+  "ja": "モデルのサイズ",
+  "unit": "4.11"
+ },
+ {
+  "en": "corner point",
+  "ja": "角の点",
+  "unit": "4.11"
+ },
+ {
+  "en": "interoperability testing",
+  "ja": "相互運用性のテスト",
+  "unit": "4.13"
+ },
+ {
+  "en": "threshold",
+  "ja": "しきい値",
+  "unit": "4.13"
+ },
+ {
+  "en": "active region",
+  "ja": "有効な範囲",
+  "unit": "6.1"
+ },
+ {
+  "en": "coverage",
+  "ja": "カバー範囲",
+  "unit": "6.1"
+ },
+ {
+  "en": "chordal deviation tolerance",
+  "ja": "弦高の公差",
+  "unit": "6.1"
+ },
+ {
+  "en": "smooth points",
+  "ja": "滑らかな点",
+  "unit": "6.2"
+ },
+ {
+  "en": "sharp points",
+  "ja": "鋭い点",
+  "unit": "6.2"
+ },
+ {
+  "en": "non-manifold",
+  "ja": "非多様体",
+  "unit": "6.2"
+ },
+ {
+  "en": "false negative",
+  "ja": "偽陰性",
+  "unit": "6.2"
+ },
+ {
+  "en": "incremental exchange",
+  "ja": "増分の交換",
+  "unit": "7"
+ },
+ {
+  "en": "number of children",
+  "ja": "子の数",
+  "unit": "7"
+ },
+ {
+  "en": "notional solids centroid position",
+  "ja": "仮想のソリッドの重心の位置",
+  "unit": "7"
+ },
+ {
+  "en": "leaf node",
+  "ja": "末端のノード",
+  "unit": "7.2"
+ },
+ {
+  "en": "imposed attribute values",
+  "ja": "課す属性の値",
+  "unit": "8"
+ },
+ {
+  "en": "implementation schemas",
+  "ja": "実装スキーマ",
+  "unit": "annex-a"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.2",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.6",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.7",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.8",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.9",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.10",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.11",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.12",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "4.13",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "5",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.1",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.2",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "7",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "7.1",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "7.2",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "8",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "cover",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "history",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の validation は、CAx-IF の validation properties（交換を確かめる値）と、その目的を指す。用語集の validation properties の行の注記のとおり、計算モデルの妥当性確認とは別の概念なので「検証」と訳した"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "この推奨手順",
+  "unit": "history",
+  "exception": true,
+  "reason": "原文の this document に当たった。CAx-IF の推奨手順は規格でないので、指示と CAx-IF PMI 4.1 の訳文に合わせて「この推奨手順」と訳した。用語集の this document の行の「この規格」は訳文に入らない。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "support",
+  "ja": "対応する",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の support は、CAD システムやスキーマが機能に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応する」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応する",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の support は、CAD システムやスキーマが機能に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応する」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応する",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "原文の support は、CAD システムやスキーマが機能に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応する」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応する",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "原文の support は、CAD システムやスキーマが機能に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応する」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応する",
+  "unit": "A.1",
+  "exception": true,
+  "reason": "原文の support は、CAD システムやスキーマが機能に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応する」と訳した"
+ },
+ {
+  "en": "support",
+  "ja": "対応する",
+  "unit": "A.2",
+  "exception": true,
+  "reason": "原文の support は、CAD システムやスキーマが機能に対応することを指し、用語集の support の行の「支援」（品質マネジメントシステムの箇条の見出し）とは概念が違う。「対応する」と訳した"
+ },
+ {
+  "en": "next_assembly_usage_occurrence",
+  "ja": "NEXT_ASSEMBLY_USAGE_OCCURRENCE",
+  "unit": "2",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "next_assembly_usage_occurrence",
+  "ja": "NEXT_ASSEMBLY_USAGE_OCCURRENCE",
+  "unit": "5",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "next_assembly_usage_occurrence",
+  "ja": "NEXT_ASSEMBLY_USAGE_OCCURRENCE",
+  "unit": "7.1",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "next_assembly_usage_occurrence",
+  "ja": "NEXT_ASSEMBLY_USAGE_OCCURRENCE",
+  "unit": "7.2",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "shape_aspect",
+  "ja": "SHAPE_ASPECT",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "shape_aspect",
+  "ja": "SHAPE_ASPECT",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "advanced_face",
+  "ja": "ADVANCED_FACE",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "advanced_face",
+  "ja": "ADVANCED_FACE",
+  "unit": "6.3",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "dimensional_size",
+  "ja": "DIMENSIONAL_SIZE",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "dimensional_location",
+  "ja": "DIMENSIONAL_LOCATION",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "geometric_curve_set",
+  "ja": "GEOMETRIC_CURVE_SET",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "エンティティーの名前（NEXT_ASSEMBLY_USAGE_OCCURRENCE など）に当たった。原文と同じ大文字の英字のまま書いた"
+ },
+ {
+  "en": "voids",
+  "ja": "BREP_WITH_VOIDS",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "エンティティーの名前 BREP_WITH_VOIDS に当たった。エンティティーの名前は英字のまま書いた。本文の void は「ボイド」と訳した"
+ },
+ {
+  "en": "validation properties",
+  "ja": "Validation Properties",
+  "unit": "3",
+  "exception": true,
+  "reason": "ID の文字列 'Geometric and Assembly Validation Properties' に当たった。STEP のファイルに書く文字列なので、英字のまま書いた"
+ },
+ {
+  "en": "assembly validation properties",
+  "ja": "Assembly Validation Properties",
+  "unit": "3",
+  "exception": true,
+  "reason": "ID の文字列 'Geometric and Assembly Validation Properties' に当たった。STEP のファイルに書く文字列なので、英字のまま書いた"
+ },
+ {
+  "en": "description",
+  "ja": "description",
+  "unit": "3",
+  "exception": true,
+  "reason": "エンティティーの属性の名前の description に当たった。属性の名前は英字のまま書いた"
+ },
+ {
+  "en": "description",
+  "ja": "description",
+  "unit": "7.2",
+  "exception": true,
+  "reason": "エンティティーの属性の名前の description に当たった。属性の名前は英字のまま書いた"
+ },
+ {
+  "en": "process",
+  "ja": "処理する",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の動詞 process（部品の形状を処理する、STEP のファイルを後処理する）に当たった。用語集の process の行の「プロセス」（ライフサイクルプロセス）とは概念が違うので、「処理する」「後処理する」と訳した"
+ },
+ {
+  "en": "process",
+  "ja": "処理する",
+  "unit": "7.1",
+  "exception": true,
+  "reason": "原文の動詞 process（部品の形状を処理する、STEP のファイルを後処理する）に当たった。用語集の process の行の「プロセス」（ライフサイクルプロセス）とは概念が違うので、「処理する」「後処理する」と訳した"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "4.1",
+  "exception": true,
+  "reason": "原文の completeness は、データやアセンブリーが欠けていないことを指す。用語集の completeness の行の「完成度」（IPC の規格の文書の完成の程度）とは概念が違うので、「完全さ」と訳した"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "4.8",
+  "exception": true,
+  "reason": "原文の completeness は、データやアセンブリーが欠けていないことを指す。用語集の completeness の行の「完成度」（IPC の規格の文書の完成の程度）とは概念が違うので、「完全さ」と訳した"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "5",
+  "exception": true,
+  "reason": "原文の completeness は、データやアセンブリーが欠けていないことを指す。用語集の completeness の行の「完成度」（IPC の規格の文書の完成の程度）とは概念が違うので、「完全さ」と訳した"
+ },
+ {
+  "en": "attribute",
+  "ja": "attribute",
+  "unit": "4.12",
+  "exception": true,
+  "reason": "Part 21 の例か、STEP のファイルに書く英字の文字列に当たった。英字のまま書いた（'attribute validation property'）"
+ },
+ {
+  "en": "surface area",
+  "ja": "surface area、サーフェスの面積",
+  "unit": "4.12",
+  "exception": true,
+  "reason": "4.12 では Part 21 の例の文字列 'surface area measure' に当たり、英字のまま書いた。4.8 では Independent Surface Area（独立したサーフェスの面積）に当たり、サーフェスの面積と訳した。ソリッドの表面積とは別の値である"
+ },
+ {
+  "en": "surface area",
+  "ja": "surface area、サーフェスの面積",
+  "unit": "4.8",
+  "exception": true,
+  "reason": "4.12 では Part 21 の例の文字列 'surface area measure' に当たり、英字のまま書いた。4.8 では Independent Surface Area（独立したサーフェスの面積）に当たり、サーフェスの面積と訳した。ソリッドの表面積とは別の値である"
+ },
+ {
+  "en": "include",
+  "ja": "含めない",
+  "unit": "4.2",
+  "exception": true,
+  "reason": "原文の否定の命令 Do not include に当たり、「含めない」と訳した。「含む」の否定の形なので、文字列の「含む」は訳文に入らない"
+ },
+ {
+  "en": "document",
+  "ja": "この推奨手順、documents",
+  "unit": "4.3",
+  "exception": true,
+  "reason": "原文の this document か、URL の中の documents に当たった。this document は「この推奨手順」と訳し、URL は英字のまま書いた"
+ },
+ {
+  "en": "document",
+  "ja": "この推奨手順、documents",
+  "unit": "A.1",
+  "exception": true,
+  "reason": "原文の this document か、URL の中の documents に当たった。this document は「この推奨手順」と訳し、URL は英字のまま書いた"
+ },
+ {
+  "en": "document",
+  "ja": "この推奨手順、documents",
+  "unit": "A.2",
+  "exception": true,
+  "reason": "原文の this document か、URL の中の documents に当たった。this document は「この推奨手順」と訳し、URL は英字のまま書いた"
+ },
+ {
+  "en": "document",
+  "ja": "この推奨手順、documents",
+  "unit": "A.3",
+  "exception": true,
+  "reason": "原文の this document か、URL の中の documents に当たった。this document は「この推奨手順」と訳し、URL は英字のまま書いた"
+ },
+ {
+  "en": "document",
+  "ja": "この推奨手順、documents",
+  "unit": "A.4",
+  "exception": true,
+  "reason": "原文の this document か、URL の中の documents に当たった。this document は「この推奨手順」と訳し、URL は英字のまま書いた"
+ },
+ {
+  "en": "document",
+  "ja": "この推奨手順、documents",
+  "unit": "A.5",
+  "exception": true,
+  "reason": "原文の this document か、URL の中の documents に当たった。this document は「この推奨手順」と訳し、URL は英字のまま書いた"
+ },
+ {
+  "en": "centroid",
+  "ja": "centroid",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "Part 21 の例か、STEP のファイルに書く英字の文字列に当たった。英字のまま書いた（'centroid of shape rep #896 - part44_lbrackass'）"
+ },
+ {
+  "en": "volume",
+  "ja": "volume",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "Part 21 の例か、STEP のファイルに書く英字の文字列に当たった。英字のまま書いた（'volume of shape rep #896 – part44_lbrackass'）"
+ },
+ {
+  "en": "diagram",
+  "ja": "図",
+  "unit": "4.4",
+  "exception": true,
+  "reason": "原文の diagram は、STEP のエンティティーのインスタンス図を指す。用語集の diagram の行の線図（回路図や機能図）とは概念が違うので、「図」と訳した"
+ },
+ {
+  "en": "diagram",
+  "ja": "図",
+  "unit": "4.7",
+  "exception": true,
+  "reason": "原文の diagram は、STEP のエンティティーのインスタンス図を指す。用語集の diagram の行の線図（回路図や機能図）とは概念が違うので、「図」と訳した"
+ },
+ {
+  "en": "design",
+  "ja": "design",
+  "unit": "4.5",
+  "exception": true,
+  "reason": "Part 21 の例か、STEP のファイルに書く英字の文字列に当たった。英字のまま書いた（PRODUCT_DEFINITION の 'design'）。6.2 の design intent は「設計意図」と訳した"
+ },
+ {
+  "en": "design",
+  "ja": "design",
+  "unit": "7.1",
+  "exception": true,
+  "reason": "Part 21 の例か、STEP のファイルに書く英字の文字列に当たった。英字のまま書いた（PRODUCT_DEFINITION の 'design'）。6.2 の design intent は「設計意図」と訳した"
+ },
+ {
+  "en": "design",
+  "ja": "design",
+  "unit": "7.2",
+  "exception": true,
+  "reason": "Part 21 の例か、STEP のファイルに書く英字の文字列に当たった。英字のまま書いた（PRODUCT_DEFINITION の 'design'）。6.2 の design intent は「設計意図」と訳した"
+ },
+ {
+  "en": "datum",
+  "ja": "基準",
+  "unit": "4.7",
+  "exception": true,
+  "reason": "原文の invariant datum は、モデルの原点に対して変わらない基準の値を指す。用語集の datum の行の幾何公差のデータムとは概念が違うので、「基準」と訳した"
+ },
+ {
+  "en": "product",
+  "ja": "PRODUCT",
+  "unit": "5",
+  "exception": true,
+  "reason": "エンティティーの名前（PRODUCT、PRODUCT_DEFINITION など）に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "product",
+  "ja": "PRODUCT",
+  "unit": "7.1",
+  "exception": true,
+  "reason": "エンティティーの名前（PRODUCT、PRODUCT_DEFINITION など）に当たった。エンティティーの名前は英字のまま書いた"
+ },
+ {
+  "en": "actual size",
+  "ja": "実際のサイズ",
+  "unit": "7.2",
+  "exception": true,
+  "reason": "原文の the actual size and shape of the notional solid は、仮想のソリッドの実際の大きさを指す。用語集の actual size の行の「当てはめサイズ」（GPS の当てはめ外殻形体のサイズ）とは概念が違うので、「実際のサイズ」と訳した"
+ },
+ {
+  "en": "system",
+  "ja": "座標系",
+  "unit": "7",
+  "exception": true,
+  "reason": "原文の coordinate system に当たった。用語集の coordinate system の行のとおり「座標系」と訳したので、用語集の system の行の「システム」は訳文に入らない"
+ },
+ {
+  "en": "system",
+  "ja": "座標系",
+  "unit": "7.2",
+  "exception": true,
+  "reason": "原文の coordinate system に当たった。用語集の coordinate system の行のとおり「座標系」と訳したので、用語集の system の行の「システム」は訳文に入らない"
+ }
+]

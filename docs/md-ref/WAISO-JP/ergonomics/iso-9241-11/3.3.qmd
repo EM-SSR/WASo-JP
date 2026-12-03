@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 9241-11 3.3 ほかの定義"
+---
+
+<!-- id: 3.3 | standard: ISO 9241-11 | kind: terms | words: 3 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 237–237 -->
+
+### 3.3 ほかの定義

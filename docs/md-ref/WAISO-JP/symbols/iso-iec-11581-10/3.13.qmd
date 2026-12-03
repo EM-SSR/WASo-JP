@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.13 選択表示"
+---
+
+<!-- id: 3.13 | standard: ISO/IEC 11581-10 | kind: terms | words: 29 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 256–262 -->
+
+**3.13**
+
+**選択表示**
+
+選択したアイコンを示す手掛かり。ユーザーは、そのアイコンに後のアクションを適用することがある。
+
+注記 1：ISO/IEC TR 11580:2007 の定義 2.11 を基にした。

@@ -1,0 +1,166 @@
+---
+pagetitle: "CAx-IF PMI 4.1 5.1 寸法と、形体か形状との関連付け（1）"
+---
+
+<!-- id: 5.1#01 | standard: CAx-IF PMI 4.1 | kind: body | words: 1309 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 506–697 -->
+
+### 5.1 寸法と、形体か形状との関連付け
+
+寸法公差は、寸法を適用する先の、形状か位相の項目に付ける。これは、shape_aspect_relationship のエンティティーの下位の型（つまり dimensional_location）か、dimensional_size のエンティティーで行う。公差の種類は、dimensional_location か dimensional_size のエンティティーの「name」の属性に、指定した文字列を入れて識別する。ただし、角度寸法はこの例外で、角度の位置の寸法（angular_location）と角度サイズの寸法（angular_size）のエンティティーで定める。寸法公差の種類と必要な文字列のマッピングを、表 1 と表 3 に示す。
+
+なお、shape_aspect のエンティティー、geometric_item_specific_usage のエンティティーと geometric_representation_item（つまり advanced_face）の組合せは、一意である。ほかの幾何寸法か公差が同じ advanced_face のエンティティーを参照するときは、同じ shape_aspect のエンティティーと geometric_item_specific_usage も使うことが望ましい。この推奨手順の全体を通して、このような関係の全てでこの規則に従うことが望ましい。
+
+注記：AP242 では、shape_aspect、dimensional_location、dimensional_size と shape_aspect_relationship のそれぞれに一意性の規則がある。この規則は、id の属性があるときに、属性の組（id, of_shape）が一意であることを求める。また、id の属性があるときに、上のエンティティーの型を集めたインスタンス全体で、id の属性が一意であることを求める大域の規則もある。id の属性は誘導属性である。つまり、id_attribute のインスタンスを加えて値を入れる。id_attribute は、attribute_value の属性に id の文字列を持ち、identified_item の属性に上のエンティティーの型のどれかを持つ。インスタンスを加えるときは、同じ形状に定めた全ての id についての一意性の規則を守る。
+
+shape_aspect のそれぞれに id_attribute を加える推奨には、幾つかの例外がある。特に目立つ例外は、general_datum_reference とその全ての下位の型である。general_datum_reference の where 規則 WR1、WR2 と WR3 は、shape_aspect から継承した name、description と id の属性が、空か未設定であることを求めるからである。
+
+図 4 は、id_attribute のインスタンス化を示す。
+
+**図 4：一意の ID のインスタンス化**
+
+なお、一つの形体が複数の geometric_representation_item のエンティティーからなるときは、図 5 に示す構造を使うことが望ましい。この概念の使用例は、二つの面で表した円筒の穴である。各面は、円筒の穴の半分を表す。
+
+**図 5：一つの形体を表す複数の幾何要素**
+
+この推奨手順の全体を通して、このような関係の全てでこの規則に従うことが望ましい。この関係には、一部のポストプロセッサーが好む、より望ましい別の方法がある。単一の幾何形体を表す複数の advanced_face のエンティティーを、一つの advanced_face にまとめる方法である。この操作は、プリプロセッサーが、STEP へのエクスポートの前に行う。そうしないと、ポストプロセッサーが、同じ基礎の曲面を持つ隣り合う advanced_face のエンティティーを一つにまとめることがある。
+
+#### 5.1.1 位置の寸法
+
+dimensional_location のエンティティーでは、寸法を適用する項目同士を shape_aspect で定める。これを図 6 に示す。
+
+**図 6：寸法を記入したエンティティーへの結び付け**
+
+なお、これは shape aspect が曖昧でないときだけ適用する。曖昧なときは、箇条 5.1.4 を参照する。
+
+また、位置の寸法を特化した下位の型である「経路を持つ位置の寸法」と「方向を持つ位置の寸法」にも、同じ構造を適用する。前者は、shape_aspect によって、測定がたどる「経路」を与える（図 13 を参照）。後者は、dimensional_location の「Related」と「Relating」の属性に、追加の意味を与える。つまり、測定は、「relating」の shape aspect から「related」の shape aspect の方向に行う。
+
+位置の寸法に当たる寸法は、次のとおりである。
+
+**位置の寸法**
+**dimensional_location.name**
+
+**曲線に沿った距離**
+
+‘curved distance’
+
+**長さの距離**
+
+‘linear distance’
+
+**表 1：位置の寸法の種類（円形の断面がない場合）**
+
+表 1 の値は、寸法を記入するオブジェクトが円形の断面を持たないときに使わなければならない。円形の断面を持つオブジェクトの間の寸法には、表 2 の値を使って、求める位置を区別することが望ましい。この種類の寸法の例を、図 7 に示す。
+
+円形の形体と、辺などの円形でない形体の間に寸法を定める混合の場合は、表 2 の最後の三つの値を適用する。
+
+**図 7：位置の寸法の例（直径がある場合）**
+
+**位置の寸法**
+**dimensional_location.name**
+
+**中心から外側へ**
+
+‘linear distance centre outer’
+
+**中心から内側へ**
+
+‘linear distance centre inner’
+
+**外側から中心へ**
+
+‘linear distance outer centre’
+
+**外側から外側へ**
+
+‘linear distance outer outer’
+
+**外側から内側へ**
+
+‘linear distance outer inner’
+
+**内側から中心へ**
+
+‘linear distance inner centre’
+
+**内側から外側へ**
+
+‘linear distance inner outer’
+
+**内側から内側へ**
+
+‘linear distance inner inner’
+
+**中心から又は中心へ**
+
+‘linear distance centre’
+
+**内側から又は内側へ**
+
+‘linear distance inner’
+
+**外側から又は外側へ**
+
+‘linear distance outer’
+
+**表 2：位置の寸法の種類（円形の断面）**
+
+注記：デフォルトでは、直径を持つオブジェクトの間の位置の寸法は、それぞれの中心点から定める。そのため、値 ‘linear distance’ を使う。
+
+#### 5.1.2 角度の位置の寸法
+
+二つの形体の間の角度寸法を定めるには、dimensional_location の下位の型 angular_location を使うことが望ましい。angular_location には、angle_selection という名前の追加の属性がある。この属性は測る角度を列挙型で定め、有効な値は .EQUAL.、.LARGE. と .SMALL. である。
+
+注記：指定した角度が 180 度以下のときは、解釈はそのままである。指定した角度が 180 度より大きいときは、解釈は優角である。
+
+#### 5.1.3 向きを持つ位置の寸法
+
+dimensional_location をある向きで定めるには、図 10 に示す構造を使うことが望ましい。
+
+axis2_placement_3d のエンティティーの x 軸の方向は、dimensional_location のエンティティーの向きに当たる。この概念は、次に示す二つの寸法を区別するのに役立つ。
+
+**図 8：向きを持つ位置の寸法の例**<br>シアンの寸法は、二つの円筒の形体の外側の間のデフォルトの向きである。一方、緑の寸法は、ユーザーが定めた向きを持つ。推奨するインスタンス化を、図 9 に示す。
+
+**図 9：向きを持つ角度の位置の寸法のインスタンス化**<br>注記：古い実装は、次の図 10 に示すインスタンス化を使っていることがある。
+
+この構造は、エクスポートには推奨しないが、互換性のために、インポートでは対応しなければならないとされている。
+
+**図 10：向きを持つ位置の寸法のインスタンス化**
+
+#### 5.1.4 誘導した形状
+
+前の図（図 6）は、dimension_location の両端をなす表現の項目を、その点にある形状か位相のエンティティーに付ける様子を示す。場合によっては、その位置の表現の項目が、モデルにないことがある（例えば、穴の中心）。この場合は、基準点を与えるために、derived_shape_aspect を作らなければならない。この場合に必要な追加のエンティティーを、図 11 に示す。
+
+**図 11：誘導した shape aspect のインスタンス化**
+
+なお、この図は、元のドキュメントの図からの変更である。元の図は、附属書 1 で見ることが可能である。特定の条件の下では、derived_shape_aspect の特化した下位の型を使うことが望ましい。この条件を、表 3 に示す。ほかの条件の下では、通常の derived_shape_aspect のエンティティーを使うことが望ましい。このエンティティーの「name」の属性には、誘導の種類を表す意味のある文字列を入れることが望ましいが、必須ではない。
+
+**条件**
+
+**使う STEP のエンティティー**
+
+**円すいの頂点**
+apex
+
+**対称な形体の中心**
+centre_of_symmetry
+
+**二つの形体の幾何学的な整列**
+geometric_alignment
+
+**形体に垂直**
+perpendicular_to
+
+**形体の空間的な延長**
+extension
+
+**形体に接する**
+tangent
+
+**形体からの平行なオフセット**
+parallel_offset
+
+**表 3：誘導した形状の種類**
+
+なお、誘導した geometric_representation_item のエンティティーは、constructive_geometry_representation のエンティティーに入れることが望ましい。この概念は、補助形状の推奨手順が扱う。
+
+重要な注記：この概念をよく使う分野の一つは、穴か軸の間の寸法記入と、寸法を記入する面の上の位置の識別である。この場合に使う最も簡単な方法は、二つの cartesian_point のエンティティーを、derived_shape_aspect のエンティティーとして定めることである。この derived_shape_aspect は、cylindrical_surface のエンティティーを参照する advanced_face のエンティティーに関係付ける。寸法で補助形状を参照することは、重要な概念である。この参照は、全ての幾何寸法公差をそれぞれの形体へ確実に関連付けるために欠かせない。

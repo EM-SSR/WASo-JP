@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.6 矢の側／反対側（R）"
+---
+
+<!-- id: 8.6 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 55 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 644–647 -->
+
+### 8.6 矢の側／反対側（R）
+
+反転の指示子を使わないときは、区域 3 が溶接の矢の側を表す。反転の指示子を加えると、区域 2 が矢の側、区域 3 が反対側になる。
+
+WLDNNR\w\w\w⩗ 溶接、旗なし、全周でない、反転する。
+
+WLDNNN\w\w\w⩗ 溶接、旗なし、全周でない、反転しない。

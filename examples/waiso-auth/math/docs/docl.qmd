@@ -1,0 +1,104 @@
+---
+title: 有限和の公式のドキュメントの一覧
+type: 記録、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-DOCL
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-2
+document_type: Document list
+document_status: Baseline
+maturity: Baseline
+---
+
+# 範囲
+
+この一覧は、有限和の公式の例の成果物のドキュメントを列挙する。各ドキュメントについて、次の項目を記載する。
+
+- 識別番号
+- 題名
+- 改訂の記号
+- ドキュメントの種類
+
+この一覧は、CDR に Baseline の成熟度で提出するドキュメントの一覧（成果物 DOCL）の版 A である。各ドキュメントのヘッダーの欄は、SUMS-HDR（hdr.qmd）に記載する。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| math/process.md | Math の工程と成果物の表 | 成果物の記号と成熟度 |
+| software/process.md | Software の工程と成果物の表 | 共通の 11 行と、SRC と SAN の行 |
+| ISO 29845 | Technical product documentation, Document types | document_type の値 |
+| SUMS-HDR | 各ドキュメントのヘッダーの欄の記録（有限和の公式） | ヘッダーの欄の意味 |
+
+math/process.md と software/process.md は、WASo-JP のリポジトリーの docs/waiso-auth/ の下にある。ほかのパスは、examples/waiso-auth/math/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+| JCGM | 計量学のガイドの合同委員会（Joint Committee for Guides in Metrology） |
+| DOCL | 成果物の記号。ドキュメントの一覧を指す（software/process.md の成果物の表） |
+| ほかの成果物の記号 | 表の「記号」の列の値。math/process.md と software/process.md の成果物の表で決定した |
+
+# 一覧を作成した日と対象
+
+| 項目 | 値 |
+|---|---|
+| 作成した日 | 2026-11-30 |
+| 対象の成果物 | 「ドキュメント」の節の 12 個のドキュメント（全て版 A） |
+| 使用したツール | なし。各ドキュメントのヘッダーを参照して記載した |
+
+# ドキュメント
+
+| 記号 | ファイル | 識別番号 | 題名 | 改訂の記号 | ドキュメントの種類 | 成熟度 |
+|---|---|---|---|---|---|---|
+| SYRS | docs/syrs.qmd | SUMS-SYRS | 有限和の公式の要求仕様 | A | Requirement specification | Updated |
+| SDP | docs/sdp.qmd | SUMS-SDP | 有限和の公式の開発の計画 | A | Plan | Updated |
+| REVP | docs/revp.qmd | SUMS-REVP | 有限和の公式のレビューの計画 | A | Plan | Updated |
+| VERP | docs/verp.qmd | SUMS-VERP | 有限和の公式の検証の計画 | A | Plan | Updated |
+| VERR | docs/verr.qmd | SUMS-VERR | 有限和の公式の検証の報告 | A | Report | Preliminary |
+| DOCL | docs/docl.qmd | SUMS-DOCL | 有限和の公式のドキュメントの一覧 | A | Document list | Baseline |
+| HDR | docs/hdr.qmd | SUMS-HDR | 各ドキュメントのヘッダーの欄の記録（有限和の公式） | A | Report | Baseline |
+| FRM | docs/frm.qmd | SUMS-FRM | 有限和の公式の定式化 | A | Technical specification | Baseline |
+| SYM | docs/sym.qmd | SUMS-SYM | 有限和の公式の記号表 | A | Technical specification | Baseline |
+| THM | docs/records/thm.qmd | SUMS-THM | 有限和の公式の定理と証明の対応の記録 | A | Report | Baseline |
+| SAN | docs/records/san-cdr.qmd | SUMS-SAN | 有限和の公式の証明のテスト結果（CDR） | A | Report | Baseline |
+| USRD | docs/usrd.qmd | SUMS-USRD | 有限和の公式の取扱説明書 | A | Technical specification | Preliminary |
+
+SRC、MML、NUM の 3 個の成果物は、ドキュメントでないので、「ドキュメント」の表に追加しない。3 個の成果物の識別番号とファイルは、次の表のとおりである。
+
+| 記号 | 識別番号 | 改訂の記号 | ファイル |
+|---|---|---|---|
+| SRC | SUMS-SRC | A | lean/Sums.lean |
+| MML | SUMS-MML | A | mml/sums.mml |
+| NUM | SUMS-NUM | A | num/sums-cdr.json |
+
+# 除外した成果物
+
+math/process.md の成果物のうち、次の 4 個は作成せず、工程の表で除外にした。
+
+| 記号 | 成果物 | 除外した理由 |
+|---|---|---|
+| ARCH | システムの構造と参照指定の表 | この例は、ハードウェアを有しない。参照指定（IEC 81346 が規定する、システムの構成要素を識別する記号）を付ける物理的な構成要素がない。Lean の宣言の構成は、SUMS-USRD の「宣言の一覧」に記載した |
+| ZSP | Z 仕様 | ISO/IEC 13568 の Z は、システムの状態と操作を記述する言語である。この例の対象は自然数の 3 個の命題で、状態と操作がない。命題の形式の文は、SUMS-SRC の Lean の定理の文である |
+| GRM | 文法 | この例は、形式言語の構文を定義しない。ISO/IEC 14977 の拡張バッカス・ナウア記法（EBNF）で記述する構文がない |
+| UNC | 不確かさの評価 | JCGM 100 は、測定の結果の不確かさを評価する方法である。この例は、測定した量を有しない。SUMS-NUM の入力と値は、全て正確な自然数で、入力の標準不確かさがない |
+
+次の 2 個の成果物は、QR から成熟度を求める。この例の範囲は CDR までなので、未着手のままである。
+
+- ACCP（受入れの計画）
+- MNTP（保守の計画）
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-2 |

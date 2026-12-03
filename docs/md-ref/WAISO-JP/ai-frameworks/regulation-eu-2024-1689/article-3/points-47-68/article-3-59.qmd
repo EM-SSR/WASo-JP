@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (59) インフォームドコンセント"
+---
+
+<!-- id: article-3-59 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 46 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 43–43 -->
+
+- (59) 「インフォームドコンセント」とは、被験者が、特定の実環境の条件でのテストに参加する意思を、自由に、具体的に、明確に、かつ、自発的に表明することをいう。この表明は、参加の判断に関わるテストの全ての面を知らされた後に行う。

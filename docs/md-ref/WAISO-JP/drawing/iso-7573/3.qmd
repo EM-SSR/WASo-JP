@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 7573 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 7573 | kind: terms | words: 16 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 61–63 -->
+
+### 3 用語及び定義
+
+この規格には、次の用語及び定義を適用する。

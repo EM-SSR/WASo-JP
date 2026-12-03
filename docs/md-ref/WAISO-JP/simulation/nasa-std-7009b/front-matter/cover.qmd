@@ -1,0 +1,15 @@
+---
+pagetitle: "NASA-STD-7009B 表紙"
+---
+
+<!-- id: cover | standard: NASA-STD-7009B | kind: cover | words: 24 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 1–7 -->
+
+**NASA チーフエンジニア室**
+
+**NASA の技術規格**
+
+**NASA-STD-7009B 承認：2024-03-05**
+
+**NASA-STD-7009A（変更 1 を含む）を置き換える。計量単位に依存しない。**
+
+**モデルとシミュレーションの規格**

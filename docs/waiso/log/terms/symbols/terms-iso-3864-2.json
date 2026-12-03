@@ -1,0 +1,133 @@
+[
+ {
+  "en": "safety label",
+  "ja": "安全ラベル",
+  "unit": "toc"
+ },
+ {
+  "en": "signal word",
+  "ja": "シグナルワード",
+  "unit": "toc"
+ },
+ {
+  "en": "geometric surround shape",
+  "ja": "周りを囲む幾何学的形状",
+  "unit": "toc"
+ },
+ {
+  "en": "risk assessment",
+  "ja": "リスクアセスメント",
+  "unit": "toc"
+ },
+ {
+  "en": "comprehension testing",
+  "ja": "理解度の試験",
+  "unit": "toc"
+ },
+ {
+  "en": "colour order system",
+  "ja": "カラーオーダーシステム",
+  "unit": "toc"
+ },
+ {
+  "en": "signal colour orange",
+  "ja": "信号色のオレンジ",
+  "unit": "toc"
+ },
+ {
+  "en": "Amendment",
+  "ja": "追補",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "industrial equipment",
+  "ja": "産業用の装置",
+  "unit": "1"
+ },
+ {
+  "en": "chemicals",
+  "ja": "化学品",
+  "unit": "1"
+ },
+ {
+  "en": "dangerous substances and preparations",
+  "ja": "危険な物質と危険な混合物",
+  "unit": "1"
+ },
+ {
+  "en": "ISO Technical Committees",
+  "ja": "ISO の専門委員会",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "hazardous situation",
+  "ja": "危険な状況",
+  "unit": "3.1"
+ },
+ {
+  "en": "minor or moderate injury",
+  "ja": "軽傷又は中程度の傷害",
+  "unit": "3.1"
+ },
+ {
+  "en": "death or serious injury",
+  "ja": "死亡又は重傷",
+  "unit": "3.3"
+ },
+ {
+  "en": "product safety sign",
+  "ja": "製品安全標識",
+  "unit": "3.2"
+ },
+ {
+  "en": "electric shock hazard",
+  "ja": "感電のハザード",
+  "unit": "3.6"
+ },
+ {
+  "en": "crushing hazard",
+  "ja": "押し潰しのハザード",
+  "unit": "3.6"
+ },
+ {
+  "en": "category of risk",
+  "ja": "リスクの区分",
+  "unit": "3.7"
+ },
+ {
+  "en": "safety precautions",
+  "ja": "安全上の予防措置",
+  "unit": "3.9"
+ },
+ {
+  "en": "risk reduction measures",
+  "ja": "リスク低減の方策",
+  "unit": "3.10"
+ },
+ {
+  "en": "probability of occurrence",
+  "ja": "発生確率",
+  "unit": "3.11"
+ }
+]

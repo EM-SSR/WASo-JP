@@ -1,0 +1,34 @@
+[
+ {
+  "en": "engineered systems",
+  "ja": "工学的なシステム",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "companion Guidelines book",
+  "ja": "対になる指針（Guidelines）の本",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "simulation scope classification",
+  "ja": "シミュレーションの適用範囲の分類",
+  "unit": "toc"
+ },
+ {
+  "en": "simulation categories of risk",
+  "ja": "シミュレーションのリスクの区分",
+  "unit": "toc"
+ },
+ {
+  "en": "Professional Simulation Engineer Scheme",
+  "ja": "専門シミュレーション技術者（Professional Simulation Engineer）の制度",
+  "unit": "toc"
+ },
+ {
+  "en": "This document",
+  "ja": "この規格",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ }
+]

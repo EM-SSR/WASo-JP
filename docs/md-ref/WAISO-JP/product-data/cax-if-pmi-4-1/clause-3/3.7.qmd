@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF PMI 4.1 3.7 幾何公差"
+---
+
+<!-- id: 3.7 | standard: CAx-IF PMI 4.1 | kind: body | words: 67 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 391–393 -->
+
+### 3.7 幾何公差
+
+この推奨手順が扱う幾何公差は、次のとおりである。• 傾斜度 • 円周振れ • 真円度（circularity／roundness） • 同軸度／同心度 • 円筒度 • 平面度 • 平行度 • 直角度 • 位置度 • 線の輪郭度 • 面の輪郭度 • 真直度 • 対称度 • 全振れ。
+
+最大実体状態と最小実体状態、形体のサイズに無関係、突出公差域などの公差の修飾子も扱う。

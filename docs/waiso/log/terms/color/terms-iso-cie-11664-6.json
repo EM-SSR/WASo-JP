@@ -1,0 +1,109 @@
+[
+ {
+  "en": "Symbols",
+  "ja": "記号",
+  "unit": "toc"
+ },
+ {
+  "en": "Reference conditions",
+  "ja": "基準条件",
+  "unit": "toc"
+ },
+ {
+  "en": "Calculation method",
+  "ja": "計算方法",
+  "unit": "toc"
+ },
+ {
+  "en": "Parametric factors",
+  "ja": "パラメトリック係数",
+  "unit": "toc"
+ },
+ {
+  "en": "Annex",
+  "ja": "附属書",
+  "unit": "toc"
+ },
+ {
+  "en": "Three-component micro-spaces",
+  "ja": "3 成分の微小空間",
+  "unit": "toc"
+ },
+ {
+  "en": "minor revision",
+  "ja": "小規模な改訂版",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "body text",
+  "ja": "本文",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "editorial changes",
+  "ja": "編集上の変更",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "reflecting or transmitting objects",
+  "ja": "反射物体か透過物体",
+  "unit": "1"
+ },
+ {
+  "en": "primary light sources",
+  "ja": "一次光源",
+  "unit": "1"
+ },
+ {
+  "en": "specularly reflecting",
+  "ja": "正反射",
+  "unit": "1"
+ },
+ {
+  "en": "normalized",
+  "ja": "正規化",
+  "unit": "1"
+ },
+ {
+  "en": "object",
+  "ja": "物体",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の object colour（物体色）か、反射物体と透過物体の object に当たった。用語集の object colour の行の「物体色」と、一般の語の「物体」で訳した"
+ },
+ {
+  "en": "source",
+  "ja": "光源",
+  "unit": "1",
+  "exception": true,
+  "reason": "一次光源（primary light sources）に当たった。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "specification",
+  "ja": "指定",
+  "unit": "1",
+  "exception": true,
+  "reason": "色差を指定する（specification of the colour difference）に当たった。仕様書の意味ではないので「指定」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ }
+]

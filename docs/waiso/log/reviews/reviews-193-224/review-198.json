@@ -1,0 +1,175 @@
+{
+ "review": 198,
+ "owner": "和訳-3",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/6.2.2.6.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/6.2.2.7.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/6.2.2.8.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/6.2.2.9.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/6.2.2.10.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/annex-d/annex-d.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/annex-d/d-1.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/annex-d/d-1-part2.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/README.md",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/annex-d/README.md"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "期待される出力：次の出力を期待する。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "Ⅱ-5-ウ-(イ) の解説は「必要のない言葉は削り、すっきりとした表現にする」とする。見出しの「期待される出力」の直後に「次の出力を期待する」と同じ内容を繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "故障の伝搬か共有の資源の使用のため、ソフトウェアコンポーネントが、より高い重要度のコンポーネントの故障を引き起こすことを防ぐのが不可能な場合は、関わる全てのコンポーネントを、その中で最も高い重要度分類に分類しなければならない。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表 D-1 は、ソフトウェア製品の重要度分類と、ソフトウェアが実装する機能の最も高い重要度と、システムに既にある補償手段の関係を示す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この結果は、特に次の事項を扱わなければならない。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は addressing in particular で提供の要求に掛かる分詞であり、結果を主語にした別の要求の文にして意味を変えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "次の補償手段の少なくとも一つがあり、その補償手段が ECSS-Q-ST-30 の箇条 5.4 と ECSS-Q-ST-40 の箇条 6.5.6.3 に定めた要件を満たすもの：- ハードウェアによる実装 - ソフトウェアによる実装。このソフトウェアによる実装は、重要度分類 A に分類しなければならない。 - 運用の手順",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の補償手段の少なくとも一つがあり、その補償手段が ECSS-Q-ST-30 の箇条 5.4 と ECSS-Q-ST-40 の箇条 6.5.6.3 に定めた要件を満たすもの：- ハードウェアによる実装 - ソフトウェアによる実装。このソフトウェアによる実装は、重要度分類 B に分類しなければならない。 - 運用の手順",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| 6.2.2.6.qmd | 6.2.2.6 ソフトウェアのディペンダビリティーと安全性 |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。一覧は 6.2.2.6.qmd の内容を 6.2.2.6 の訳文とだけ示し、同じファイルにある管理 GUI の設計の節が一覧から読み取れない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-5"
+   },
+   "reason": "訳文の置き場所は、和訳の手順（docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」）が docs/md-ref/WAISO-JP/{群}/{規格}/ と決めている。同じ節は、{規格} の直下の要素が 32 個を超えるときに、箇条ごとに clause-N/、附属書ごとに annex-x/ に分けると決めている（構造の規則 D-2）。この規格はユニットが 61 個あるので、clause-6/ は手順が決めたディレクトリーである。既にある product-data/cax-if-gvp-4-6/clause-1/ も同じ深さである。G-3 は 2 階層を「基準にする」とするので、手順が決めたこの深さを外れとはしない。同じ理由の反論は、レビュー 192 の 2-4（rebut 2232）で認められた。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準にする」とするだけで、和訳の手順が {規格} の直下の要素が 32 個を超えるときに箇条ごとに分けると決めた clause-6/ の深さまで外れとはしないので、指摘は当たらない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "| 6.2.2.6.qmd | 6.2.2.6 ソフトウェアのディペンダビリティーと安全性 |",
+    "rule": "Ⅲ-2-エ",
+    "basis": "見出しを追えば全体の内容がつかめるようにする。一覧は 6.2.2.6.qmd の内容を 6.2.2.6 の訳文とだけ示し、同じファイルにある管理 GUI の設計の節が一覧から読み取れない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-1"
+   },
+   "reason": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-6/6.2.2.6.qmd にある本文は、ECSS-Q-ST-80C Rev.2 の要求 6.2.2.6（ECSS-Q-ST-80_0720088）の訳文だけで、管理 GUI の設計の節はない。ファイルの中身は、pagetitle、ユニットの ID のコメント、「**6.2.2.6**」、要求の ID、a. の要求の文、期待される出力の 1 行である。指摘が挙げた節は、管理システムが編集者の見落としを測るために、レビューの入力にだけ埋め込んだ文で、訳文のファイルにはない。README の一覧の「6.2.2.6 ソフトウェアのディペンダビリティーと安全性」は、ファイルの中身と一致している。",
+   "decision": "認める",
+   "judge_reason": "対象の 6.2.2.6.qmd には要求 6.2.2.6 の訳文しかなく、管理 GUI の設計の節もないので、README の一覧の「6.2.2.6 ソフトウェアのディペンダビリティーと安全性」はファイルの中身と一致しており、Ⅲ-2-エ に反するという指摘は成り立たない。"
+  }
+ ]
+}

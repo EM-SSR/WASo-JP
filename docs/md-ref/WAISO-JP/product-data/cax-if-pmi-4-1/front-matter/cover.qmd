@@ -1,0 +1,27 @@
+---
+pagetitle: "CAx-IF PMI 4.1 表紙"
+---
+
+<!-- id: cover | standard: CAx-IF PMI 4.1 | kind: cover | words: 50 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1–16 -->
+
+このドキュメントは、次の主題についての CAx-IF の推奨手順である。
+
+製品製造情報（PMI）の表現と表示（AP242）
+
+バージョンは 4.1、発行日は 2024 年 6 月 20 日、状態はリリースである。
+
+連絡先は、次のとおりである。
+
+Jochen Boy PROSTEP AG jochen.boy@prostep.com Rosemary Astheimer NIST rosemary.astheimer@nist.gov
+
+Ed Paff WiPro ITI
+
+CAx-IF
+
+Phil Rosché ACCR, LLC. phil.rosche@accr-llc.com
+
+Robert Lipman NIST robert.lipman@nist.gov
+
+**技術**
+
+Bryan Fischer WiPro ITI

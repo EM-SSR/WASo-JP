@@ -1,0 +1,54 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+      "quote": "実行記録で測る誤りの増幅 $A_e^{\\mathrm{trace}}$ は、エージェント間の調整に失敗して増えた計算量である。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/organization/仲介する仕組みを通すやり取り/ログと検査の段階",
+      "quote": "シーンマネージャーは、発言をシーンの仕様で検査する。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/冒頭",
+      "quote": "黒板の構成は、名前で任せる構成より成功率が高い。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/冒頭",
+      "quote": "黒板の構成は、名前で任せる構成より成功率が高い。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/仲介する仕組みを通すやり取り/宛先と、読めるメッセージの範囲",
+      "quote": "宛先にないノードは告知を読み飛ばせる",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/組織と役割/役割を分けた構成と単一のエージェント",
+      "quote": "人の修正 10 対 2.5",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+      "quote": "Finance Agent では、集中の相対の改善が +80.8 % である。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    }
+  ]
+}

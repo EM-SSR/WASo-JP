@@ -1,0 +1,166 @@
+---
+title: 部品の良否判定モデルの開発の計画
+legal_owner: WASo-JP
+identification_number: PCHK-SDP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+type: 開発計画、ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）の開発の計画（成果物 SDP）である。PCHK の要求は、要求仕様（PCHK-SYRS）にある。この計画は、次のことを定める。
+
+- 工程と、各レビューに出す成果物
+- 作らない成果物と、その理由
+- 使う道具
+- 設計の規則
+- 日程、資源、責任、リスク
+
+この版 A は、CDR に Updated の成熟度で出す。この例では、SRR から CDR までの成果物を同じ日にそろえたので、版 A は SRR と PDR の版にも当たる。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| docs/waiso-auth/neuralware/process.md | Neuralware の工程と成果物の表 | 成果物とレビューと成熟度 |
+| .claude/skills/waiso-for-neuralware/SKILL.md | waiso-for-neuralware でニューラルウェアを審査する手順 | 成果物の型と検査 |
+| .claude/skills/waiso-for-software/SKILL.md | waiso-for-software でソフトウェアを審査する手順 | 言語のアダプター |
+| 規則 (EU) 2024/1689 | AI 法 | 附属書 IV と XI の適用 |
+| AISI レッドチーミング手法ガイド | AI セーフティに関するレッドチーミング手法ガイド | 対象の範囲 |
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | 要求 |
+| PCHK-REVP | 部品の良否判定モデルのレビューの計画 | レビューの進め方 |
+| PCHK-VERP | 部品の良否判定モデルの検証の計画 | 検証の方法 |
+
+docs/ と .claude/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/neuralware/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| AISI | AI セーフティ・インスティテュート |
+| LLM | 大規模言語モデル（Large Language Model） |
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| PC | パーソナルコンピューター |
+| SRR、PDR、CDR、QR | システム要求レビュー、基本設計レビュー、詳細設計レビュー、適格性確認レビュー |
+| AI | 人工知能（Artificial Intelligence） |
+| SARIF | 静的解析の結果の交換の形式（Static Analysis Results Interchange Format） |
+| JSON | データを書く形式の名前（JavaScript Object Notation） |
+| npy | NumPy が配列を保存するファイルの形式 |
+| PCHK と、SYRS ほかの英大文字の記号 | システムの記号と、docs/waiso-auth/neuralware/process.md の成果物の表で定めた成果物の記号 |
+
+# 工程と成果物
+
+工程は、ECSS のレビューで区切る。この例は、SRR、PDR、CDR の 3 個のレビューに出す成果物をそろえる。プロジェクトは、管理システムに `waso_organize_plan(root="examples/waiso-auth/neuralware", model="waiso-neuralware")` で登録した。
+
+| 記号 | 成果物 | ファイル | SRR | PDR | CDR |
+|---|---|---|---|---|---|
+| SYRS | 要求仕様 | docs/system-requirements.qmd | Baseline | Updated | Updated |
+| SDP | 開発の計画 | docs/development-plan.qmd | Baseline | Updated | Updated |
+| REVP | レビューの計画 | docs/review-plan.qmd | Baseline | Updated | — |
+| VERP | 検証の計画 | docs/verification-plan.qmd | Preliminary | Baseline | Updated |
+| IRD | インターフェース要求ドキュメント | docs/interface-requirements.qmd | Baseline | — | — |
+| CRIT | 重要度の分類の記録 | src/criticality.qmd | Baseline | Baseline | Baseline |
+| VERR | 検証の報告 | docs/verification-report.qmd | Initial | Preliminary | Preliminary |
+| DOCL | ドキュメントの一覧 | docs/document-list.qmd | Baseline | Baseline | Baseline |
+| HDR | 各ドキュメントのヘッダー | docs/document-headers.qmd | Baseline | Baseline | Baseline |
+| RISK | リスク管理の記述 | docs/risk-management.qmd | Preliminary | Baseline | Updated |
+| IMPA | 影響評価 | docs/impact-assessment.qmd | Preliminary | Baseline | — |
+| ARCH | システムの構造と参照指定の表 | docs/system-structure.qmd | — | Baseline | Updated |
+| SRS | ソフトウェア要求仕様 | docs/software-requirements.qmd | — | Baseline | — |
+| ICD | ソフトウェアのインターフェース管理ドキュメント | docs/interface-control.qmd | — | Baseline | — |
+| SDD | ソフトウェア設計ドキュメント | docs/software-design.qmd | — | Preliminary | Baseline |
+| SVALP | 妥当性確認の計画 | docs/validation-plan.qmd | — | Baseline | Updated |
+| TSTP | 単体と結合の試験計画 | docs/test-plan.qmd | — | Preliminary | Baseline |
+| TRC | トレース行列 | docs/trace-matrix.qmd | — | Baseline | Baseline |
+| KNOW | 獲得した知識の記述 | docs/acquired-knowledge.qmd | — | Baseline | — |
+| DATR | データの記録 | docs/data-record.qmd | — | Baseline | Updated |
+| SRC | ソースコード | src/partcheck/ | — | — | Baseline |
+| SVS | 妥当性確認の仕様 | docs/validation-specification.qmd | — | — | Baseline |
+| TSTR | 試験の報告 | src/verification/test.xml、docs/test-report.qmd | — | — | Baseline |
+| COV | 網羅率の検証の報告 | src/verification/coverage.info、docs/coverage-report.qmd | — | — | Baseline |
+| SAN | 静的解析、型の検査、複雑度の結果 | src/verification/ の 3 個の SARIF | — | — | Baseline |
+| USRD | 取扱説明書 | docs/user-manual.qmd | — | — | Preliminary |
+| MODL | モデル | model/part-check-fp16.onnx | — | — | Baseline |
+| MCRD | モデルカード | docs/model-card.qmd | — | — | Preliminary |
+| EVLR | モデルの評価の報告書 | docs/model-evaluation.qmd | — | — | Baseline |
+| EVLG | 評価の記録 | eval/ の 7 個の JSON | — | — | Baseline |
+
+# 作らない成果物
+
+成果物の表は、次の 2 行に、CDR までの成熟度を求める。この 2 行の成果物は、PCHK に当てはまらない。そこで、ライターは、この 2 行の成果物を作らず、状態を除外にした。
+
+| 記号 | 成果物 | 除外の理由 |
+|---|---|---|
+| TDOC | 技術ドキュメント | AI 法の附属書 IV は、高リスクの AI システムの技術ドキュメントを定める。附属書 XI は、汎用 AI モデルの技術ドキュメントを定める。PCHK は、どちらにも当たらない（PCHK-SYRS の 9.5.15） |
+| REDR | レッドチーミングの報告書 | AISI のレッドチーミング手法ガイドは、LLM を構成要素とする AI システムを対象にする。PCHK は LLM を持たず、測定器の 4 個の値だけを受け取る |
+
+QR から後の成果物（ACCP、MNTP、OPS、CVAL）は、この例の範囲の外である。
+
+# 道具
+
+| 道具 | 版 | 使い方 |
+|---|---|---|
+| Python | 3.12.10 | partcheck の学習と、合成データの生成。標準ライブラリーだけを使う |
+| uv | 0.11.25 | onnx と NumPy を入れた一時の環境を作る |
+| onnx | 1.23.2 | ONNX のモデルの書き出し、検査、参照の実装での実行 |
+| NumPy | 2.5.5 | 配列の計算と npy の書き出し |
+| waiso_for_software.adapters | WASo-JP のハーネス | 試験の結果、網羅率、診断の記録を作る。pytest 9.2.0、coverage.py 7.17.5、ruff 0.17.6、mypy 2.4.1、radon 6.0.1 を使う |
+| waiso_check | WASo-JP の管理システム | 成果物の審査 |
+
+# 設計の規則
+
+1. 学習と評価の量の計算は、標準ライブラリーだけで書く。Software のアダプターは、試験を一時の環境で動かす。その環境には、pytest と coverage.py だけが入るからである。
+2. onnx と NumPy を使うコードは、次の 3 個のファイルに分ける。
+   - onnx_model.py
+   - export.py
+   - evaluate.py
+3. 関数の循環的複雑度は、10 以下にする。
+4. 評価の記録は、作った後に変えない。評価をやり直したときは、新しいファイルに書く。
+5. 合否のしきい値は、評価の前に、モデルの評価の報告書に書く（決定 42）。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | 要求、計画、設計の成果物を書く |
+| 2026-11-25 | 合成データを作り、学習し、モデルを書き出す |
+| 2026-11-25 | しきい値を書き、評価し、試験と網羅率と診断の記録を作る |
+| 2026-11-25 | 成果物を審査し、SRR、PDR、CDR に出す |
+
+# 資源
+
+| 資源 | 中身 |
+|---|---|
+| PC | Windows 11 の PC 1 台。学習は約 3 秒で終わる |
+| 人 | ライターのエージェント 1 体（例-3）。承認する人間 |
+
+# 責任
+
+| 役割 | 責任 |
+|---|---|
+| ライター（例-3） | 成果物を書き、waiso_check で審査し、差戻しの所見を直す |
+| メインエージェント | 規則の承認の後に、全ての成果物を審査し直し、人間に承認を依頼する |
+| 人間 | 規則、重要度の分類、成果物を承認する。評価の報告書に署名する |
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 規則の表が審査の後に変わり、所見が変わる | メインエージェントが、規則の承認の後に審査し直す |
+| 合成データが実際のデータと違う | 合成データであることを、データの記録とモデルカードに書く |
+| しきい値の選び方が粗く、評価で満たさない | しきい値は評価の後に変えない。満たさない結果は、そのまま報告する |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR、PDR、CDR に出す | 例-3 |

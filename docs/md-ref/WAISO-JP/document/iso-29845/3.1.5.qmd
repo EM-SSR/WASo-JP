@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO 29845 3.1.5 製品"
+---
+
+<!-- id: 3.1.5 | standard: ISO 29845 | kind: terms | words: 51 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 68–73 -->
+
+### 3.1.5
+
+**製品**
+
+労働の結果、又は自然若しくは人工のプロセスの結果で、意図したもの又は達成したもの。
+
+（出典：IEC 82045-1:2001）
+
+注記 1：製品は、通常、部品番号、型式名及び名前の一つ以上を持つ。
+
+注記 2：技術システム、建物、プラント又はサービスも、製品と考えることが可能である。

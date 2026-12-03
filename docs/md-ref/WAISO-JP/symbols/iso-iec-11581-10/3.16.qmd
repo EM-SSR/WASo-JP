@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.16 スタイルの表し分け"
+---
+
+<!-- id: 3.16 | standard: ISO/IEC 11581-10 | kind: terms | words: 31 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 282–286 -->
+
+**3.16**
+
+**スタイルの表し分け**
+
+アイコンのグラフィックの許された変更で、全てのテキスト形式でない表現を、特定の設計のスタイル又は特定のシステムの技術へ適合させるもの。このとき、弁別性を含む、知覚の上の本質的な特性は保つ。

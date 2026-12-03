@@ -1,0 +1,164 @@
+{
+ "review": 384,
+ "owner": "語彙の修正 H6 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/math/design-branches.md",
+  "docs/waiso-auth/math/design-branches-tests.md",
+  "docs/waiso-auth/math/design-branches-printers.md",
+  ".work/tarski-mbom/criticality.qmd",
+  ".work/tarski-mbom/README.md"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "関数 approve は、元の行の辞書の欄 statement_sha256、status、approved_by、approved だけを書き換える。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「元の行の辞書の欄」で「の」が 3 回続く。さらに、一文の中で 4 個の欄を並べている（Ⅲ-3-ウ）。",
+     "censor": "N"
+    },
+    {
+     "quote": "Rocq、Isabelle、SMT、SOS の 4 系統の出力の方法を規定する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「SOS の 4 系統の出力の方法」で「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "システムのレベルの解析の結果には、TMB-SYRS の受理の式 $\\alpha(x)$（REQ-12）を使用した。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「システムのレベルの解析の結果」で「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "管理システムのサーバーのプロセスは、waiso_for_math と waiso_for_software を実行する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「管理システムのサーバーのプロセス」で「の」が続く。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 設計：ハーネスの変更 H6 で系統ごとに形式の文を出力する方法",
+     "rule": "WI-51",
+     "basis": "ASD-STE100 9.4（知識）：When you select terminology or wording, always use a consistent style.",
+     "reason": "同じ H6 の設計の文書の標題は「…の設計」（design-branches.md と design-branches-tests.md）である。この標題だけが「設計：…」の形で、表現がそろっていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "証明書の JSON は、次の 3 個のキーを有する。hypotheses と target の多項式は、SymPy の式の文字列で記載する。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "reason": "「次の 3 個のキー」が指す箇条書との間に、多項式の記載の形式を述べる別の文が入っている。そのため、「次の」と箇条書が離れている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "REQ-13 で、THM の行は枝と 1 対 1 で対応する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "reason": "「REQ-13 で」が述語とどう関係するかが文から分からない。REQ-13 が対応を求めるのか、REQ-13 の結果として対応するのかを読み取れない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-Auth の決定 45（[decisions/design-software-neuralware.md](../../docs/waiso-auth/decisions/design-software-neuralware.md)）で、案はサブエージェントが作成し、人間が承認する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "reason": "「決定 45 で」と述語の関係がはっきりしない。また、一つの文の中で主語が「サブエージェント」から「人間」に変わっている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "システム全体の解析の結果として、TMB-SYRS の受理の式 $\\alpha(x)$（REQ-12）を使用した。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "reason": "「解析の結果として」の係り方が二通りに読める。受理の式をシステム全体の解析の結果とみなして使用したのか、解析の結果を得る手段として式を使用したのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "criticality.qmd | 重要度を分類した記録の案。",
+     "rule": "WI-51（ASD-STE100 9.4、水準：知識）",
+     "basis": "When you select terminology or wording, always use a consistent style.",
+     "reason": "README.md では「重要度を分類した記録」と呼んでいるが、criticality.qmd の標題と type は「重要度の分類の記録」で、同じ成果物の呼び名がそろっていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

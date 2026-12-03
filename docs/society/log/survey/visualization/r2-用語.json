@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "XES のトレースは、一つのケースのイベントをまとめる。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "支援エージェントの透明性を3段階で比べた。透明性を上げると成績、信頼、使いやすさが上がった。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "ノードリンク図と行列、7 種類の課題 | 20 頂点を超えると、経路の探索を除く多くの課題で行列が良い",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "OpenTelemetry の生成 AI の規約（Development）",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    }
+  ]
+}

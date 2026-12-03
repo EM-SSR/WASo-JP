@@ -1,0 +1,5 @@
+{"build": 0, "spec": "D:\\work\\WASo-JP\\examples\\waiso-auth\\math\\lean\\comparator.json"}
+'Sums.sum_odd' depends on axioms: [propext, Quot.sound]
+'Sums.two_mul_sum_succ' depends on axioms: [propext, Quot.sound]
+'Sums.mul_succ_mod_two' depends on axioms: [propext, Quot.sound]
+

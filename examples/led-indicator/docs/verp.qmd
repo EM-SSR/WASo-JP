@@ -1,0 +1,145 @@
+---
+title: LED の表示灯の検証の計画
+legal_owner: WASo-JP
+identification_number: LED-IND-VERP
+revision_index: C
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-3
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の要求（LED-IND-SYRS の REQ-1〜REQ-12）を、どの方法で、いつ検証するかを定める。また、成果物にかける検査を定める。このドキュメントは、CDR に Updated の成熟度で出す検証の計画（成果物 VERP）の版 C である。版 A は SRR に Preliminary の成熟度で、版 B は PDR に Baseline の成熟度で出した。各要求の検証の方法は、版 B で固定した。版 C では、CDR で作った製造のデータ（LED-IND-FAB）を、検証の道具と時期に反映した。前の版からの変更は、「変更の履歴」の節にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SYRS | LED の表示灯の要求仕様 | 検証する要求と、合否を決める値 |
+| LED-IND-CR | 変更の要求の記録（LED の表示灯） | 変更の要求 CR-11 |
+| LED-IND-SDP | LED の表示灯の開発の計画 | 工程と日程 |
+| LED-IND-VERR | LED の表示灯の検証の報告 | 検証の結果を書く先 |
+| src/WAISO-harness/waiso/checks/README.md | WAISO の検査の一覧 | waiso_check の検査の名前と対象 |
+| docs/waiso/rules/document-items.md | document の規則（項目） | ドキュメントの規則 |
+| docs/waiso/rules/document-requirements.md | document の規則（要求仕様） | 要求仕様の規則 |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | 回路図とネットリストの規則 |
+| docs/waiso/rules/pcb.md | pcb の規則 | 基板の規則 |
+| LED-IND-BOM | LED の表示灯の部品表 | 部品の型番とデータシート |
+| LED-IND-FAB | 製造の指示と書き出しの計画（LED の表示灯） | 製造の指示の板厚と、書き出しの後に確かめること |
+| LED-IND-ERC | ERC と DRC の結果の記録（LED の表示灯） | ERC と DRC の結果を書く先 |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/led-indicator/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface）。管理 GUI は、WAISO の管理システムの画面を指す |
+| GND | 接地（ground） |
+| WAISO | 電子回路を規格に沿って設計するハーネス（エージェントに作業の手順と道具を与える仕組み）の名前（docs/waiso/README.md） |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| REQ | 要求（requirement）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| AS | 前提（assumption）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| RV | このドキュメント（検証の計画）のリスク（risk）の記号に付ける接頭辞 |
+| CR | 変更の要求（change request）の記号に付ける接頭辞。変更の要求の記録（LED-IND-CR）で定めた |
+| SYRS、SDP、VERP、VERR、BOM、PCB、FAB | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 検証の方法
+
+方法は、次の三つを使う。
+
+| 記号 | 方法 | 中身 |
+|---|---|---|
+| I | 検査 | 成果物、データシート、基板を見て、値や形を確かめる。プログラムの検査も含む |
+| A | 解析 | 式や計算で、値が要求の範囲に入るかを確かめる |
+| T | 試験 | 試作した基板に電圧を加え、測って確かめる |
+
+試験（T）は、試作した基板を使うので、CDR の後に行う。試作と試験は、このケーススタディーの範囲の外である。CDR までは、試験の手順だけを決める。
+
+# 要求ごとの検証
+
+| 要求 | 方法 | 検証すること | 使う検査と道具 | 時期 |
+|---|---|---|---|---|
+| REQ-1 | T | 4.75 V と 5.25 V を XD1 に加え、PF1 が光る | 直流の電源 | CDR の後 |
+| REQ-2 | I | PF1 のデータシートの主波長が 520 nm 以上 575 nm 以下 | 部品表とデータシート | PDR |
+| REQ-3 | I | 基板の設計データで、XD1 の横に「+」と「−」の文字がある | KiCad 9 の基板の設計データ | PDR（基板の案）、CDR |
+| REQ-3 | I | 試作した基板で、XD1 の横に「+」と「−」の文字がある | 試作した基板 | CDR の後 |
+| REQ-4 | A | 要求仕様の式の値が、7.5 mA 以上 12.0 mA 以下 | 要求仕様の式と、PF1 と RA1 のデータシート | SRR、PDR |
+| REQ-4 | T | 4.75 V と 5.25 V で測った順電流が、7.5 mA 以上 12.0 mA 以下 | 直流の電源と電流計 | CDR の後 |
+| REQ-5 | A | 5.25 V のときの入力の電流が 12.0 mA 以下 | 要求仕様の式 | SRR、PDR |
+| REQ-5 | T | 5.25 V で測った入力の電流が 12.0 mA 以下 | 直流の電源と電流計 | CDR の後 |
+| REQ-6 | I | XD1 のピンの間隔が 2.54 mm | 部品表とデータシート | PDR |
+| REQ-7 | I | XD1 の 1 番のピンが正の側のネット、2 番のピンが GND のネットにつながる | 回路図とネットリスト、ERC | PDR、CDR |
+| REQ-8 | A | RA1 の消費電力が定格電力の 50 % 以下 | 要求仕様の式と、RA1 のデータシート | SRR、PDR |
+| REQ-9 | I | 基板の設計データで、XD1、RA1、PF1 の横に参照指定の文字がある | KiCad 9 の基板の設計データ | PDR（基板の案）、CDR |
+| REQ-9 | I | 試作した基板で、XD1、RA1、PF1 の横に参照指定の文字がある | 試作した基板 | CDR の後 |
+| REQ-10 | I | 基板の外形が縦 15.0 mm 以下、横 20.0 mm 以下 | KiCad 9 の基板の設計データ、DRC | PDR（基板の案）、CDR |
+| REQ-11 | I | 製造の指示に書いた基板の厚さが 1.6 mm | 製造のデータ（LED-IND-FAB）の製造の指示と、KiCad 9 の基板の設定の板厚 | CDR |
+| REQ-12 | A | 0 °C と 40 °C のときの順電流が、7.5 mA 以上 12.0 mA 以下 | 要求仕様の式と、前提 AS-3 の温度係数 | SRR、PDR |
+| REQ-12 | T | 0 °C と 40 °C で、4.75 V と 5.25 V を加えて測った順電流が、7.5 mA 以上 12.0 mA 以下 | 直流の電源、電流計、恒温槽 | CDR の後 |
+
+# 成果物にかける検査
+
+| 検査 | 対象 | 道具 | 時期 |
+|---|---|---|---|
+| titleblock、doctype | 各 qmd の YAML のヘッダー | waiso_check（target「ドキュメント」） | SRR、PDR、CDR |
+| requirement | docs/syrs.qmd の要求の行 | waiso_check（target「要求仕様」） | SRR、PDR、CDR |
+| erc | KiCad 9 の回路図 | waiso_check（target「回路図」）、kicad-cli | PDR、CDR |
+| refdes | ネットリスト。参照指定が IEC 81346-2 のクラスのコードに合うか（開発の計画の「設計の規則」） | waiso_check（target「ネットリスト」） | PDR、CDR |
+| drc、conductor | 基板の設計データと、ネットクラスの表 | waiso_check（target「基板」）、kicad-cli | PDR（基板の案）、CDR |
+| lint | 全ての qmd と README.md | python tools/check/lint.py | SRR、PDR、CDR |
+| 書き出した製造のデータ | fab/ のファイル。単位、電気試験のネットリスト、識別番号と改訂の記号、部品表との一致（LED-IND-FAB の「書き出しの後に確かめること」） | テキストエディター、KiCad 9 のガーバーのビューアー | CDR の後 |
+
+waiso_check は、人間が管理 GUI で承認した規則だけを使う。承認した規則がないときは、検査をかけた日と、規則がなかったことを検証の報告に書く。部品表（target「部品表」）と製造データ（target「製造データ」）には、承認した規則のうちプログラムで判定するもの（規則の表の「範囲」の列が S の規則）がない。部品表と製造データは、レビューで確かめる。
+
+ERC と DRC の結果は、レビューごとに、ERC と DRC の結果の記録（成果物 ERC）の新しい版に書く。PDR の記録は docs/erc-pdr.qmd、CDR の記録は docs/erc-cdr.qmd である。
+
+# 日程
+
+| 時期 | 検証すること |
+|---|---|
+| SRR（2026-11-24） | 解析（REQ-4、REQ-5、REQ-8、REQ-12）。ドキュメントと要求仕様の検査 |
+| PDR（2026-12-01） | データシートでの検査（REQ-2、REQ-6）。解析を、選んだ部品の値でやり直す。回路図とネットリストの検査（REQ-7）。基板の案の検査（REQ-3、REQ-9、REQ-10）。ERC と DRC |
+| CDR（2026-12-08） | 基板の設計データの検査（REQ-3、REQ-9、REQ-10）。製造のデータの検査（REQ-11）。ERC と DRC |
+| CDR の後 | 書き出した製造のデータの検査。試作した基板の検査（REQ-3、REQ-9）と試験（REQ-1、REQ-4、REQ-5、REQ-12） |
+
+括弧の中の日は、開発の計画（LED-IND-SDP）の版 A で決めた予定の日である。SRR と PDR は、予定より早い 2026-11-21 に通った。CDR の成果物も、2026-11-21 に出した。
+
+# 資源
+
+| 資源 | 内容 |
+|---|---|
+| 道具 | WAISO（waiso_check）、KiCad 9（kicad-cli と pcbnew）、lint.py |
+| 測定器 | 直流の電源、電流計、恒温槽。CDR の後の試験で使う。機種は CDR の後に決める |
+
+# 責任
+
+検証して、結果を検証の報告に書くのは、ライターである。検証の結果を読み、成果物を承認するのは、メインエージェントである。
+
+# リスク
+
+| 記号 | リスク | 影響 | 対策 |
+|---|---|---|---|
+| RV-1 | 成果物の種類（waiso_check の target）によっては、承認された規則がなく、waiso_check がその成果物を検査しない | 規則の違反を見逃す | 検証の報告に規則の数を書き、レビューで補う |
+| RV-2 | PDR で選ぶ部品のデータシートに、主波長や温度係数が書かれていない | REQ-2 と REQ-12 を検査や解析で確かめられない | 値が書かれた部品を選ぶ。選べないときは、CDR の後の試験に回す。PDR で、RV-2 のリスクが起きた。PF1 のデータシートには、順電圧の温度係数がない。そのため、REQ-12 に試験を足した。主波長は、標準の値だけがある |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。SRR に出す | 事例-1 |
+| B | 2026-11-21 | PDR に出し、検証の方法を固定する。LED の参照指定を PG1 から PF1 に変えた（メインエージェントの決定）。REQ-4 と REQ-12 の値を要求仕様の版 B に合わせた。REQ-12 に試験を足した。基板の案の検査と DRC を PDR に足した | 事例-2 |
+| C | 2026-11-21 | CDR に出す。REQ-11 の検査の道具を、製造の指示（LED-IND-FAB）と基板の設定にした。書き出した製造のデータの検査を、CDR の後に足した。CDR の ERC と DRC の記録の場所を足した。変更の要求は、変更の要求の記録（LED-IND-CR）の CR-11 である | 事例-3 |

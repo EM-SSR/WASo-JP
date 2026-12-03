@@ -1,0 +1,1871 @@
+[
+ {
+  "en": "Assessing the Credibility of Computational Modeling and Simulation in Medical Device Submissions",
+  "ja": "医療機器の申請における計算によるモデル化とシミュレーションの信頼性の評価",
+  "unit": "cover"
+ },
+ {
+  "en": "Guidance for Industry and Food and Drug Administration Staff",
+  "ja": "産業界と食品医薬品局の職員向けのガイダンス",
+  "unit": "cover"
+ },
+ {
+  "en": "Food and Drug Administration",
+  "ja": "食品医薬品局",
+  "unit": "cover"
+ },
+ {
+  "en": "U.S. Department of Health and Human Services",
+  "ja": "米国保健福祉省",
+  "unit": "cover"
+ },
+ {
+  "en": "Center for Devices and Radiological Health",
+  "ja": "医療機器・放射線保健センター",
+  "unit": "cover"
+ },
+ {
+  "en": "Office of Science and Engineering Laboratories",
+  "ja": "科学・工学研究所室",
+  "unit": "cover"
+ },
+ {
+  "en": "Document issued on",
+  "ja": "ドキュメントの発行日",
+  "unit": "cover"
+ },
+ {
+  "en": "Public Comment",
+  "ja": "パブリックコメント",
+  "unit": "preface"
+ },
+ {
+  "en": "Dockets Management Staff",
+  "ja": "ドケット管理スタッフ",
+  "unit": "preface"
+ },
+ {
+  "en": "docket number",
+  "ja": "ドケット番号",
+  "unit": "preface"
+ },
+ {
+  "en": "Additional Copies",
+  "ja": "追加の写し",
+  "unit": "preface"
+ },
+ {
+  "en": "document number",
+  "ja": "ドキュメント番号",
+  "unit": "preface"
+ },
+ {
+  "en": "Table of Contents",
+  "ja": "目次",
+  "unit": "toc"
+ },
+ {
+  "en": "Background",
+  "ja": "背景",
+  "unit": "toc"
+ },
+ {
+  "en": "Definitions",
+  "ja": "定義",
+  "unit": "toc"
+ },
+ {
+  "en": "Generalized Framework",
+  "ja": "一般化したフレームワーク",
+  "unit": "toc"
+ },
+ {
+  "en": "Key Concepts",
+  "ja": "主要な概念",
+  "unit": "toc"
+ },
+ {
+  "en": "Preliminary steps",
+  "ja": "準備のステップ",
+  "unit": "toc"
+ },
+ {
+  "en": "Code verification results",
+  "ja": "コードの検証の結果",
+  "unit": "toc"
+ },
+ {
+  "en": "Model calibration evidence",
+  "ja": "モデルのキャリブレーションの証拠",
+  "unit": "toc"
+ },
+ {
+  "en": "Bench test validation results",
+  "ja": "ベンチ試験の妥当性確認の結果",
+  "unit": "toc"
+ },
+ {
+  "en": "In vivo validation results",
+  "ja": "in vivo の妥当性確認の結果",
+  "unit": "toc"
+ },
+ {
+  "en": "Population-based validation results",
+  "ja": "母集団に基づく妥当性確認の結果",
+  "unit": "toc"
+ },
+ {
+  "en": "Emergent model behavior",
+  "ja": "モデルの創発的な振る舞い",
+  "unit": "toc"
+ },
+ {
+  "en": "credibility evidence category",
+  "ja": "信頼性の証拠のカテゴリー",
+  "unit": "toc"
+ },
+ {
+  "en": "Considerations",
+  "ja": "考慮事項",
+  "unit": "toc"
+ },
+ {
+  "en": "Reporting Recommendations",
+  "ja": "報告するための推奨",
+  "unit": "toc"
+ },
+ {
+  "en": "FDA or Agency",
+  "ja": "FDA 又は当局",
+  "unit": "I"
+ },
+ {
+  "en": "title page",
+  "ja": "タイトルページ",
+  "unit": "I"
+ },
+ {
+  "en": "guidance document",
+  "ja": "ガイダンスドキュメント",
+  "unit": "I"
+ },
+ {
+  "en": "premarket submissions",
+  "ja": "市販前の申請",
+  "unit": "I"
+ },
+ {
+  "en": "Premarket Approval (PMA) Applications",
+  "ja": "市販前承認（PMA）の申請",
+  "unit": "I"
+ },
+ {
+  "en": "Humanitarian Device Exemption (HDE) Applications",
+  "ja": "人道的機器適用免除（HDE）の申請",
+  "unit": "I"
+ },
+ {
+  "en": "Investigational Device Exemption (IDE) Applications",
+  "ja": "治験機器の適用免除（IDE）の申請",
+  "unit": "I"
+ },
+ {
+  "en": "Premarket Notifications (510(k)s)",
+  "ja": "市販前通知（510(k)）",
+  "unit": "I"
+ },
+ {
+  "en": "De Novo classification requests",
+  "ja": "De Novo 分類の申請",
+  "unit": "I"
+ },
+ {
+  "en": "Medical Device Development Tools (MDDTs)",
+  "ja": "医療機器開発ツール（MDDT）",
+  "unit": "I"
+ },
+ {
+  "en": "qualification",
+  "ja": "認定",
+  "unit": "I"
+ },
+ {
+  "en": "predictive capability",
+  "ja": "予測能力",
+  "unit": "I"
+ },
+ {
+  "en": "regulatory submissions",
+  "ja": "規制上の申請",
+  "unit": "I"
+ },
+ {
+  "en": "risk-informed framework",
+  "ja": "リスクを踏まえたフレームワーク",
+  "unit": "I"
+ },
+ {
+  "en": "first principles-based",
+  "ja": "第一原理に基づく",
+  "unit": "I"
+ },
+ {
+  "en": "physics-based",
+  "ja": "物理に基づく",
+  "unit": "I"
+ },
+ {
+  "en": "mechanistic",
+  "ja": "機構論的",
+  "unit": "I"
+ },
+ {
+  "en": "data-driven",
+  "ja": "データ駆動",
+  "unit": "I"
+ },
+ {
+  "en": "machine learning",
+  "ja": "機械学習",
+  "unit": "I"
+ },
+ {
+  "en": "artificial intelligence",
+  "ja": "人工知能",
+  "unit": "I"
+ },
+ {
+  "en": "FDA-recognized consensus standard",
+  "ja": "FDA が認知した合意規格",
+  "unit": "I"
+ },
+ {
+  "en": "FDA Recognized Consensus Standards Database",
+  "ja": "FDA が認知した合意規格のデータベース",
+  "unit": "I"
+ },
+ {
+  "en": "medical device manufacturers",
+  "ja": "医療機器の製造業者",
+  "unit": "I"
+ },
+ {
+  "en": "in silico methods",
+  "ja": "in silico の方法",
+  "unit": "II"
+ },
+ {
+  "en": "adverse events",
+  "ja": "有害事象",
+  "unit": "II"
+ },
+ {
+  "en": "in silico device testing",
+  "ja": "in silico の機器の試験",
+  "unit": "II"
+ },
+ {
+  "en": "implantable stent",
+  "ja": "植込み型のステント",
+  "unit": "II"
+ },
+ {
+  "en": "physiological closed loop control device",
+  "ja": "生理学的な閉ループ制御の機器",
+  "unit": "II"
+ },
+ {
+  "en": "hardware-in-the-loop testing",
+  "ja": "hardware-in-the-loop の試験",
+  "unit": "II"
+ },
+ {
+  "en": "device software functions",
+  "ja": "機器のソフトウェア機能",
+  "unit": "II"
+ },
+ {
+  "en": "fractional flow reserve",
+  "ja": "冠血流予備量比",
+  "unit": "II"
+ },
+ {
+  "en": "clinical biomarkers",
+  "ja": "臨床のバイオマーカー",
+  "unit": "II"
+ },
+ {
+  "en": "preoperative planning",
+  "ja": "術前計画",
+  "unit": "II"
+ },
+ {
+  "en": "in silico clinical trials",
+  "ja": "in silico の臨床試験",
+  "unit": "II"
+ },
+ {
+  "en": "virtual cohort",
+  "ja": "仮想コホート",
+  "unit": "II"
+ },
+ {
+  "en": "inclusion-exclusion criteria",
+  "ja": "選択・除外の基準",
+  "unit": "II"
+ },
+ {
+  "en": "non-clinical assessment model (NAM)",
+  "ja": "非臨床の評価モデル（NAM）",
+  "unit": "II"
+ },
+ {
+  "en": "Medical Device Development Tools (MDDT) Program",
+  "ja": "医療機器開発ツール（MDDT）プログラム",
+  "unit": "II"
+ },
+ {
+  "en": "applicability analysis",
+  "ja": "適用性の解析",
+  "unit": "II"
+ },
+ {
+  "en": "traditional validation evidence",
+  "ja": "従来の妥当性確認の証拠",
+  "unit": "II"
+ },
+ {
+  "en": "patient-specific",
+  "ja": "患者固有",
+  "unit": "II"
+ },
+ {
+  "en": "American Society of Mechanical Engineers",
+  "ja": "米国機械学会",
+  "unit": "II"
+ },
+ {
+  "en": "Federal Food, Drug, and Cosmetic Act",
+  "ja": "連邦食品・医薬品・化粧品法",
+  "unit": "II"
+ },
+ {
+  "en": "hybrid models",
+  "ja": "ハイブリッドモデル",
+  "unit": "III"
+ },
+ {
+  "en": "Q-submission process",
+  "ja": "Q-Submission のプロセス",
+  "unit": "III"
+ },
+ {
+  "en": "Q-Submission Program",
+  "ja": "Q-Submission プログラム",
+  "unit": "III"
+ },
+ {
+  "en": "heat and mass transfer",
+  "ja": "伝熱と物質輸送",
+  "unit": "III"
+ },
+ {
+  "en": "acoustics",
+  "ja": "音響学",
+  "unit": "III"
+ },
+ {
+  "en": "ultrasonics",
+  "ja": "超音波",
+  "unit": "III"
+ },
+ {
+  "en": "checklist",
+  "ja": "チェックリスト",
+  "unit": "III"
+ },
+ {
+  "en": "best practices",
+  "ja": "ベストプラクティス",
+  "unit": "III"
+ },
+ {
+  "en": "Reprinted with permission",
+  "ja": "許可を得て転載した",
+  "unit": "IV"
+ },
+ {
+  "en": "Adapted with permission",
+  "ja": "許可を得て改変した",
+  "unit": "IV"
+ },
+ {
+  "en": "adverse outcome",
+  "ja": "悪い結果",
+  "unit": "IV"
+ },
+ {
+  "en": "incorrect decision",
+  "ja": "誤った決定",
+  "unit": "IV"
+ },
+ {
+  "en": "credibility levels",
+  "ja": "信頼性の水準",
+  "unit": "V-01"
+ },
+ {
+  "en": "gradations",
+  "ja": "段階",
+  "unit": "V-01"
+ },
+ {
+  "en": "credibility assessment report",
+  "ja": "信頼性の評価の報告書",
+  "unit": "V-01"
+ },
+ {
+  "en": "Step",
+  "ja": "ステップ",
+  "unit": "V-01"
+ },
+ {
+  "en": "Cat.",
+  "ja": "Cat.",
+  "unit": "V-01"
+ },
+ {
+  "en": "worst-case",
+  "ja": "最悪の場合",
+  "unit": "V-01"
+ },
+ {
+  "en": "radial loading conditions",
+  "ja": "径方向の負荷の条件",
+  "unit": "V-01"
+ },
+ {
+  "en": "fatigue fracture",
+  "ja": "疲労破壊",
+  "unit": "V-01"
+ },
+ {
+  "en": "device family",
+  "ja": "機器のファミリー",
+  "unit": "V-01"
+ },
+ {
+  "en": "severity of possible harm",
+  "ja": "起こり得る危害の重大さ",
+  "unit": "V-01"
+ },
+ {
+  "en": "probability of occurrence",
+  "ja": "発生確率",
+  "unit": "V-01"
+ },
+ {
+  "en": "finite element analysis",
+  "ja": "有限要素解析",
+  "unit": "V-01"
+ },
+ {
+  "en": "constitutive model",
+  "ja": "構成モデル",
+  "unit": "V-01"
+ },
+ {
+  "en": "mesh convergence analysis",
+  "ja": "メッシュの収束解析",
+  "unit": "V-01"
+ },
+ {
+  "en": "Software quality assurance",
+  "ja": "ソフトウェア品質保証",
+  "unit": "V-01"
+ },
+ {
+  "en": "Numerical code verification (NCV)",
+  "ja": "数値コードの検証（NCV）",
+  "unit": "V-01"
+ },
+ {
+  "en": "Goodness of fit",
+  "ja": "当てはまりの良さ",
+  "unit": "V-01"
+ },
+ {
+  "en": "Quality of experimental data",
+  "ja": "実験データの品質",
+  "unit": "V-01"
+ },
+ {
+  "en": "Model inputs",
+  "ja": "モデルの入力",
+  "unit": "V-01"
+ },
+ {
+  "en": "Test samples",
+  "ja": "試験の試料",
+  "unit": "V-01"
+ },
+ {
+  "en": "Test conditions",
+  "ja": "試験の条件",
+  "unit": "V-01"
+ },
+ {
+  "en": "Equivalency of inputs",
+  "ja": "入力の同等性",
+  "unit": "V-01"
+ },
+ {
+  "en": "exact solution",
+  "ja": "厳密解",
+  "unit": "V-01"
+ },
+ {
+  "en": "discretization error",
+  "ja": "離散化誤差",
+  "unit": "V-01"
+ },
+ {
+  "en": "observed order of accuracy",
+  "ja": "観測した精度の次数",
+  "unit": "V-01"
+ },
+ {
+  "en": "theoretical order of accuracy",
+  "ja": "理論上の精度の次数",
+  "unit": "V-01"
+ },
+ {
+  "en": "Numerical solver error",
+  "ja": "数値ソルバーの誤差",
+  "unit": "V-02"
+ },
+ {
+  "en": "Use error",
+  "ja": "使用エラー",
+  "unit": "V-02"
+ },
+ {
+  "en": "pre-submission",
+  "ja": "事前の申請（pre-submission）",
+  "unit": "V-02"
+ },
+ {
+  "en": "device durability",
+  "ja": "機器の耐久性",
+  "unit": "VI.A.1"
+ },
+ {
+  "en": "active implantable medical device",
+  "ja": "能動植込み型医療機器",
+  "unit": "VI.A.1"
+ },
+ {
+  "en": "deposited power",
+  "ja": "吸収電力",
+  "unit": "VI.A.1"
+ },
+ {
+  "en": "indications for use",
+  "ja": "使用の適応",
+  "unit": "VI.A.2"
+ },
+ {
+  "en": "safety factors",
+  "ja": "安全率",
+  "unit": "VI.A.2"
+ },
+ {
+  "en": "hazards",
+  "ja": "ハザード",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "hazardous situations",
+  "ja": "危険状態",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "harm",
+  "ja": "危害",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "risk management",
+  "ja": "リスクマネジメント",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "risk mitigation",
+  "ja": "リスク低減",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "reasonably foreseeable misuse",
+  "ja": "合理的に予見可能な誤使用",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "labeling",
+  "ja": "表示",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "device classification",
+  "ja": "機器の分類",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "adjunctive use",
+  "ja": "補助的な使用",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "subject matter expertise",
+  "ja": "対象分野の専門知識",
+  "unit": "VI.A.3"
+ },
+ {
+  "en": "spatial discretization",
+  "ja": "空間の離散化",
+  "unit": "VI.B"
+ },
+ {
+  "en": "numerical error",
+  "ja": "数値誤差",
+  "unit": "VI.B"
+ },
+ {
+  "en": "validation simulations",
+  "ja": "妥当性確認のシミュレーション",
+  "unit": "VI.B"
+ },
+ {
+  "en": "applicability assessment",
+  "ja": "適用性の評価",
+  "unit": "VI.B"
+ },
+ {
+  "en": "this document",
+  "ja": "このガイダンス",
+  "unit": "cover",
+  "exception": true,
+  "reason": "FDA のガイダンスは規格ではなく、拘束力のない推奨であるので、this document を「このガイダンス」と訳した。用語集の this document の行の訳語「この規格」は、規格自体を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "this document",
+  "ja": "このガイダンス",
+  "unit": "I",
+  "exception": true,
+  "reason": "FDA のガイダンスは規格ではなく、拘束力のない推奨であるので、this document を「このガイダンス」と訳した。用語集の this document の行の訳語「この規格」は、規格自体を指す。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "service",
+  "ja": "米国保健福祉省",
+  "unit": "cover",
+  "exception": true,
+  "reason": "service は、機関の名前 U.S. Department of Health and Human Services の一部としてだけ出る。機関の日本語の名前で訳したので、用語集の service の行の訳語「サービス」は訳文にない。"
+ },
+ {
+  "en": "include",
+  "ja": "書く",
+  "unit": "preface",
+  "exception": true,
+  "reason": "Please include … in the request は、請求に番号と題名を書き入れる指示であり、命令の形なので終止形の「書く」と訳した。そのため、用語集の訳語「含む」は訳文のこの箇所にない。"
+ },
+ {
+  "en": "UQ",
+  "ja": "UQ",
+  "unit": "toc",
+  "exception": true,
+  "reason": "目次の (8) は、原文が略語の UQ だけで書く。CM&S と同じく、原文が略語だけで書く箇所は略語のまま書いた。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "I",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "II",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "IV",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "context of use",
+  "ja": "使用の文脈",
+  "unit": "VI.A.2",
+  "exception": true,
+  "reason": "用語集の simulation.md の context of use（計算モデルの使用の文脈）の行の訳語「使用の文脈」で訳した。lifecycle.md の context of use（利用状況）は、製品を使う場面を指す別の概念である。検査は括弧のない lifecycle.md の行で照らすので、外れとして出る。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "II",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "III",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "IV",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "VI.A.3",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。"
+ },
+ {
+  "en": "document",
+  "ja": "（URL の一部）",
+  "unit": "II",
+  "exception": true,
+  "reason": "document は、脚注の URL（search-fda-guidance-documents など）の一部としてだけ出る。URL は原文のとおり書いたので、用語集の訳語「ドキュメント」は訳文の該当箇所にない。"
+ },
+ {
+  "en": "document",
+  "ja": "（URL の一部）",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "document は、脚注の URL（search-fda-guidance-documents など）の一部としてだけ出る。URL は原文のとおり書いたので、用語集の訳語「ドキュメント」は訳文の該当箇所にない。"
+ },
+ {
+  "en": "document",
+  "ja": "（URL の一部）",
+  "unit": "VI.A.2",
+  "exception": true,
+  "reason": "document は、脚注の URL（search-fda-guidance-documents など）の一部としてだけ出る。URL は原文のとおり書いたので、用語集の訳語「ドキュメント」は訳文の該当箇所にない。"
+ },
+ {
+  "en": "document",
+  "ja": "（URL の一部）",
+  "unit": "VI.A.3",
+  "exception": true,
+  "reason": "document は、脚注の URL（search-fda-guidance-documents など）の一部としてだけ出る。URL は原文のとおり書いたので、用語集の訳語「ドキュメント」は訳文の該当箇所にない。"
+ },
+ {
+  "en": "concern",
+  "ja": "懸念",
+  "unit": "II",
+  "exception": true,
+  "reason": "concern は、検討課題の定義の「question, decision, or concern」などで懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "concern",
+  "ja": "懸念",
+  "unit": "IV",
+  "exception": true,
+  "reason": "concern は、検討課題の定義の「question, decision, or concern」などで懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "concern",
+  "ja": "懸念",
+  "unit": "VI.A.1",
+  "exception": true,
+  "reason": "concern は、検討課題の定義の「question, decision, or concern」などで懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "concern",
+  "ja": "懸念",
+  "unit": "VI.A.3",
+  "exception": true,
+  "reason": "concern は、検討課題の定義の「question, decision, or concern」などで懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "IV",
+  "exception": true,
+  "reason": "scope は、計算モデルや検討課題の範囲を指し、用語集の scope（規格の適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "VI.A.1",
+  "exception": true,
+  "reason": "scope は、計算モデルや検討課題の範囲を指し、用語集の scope（規格の適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "VI.A.3",
+  "exception": true,
+  "reason": "scope は、計算モデルや検討課題の範囲を指し、用語集の scope（規格の適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40（と ASME V&V 10）の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "VI.A.1",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40（と ASME V&V 10）の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "VI.A.2",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40（と ASME V&V 10）の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "VI.A.3",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40（と ASME V&V 10）の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40（と ASME V&V 10）の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "II",
+  "exception": true,
+  "reason": "sources of evidence の source は、証拠を得る元を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため「ソース」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "multiple sources of validation evidence の source は、証拠を得る元を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため「ソース」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "情報源",
+  "unit": "VI.A.1",
+  "exception": true,
+  "reason": "other sources of information の source は、情報を得る元を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため「情報源」と訳した。"
+ },
+ {
+  "en": "stochastic",
+  "ja": "stochastic",
+  "unit": "II",
+  "exception": true,
+  "reason": "stochastic は、脚注 6 の参考文献の題名の一部としてだけ出る。参考文献の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "verification and validation",
+  "ja": "検証と妥当性確認",
+  "unit": "II",
+  "exception": true,
+  "reason": "verification and validation は、ASME V&V 40 の題名と、脚注 9、10 の参考文献の題名の一部としてだけ出る。題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "stage",
+  "ja": "段階",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "at this stage の stage は、フレームワークの手順の途中の時点を指し、用語集の stage（ライフサイクルステージ）とは別の概念である。そのため「段階」と訳した。"
+ },
+ {
+  "en": "uncertainty",
+  "ja": "不確かさ",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "V-01 の uncertainty は、脚注 28 の ASME VVUQ1-2022 の題名の一部としてだけ出る。規格の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "computational modeling and simulation",
+  "ja": "計算によるモデル化とシミュレーション",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "V-01 の computational modeling and simulation は、脚注 28 の ASME VVUQ1-2022 の題名の一部としてだけ出る。規格の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "uncertainty quantification",
+  "ja": "不確かさの定量化",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "V-01 の uncertainty quantification は、脚注 28 の ASME VVUQ1-2022 の題名の一部としてだけ出る。規格の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "verification, validation, and uncertainty quantification",
+  "ja": "検証、妥当性確認と不確かさの定量化",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "V-01 の verification, validation, and uncertainty quantification は、脚注 28 の ASME VVUQ1-2022 の題名の一部としてだけ出る。規格の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "support",
+  "ja": "支持する",
+  "unit": "VI.A.2",
+  "exception": true,
+  "reason": "VI.A.2 の support は、脚注 32 の「FDA supports the principles of the 3Rs」で原則への賛同を指し、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支持する」と訳した。"
+ },
+ {
+  "en": "activity",
+  "ja": "活動",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "VI.B の activities は、VVUQ や妥当性確認の作業を指す一般の語で、用語集の activity（ライフサイクルプロセスのプロセス、アクティビティー、タスクの階層の語）とは別の概念である。ASME V&V 40 の訳文と同じく「活動」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "II",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "V-02",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "VI",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "VI.A.1",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "VI.A.2",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "VI.A.3",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "section",
+  "ja": "節",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "section は、Section VI.A.(1) などで、このガイダンスやほかのドキュメントの節を指し、用語集の section（図面の断面）とは別の概念である。そのため「節」と訳した。"
+ },
+ {
+  "en": "analysis",
+  "ja": "解析",
+  "unit": "II",
+  "exception": true,
+  "reason": "analysis は、有限要素解析、感度解析、適用性の解析など、計算や結果を調べる解析を指す。用語集の analysis（分析）とは訳語を分け、simulation.md の sensitivity analysis（感度解析）に合わせて「解析」と訳した。"
+ },
+ {
+  "en": "analysis",
+  "ja": "解析",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "analysis は、有限要素解析、感度解析、適用性の解析など、計算や結果を調べる解析を指す。用語集の analysis（分析）とは訳語を分け、simulation.md の sensitivity analysis（感度解析）に合わせて「解析」と訳した。"
+ },
+ {
+  "en": "analysis",
+  "ja": "解析",
+  "unit": "V-02",
+  "exception": true,
+  "reason": "analysis は、有限要素解析、感度解析、適用性の解析など、計算や結果を調べる解析を指す。用語集の analysis（分析）とは訳語を分け、simulation.md の sensitivity analysis（感度解析）に合わせて「解析」と訳した。"
+ },
+ {
+  "en": "analysis",
+  "ja": "解析",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "analysis は、有限要素解析、感度解析、適用性の解析など、計算や結果を調べる解析を指す。用語集の analysis（分析）とは訳語を分け、simulation.md の sensitivity analysis（感度解析）に合わせて「解析」と訳した。"
+ },
+ {
+  "en": "size",
+  "ja": "規模",
+  "unit": "II",
+  "exception": true,
+  "reason": "the size of a real world clinical trial の size は、臨床試験の被験者の数の大きさを指し、用語集の size（寸法の形体のサイズ）とは別の概念である。そのため「規模」と訳した。"
+ },
+ {
+  "en": "aspect",
+  "ja": "側面",
+  "unit": "III",
+  "exception": true,
+  "reason": "model aspects の aspect は、ハイブリッドモデルのうち第一原理のモデルの部分と統計的なモデルの部分を指し、用語集の aspect（参照指定のアスペクト）とは別の概念である。そのため「側面」と訳した。"
+ },
+ {
+  "en": "aspect",
+  "ja": "側面",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "different aspects of the model の aspect は、モデルの評価する観点を指し、用語集の aspect（参照指定のアスペクト）とは別の概念である。そのため「側面」と訳した。"
+ },
+ {
+  "en": "quantity",
+  "ja": "量",
+  "unit": "IV",
+  "exception": true,
+  "reason": "quantity は、Quantity of interest の一部としてだけ出る。用語集の quantity of interest の行の訳語「関心のある量」で訳した。"
+ },
+ {
+  "en": "form",
+  "ja": "形式",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "form は、Model form の一部としてだけ出る。用語集の model form の行の訳語「モデル形式」で訳した。"
+ },
+ {
+  "en": "form",
+  "ja": "形式",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "form は、model form の一部としてだけ出る。用語集の model form の行の訳語「モデル形式」で訳した。"
+ },
+ {
+  "en": "fit",
+  "ja": "当てはまり",
+  "unit": "V-01",
+  "exception": true,
+  "reason": "fit は、信頼性の因子の名前 Goodness of fit の一部としてだけ出る。統計の当てはまりを指し、用語集の fit（穴と軸のはめあい）とは別の概念である。そのため「当てはまりの良さ」と訳した。"
+ },
+ {
+  "en": "fit",
+  "ja": "当てはまる",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "does not fit into any of the following categories の fit は、証拠がカテゴリーに該当することを指し、用語集の fit（穴と軸のはめあい）とは別の概念である。そのため「当てはまる」と訳した。"
+ },
+ {
+  "en": "feature",
+  "ja": "特徴",
+  "unit": "VI.B",
+  "exception": true,
+  "reason": "key distinguishing features の feature は、証拠のカテゴリーを区別する特徴を指し、用語集の feature（製品の形体）とは別の概念である。そのため「特徴」と訳した。"
+ },
+ {
+  "en": "analytical solutions",
+  "ja": "解析解",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "partial differential equations",
+  "ja": "偏微分方程式",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "convergence rate",
+  "ja": "収束率",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "temporal discretization",
+  "ja": "時間の離散化",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "solid mechanics",
+  "ja": "固体力学",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "fluid dynamics",
+  "ja": "流体力学",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "electromagnetism",
+  "ja": "電磁気学",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "bugs",
+  "ja": "バグ",
+  "unit": "VI.B.1"
+ },
+ {
+  "en": "goodness of fit",
+  "ja": "当てはまりの良さ",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "pressure-volume (P-V) loop",
+  "ja": "圧力・体積（P-V）ループ",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "heat transfer coefficient",
+  "ja": "熱伝達係数",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "sub-model",
+  "ja": "サブモデル",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "dependent variables",
+  "ja": "従属変数",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "extrapolated",
+  "ja": "外挿する",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "test specimen",
+  "ja": "試験片",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "constitutive parameters",
+  "ja": "構成パラメーター",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "governing equations",
+  "ja": "支配方程式",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "first principles model",
+  "ja": "第一原理のモデル",
+  "unit": "VI.B.2"
+ },
+ {
+  "en": "cadaveric testing",
+  "ja": "死体を使う試験",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "durability testing",
+  "ja": "耐久性試験",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "cardiovascular implants",
+  "ja": "心血管の植込み型機器",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "finite element mesh resolutions",
+  "ja": "有限要素のメッシュの解像度",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "test articles",
+  "ja": "試料",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "induced power density",
+  "ja": "誘起される電力密度",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "gel phantom tank",
+  "ja": "ゲルファントムのタンク",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "prospectively planned",
+  "ja": "事前に計画した",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "previously generated",
+  "ja": "既に生成した",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "retrospective datasets",
+  "ja": "過去のデータセット",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "flat-plate boundary layer",
+  "ja": "平板の境界層",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "lift and drag",
+  "ja": "揚力と抗力",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "benchmark nozzle",
+  "ja": "ベンチマークのノズル",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "blood pump",
+  "ja": "血液ポンプ",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "peripheral stents",
+  "ja": "末しょうのステント",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "vasculature",
+  "ja": "血管系",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "indication",
+  "ja": "適応",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "MR-induced heating",
+  "ja": "MR によって誘起される発熱",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "transmit coil",
+  "ja": "送信コイル",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "comparator measurement error",
+  "ja": "比較対象の測定誤差",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "raw data",
+  "ja": "生データ",
+  "unit": "VI.B.3"
+ },
+ {
+  "en": "subject-level comparison",
+  "ja": "被験者の水準の比較",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "population-level comparison",
+  "ja": "母集団の水準の比較",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "coronary arteries",
+  "ja": "冠動脈",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "invasive",
+  "ja": "侵襲的な",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "patient outcomes",
+  "ja": "患者の転帰",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "specificity",
+  "ja": "特異度",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "positive/negative predictive value",
+  "ja": "陽性と陰性の的中率",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "receiver operating characteristic (ROC) curve",
+  "ja": "受信者動作特性（ROC）曲線",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "bioheat transfer",
+  "ja": "生体の伝熱",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "radiofrequency (RF)",
+  "ja": "高周波（RF）",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "temperature probes",
+  "ja": "温度プローブ",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "shoulder arthroplasty",
+  "ja": "肩関節形成術",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "reverse shoulder arthroplasty",
+  "ja": "リバース型の肩関節形成術",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "general-purpose",
+  "ja": "一般の目的に使う",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "hemodynamic variables",
+  "ja": "血行動態の変数",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "mean arterial blood pressure",
+  "ja": "平均動脈血圧",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "cardiac output",
+  "ja": "心拍出量",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "physiological closed loop control (PCLC)",
+  "ja": "生理学的な閉ループ制御（PCLC）",
+  "unit": "VI.B.4"
+ },
+ {
+  "en": "virtual populations",
+  "ja": "仮想母集団",
+  "unit": "VI.B.5"
+ },
+ {
+  "en": "standard deviation",
+  "ja": "標準偏差",
+  "unit": "VI.B.5"
+ },
+ {
+  "en": "anthropomorphic model",
+  "ja": "人体を模したモデル",
+  "unit": "VI.B.5"
+ },
+ {
+  "en": "lesions",
+  "ja": "病変",
+  "unit": "VI.B.5"
+ },
+ {
+  "en": "computer-simulated trial",
+  "ja": "コンピューターでシミュレーションした試験",
+  "unit": "VI.B.5"
+ },
+ {
+  "en": "human image interpreters",
+  "ja": "ヒトの画像の読影者",
+  "unit": "VI.B.5"
+ },
+ {
+  "en": "stenotic vessel",
+  "ja": "狭さくした血管",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "transitional or turbulent flow",
+  "ja": "遷移流や乱流",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "stenosis severity",
+  "ja": "狭さくの重症度",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "ischemia",
+  "ja": "虚血",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "cardiac electrophysiology",
+  "ja": "心臓の電気生理学",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "torso",
+  "ja": "胴体",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "12-lead ECG",
+  "ja": "12 誘導の心電図",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "QRS-complex",
+  "ja": "QRS 群",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "morphology",
+  "ja": "形態",
+  "unit": "VI.B.6"
+ },
+ {
+  "en": "joint arthroplasty device",
+  "ja": "関節形成術の機器",
+  "unit": "VI.B.7"
+ },
+ {
+  "en": "linear-elastic regime",
+  "ja": "線形弾性の領域",
+  "unit": "VI.B.7"
+ },
+ {
+  "en": "isotropic",
+  "ja": "等方的",
+  "unit": "VI.B.7"
+ },
+ {
+  "en": "length scales",
+  "ja": "長さのスケール",
+  "unit": "VI.B.7"
+ },
+ {
+  "en": "standalone",
+  "ja": "単独の",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "mesh convergence study",
+  "ja": "メッシュの収束の研究",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "ventricular assist device",
+  "ja": "補助人工心臓",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "manufacturing tolerances",
+  "ja": "製造公差",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "hemolysis",
+  "ja": "溶血",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "particle image velocimetry",
+  "ja": "粒子画像流速測定法",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "flow-induced stress",
+  "ja": "流れが誘起する応力",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "Monte Carlo sampling",
+  "ja": "モンテカルロ法のサンプリング",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "blood exposure time",
+  "ja": "血液の暴露時間",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "hemolytic potential",
+  "ja": "溶血の起こしやすさ",
+  "unit": "VI.B.8"
+ },
+ {
+  "en": "sub-steps",
+  "ja": "サブステップ",
+  "unit": "VI.C"
+ },
+ {
+  "en": "Relevance to the COU",
+  "ja": "COU への関連性",
+  "unit": "VI.C"
+ },
+ {
+  "en": "primary",
+  "ja": "主な",
+  "unit": "VI.C"
+ },
+ {
+  "en": "secondary",
+  "ja": "副次的な",
+  "unit": "VI.C"
+ },
+ {
+  "en": "supporting evidence",
+  "ja": "裏付けの証拠",
+  "unit": "VI.C"
+ },
+ {
+  "en": "Low-Medium",
+  "ja": "低から中",
+  "unit": "VI.C"
+ },
+ {
+  "en": "engineering and clinical judgement",
+  "ja": "工学的な判断と臨床的な判断",
+  "unit": "VI.D"
+ },
+ {
+  "en": "accuracy targets",
+  "ja": "精度の目標",
+  "unit": "VI.D"
+ },
+ {
+  "en": "safety threshold",
+  "ja": "安全性のしきい値",
+  "unit": "VI.D"
+ },
+ {
+  "en": "decision threshold",
+  "ja": "決定のしきい値",
+  "unit": "VI.D"
+ },
+ {
+  "en": "confidence interval",
+  "ja": "信頼区間",
+  "unit": "VI.D"
+ },
+ {
+  "en": "commercial software package",
+  "ja": "市販のソフトウェアパッケージ",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "Bayesian calibration approach",
+  "ja": "ベイズのキャリブレーションの方法",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "prior distributions",
+  "ja": "事前分布",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "overfitted",
+  "ja": "過剰適合",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "computational analyst",
+  "ja": "計算の解析者",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "blinded",
+  "ja": "盲検化する",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "good clinical practice",
+  "ja": "臨床試験の実施の基準",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "demographic information",
+  "ja": "人口統計学的な情報",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "co-morbidities",
+  "ja": "併存疾患",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "higher-fidelity models",
+  "ja": "より忠実度の高いモデル",
+  "unit": "appendix-1"
+ },
+ {
+  "en": "Q-submission pathway",
+  "ja": "Q-Submission の経路",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "interactive feedback",
+  "ja": "双方向のフィードバック",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "Regulatory History",
+  "ja": "規制上の経緯",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "Credibility Assessment Plan",
+  "ja": "信頼性の評価の計画",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "self-contained document",
+  "ja": "それだけで完結したドキュメント",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "Computational Modeling Reporting Guidance",
+  "ja": "計算によるモデル化の報告のガイダンス",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "Executive Summary",
+  "ja": "要旨",
+  "unit": "appendix-2"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "VI.B.2",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "VI.B.3",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "VI.B.4",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "VI.B.7",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "VI.C",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "VI.D",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "support",
+  "ja": "支える",
+  "unit": "appendix-1",
+  "exception": true,
+  "reason": "support は、証拠がモデルの信頼性や使用を支えることを指す一般の語で、用語集の support（品質マネジメントの箇条の見出しの支援）とは別の概念である。そのため「支える」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "VI.C",
+  "exception": true,
+  "reason": "primary source of evidence の source は、証拠を得る元を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため「ソース」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "VI.D",
+  "exception": true,
+  "reason": "credibility evidence sources の source は、証拠を得る元を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため「ソース」と訳した。"
+ },
+ {
+  "en": "source",
+  "ja": "ソース",
+  "unit": "appendix-1",
+  "exception": true,
+  "reason": "primary source of evidence と source and details of experimental/comparator data の source は、証拠を得る元を指し、用語集の source（用語の項目の出典）とは別の概念である。そのため「ソース」と訳した。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "VI.B.3",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40 の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "VI.C",
+  "exception": true,
+  "reason": "V&V は、規格の名前 ASME V&V 40 の一部としてだけ出る。規格の名前は、原文のとおり英字で書いた。"
+ },
+ {
+  "en": "verification and validation",
+  "ja": "検証と妥当性確認",
+  "unit": "VI.D",
+  "exception": true,
+  "reason": "verification and validation は、ASME V&V 40 の名前と、脚注 42 の参考文献の題名の一部としてだけ出る。名前と題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "document",
+  "ja": "（URL の一部）",
+  "unit": "VI.B.3",
+  "exception": true,
+  "reason": "document は、脚注の URL（search-fda-guidance-documents など）の一部としてだけ出る。URL は原文のとおり書いたので、用語集の訳語「ドキュメント」は訳文の該当箇所にない。"
+ },
+ {
+  "en": "document",
+  "ja": "（URL の一部）",
+  "unit": "appendix-1",
+  "exception": true,
+  "reason": "document は、脚注の URL（search-fda-guidance-documents など）の一部としてだけ出る。URL は原文のとおり書いたので、用語集の訳語「ドキュメント」は訳文の該当箇所にない。"
+ },
+ {
+  "en": "UQ",
+  "ja": "UQ",
+  "unit": "VI.B.4",
+  "exception": true,
+  "reason": "VI.B.4 の UQ は、原文が略語の UQ だけで書く。目次と同じく、原文が略語だけで書く箇所は略語のまま書いた。"
+ },
+ {
+  "en": "UQ",
+  "ja": "UQ",
+  "unit": "VI.B.8",
+  "exception": true,
+  "reason": "VI.B.8 の UQ は、原文が略語の UQ だけで書く。目次と同じく、原文が略語だけで書く箇所は略語のまま書いた。"
+ },
+ {
+  "en": "CM&S",
+  "ja": "CM&S",
+  "unit": "appendix-2",
+  "exception": true,
+  "reason": "用語集の computational modeling and simulation、CM&S の行の注記のとおり、原文が略語だけで書く箇所は「CM&S」と書いた。"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "appendix-1",
+  "exception": true,
+  "reason": "differ in scope の scope は、ソフトウェアとモデルの検証と妥当性確認がそれぞれ扱う範囲を指し、用語集の scope（規格の適用範囲）とは別の概念である。そのため「範囲」と訳した。"
+ },
+ {
+  "en": "object",
+  "ja": "物体",
+  "unit": "VI.B.3",
+  "exception": true,
+  "reason": "lift and drag on objects の object は、流れの中に置いた物体を指し、用語集の object（参照指定のオブジェクト）とは別の概念である。そのため「物体」と訳した。"
+ },
+ {
+  "en": "format",
+  "ja": "（題名の一部）",
+  "unit": "VI.B.3",
+  "exception": true,
+  "reason": "format は、脚注 39 の FDA のガイダンスの題名の一部としてだけ出る。脚注の題名は、原文のとおり英語で書いた。"
+ },
+ {
+  "en": "activity",
+  "ja": "活動",
+  "unit": "VI.B.6",
+  "exception": true,
+  "reason": "electrical activity の activity は、心臓の電気的な活動を指し、用語集の activity（ライフサイクルプロセスのアクティビティー）とは別の概念である。そのため「活動」と訳した。"
+ },
+ {
+  "en": "metrics",
+  "ja": "指標",
+  "unit": "VI.B.6",
+  "exception": true,
+  "reason": "clinical metrics の metric は、臨床の指標を指し、用語集の metrics（性能を測るためのデータ）とは別の概念である。用語集の注記が妥当性確認の metric を「指標」と訳すのに合わせ、「指標」と訳した。"
+ },
+ {
+  "en": "concern",
+  "ja": "懸念",
+  "unit": "VI.B.8",
+  "exception": true,
+  "reason": "concern は、device safety concern で機器の安全性の懸念を指し、用語集の concern（利害関係者の関心事）とは別の概念である。そのため「懸念」と訳した。"
+ },
+ {
+  "en": "introduction",
+  "ja": "入門的な説明",
+  "unit": "VI.C",
+  "exception": true,
+  "reason": "an introduction to credibility factors の introduction は、信頼性の因子の入門的な説明を指し、用語集の introduction（規格の序文）とは別の概念である。そのため「入門的な説明」と訳した。"
+ },
+ {
+  "en": "grade",
+  "ja": "水準を付ける",
+  "unit": "VI.C",
+  "exception": true,
+  "reason": "to grade each credibility factor の grade は、段階の水準を付ける動詞で、用語集の grade（IPC の製品の等級）とは別の概念である。そのため「水準を付ける」と訳した。"
+ },
+ {
+  "en": "agreement",
+  "ja": "一致",
+  "unit": "VI.D",
+  "exception": true,
+  "reason": "level of agreement の agreement は、モデルの結果と妥当性確認のデータの一致を指し、用語集の agreement（取得者と供給者の合意）とは別の概念である。そのため「一致」と訳した。"
+ },
+ {
+  "en": "MR imaging",
+  "ja": "磁気共鳴（MR）画像撮影",
+  "unit": "VI.B.3"
+ }
+]

@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 16792 3.2 図面とデータセットの分類コード"
+---
+
+<!-- id: 3.2 | standard: ISO 16792 | kind: terms | words: 11 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 52–52 -->
+
+### 3.2 図面とデータセットの分類コード（附属書 B 参照）

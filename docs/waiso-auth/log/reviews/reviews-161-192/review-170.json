@@ -1,0 +1,635 @@
+{
+ "review": 170,
+ "owner": "原文の取得-1",
+ "kind": "document",
+ "paths": [
+  "docs/sources/standards/README.md",
+  "docs/sources/standards/design/README.md",
+  "docs/sources/standards/design/web/README.md",
+  "docs/sources/standards/design/ergonomics/README.md",
+  "docs/sources/standards/design/color/README.md",
+  "docs/sources/standards/design/symbols/README.md",
+  "docs/sources/standards/design/accessibility/README.md",
+  "docs/sources/standards/design/audio/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ラウドネスと true-peak の算法",
+     "rule": "Ⅱ-8-ア",
+     "basis": "漢語（音読みの言葉）は、耳で聞いたときに分かりにくいものが多い。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "全ての規格で、目次、適用範囲、用語と定義を写した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（web/README.md には「WCAG 2.2 には、適用範囲の章がない」、audio/README.md には「この勧告には目次と用語の章がない」「この資料には目次がない」とあり、全ての規格で写したという記述と合わない）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "初版の規格には、変わった点の段落がないので、Foreword を写していない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（symbols/README.md の表では、第 1 版の ISO 3864-4 の入手した範囲に「Foreword の変更点」があり、この文と矛盾する）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "〔公式〕ISO 24505-1、Ergonomics — Accessible design — Part 1: Colour combinations for young and older people without visual impairments | 第 1 版、2025-09、34 ページ。ISO 24505:2016 を置き換えた | CHF 159 | 目次、Foreword の変更点",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（accessibility/README.md は直前の段落で「初版の規格には、変わった点の段落がないので、Foreword を写していない」としているが、第 1 版の ISO 24505-1 で Foreword の変更点を写しており、矛盾する）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "用語 3.16〜3.19 の用語と定義。プレビューには番号だけが表示される。4〜7 章。購入が必要である。引用規格の CIE S 017 の脚注は写した",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（「入手できなかった範囲と理由」の列に、写した範囲を書いている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "R 128 は 5 ページなので、表紙と履歴を除く本文を全て写した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（表では Acknowledgement も写していないとしており、除いた範囲が表紙と履歴だけという記述と合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各ディレクトリーの README に、規格ごとの版、価格、入手した範囲、ファイル、URL、入手できなかった範囲を表で書いた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザビリティー、対話の原則、情報の提示、人間中心設計、電子表示装置の画質を扱う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 48 に従って、目次、概要（Abstract）、用語と、検査と規則が根拠にする節を写した。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「用語と、検査と規則が」の「と」の並びで、並列の切れ目が読み取りにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 9241-210 の箇条 7 の 4 活動は、Design の工程の列が使う（決定 39）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「箇条 7 の 4」が箇条 7.4 とも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Guide 71 は、全文の PDF から、決定 48 の範囲を写した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（主題の Guide 71 が「写した」の主体のように読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "BS.1770-5 では、ラウドネスの式とゲートを定める附属書 1 と、true-peak を定める附属書 2 である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "BS.1770-5 の PDF の ii ページには、ITU の書面の許可なしに複製してはならないと書かれている。ISO 以外の発行元の資料は、決定 37 により、利用規約を調べずに使う。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（複製の禁止の記述と、利用規約を調べずに使う方針との関係を述べていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間とシステムの対話（Ergonomics of human-system interaction）を定めた",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文の Ergonomics（人間工学）が訳から落ちている）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# design — デザインの規格の分け方",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「分け方」だけを示すのに、本文の見出しは「入手先」と「ファイルの書き方」で、標題と見出しが呼応していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Guide 71 の試し読みのプレビューは",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。（「試し読み」と「プレビュー」は同じ意味である）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "利用規約を調べずに LLM で使うと決めた",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（ほかの略語 CAD、CAE、STEP、OBP は元の用語を示しているが、LLM だけは元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ラウドネスの式とゲートを定める附属書 1",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "分かりやすく言い換えることが困難なものは、説明を付ける。（「ゲート」は音響の計算の専門的な意味で使っているが、説明を付けていない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "図面と電気技術のドキュメント（回路図、図記号、参照指定）の規格は electronics/documentation/ に、プリント基板（設計、品質、はんだ付け）の規格は electronics/pcb/ にある",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "音響を定めた ITU-R BS.1770-5、EBU R 128、ISO 226、ISO 7731。ラウドネスと true-peak の計算の方法、等ラウドネスレベル曲線、危険を知らせる聴覚の信号を扱う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "iso.org の規格のページは、このページで電子版を無料で入手できると書いている",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「このページ」が、直前の「規格のページ」と前の文の Publicly available resources のページのどちらを指すか分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各ファイルの先頭の「このファイルの範囲」の行に、そのファイルに入れた章を書いた。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（前の段落で各ファイルの先頭に書くものを「次の四つ」としているので、ここの「各ファイル」が全てのファイルか二つに分けたファイルだけかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Guide 71 の原文は、全文の PDF から、決定 48 の範囲を取った。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "何を対象に定めているかで六つに分けている。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "何を対象に定めているかで六つに分けている。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/drawing/ と同じである。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "各ファイルの先頭には、次の四つを書いた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- 入手できなかった範囲",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IEC 61082-1 の見え消し版",
+     "rule": "Ⅱ-2-イ",
+     "basis": "日常語では言い換えることができない専門用語も多く…そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ITU-R、EBU、ISO の規格",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "測色の ISO/CIE 11664 の規格",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GPS（Geometrical Product Specifications。製品の幾何特性仕様）の ISO の規格",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が「製品の幾何特性仕様）の ISO の規格」と続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "電子版を無料で入手できることは、iso.org の Guide 71 の規格のページに書かれている",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「iso.org の Guide 71 の規格のページ」と「の」が三つ続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "目次、適用範囲、用語と定義は、規格にある章を全て写した。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。文の中に三つの章を並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "web/ — W3C の WCAG 2.2（ウェブコンテンツのアクセシビリティー指針）。コントラスト比、文字の間隔、ポインターの的の大きさの達成基準と、それらが使う用語を置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。同じ箇条書のほかの項（ergonomics/、audio/）は対象を入れ子の箇条書にしているのに、ここでは三つの達成基準を文の中に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファイルの名前は、mechanical/gps/ と同じく、発行元、年、番号、内容の順にした。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。四つの要素を文の中に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全文が無料の資料では、PDF やその版の URL も書いた。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「PDF やその版の URL」が「PDF の URL とその版の URL」なのか「PDF そのもの、とその版の URL」なのか、「その版」が何の版を指すのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "二つ目のファイルの先頭にも、URL、取得した日、版を書いた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。三つの項目を文の中に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠にする節は、[design/checks.md](../../../../waiso-auth/design/checks.md) の contrast、spacing、target の検査が引く達成基準 1.4.3、1.4.6、1.4.11、1.4.12、2.5.8 である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。三つの検査と五つの達成基準を一つの文の中に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠にする節は、[design/checks.md](../../../../waiso-auth/design/checks.md) の contrast、spacing、target の検査が引く達成基準 1.4.3、1.4.6、1.4.11、1.4.12、2.5.8 である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "一文を短くする。長い修飾節と二つの列挙を一つの文に詰め込み、文が長い。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "達成基準 2.5.8 と用語 minimum bounding box の「New」は、WCAG 2.2 で足された項に付く印で、表示のまま写した。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の論点は、一つにする。「New」が何の印かという説明と、どう写したかという作業の二つの論点を、中止法でつないで一文にしている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "価格の単位はスイスフラン（CHF）で、design-standards.md の表の価格である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。主語「価格の単位は」に「design-standards.md の表の価格である」が続き、主語と述語が対応しない（ergonomics、color、symbols、accessibility の README に同じ文がある）。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO の価格の単位はスイスフラン（CHF）で、design-standards.md の表の価格である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。主語「ISO の価格の単位は」に「design-standards.md の表の価格である」が続き、主語と述語が対応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "R 128 は 5 ページなので、表紙、Document History、Acknowledgement を除く本文を全て写した。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。除いた三つの部分を文の中に並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "何を対象に定めているかで、次のディレクトリーに分けている。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。ディレクトリーの分け方を示すとしながら、ツリーにある neuralware/ と software/ を一覧に載せていない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "原文は、規格が定める対象ごとに、次の六つのディレクトリーに置く。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。標題が示す「分け方」と、写した範囲の説明に見出しがなく、見出しは「入手先」と「ファイルの書き方」だけである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/drawing/ と同じである。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/sources/standards/design/web/ などは docs から 4 段、リポジトリーの直下から 5 段で、基準を超える。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ISO 3864-3 のプレビューは、前の版から変わった箇所に、前の版の文と新しい版の文を並べて表示した。本文には、新しい版の文だけを写した。目次は、プレビューの表示のまま写した。",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。一つの規格だけに関わる説明が、design 全体の書き方を書く README に入り、symbols/README.md の同じ説明と重なっている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "引用規格の脚注 1) と 2) の本文は、プレビューに表示されない",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。同じファイルでは「式（1）〜（3）」と全角の括弧を使っているが、ここだけ半角の片括弧になっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "4 本のうち、ITU-R BS.1770-5 と EBU R 128 は全文が無料である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。このファイルでは、ITU-R と EBU の元の用語をどこにも示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "音響を定めた ITU-R BS.1770-5、EBU R 128、ISO 226、ISO 7731",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。ITU-R の元の用語はこのファイルで示されず、EBU は元の用語を示す「入手先」の表より前に使われている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "測色（Colorimetry）を定めた ISO/CIE 11664 の 2 本",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。このファイルでは、CIE の元の用語（Commission Internationale de l'Éclairage）を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "発行元は、ITU-R（国際電気通信連合の無線通信部門）、EBU（European Broadcasting Union。欧州放送連合）、ISO である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "audio/ — 音響を定めた ITU-R BS.1770-5、EBU R 128、ISO 226、ISO 7731。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファイルの名前は、mechanical/gps/ と同じく、次の順に並べた。ISO のプレビューから写したファイルの名前は、-preview.md で終わる。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファイルの名前は、mechanical/gps/ と同じく、次の順に並べた。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO のプレビューから写したファイルの名前は、-preview.md で終わる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各ファイルの先頭には、次の四つを必ず書いた。全文が無料の資料では、PDF のファイルの URL と、その資料の版を示すページの URL も書いた。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全文が無料の資料では、PDF のファイルの URL と、その資料の版を示すページの URL も書いた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "二つ目のファイルの先頭にも、上の四つを書いた。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 9241-210 の箇条 7 が定める四つの活動は、Design の工程の列が使う（決定 39）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "これらは、試し読みに表示された範囲から写した。",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐとともに、誤読されたり複数の意味に解釈されたりするおそれのない書き方をするよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO の規格の価格の単位はスイスフラン（CHF）である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "purchase.md は、本文の購入が必要な規格の一覧である。",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「規則とガイドの分け方」だが、ディレクトリーの分け方ではない purchase.md の中身の説明が、見出しのない本文に入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# design — デザインの規格の分け方と、原文の入手先と書き方",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く（rules.md の F-3 も同じ）。標題が「分け方」と「入手先と書き方」の二つの主題を並べていて、1 ファイルに二つの主題があることを示している。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/drawing/ と同じである。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/sources/standards/design/web/ などは、docs から数えて 4 階層、リポジトリーの根から数えて 5 階層あり、基準の 2 階層を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ISO のプレビューから写したファイルの名前は、-preview.md で終わる。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。ergonomics/ の iso-2017-9241-125-visual-presentation-preview-1.md と -2.md は -preview.md で終わらないので、この決まりは実際のファイル名と合わず、指針として信頼できない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "そのため、この作業では、ITU の許可を求めずに BS.1770-5 を写した。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。複製の許可についての重要な判断が、「規格ごとの入手範囲」の見出しの下で、表の後の式の書き方の段落の間に置かれていて、見出しを追ってもこの判断があることが分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/drawing/ と同じである。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-11"
+   },
+   "reason": "G-3（D-1）は、検査する範囲のルートから 2 段を基準にする。design/ の下の web/、ergonomics/ などは、docs/sources/standards から 2 段（standards/design/web/）で、既にある mechanical/drawing/ や electronics/pcb/ と同じ深さである。README の文は、この深さが基準に合うことを書いたもので、基準から外れてはいない。",
+   "decision": "認める",
+   "judge_reason": "standards/README.md に書かれたとおり design/web/ などは docs/sources/standards から 2 段で、既にある mechanical/drawing/ や electronics/pcb/ と同じ深さであり、指摘された文はこの深さが G-3 の 2 階層の基準に合うことを書いたもので、基準から外れてはいない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/drawing/ と同じである。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/sources/standards/design/web/ などは docs から 4 段、リポジトリーの直下から 5 段で、基準を超える。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-19"
+   },
+   "reason": "2 回目の指摘 2-11 と同じ文への同じ指摘で、反論はジャッジに認められた（rebut 2067）。D-1 は「検査する範囲のルートから 2 段を基準にする」と定める。sources の規格の検査の範囲のルートは docs/sources/standards で、design/web/ はそこから 2 段である。既にある mechanical/drawing/ と electronics/pcb/ も同じ深さで、docs やリポジトリーの直下から数えた段数は D-1 の基準ではない。",
+   "decision": "認める",
+   "judge_reason": "G-3 の本文はどこから段を数えるかを定めておらず、docs やリポジトリーの直下から数えるという指摘の数え方には根拠がない。一方、対象の standards/README.md によれば、既にある mechanical/drawing/ と electronics/pcb/ も docs/sources/standards から 2 段で、design/web/ などはそれと同じ深さであり、同じ文への同じ指摘への反論は rebut 2067 でも認められているため、反論を認める。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "六つのディレクトリーの深さは、docs/sources/standards から 2 段で、mechanical/drawing/ と同じである。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/sources/standards/design/web/ などは、docs から数えて 4 階層、リポジトリーの根から数えて 5 階層あり、基準の 2 階層を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-18"
+   },
+   "reason": "2-11、3-19 と同じ文への同じ指摘で、反論はジャッジに 2 回認められた（rebut 2067、2068）。G-3 は段を数える起点を定めていない。docs/sources/standards の README に並ぶ既にある mechanical/drawing/ と electronics/pcb/ も、docs から 4 段、リポジトリーの直下から 5 段で、design/web/ などと同じ深さである。",
+   "decision": "認める",
+   "judge_reason": "G-3 は階層を数える起点を定めておらず、対象の文は起点を docs/sources/standards と明示しており、standards の README には既にある mechanical/drawing/ と electronics/pcb/ が design/web/ などと同じ深さで並んでいるので、design の六つのディレクトリーが基準の 2 階層を超えるという指摘の根拠は対象のファイルにない。"
+  }
+ ]
+}

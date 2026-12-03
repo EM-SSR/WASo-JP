@@ -1,0 +1,205 @@
+[
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "基-2-(1)-ウ",
+  "quote": "外来語で言える語を漢語に直訳した語（メモリーを「記憶」と書く例）を、自動で見つけた研究はあるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "基-2-(1)-ウ",
+  "quote": "語の珍しさの値は、読み手が感じる難しさとどの程度一致するか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "基-2-(1)-ウ",
+  "quote": "漢語に直訳した語",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "基-2-(1)-ウ",
+  "quote": "技術者がふだん使う語かどうかは、どのコーパスの頻度で近似できるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "基-2-(1)-ウ",
+  "quote": "一覧を運用の中で育てた例では、項目をどう足したか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "基-2-(1)-ウ",
+  "quote": "強いルールのチェックは、送る前の全てのメッセージにかける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+  "rule": "基-2-(1)-ウ",
+  "quote": "近くの語のつながりの不自然さは、次の値で検出できるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅰ-1",
+  "quote": "送る前の全てのメッセージにかける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "Ⅰ-1",
+  "quote": "自動で見つけた研究はあるか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅰ-1",
+  "quote": "文中の難しい語を見つける課題",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+  "rule": "Ⅰ-2",
+  "quote": "条件付きエントロピー",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/lexical-check/手掛かり",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "shared task（日本語を含む）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/手掛かり",
+  "rule": "Ⅰ-6-ク",
+  "quote": "BEA 2024 の多言語の語彙平易化の shared task",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "メモリーを「記憶」と書く例",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "語の珍しさと難しさを測る次の三つの方法は、それぞれどの程度の精度か。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "それぞれの精度はどの程度か。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "ジャーゴンの指摘の精度はどう変わるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅱ-6-ア",
+  "quote": "形態素解析の結果の上のパターンで、どこまで書けるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check",
+  "rule": "Ⅲ-2-ア",
+  "quote": "禁止する語と言い回し、ジャーゴンの検出",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/担当する要件",
+  "rule": "Ⅲ-3-シ",
+  "quote": "対象の言語は日本語である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "外来語と直訳した語の頻度の比",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "形態素解析の結果の上のパターン",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-ア",
+  "quote": "違反の指摘を加える読み方に当たる構成：ルールベースのチェックが見逃した違反を、校正者（大規模言語モデル（LLM）のサブエージェント）が指摘に足すと、再現率はどれだけ上がり、誤検出はどれだけ増えるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-シ",
+  "quote": "上の方法をローカルで動かすと、1件当たりの処理時間と必要なメモリーはどの程度か。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "近くの語のつながりの不自然さ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/手掛かり",
+  "rule": "Ⅲ-3-キ",
+  "quote": "BEA 2024 の多言語の語彙平易化の shared task",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/手掛かり",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "語の難しさと語彙平易化：Yimam ら 2018 の CWI shared task、Shardlow の語彙平易化のサーベイ、BEA 2024 の多言語の語彙平易化の shared task（日本語を含む）、Kajiwara らの日本語の語彙平易化",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/手掛かり",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "言語モデルの値：Meister らの局所典型性、Hans らの Binoculars、Kuribayashi ら 2021（日本語の読み時間と perplexity の関係）、KenLM（n-gram の言語モデルのツール）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/手掛かり",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "ジャーゴンと専門用語：August らの科学コミュニケーションの研究、Guo ら 2024 の読み手ごとのジャーゴン判定、国立国語研究所の「外来語」言い換え提案と「病院の言葉」を分かりやすくする提案、日本語の専門用語抽出（termextract）",
+  "action": "修正",
+  "decision": null
+ }
+]

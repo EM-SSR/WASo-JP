@@ -1,0 +1,41 @@
+[
+ {
+  "en": "exchange format",
+  "ja": "交換形式",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「様式」で訳さない。用語集の format は、図面などの様式を指す。ここの format はデータの交換の形式を指すので、「形式」で訳した"
+ },
+ {
+  "en": "EXPRESS language",
+  "ja": "EXPRESS 言語",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "anchor, reference and signature sections",
+  "ja": "アンカー、参照及び署名のセクション",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "external references",
+  "ja": "外部の参照",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "archive",
+  "ja": "アーカイブ",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "digital signatures",
+  "ja": "デジタル署名",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "support",
+  "ja": "対応",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「支援」で訳さない。用語集の support は、組織の支援のプロセスを指す。ここの support は、交換形式が外部の参照や文字の符号化を扱えることを指すので、「対応」と訳した"
+ }
+]

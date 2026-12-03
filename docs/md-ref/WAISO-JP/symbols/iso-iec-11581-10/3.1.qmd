@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.1 起動"
+---
+
+<!-- id: 3.1 | standard: ISO/IEC 11581-10 | kind: terms | words: 40 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 146–156 -->
+
+**3.1**
+
+**起動**
+
+選択したアイコンの、アイコンの機能を始めること。
+
+**例**
+
+マウスを使うときは、マウスのボタンをダブルクリックして起動する。
+
+注記 1：ISO/IEC TR 11580:2007 の定義 2.12 を基にした。

@@ -1,0 +1,9 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 O"
+---
+
+<!-- id: glossary-o | standard: NIST AI 100-2e2025 | kind: terms | words: 28 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-3.md 行 17–19 -->
+
+**O**
+
+分布外（out-of-distribution）：モデルを訓練するために集めたデータとは違う時点に、場合によっては違う条件か違う環境で集めたデータ。

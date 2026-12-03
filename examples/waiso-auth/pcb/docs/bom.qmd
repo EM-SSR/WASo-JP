@@ -1,0 +1,154 @@
+---
+type: 部品表、ドキュメント
+title: LED の表示灯の部品表
+legal_owner: WASo-JP
+identification_number: LED-IND-BOM
+revision_index: B
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-3
+document_type: Bill-of-material
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の基板に載せる部品の一覧である。各部品のデータシートの値で、要求仕様（LED-IND-SYRS）の前提を確かめた結果も書く。このドキュメントは、CDR に Baseline の成熟度で出す部品表（成果物 BOM）の版 B である。版 A は、PDR に Preliminary の成熟度で出した。この版で、部品表を固定する。版 A からの変更は、「変更の履歴」の節にある。
+
+SRR の版の開発の計画では、部品表を kicad/led_indicator.csv に置く予定であった。データシートの値と照らした結果を部品表と一緒に書くため、qmd にした。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SYRS | LED の表示灯の要求仕様 | 部品の値と前提（AS-2〜AS-4） |
+| LED-IND-CR | 変更の要求の記録（LED の表示灯） | 変更の要求 CR-6 |
+| LED-IND-SCH | LED の表示灯の回路図 | 参照指定、値、フットプリント、メーカーと型番の属性（版 B） |
+| LED-IND-ARCH | システムの構造と参照指定の表（LED の表示灯） | 参照指定のクラスのコード |
+| LED-IND-LAND | ランドパターンの選定（LED の表示灯） | フットプリントを選んだ理由 |
+| Würth Elektronik 61300211121 のデータシート（版 003.000、2023-01-08） | WR-PHD Pin Header | XD1 のピンの間隔と定格 |
+| YAGEO RC series のデータシート（Version 14、2025-10-22） | General Purpose Chip Resistors RC series | RA1 の許容差と定格電力 |
+| Würth Elektronik 150080VS75000 のデータシート（版 003.000、2022-05-20） | WL-SMCW SMT Mono-color Chip LED Waterclear | PF1 の主波長、順電圧、絶対最大定格 |
+| LED-IND-FAB | 製造の指示と書き出しの計画（LED の表示灯） | 回路図から書き出す部品表 |
+| docs/waiso/rules/pcb.md | pcb の規則 | 規則 WP-9、WP-20 |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | 規則 WE-15 |
+
+データシートは、次の URL で公開されている。どれも、2026-11-21 に読んだ。
+
+- 61300211121：https://www.we-online.com/components/products/datasheet/61300211121.pdf
+- RC series：https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+- 150080VS75000：https://www.we-online.com/components/products/datasheet/150080VS75000.pdf
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/pcb/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| URL | ウェブ上の資料の場所を示す文字列（Uniform Resource Locator） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| CSV | 値をコンマで区切って並べるテキストの形式（Comma-Separated Values） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| JST | コネクターのメーカーの日本圧着端子製造（J.S.T. Mfg. Co., Ltd.）が使う名前 |
+| AlInGaP | 発光する層の材料（アルミニウム、インジウム、ガリウム、リン） |
+| ERC | 電気的な規則の検査（Electrical Rules Check） |
+| MPN | メーカーが部品に付けた型番（Manufacturer Part Number） |
+| AS、SN | 前提（assumption）と、利害関係者の要求（stakeholder need）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| REQ | 要求（requirement）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| CR | 変更の要求（change request）の記号に付ける接頭辞。変更の要求の記録（LED-IND-CR）で定めた |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 部品表
+
+参照指定は、回路図（kicad/led-indicator.kicad_sch）とネットリスト（kicad/led-indicator.net）の参照指定と同じである（規則 WE-15）。各行の数量は、その行の参照指定の数と同じである（規則 WP-9）。
+
+| 参照指定 | 部品 | 値 | メーカー | 型番 | フットプリント | 数量 |
+|---|---|---|---|---|---|---:|
+| XD1 | 2 ピンのピンヘッダー（ピンの間隔 2.54 mm） | — | Würth Elektronik | 61300211121 | Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical | 1 |
+| RA1 | 角形のチップ抵抗器（1608 の大きさ） | 300 Ω、±1 %、0.1 W | YAGEO | RC0603FR-07300RL | Resistor_SMD:R_0603_1608Metric | 1 |
+| PF1 | 緑のチップの LED（2012 の大きさ） | 主波長 570 nm（標準の値） | Würth Elektronik | 150080VS75000 | LED_SMD:LED_0805_2012Metric | 1 |
+
+各行は、メーカーの名前とメーカーの型番を持つ（規則 WP-20）。各部品のデータシートの版と日付は、次のとおりである。
+
+| 参照指定 | 型番 | データシートの題名 | データシートの版 | データシートの日付 |
+|---|---|---|---|---|
+| XD1 | 61300211121 | WR-PHD Pin Header | 003.000 | 2023-01-08 |
+| RA1 | RC0603FR-07300RL | General Purpose Chip Resistors RC series | Version 14 | 2025-10-22 |
+| PF1 | 150080VS75000 | WL-SMCW SMT Mono-color Chip LED Waterclear | 003.000 | 2022-05-20 |
+
+部品表の値は、回路図（LED-IND-SCH の版 B）の属性と同じである。回路図の各部品は、次の属性を持つ。
+
+- 値
+- フットプリント
+- メーカー（Manufacturer）
+- 型番（MPN）
+
+製造のデータの部品表は、この属性から CSV で書き出す（LED-IND-FAB）。
+
+回路図の電源の印（#FLG01、#FLG02）は、ERC に電源の位置を示す記号で、基板に載らない。そのため、部品表に載せない。回路図の版 B では、電源の印の属性を、部品表の書き出しから除く設定にした。
+
+# データシートで確かめた値
+
+## XD1
+
+| 項目 | データシートの値 | 照らした要求 | 結果 |
+|---|---|---|---|
+| ピンの数 | 2 | SN-2 | 合う |
+| ピンの間隔 | 2.54 mm | REQ-6 | 合う |
+| 長さ | 5.08 mm | REQ-10 の外形の計算 | 要求仕様の値と同じ |
+| 定格電流 | 3 A | REQ-5 の 12.0 mA | 12.0 mA の 250 倍である |
+| 動作温度 | −40 °C 以上 105 °C 以下 | REQ-12 の 0 °C 以上 40 °C 以下 | 範囲に入る |
+
+## RA1
+
+| 項目 | データシートの値 | 照らした要求か前提 | 結果 |
+|---|---|---|---|
+| 抵抗値 | 300 Ω（型番の 300R） | 要求仕様の 9.5.19.2 の 300 Ω | 合う |
+| 許容差 | ±1 %（型番の F） | AS-4 | 合う |
+| 定格電力 | 70 °C で 1/10 W。型番の 07 は、7 インチのリールで包装した、標準の定格電力の品を表す | AS-4 | 合う |
+| 最高使用電圧 | 75 V | 両端の電圧の最大の値 3.48 V | 範囲に入る |
+| 動作温度 | −55 °C 以上 155 °C 以下 | REQ-12 の 0 °C 以上 40 °C 以下 | 範囲に入る |
+
+定格電力は 70 °C での値である。REQ-12 の周囲の温度は 40 °C 以下なので、定格電力を下げずに使える。
+
+## PF1
+
+| 項目 | データシートの値 | 照らした要求か前提 | 結果 |
+|---|---|---|---|
+| 発光する層と色 | AlInGaP、Bright Green | SN-1 | 合う |
+| 主波長 | 20 mA で標準の値 570 nm。最小の値と最大の値は書かれていない | REQ-2 の 520 nm 以上 575 nm 以下 | 標準の値は範囲に入る |
+| 順電圧 | 20 mA で標準の値 2.0 V、最大の値 2.4 V。最小の値は書かれていない | AS-2 | 最大の値 2.4 V は、AS-2 の上限（要求仕様の版 A で 2.2 V）を超えた。要求仕様の版 B で、上限を 2.4 V に変えた |
+| 順電流と順電圧の曲線 | 10 mA のとき約 2.0 V（標準） | 要求仕様の 9.5.19.2 の公称の値 2.0 V | 合う |
+| 順電圧の温度係数 | 書かれていない | AS-3 | 確かめられない。CDR の後の試験で確かめる |
+| 消費電力の絶対最大定格 | 72 mW | 要求仕様の 9.5.19.2 の 28.9 mW | 範囲に入る（40.2 %） |
+| 順電流の絶対最大定格 | 30 mA。周囲の温度が 50 °C 以下のとき、軽減しない | REQ-4 の 12.0 mA | 範囲に入る |
+| 動作温度 | −40 °C 以上 85 °C 以下 | REQ-12 の 0 °C 以上 40 °C 以下 | 範囲に入る |
+| 外形 | 2.0 mm × 1.25 mm | REQ-10 の外形の計算 | 要求仕様の値と同じ |
+
+PF1 の 1 番のパッドはカソードである。KiCad の LED の記号とフットプリントも、1 番をカソードにしている。
+
+# 型番を選んだ理由
+
+| 参照指定 | 選んだ理由 | 比べた型番 |
+|---|---|---|
+| XD1 | ピンの間隔とピンの数が、REQ-6 と SN-2 に合う。データシートに、長さと穴の推奨の寸法が書かれている | JST の B2B-XH-A（XH シリーズの 2 ピン） |
+| RA1 | 1608 の大きさで、300 Ω、±1 %、0.1 W の抵抗器である。AS-4 に合う | YAGEO RC0603JR-07300RL（許容差 ±5 %）、YAGEO RC0805FR-07300RL（2012 の大きさ、定格電力 0.125 W） |
+| PF1 | 2012 の大きさの緑の LED で、データシートに順電圧の最大の値と、順電流と順電圧の曲線が書かれている | Würth Elektronik 150080GS75000（主波長 525 nm、順電圧の標準の値 3.2 V）、Lite-On LTST-C170GKT（順電圧の最大の値 2.6 V） |
+
+B2B-XH-A は、ピンの間隔が 2.50 mm で、REQ-6 の 2.54 mm に合わない。
+
+RC0603JR-07300RL は、許容差が ±5 % なので、抵抗値が最大で 315 Ω になる。このとき、順電流の最小の値は (4.75 − 2.4) V / 315 Ω = 7.46 mA で、REQ-4 の下限 7.5 mA を下回る。RC0805FR-07300RL は、REQ-4 と REQ-8 を満たすが、RC0603FR-07300RL より大きい。RC0603FR-07300RL の消費電力は、定格電力の 40.8 % で、REQ-8 の 50 % 以下に入る。そのため、小さい RC0603FR-07300RL を選んだ。
+
+150080GS75000 は、順電圧の標準の値が 3.2 V と高いので、5 V の入力では RA1 の両端の電圧が 1.8 V になる。入力の電圧が ±0.25 V 変わると、RA1 の両端の電圧と順電流は ±14 % 変わる。150080VS75000 では、RA1 の両端の電圧が 3.0 V なので、変わる割合は ±8.3 % である。LTST-C170GKT は、順電圧の最大の値が 2.6 V で、150080VS75000 の 2.4 V より大きい。二つの候補（150080GS75000、LTST-C170GKT）より順電圧の点で優れるので、150080VS75000 を選んだ。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。PDR に出す | 事例-2 |
+| B | 2026-11-21 | CDR に出し、部品表を固定する。データシートの版と日付の表を足した。回路図の属性との対応と、製造のデータの部品表との関係を書いた。変更の要求は、変更の要求の記録（LED-IND-CR）の CR-6 である | 事例-3 |

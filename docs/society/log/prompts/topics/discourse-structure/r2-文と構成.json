@@ -1,0 +1,68 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/discourse-structure/担当する要件",
+      "quote": "分け方の評価の仕方",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "段落や節の境目と、話題の切れ目のずれを測る方法を探す。",
+      "rule": "Ⅲ-3-ス",
+      "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "近いルールの万有引力の例えに当たる先例",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "近いルールは、関係する内容を集める。遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+      "rule": "Ⅲ-4-オ",
+      "basis": "書き連ねたものは、よく見直し、必要性の低い情報は分量を調整する段階で削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/手掛かり",
+      "quote": "京都大学ウェブ文書リードコーパス（KWDLC）の談話関係（文と文の間の、理由や対比のような意味の関係）と、岸本ら 2020 の日本語の談話関係解析",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+      "quote": "git のインデックスにあり、surveyor.md の「先に読むもの」に書いた方法で読む。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+      "quote": "制限語彙を、ドキュメントの構造と内容の要素に対応させた。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+      "quote": "その文章の文の順を入れ替えると",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    }
+  ]
+}

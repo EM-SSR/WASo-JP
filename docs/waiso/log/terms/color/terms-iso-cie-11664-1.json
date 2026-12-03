@@ -1,0 +1,362 @@
+[
+ {
+  "en": "Specifications",
+  "ja": "仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "Derivation",
+  "ja": "導出",
+  "unit": "toc"
+ },
+ {
+  "en": "Experimental basis",
+  "ja": "実験の基礎",
+  "unit": "toc"
+ },
+ {
+  "en": "Transformation procedures",
+  "ja": "変換の手順",
+  "unit": "toc"
+ },
+ {
+  "en": "Transformation properties",
+  "ja": "変換の性質",
+  "unit": "toc"
+ },
+ {
+  "en": "Comparison with earlier data",
+  "ja": "以前のデータとの比較",
+  "unit": "toc"
+ },
+ {
+  "en": "Practical application",
+  "ja": "実際の適用",
+  "unit": "toc"
+ },
+ {
+  "en": "integration",
+  "ja": "積分",
+  "unit": "toc"
+ },
+ {
+  "en": "Rod activity",
+  "ja": "かん体の働き",
+  "unit": "toc"
+ },
+ {
+  "en": "restricted data",
+  "ja": "限られたデータ",
+  "unit": "toc"
+ },
+ {
+  "en": "reflectance",
+  "ja": "反射率",
+  "unit": "toc"
+ },
+ {
+  "en": "activity",
+  "ja": "働き",
+  "unit": "toc",
+  "exception": true,
+  "reason": "かん体の働き（Rod activity）に当たった。プロセスの中のアクティビティーの概念ではないので「働き」と訳した"
+ },
+ {
+  "en": "minor revision",
+  "ja": "小規模な改訂版",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "editorial updates",
+  "ja": "編集上の更新",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "colorimetry",
+  "ja": "測色",
+  "unit": "1"
+ },
+ {
+  "en": "normal colour vision",
+  "ja": "正常な色覚",
+  "unit": "1"
+ },
+ {
+  "en": "visual field",
+  "ja": "視野",
+  "unit": "1"
+ },
+ {
+  "en": "angular subtense",
+  "ja": "視角",
+  "unit": "1"
+ },
+ {
+  "en": "levels of adaptation",
+  "ja": "順応レベル",
+  "unit": "1"
+ },
+ {
+  "en": "observer",
+  "ja": "観測者",
+  "unit": "1"
+ },
+ {
+  "en": "spectral power distribution",
+  "ja": "分光分布",
+  "unit": "1"
+ },
+ {
+  "en": "rod receptors",
+  "ja": "かん体",
+  "unit": "1"
+ },
+ {
+  "en": "retina",
+  "ja": "網膜",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "radiometric quantity",
+  "ja": "放射量",
+  "unit": "3.1"
+ },
+ {
+  "en": "radiance",
+  "ja": "放射輝度",
+  "unit": "3.1"
+ },
+ {
+  "en": "relative spectral distribution",
+  "ja": "相対分光分布",
+  "unit": "3.1"
+ },
+ {
+  "en": "spectral reflectance",
+  "ja": "分光反射率",
+  "unit": "3.1"
+ },
+ {
+  "en": "spectral radiance factor",
+  "ja": "分光放射輝度率",
+  "unit": "3.1"
+ },
+ {
+  "en": "spectral transmittance",
+  "ja": "分光透過率",
+  "unit": "3.1"
+ },
+ {
+  "en": "entry",
+  "ja": "項目",
+  "unit": "3.1"
+ },
+ {
+  "en": "object",
+  "ja": "物体色",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "原文の object colour（物体色）か、反射物体と透過物体の object に当たった。用語集の object colour の行の「物体色」と、一般の語の「物体」で訳した"
+ },
+ {
+  "en": "product",
+  "ja": "積",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "原文の数学の積（the product of）に当たった。製品の意味ではないので「積」と訳した"
+ },
+ {
+  "en": "metamerism",
+  "ja": "条件等色",
+  "unit": "3.2"
+ },
+ {
+  "en": "colorimetric system",
+  "ja": "表色系",
+  "unit": "3.2"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "monochromatic radiation",
+  "ja": "単色放射",
+  "unit": "3.3"
+ },
+ {
+  "en": "illuminant",
+  "ja": "イルミナント",
+  "unit": "3.4"
+ },
+ {
+  "en": "visible region",
+  "ja": "可視域",
+  "unit": "3.4"
+ },
+ {
+  "en": "stimulation",
+  "ja": "刺激",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "加法混色の定義の stimulation（網膜への刺激）に当たった。用語集の stimulation の行（NASA-STD-7009B のスティミュレーション）は、人工の信号で装置を動かすシミュレーションの一種で、別の概念である"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "CIE standard colorimetric systems",
+  "ja": "CIE 標準表色系",
+  "unit": "3.8"
+ },
+ {
+  "en": "linear combinations",
+  "ja": "線形結合",
+  "unit": "3.8"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.9",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "luminance",
+  "ja": "輝度",
+  "unit": "3.11"
+ },
+ {
+  "en": "centrally viewed fields",
+  "ja": "中心で見る視野",
+  "unit": "3.11"
+ },
+ {
+  "en": "CIE 1931 RGB colorimetric system",
+  "ja": "CIE 1931 RGB 表色系",
+  "unit": "3.11"
+ },
+ {
+  "en": "linear equations",
+  "ja": "一次方程式",
+  "unit": "3.11"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.11",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "colorimetric measures",
+  "ja": "測色の量",
+  "unit": "3.12"
+ },
+ {
+  "en": "subscript",
+  "ja": "添え字",
+  "unit": "3.12"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.12",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.13",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "ideal observer",
+  "ja": "理想の観測者",
+  "unit": "3.14"
+ },
+ {
+  "en": "chromaticity",
+  "ja": "色度",
+  "unit": "3.16"
+ },
+ {
+  "en": "quotient",
+  "ja": "商",
+  "unit": "3.16"
+ },
+ {
+  "en": "quantity of unit one",
+  "ja": "単位が 1 の量",
+  "unit": "3.16"
+ },
+ {
+  "en": "system",
+  "ja": "表色系",
+  "unit": "3.16",
+  "exception": true,
+  "reason": "原文の colorimetric system、trichromatic system（表色系）に当たった。用語集の colorimetric system と trichromatic system の行のとおり「表色系」と訳した"
+ },
+ {
+  "en": "photometric condition",
+  "ja": "測光の条件",
+  "unit": "3.18"
+ },
+ {
+  "en": "luminous sensations",
+  "ja": "明るさの感覚",
+  "unit": "3.18"
+ },
+ {
+  "en": "CIE 10° photopic photometric observer",
+  "ja": "CIE 10° 明所視測光観測者",
+  "unit": "3.18"
+ },
+ {
+  "en": "CIE 1988 modified 2° spectral luminous efficiency function for photopic vision",
+  "ja": "CIE 1988 修正 2° 明所視分光視感効率関数",
+  "unit": "3.18"
+ },
+ {
+  "en": "isotropic diffuser",
+  "ja": "等方性拡散面",
+  "unit": "3.19"
+ }
+]

@@ -1,0 +1,78 @@
+---
+pagetitle: "NASA-STD-7009B C.2.2 政府以外のドキュメント"
+---
+
+<!-- id: C.2.2 | standard: NASA-STD-7009B | kind: body | words: 435 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 991–1059 -->
+
+### C.2.2 政府以外のドキュメント
+
+米国航空宇宙学会（AIAA）
+
+AIAA-2005-4524
+
+Lin, J.; West, J.S.; Williams, R.W.; Tucker, P.K.（2005）「GO2/GH2 の単一要素燃焼器の壁面熱流束についての、数値流体力学（CFD）のコードの妥当性確認」Reston, VA: AIAA。
+
+AIAA-2008-2156
+
+Blattnig, S.R.; Green, L.L.; Luckring, J.M.; Morrison, J.H.; Tripathi, R.K.; Zang, T.A.（2008）「モデルとシミュレーションの信頼性の評価に向けて」Reston, VA: AIAA。
+
+AIAA G-077（1998）
+
+数値流体力学のシミュレーションの検証と妥当性確認の手引。
+
+米国機械学会（ASME）
+
+ASME V&V 10
+
+計算固体力学における検証と妥当性確認の規格（2006）
+
+ASME V&V 20
+
+数値流体力学と伝熱における検証と妥当性確認の規格。
+
+米国電気電子学会（IEEE）
+
+IEEE 610.12-1990
+
+ソフトウェアエンジニアリングの標準用語集（IEEE 24765「ソフトウェアエンジニアリングの標準用語集」に置き換わった。）
+
+国際標準化機構（ISO）
+
+ISO/IEC/IEEE
+
+情報技術：データセンターの汎用配線システム。
+
+24764:2010
+廃止。ISO/IEC 11801-5 情報技術。
+
+顧客構内の汎用配線。
+
+サンディア国立研究所。
+
+SAND2007-5948
+
+Oberkampf, W.L.; Pilch, M.; Trucano, T.G.（2007 年 10 月）「計算によるモデル化とシミュレーションのための予測能力の成熟度モデル」サンディア国立研究所（https://cfwebprod.sandia.gov/cfdocs/CompResearch/docs/Oberkampf-Pilch-Trucano-SAND2007-5948.pdf）
+
+SAE International
+
+SAE EIA-649B
+
+構成管理の規格。
+
+C.2.3 その他の参考ドキュメント。
+
+Balci, O.（2004）「モデル化とシミュレーションの適用の品質評価、検証及び妥当性確認」2004 Winter Simulation Conference の予稿集、R.G. Ingalls; M.D. Rossetti; J.S. Smith; B.A. Peters 編、12 月 5〜8 日、Piscataway, NJ: IEEE、pp. 122-129。
+
+Banks, J. 編（1998）「シミュレーションのハンドブック」New York: John Wiley & Sons。
+
+Clemen, R.T.（1996）「難しい決定を下す：決定分析入門 第 2 版」Pacific Grove, CA: Brooks/Cole。
+
+Cooke, R.M.（1991）「不確かさの中の専門家：科学における意見と主観確率」New York: Oxford University Press。
+
+Harmon, S.Y.; Youngblood, S.M.（2005）「シミュレーションの妥当性確認プロセスの成熟度について提案するモデル」J. Defense Modeling & Simulation, Vol. 2, No. 4, pp. 179-190。
+
+Mehta, U.B.（2007）「シミュレーションの信頼性のレベル」第 5 回陸軍・海軍・NASA・空軍の合同（JANNAF）モデル化とシミュレーションの小委員会の会議、CDJSC 49、5 月、CPIAC、Columbia, MD: Johns Hopkins University。
+
+Saltelli, A.「大域的感度解析：入門」（http://www.andreasaltelli.eu/file/repository/PROCCEDINGS_SAMO_SantaFe.pdf）「モデルの出力の感度解析」第 4 回モデルの出力の感度解析の国際会議（SAMO 2004）の予稿集、Santa Fe, New Mexico、2004 年 3 月 8〜11 日、Kenneth M. Hanson と François M. Hemez 編。ロスアラモス国立研究所の研究図書館（http://library.lanl.gov/）が保存。Los Alamos National Laboratory, Los Alamos, New Mexico, 87545, USA。2005 年 3 月発行。Kenneth M. Hanson と François M. Hemez 編。Los Alamos National Laboratory, 2005; http://library.lanl.gov/
+
+Sargent, R.G.（1979）「シミュレーションモデルの妥当性確認」1979 Winter Simulation Conference の予稿集、H. J. Highland, M. F. Spiegel, R. E. Shannon 編、497-503、Piscataway, New Jersey: IEEE。

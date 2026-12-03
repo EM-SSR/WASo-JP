@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.3 アクティビティー"
+---
+
+<!-- id: 3.3 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 11 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 28–30 -->
+
+### 3.3
+
+**アクティビティー**
+
+プロセス（3.27）の中の、まとまりのあるタスク（3.51）の集合。

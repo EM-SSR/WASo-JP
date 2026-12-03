@@ -1,0 +1,447 @@
+{
+ "review": 87,
+ "owner": "定式化の執筆-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/formalization.md",
+  "docs/waiso-auth/bootstrap.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "B：DXF など。注記を文字列で取り出す",
+     "rule": "Ⅱ-5-イ-(ウ)",
+     "basis": "これらの語を用いるときには、具体的に挙げるべき内容を想定しておき、「等」「など」の前には、代表的・典型的なものを挙げる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathrm{act}(f)$ と $\\mathrm{submit}(\\delta)$ は generalization.md の式で、重大と軽微は差戻し、懸念事項は注意になる（決定 10）。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\Theta^{0}_d$ は $\\theta_q$ の既定の値で、規則の表に写し、人間が承認した後に使う（WAISO の決定 11）。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成熟度の値は、bootstrap.md のフェーズで書き、レビューを受ける。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA-STD-7009B と FDA の 2 本は、全文が無料だからである",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathcal{S}'_{\\text{CAD}}$ は、ISO GPS の 8 本（決定 4）と、解析の報告書の規格（決定 6。NASA-STD-7009B、FDA 2016、FDA 2023、ASME V&V 10、20、40、NAFEMS ESQMS:01、日本計算工学会 HQC001）からなる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$E$、$u_{\\mathrm{val}}$、$\\delta_{\\mathrm{model}}$ の区間が報告書の桁で合わない、か、$k \\notin [2, 3]$",
+     "rule": "Ⅲ-3-ス",
+     "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "WAISO-Auth の定式化",
+     "rule": "G-2",
+     "basis": "14,000 字か見出し 40 個を超えるファイルは、神ファイルの候補として確かめる。formalization.md は 14,483 字で、auth、PCB、CAD のプロファイル、管理 GUI、決める点を一つのファイルにまとめている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "下の $\\psi_{\\text{centroid}}$",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "下の式。$\\theta_q$ は決定 9",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "手順 6 と 8 は、前向きと事後の十分さの評価である",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "日常では別の意味で使われる語は、混同を避けるようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "[WAISO の式](../waiso/formalization.md)と [WASo-JP harness の式](../society/formalization.md)は、変える点だけを書く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA-STD-7009B と FDA の 2 本は全文が無料なので、買わずに本文を読める",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "子の数、PMI の型ごとの数が $n_r \\ne n_s$。データムの参照の並びが違う",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "等号の扱いは本文で確かめる点で、$B_{\\text{CAD}} = \\emptyset$ なので水準は知識になる。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\Phi_{\\text{CAD}}$ は ECSS のレビューの列で、解析の報告書には FDA 2023 の 9 段の手順を足す（決定 14）。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB の表の共通の行（SYRS、SDP、REVP、VERP、ARCH、VERR、ACCP、USRD、MNTP、DOCL、HDR）に、次の行を足した表である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・$\\mathrm{maj} = 0$ の全ての規則で、扱いが WAISO の決定 7 の $\\mathrm{act}(q)$ と一致する。フェーズ 0 の 16 件の試験が、同じ組を返す",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。（「次の三つが全て成り立つ」とした箇条の 1 項に、二つの条件が入っている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "organize に CAD のモデルを登録すると、成果物の状態を返す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査のツールを入れる：SFA 5.54、OCCT 8.0.2 と、それを Python から呼ぶ形、FreeCAD。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# WAISO-Auth の定式化",
+     "rule": "G-2",
+     "basis": "G-2 は「14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる」とし、formalization.md は 14,589 字で 14,000 字を超える。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "列は (organize, waiso, auth, pcb, cad) で、init(store) も同じ順に呼ぶ。",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\eta(q) = L$ の値はエディターが返し、$\\eta(q) = H$ の値は人間が決めるまで「人の確認」である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "auth の審査。$z_q$、所見 $f$ と証拠 $\\mathrm{ev}$、分類 $\\chi$、扱い、提出の条件、$\\mathcal{R}(\\delta)$、$\\mathrm{pass}_d$、所見の $\\Sigma$ の表、censor_text の型による絞り",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAD は、穴を持つ部品 1 個の 3D モデル、2D 図面、3 個の格子の解析、解析の報告書である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# WAISO-Auth の定式化",
+     "rule": "G-2",
+     "basis": "14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "例のディレクトリー（ユーザーに聞く）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ツールは、SFA 5.54、OCCT 8.0.2、FreeCAD の 3 個である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\eta(q) = L$ の規則は、1 段目でプログラムが候補を拾い、2 段目で検閲の回のエディター $j_{k, r(q)}$ が判定する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{Ann}$ は（PMI の型、値の文字列）の多重集合で、後の式は決定 5 の帰結である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\nu$ は決める点 7 で決め、ほかの成果物では $\\nu = 0$ である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "評価はエディター、反論のレビューはジャッジ、決定は人間が担当する",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、水準の「本文」は「本文を読んだ」の意味に広げる。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\chi$ の試験：$\\ell$ の 3 値、$z$ の 5 値、$\\mathrm{maj}$ の 2 値、件数と $n_q$ の大小の全ての組で、$\\chi$ と扱いが generalization.md と formalization.md の式に一致する",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$Q_{\\text{CAD}}$ の版 1 を書き、人間が管理 GUI で承認する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NIST の PMI のテストケースの STEP のファイル",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "qmd の YAML のヘッダーの type",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# WAISO-Auth の定式化",
+     "rule": "G-2",
+     "basis": "G-2 は「14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる」とする。formalization.md は 14,764 字で、この基準を超える。このファイルには、auth の審査の式に加えて、プロファイル CAD の検査、GCI と V&V 20 の式、工程の表、管理 GUI もまとめて入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "cae-standards「規格ごとの版、価格、無料の範囲」",
+     "rule": "基-2-(1)-エ",
+     "basis": "基-2-(1)-エ は、関係する資料を「別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく」とする。本文では、cae-standards、conformity-assessment、cad-model-checking の調査のファイルを名前だけで引いている。これらには、パスもリンクもない。survey/ にあることは、最後の節「決める点」の前置きで初めて示される。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "そのため、水準の「本文」は「本文を読んだ」の意味に広げる。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ は「見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする」とする。規則の水準「本文」の意味を広げるという決まりが、見出し「waiso が出すデータ」の下に置かれている。そのため、見出しを追うだけでは、この決まりがあることが分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "WAISO-Auth の定式化",
+    "rule": "G-2",
+    "basis": "14,000 字か見出し 40 個を超えるファイルは、神ファイルの候補として確かめる。formalization.md は 14,483 字で、auth、PCB、CAD のプロファイル、管理 GUI、決める点を一つのファイルにまとめている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-8"
+   },
+   "reason": "G-2 は、しきい値を超えたファイルを神ファイルの候補として確かめる規則で、超えたファイルを分けることを求めない。formalization.md の主題は「WAISO-Auth の動作を定める式」の一つで、ほかの主題を含まない。メインエージェントの指示は、依存の木、審査、許諾、コンテクストの組立て、PCB と CAD のプロファイル、管理 GUI、決める点を、この 1 個のファイルの節として書くことを求める。形も、既にある docs/waiso/formalization.md と同じである。CAD のプロファイルを別のファイルに分けると、審査の式（z、χ、pass_d）と、それを使うプロファイルの式が離れ、読み手が二つのファイルを行き来する。字数は空白を含めて 14,589 字、空白を除いて約 12,800 字で、しきい値の 14,000 字を少し超える程度である。見出しは 23 個で、上限の 40 個より少ない。",
+   "decision": "認める",
+   "judge_reason": "G-2 はしきい値を超えたファイルを神ファイルの候補として確かめることだけを求め、formalization.md は冒頭で「WAISO-Auth の 4 個の部分の動作を式で定める」という一つの主題を示しており、PCB と CAD のプロファイルや管理 GUI の節もその審査の式（z、χ、pass_d）を使う一つの定式化の部分なので、14,000 字を少し超えることと見出し 23 個だけでは神ファイルとは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "# WAISO-Auth の定式化",
+    "rule": "G-2",
+    "basis": "G-2 は「14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる」とし、formalization.md は 14,589 字で 14,000 字を超える。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-11"
+   },
+   "reason": "G-2 は、しきい値を超えたファイルを神ファイルの候補として確かめる規則で、超えたファイルを分けることを求めない。formalization.md の主題は「WAISO-Auth の動作を定める式」の一つである。メインエージェントの指示は、依存の木、審査、許諾、コンテクストの組立て、PCB と CAD のプロファイル、管理 GUI、決める点を、この 1 個のファイルの節として書くことを求め、形も docs/waiso/formalization.md と同じである。プロファイルの節は、審査の節の式（z、χ、pass_d）を使うので、分けると読み手が二つのファイルを行き来する。字数は空白を含めて約 14,700 字で、しきい値を少し超える程度であり、見出しは 23 個で上限の 40 個より少ない。1 回目の同じ指摘（1-8）への反論は、ジャッジが認めた。",
+   "decision": "認める",
+   "judge_reason": "G-2 はしきい値を超えたファイルを神ファイルの候補として確かめることを求めるだけで、formalization.md は WAISO-Auth の動作を式で定めるという一つの主題でまとまり、見出しも 23 個で、CAD のプロファイルの節が審査の節の z と χ を使うので、分ける理由は対象から読み取れない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "# WAISO-Auth の定式化",
+    "rule": "G-2",
+    "basis": "14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-5"
+   },
+   "reason": "G-2 は、しきい値を超えたファイルを神ファイルの候補として確かめる規則で、超えたファイルを分けることを求めない。formalization.md の主題は「WAISO-Auth の動作を定める式」の一つである。メインエージェントの指示は、依存の木、審査、許諾、コンテクストの組立て、PCB と CAD のプロファイル、管理 GUI、決める点を、この 1 個のファイルの節として書くことを求め、形も docs/waiso/formalization.md と同じである。プロファイル CAD の節は、審査の節で定めた z と χ を使う。字数は約 14,700 字で、しきい値を少し超える程度であり、見出しは 23 個で上限の 40 個より少ない。1 回目と 2 回目の同じ指摘（1-8、2-11）への反論は、ジャッジが認めた。",
+   "decision": "認める",
+   "judge_reason": "G-2 はしきい値を超えたファイルを神ファイルの候補として確かめることを求めるだけで分割は求めておらず、formalization.md は WAISO-Auth の動作を定める式という一つの主題について、見出し 23 個の互いに参照し合う節（CAD の節が審査の節の z と χ を使うなど）で書かれ、docs/waiso/formalization.md と同じ形なので、神ファイルには当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# WAISO-Auth の定式化",
+    "rule": "G-2",
+    "basis": "G-2 は「14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる」とする。formalization.md は 14,764 字で、この基準を超える。このファイルには、auth の審査の式に加えて、プロファイル CAD の検査、GCI と V&V 20 の式、工程の表、管理 GUI もまとめて入っている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-12"
+   },
+   "reason": "G-2 は、しきい値を超えたファイルを神ファイルの候補として確かめる規則で、超えたファイルを分けることを求めない。formalization.md の主題は「WAISO-Auth の動作を定める式」の一つである。メインエージェントの指示は、依存の木、審査、許諾、コンテクストの組立て、PCB と CAD のプロファイル（GCI と V&V 20 の式を含む）、管理 GUI、決める点を、この 1 個のファイルの節として書くことを求め、形も docs/waiso/formalization.md と同じである。プロファイル CAD の節は、審査の節で定めた z と χ を使う。字数は約 14,900 字で、しきい値を少し超える程度であり、見出しは 23 個で上限の 40 個より少ない。1〜3 回目の同じ指摘（1-8、2-11、3-5）への反論は、ジャッジが全て認めた。",
+   "decision": "認める",
+   "judge_reason": "G-2 は超えたファイルを候補として確かめることを求めるだけで分割は求めず、対象のファイルは WAISO-Auth の式という一つの主題について、共通の記号（z、χ、Π_d など）を使う節を並べたもので、見出しも 23 個と上限の 40 個より少ないため、神ファイルには当たらない。"
+  }
+ ]
+}

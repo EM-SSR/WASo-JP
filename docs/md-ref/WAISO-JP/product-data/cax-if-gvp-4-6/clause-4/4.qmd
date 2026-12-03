@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4 形状の検証用のプロパティー"
+---
+
+<!-- id: 4 | standard: CAx-IF GVP 4.6 | kind: body | words: 28 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 163–164 -->
+
+### 4 形状の検証用のプロパティー
+
+以下の節は、製品構造のどこに検証用のプロパティーを定めるかと、形状の検証用のプロパティーの種類を扱う。

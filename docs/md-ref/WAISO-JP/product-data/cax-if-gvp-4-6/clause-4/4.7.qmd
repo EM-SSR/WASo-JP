@@ -1,0 +1,37 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.7 ソリッドの形状の検証用のプロパティー"
+---
+
+<!-- id: 4.7 | standard: CAx-IF GVP 4.6 | kind: body | words: 350 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 283–313 -->
+
+### 4.7 ソリッドの形状の検証用のプロパティー
+
+**4.7.1 体積**<br>体積は、ソリッドモデルが占める空間の量を、体積の単位で測ったものである。交換では、変換で同等のソリッドを作れたかを、体積で検証可能である。図 4 は、ネイティブのシステムでの元のソリッドか部品の体積を定めるのに必要な、STEP のエンティティーを示す。
+
+**Part 21 の例**
+
+`#233=MEASURE_REPRESENTATION_ITEM('volume measure', VOLUME_MEASURE(664.38055098),#226); #234=REPRESENTATION('volume',(#233),#219); #235=PROPERTY_DEFINITION('geometric validation property', 'volume of #217',#232); #236=PROPERTY_DEFINITION_REPRESENTATION(#235,#234);`
+
+**図 4：形状の検証用のプロパティー「体積」**
+
+注記：この図と以降の図で値を付ける PROPERTY_DEFINITION のインスタンスは、その値を適用する部品か形状に関係するインスタンスである。図 1 と図 2 のそれぞれで、「Validation Properties」というラベルの青いインスタンスを参照する。
+
+**4.7.2 表面積**<br>表面積は、ソリッドの表面全体の面積を測った値である。デフォルトでは、表面積はモデルの中のボイドを含む。次の図 5 は、表面積の検証用のプロパティーの割当てに使う、関係するエンティティーとその必須の属性を示す。
+
+注記：CATIA は、全体の表面積の代わりに「ぬれ面積（wetted area）」（つまり、ボイドを考慮しない面積）を計算する。そのため、ボイドのあるモデルを、CATIA に基づくシステムと CATIA に基づかないシステムの間で交換すると、検証の仕組みは「偽のエラー」を報告する。したがって、CATIA に基づくシステムから検証用のプロパティーをエクスポートするときは、MEASURE_REPRESENTATION_ITEM（図 5 を参照）の名前は、'surface area measure' の代わりに 'wetted area measure' でなければならない。
+
+**Part 21 の例**
+
+`#237=MEASURE_REPRESENTATION_ITEM('surface area measure', AREA_MEASURE(747.16814693),#229); #238=REPRESENTATION('surface area',(#237),#219); #239=PROPERTY_DEFINITION('geometric validation property','area #217',#232); #240=PROPERTY_DEFINITION_REPRESENTATION(#239,#238);`
+
+**図 5：形状の検証用のプロパティー「表面積」**
+
+**4.7.3 ソリッドの重心**<br>重心は、形状のソリッドモデルの体積の中心である。重心の位置は、モデルの原点に対して変わらない基準である。そのため、交換では、形状の変換の位置の完全性を、重心で検証可能である。
+
+図 6 は、検証のためのソリッドの重心の割当てに使う、関係するエンティティーとその必須の属性を示す。
+
+**図 6：形状の検証用のプロパティー「重心」**
+
+**Part 21 の例**
+
+`#241=CARTESIAN_POINT('centre point',(0.0,0.0,1.5)); #242=REPRESENTATION('centroid',(#241),#219); #243=PROPERTY_DEFINITION('geometric validation property', 'centroid of #217',#232); #244=PROPERTY_DEFINITION_REPRESENTATION(#243,#242);`

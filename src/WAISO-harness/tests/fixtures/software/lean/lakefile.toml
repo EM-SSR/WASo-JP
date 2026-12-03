@@ -1,0 +1,5 @@
+name = "calc"
+defaultTargets = ["Calc"]
+
+[[lean_lib]]
+name = "Calc"

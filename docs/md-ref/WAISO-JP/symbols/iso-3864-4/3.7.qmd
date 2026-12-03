@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 3864-4 3.7 輝度率"
+---
+
+<!-- id: 3.7 | standard: ISO 3864-4 | kind: terms | words: 32 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 133–141 -->
+
+**3.7**
+
+**輝度率**
+
+**$\beta$**
+
+ある方向での面の要素の輝度と、同じ条件で照らした完全拡散反射面又は完全拡散透過面の輝度との比。
+
+（出典：ISO 17724:2003 の定義 44）

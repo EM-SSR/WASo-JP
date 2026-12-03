@@ -1,0 +1,93 @@
+[
+  {
+    "unit": "glossary",
+    "rule": "基-2-(1)-ウ",
+    "quote": "流動性推論とは、初めて出会う問題を、知識に頼らず考えて解く力である。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "基-2-(1)-ウ",
+    "quote": "会話についていくことや、適切な言葉を見つけることも難しくなる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "基-2-(1)-ウ",
+    "quote": "脳損傷には、外傷性脳損傷（TBI）と後天性脳損傷（ABI）がある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅰ-1",
+    "quote": "これらの乱れがいくつか重なって、日常の生活の機能が損なわれる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "例として、うつ病、不安、心的外傷後ストレス障害がある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-2-イ",
+    "quote": "流動性推論",
+    "action": "反論",
+    "decision": "認める"
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅱ-2-イ",
+    "quote": "感覚過負荷が起きる人もいる。",
+    "action": "反論",
+    "decision": "認める"
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-シ",
+    "quote": "この状態は長く続くこともあり、集中や実行機能など、日常の活動の妨げになることがある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "脳損傷は、次の六つの働きに長期の障害を残すことがある。実行機能、記憶、学習、協調運動、発話、感情である。",
+    "action": "反論",
+    "decision": "認める"
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-サ",
+    "quote": "なお、全般的な知能は影響を受けていないことが多い。そうした人は、学習のほかの領域では、どの水準の力も発揮し得る。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "実行機能には、次の六つが含まれる。作業記憶と細部の記憶、衝動の抑制、タスクの整理、時間の管理、流動性推論、問題の解決である。",
+    "action": "反論",
+    "decision": "認める"
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-シ",
+    "quote": "よく見られ予想もされる加齢に伴う物忘れ",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "glossary",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "次の人たちは、「ニューロダイバース（neurodiverse）」という語を好むことがある。自閉スペクトラムの人、注意欠陥（多動性）障害（AD(H)D）の人、ディスレクシアの人と、ほかの診断名や呼び名を付けられた人である。",
+    "action": "反論",
+    "decision": "認める"
+  }
+]

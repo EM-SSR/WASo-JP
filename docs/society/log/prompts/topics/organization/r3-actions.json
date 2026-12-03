@@ -1,0 +1,86 @@
+[
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ユーザーのチャットへのメッセージ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization",
+  "rule": "Ⅰ-3",
+  "quote": "エージェント・ソサエティ",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "次の三つについて、結果に与える効果と、トークンの消費に与える効果を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "確かめ方は、先行研究での使われ方を調べることである。この確認は、このトピックで行う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅱ-3-ア",
+  "quote": "先行研究では、親のエージェント（lead agent）がメインエージェントに当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-3-シ",
+  "quote": "調べる対象は、docs/society/prompts/surveyor.md の「スキルの要件」にある四つの項目と、スウォームと「エージェント・ソサエティ」の違いである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-2-イ",
+  "quote": "## 担当する要件",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/管理 GUI",
+  "rule": "Ⅲ-2-イ",
+  "quote": "**管理 GUI** … 管理システムは、tool calling で大規模言語モデル（LLM）とやり取りするシステムである。このトピックは、このやり取りの部分を扱う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/管理 GUI",
+  "rule": "Ⅲ-3-サ",
+  "quote": "エージェントの間の通信プロトコルと、ツールとのやり取りのプロトコルから、このやり取りのメッセージに持たせる項目を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/スウォームと「エージェント・ソサエティ」の違い",
+  "rule": "Ⅲ-4-イ",
+  "quote": "surveyor.md の「調査の目的と方針」は、二つの語の違いを確かめるよう求めている。確かめ方は、先行研究での使われ方を調べることである。この確認は、このトピックで行う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/通信プロトコル",
+  "rule": "Ⅲ-2-エ",
+  "quote": "### 通信プロトコル",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/通信プロトコル",
+  "rule": "Ⅲ-3-シ",
+  "quote": "上の四つのプロトコルを比べると、管理システムと LLM のやり取りのメッセージには、どの項目が要るか。",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,13 @@
+---
+pagetitle: "CAx-IF PMI 4.1 C.1 AP242"
+---
+
+<!-- id: C.1 | standard: CAx-IF PMI 4.1 | kind: body | words: 46 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 4249–4252 -->
+
+### C.1 AP242
+
+発行した AP242 の各版の、ロングフォームの EXPRESS のスキーマは、MBxIF のホームページの「Resources → EXPRESS Schemas」で公開されている。
+
+- https://www.mbx-if.org/home/mbx/resources/express-schemas/
+
+CAx-IF のテストの範囲にある最新の機能に対応する、開発中の EXPRESS のスキーマは、チームの中で、Nextcloud のプラットフォームを使って共有する。

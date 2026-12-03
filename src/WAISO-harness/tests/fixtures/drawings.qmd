@@ -1,0 +1,10 @@
+---
+title: 試験用の図面の一覧
+type: ドキュメント
+domain: CAD
+drawings:
+  - dxf: nist_ctc_01_drawing.dxf
+    step: nist_ctc_01_asme1_ap242-e1.stp
+---
+
+試験用の DXF と、相手の STEP の組である。

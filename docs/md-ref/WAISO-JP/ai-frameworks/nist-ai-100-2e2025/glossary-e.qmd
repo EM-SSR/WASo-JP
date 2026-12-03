@@ -1,0 +1,13 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 E"
+---
+
+<!-- id: glossary-e | standard: NIST AI 100-2e2025 | kind: terms | words: 128 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 63–69 -->
+
+**E**
+
+エネルギー・レイテンシー攻撃（energy-latency attack）：性能がハードウェアとモデルの最適化に依存することを突く攻撃。この攻撃は、ハードウェア最適化の効果を打ち消す。また、計算の遅延とハードウェアの温度を上げ、消費エネルギーの量を大幅に増やす。（6、8 ページ）
+
+アンサンブル学習（ensemble learning）：複数のモデルの予測を組み合わせて性能を上げる、メタな機械学習の手法の一種。（5 ページ）
+
+変換に対する期待値（expectation over transformation）：角度や視点の変化のような、実世界で起きる画像の変換の下でも、敵対的サンプルが敵対的なままであるように強める方法。EOT（変換に対する期待値）は、これらの摂動を最適化の手順の中でモデル化する。EOT は、一つの例の対数ゆうど（log-likelihood）を最適化するのでなく、選んだ変換関数の分布を使う。変換関数は、攻撃者が制御する入力を、分類器が知覚する「真の」入力に移す。（16 ページ）

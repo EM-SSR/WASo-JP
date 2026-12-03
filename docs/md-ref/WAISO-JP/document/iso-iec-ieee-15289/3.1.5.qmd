@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.5 市販品"
+---
+
+<!-- id: 3.1.5 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 16 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 38–41 -->
+
+### 3.1.5
+
+**市販品**
+
+**COTS**
+
+開発のアクティビティーを行う必要がなく、購入して使える製品。

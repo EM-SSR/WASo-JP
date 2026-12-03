@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (66) 汎用目的 AI システム"
+---
+
+<!-- id: article-3-66 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 40 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 55–55 -->
+
+- (66) 「汎用目的 AI システム」とは、汎用目的 AI モデルに基づく AI システムで、様々な目的に役立つ能力を持つものをいう。直接使う場合と、ほかの AI システムに組み込む場合の両方で、その能力を持つ。

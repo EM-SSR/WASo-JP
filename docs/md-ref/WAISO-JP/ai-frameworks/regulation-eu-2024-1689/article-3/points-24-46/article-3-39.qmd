@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (39) 感情認識システム"
+---
+
+<!-- id: article-3-39 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 28 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 17–17 -->
+
+- (39) 「感情認識システム」とは、自然人の生体データに基づき、その感情又は意図を特定するか推論することを目的とする AI システムをいう。

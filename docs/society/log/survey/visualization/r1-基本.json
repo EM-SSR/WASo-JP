@@ -1,0 +1,159 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "AGDebugger では 14 名がメッセージを 24 回編集し、14 回が具体的な指示の追加だった",
+      "rule": "基-2-(1)-イ",
+      "basis": "同じく、統計や調査等の結果を示す場合にも、第一に正確であることを期し、データやその示し方に誤りがないように確認する。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "介入の操作は、計画の編集、アクションの承認、中断と再開、途中からのやり直しの4種類にまとまり、どれも状態のチェックポイントを前提にしている。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "介入の操作は、状態のチェックポイントを土台にしている。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "人間は 50〜100 ノードで経路の誤答が半数を超える。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "22 名、25〜175 ノード、密度 $d = \\lvert E \\rvert / \\lvert V \\rvert \\in \\{2, 4, 6\\}$、最短経路",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "半数を超える試行で誤答した",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "ノードリンク図と行列、7 種類の課題",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "classDef の適用先は、開始と終了を除く、複合状態の外の状態",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "28 名に、前の時点で示したノードの位置や経路を最後の時点で探させた",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Kobsa（2004）は、48 名を 6 つのシステムに分け、ディレクトリーの階層について 15 問を解かせた。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Fatemi ら（ICLR 2024）",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Archambault & Purchase（2013）",
+      "rule": "基-2-(1)-ア",
+      "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "答え $A = f(g(G), q(Q))$ の精度を比べた",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "更新による大きな変化を抑えるよう求めている",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "計画を持つ task ledger",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "ツリーマップ（Johnson & Shneiderman 1991）は、入れ子の長方形で表示領域を 100 % 使う。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "T3 エージェントの間のやり取り",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "T6 行動の原因",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Magentic-UI の参加者は、作業、ステップ、アクションの3段階で折り畳むパネルがあっても、長い履歴を追う作業を負担と感じた。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "| 計画の承認と共同編集 | Magentic-UI の co-planning | 側面情報を持つ模擬ユーザーで、GAIA のタスク完了率が 30.3 % から 51.9 % に上がった。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "渡した後の編集はチェックポイントからの fork で行い、前のほうの編集が効いた",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "AGDebugger では前のほうの編集が効いた。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 10209 3.1.5 アプリケーション参照モデル"
+---
+
+<!-- id: 3.1.5 | standard: ISO 10209 | kind: terms | words: 18 | source: docs/sources/standards/mechanical/drawing/iso-2022-10209-vocabulary-preview.md 行 102–106 -->
+
+### 3.1.5
+
+**アプリケーション参照モデル**
+
+ある応用分野の情報の要件と制約を、形式的に記述する情報モデル。

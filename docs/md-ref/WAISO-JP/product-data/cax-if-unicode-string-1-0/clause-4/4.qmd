@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 4 区切り文字と演算子の定義"
+---
+
+<!-- id: 4 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 23 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 311–312 -->
+
+### 4 区切り文字と演算子の定義
+
+以降の箇条では、区画、グループ化、改行、重ねたテキスト、連結と分数の使い方を述べる。

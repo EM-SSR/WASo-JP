@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-210 3.5 人間工学"
+---
+
+<!-- id: 3.5 | standard: ISO 9241-210 | kind: terms | words: 46 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 140–148 -->
+
+**3.5**
+
+**人間工学（ergonomics）**
+
+**人間工学（human factors）**
+
+人間と、システムのほかの要素との相互作用の理解に関わる科学分野と、その専門職。この専門職は、人間の幸福とシステム全体のパフォーマンスを最適化するために、理論、原則、データ及び方法を設計に適用する。
+
+（出典：ISO 6385:2016 の 2.3）

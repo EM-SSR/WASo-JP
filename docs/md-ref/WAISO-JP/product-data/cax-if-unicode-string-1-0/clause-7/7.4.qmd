@@ -1,0 +1,27 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7.4 除去加工の指示子"
+---
+
+<!-- id: 7.4 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 72 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 535–545 -->
+
+### 7.4 除去加工の指示子
+
+除去加工の指示子は、表面性状の指示子の後に付け、除去加工を要するかどうかを指定する。図形では、この情報を示すために、表面性状の記号の斜めの線を変える。有効な選択肢を、以下に挙げる。
+
+#### 7.4.1 任意のプロセスを許す（APA）
+
+SRFAPA
+
+SRFAPA\w\w\w08./Ra 1.4
+
+#### 7.4.2 除去加工を要する（MRR）
+
+SRFMRR
+
+SRFMRR\w\w\w\0.8 / Ra 1.6 / n=3
+
+#### 7.4.3 除去加工をしない（NMR）
+
+SRFNMR
+
+SRFNMR\w\w\w\2.5 / Ra 6.4

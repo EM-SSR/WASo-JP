@@ -1,0 +1,15 @@
+---
+pagetitle: "CAx-IF PMI 4.1 附属書 A 参照したドキュメント"
+---
+
+<!-- id: annex-a | standard: CAx-IF PMI 4.1 | kind: body | words: 64 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 4187–4191 -->
+
+### 附属書 A 参照したドキュメント
+
+この推奨手順は、全体を通して次のドキュメントを参照する。これらのドキュメントは、MBxIF のホームページ www.mbx.if.org の「CAx → Rec. Practices」から入手が可能である。
+
+[1]「Recommended Practices for PMI Polyline Presentation (AP203/AP214)」– バージョン 2.3、2014 年 10 月 13 日。
+
+[2]「PMI Unicode String Specification」– バージョン 1.0、2023 年 4 月 25 日。
+
+AP242 とその機能についての追加の情報は、www.ap242.org にある。

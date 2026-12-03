@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.4 合意"
+---
+
+<!-- id: 3.4 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 20 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 32–35 -->
+
+### 3.4
+
+**合意**
+
+業務上の関係を進めるときに従う条件を、双方が認めること。
+
+例：契約、合意覚書。

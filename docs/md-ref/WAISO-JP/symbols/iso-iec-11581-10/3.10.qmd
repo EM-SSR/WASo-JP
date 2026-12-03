@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.10 操作"
+---
+
+<!-- id: 3.10 | standard: ISO/IEC 11581-10 | kind: terms | words: 35 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 228–236 -->
+
+**3.10**
+
+**操作**
+
+ユーザーが始める、アイコンとのあらかじめ決めたインタラクション。
+
+注記 1：アイコンの主な操作は、選択、起動及びマニピュレーションである。
+
+注記 2：ISO/IEC TR 11580:2007 の定義 2.4 を基にした。

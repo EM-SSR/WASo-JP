@@ -1,0 +1,100 @@
+---
+title: 有限和の公式の定理と証明の対応の記録
+type: 定理と証明の対応の記録、記録
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-THM
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Report
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: SUMS-FRM 版 A、SUMS-SRC 版 A
+tool: Lean
+tool_version: 4.36.0（lake 5.0.0）
+result: 3 個の定理の形式の証明は、全て sw-proof のテストに合格した。3 個の定理の文の状態は、全て案である
+documents: [../frm.qmd]
+project: ../../lean
+proof: ../../out/proof.sarif
+theorems:
+  - {label: thm-sum-odd, document: ../frm.qmd, lean: Sums.sum_odd, status: 案}
+  - {label: thm-sum-succ, document: ../frm.qmd, lean: Sums.two_mul_sum_succ, status: 案}
+  - {label: cor-mul-succ, document: ../frm.qmd, lean: Sums.mul_succ_mod_two, status: 案}
+---
+
+# 範囲
+
+この記録は、SUMS-FRM（docs/frm.qmd）の定理と、Lean 4 の形式の証明の対応を記載する。この記録は、CDR に Baseline の成熟度で提出する、定理と証明の対応の記録（成果物 THM）の版 A である。対応は、YAML のヘッダーの欄 theorems にある。テスト math-theorems は、この欄を読み込み、定理ごとに受理の条件を判定する。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| SUMS-FRM | 有限和の公式の定式化 | 定理のラベルと、自然言語の定理の文 |
+| SUMS-SRC | 有限和の公式の形式の証明（lean/Sums.lean） | Lean の宣言と、定理の文 |
+| SUMS-SAN | 有限和の公式の証明のテスト結果（CDR） | sw-proof の SARIF の結果 |
+| math/formalization.md | プロファイル Math の定式化（docs/waiso-auth/math/formalization.md） | 「定理と形式の証明」の受理の条件と承認の手順 |
+| math/checks.md | Math のテストと規則の候補を規定するファイル（docs/waiso-auth/math/checks.md） | 「math-theorems」の欄と kind |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| SARIF | 静的解析の結果を交換する形式（Static Analysis Results Interchange Format） |
+| SHA-256 | 文字列から 256 ビットの値を計算するハッシュ関数の名前（Secure Hash Algorithm 256-bit） |
+| YAML | データを記載する形式の名前（YAML Ain't Markup Language） |
+| GUI | グラフィカルユーザーインターフェース（Graphical User Interface） |
+| THM | 成果物の記号。定理と証明の対応の記録を指す（math/process.md の成果物の表） |
+
+# 記録した日と対象
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-30 |
+| 対象 | SUMS-FRM 版 A の 3 個の定理と、SUMS-SRC 版 A の 3 個の宣言 |
+| ツール | Lean 4.36.0 と lake 5.0.0 |
+| Lean のプロジェクト | lean/（comparator.json を含む） |
+| 証明の SARIF | out/proof.sarif |
+
+# 定理と形式の文
+
+定理の形式の文 $\mathrm{stmt}(t)$ は、次の 3 個の手順で作成する文字列である。
+
+1. Lean のファイルを作成する。ファイルの 1 行目は、プロジェクトのモジュールを import する行である。2 行目は、`#check @` に続けて定理の Lean の名前 $\lambda(t)$ を記載した行である。
+2. プロジェクトのディレクトリーで、`lake env lean` を使用して、このファイルを実行する。
+3. 出力で、空白、タブ、改行が連続する箇所を、それぞれ空白 1 個に置き換える。
+
+関数 $H$ は、文字列を UTF-8 のバイト列に変換し、そのバイト列の SHA-256 を計算する関数である。表の $H(\mathrm{stmt}(t))$ は、16 進の 64 文字で記載した。
+
+| ラベル | Lean の宣言 | $\mathrm{stmt}(t)$ | $H(\mathrm{stmt}(t))$ | 状態 |
+|---|---|---|---|---|
+| thm-sum-odd | Sums.sum_odd | `Sums.sum_odd : ∀ (n : Nat), Sums.sumTo (fun i => 2 * i + 1) n = n * n` | 1d84bede8c1e7cca4591c68f8a5832ae858c4ff283a8cb4c882d41a348ccb90c | 案 |
+| thm-sum-succ | Sums.two_mul_sum_succ | `Sums.two_mul_sum_succ : ∀ (n : Nat), 2 * Sums.sumTo (fun i => i + 1) n = n * (n + 1)` | 780c91ed1e2d22fa75d7620dc0c15bd1dda7c3f506a59aa138d29e335c25eb09 | 案 |
+| cor-mul-succ | Sums.mul_succ_mod_two | `Sums.mul_succ_mod_two : ∀ (n : Nat), n * (n + 1) % 2 = 0` | e60d0c67f4a1cbd9afb67435c283a197a49119469fa83476dd6c40fd80398a05 | 案 |
+
+3 個の文は、関数 Sums.sumTo を参照する。Sums.sumTo の定義は、lean/Sums.lean の 9〜11 行にある。人間は、文を承認する前に、この定義が SUMS-FRM の「和の定義」の 2 個の式と同じであることを確認する。
+
+# 形式の証明のテストの結果
+
+| Lean の宣言 | comparator.json の theorem_names | 使用した公理 | SARIF の result |
+|---|---|---|---|
+| Sums.sum_odd | あり | propext、Quot.sound | なし |
+| Sums.two_mul_sum_succ | あり | propext、Quot.sound | なし |
+| Sums.mul_succ_mod_two | あり | propext、Quot.sound | なし |
+
+使用した公理は、Lean の標準の公理だけである。comparator.json の permitted_axioms は空である。lake build の終了コードは 0 であった。
+
+# 結果
+
+3 個の定理は、$\mathrm{accept}(t)$ の 3 個の条件のうち、$\nu_{\text{proof}}(\lambda(t)) = \text{合格}$ を満たす。3 個の定理の文の状態 $\sigma_{\mathrm{stmt}}(t)$ は、全て案である。人間が管理 GUI のビュー「定理の文」で文を承認すると、管理システムは、欄 theorems に statement_sha256、approved_by、approved を追加し、status を承認にする。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

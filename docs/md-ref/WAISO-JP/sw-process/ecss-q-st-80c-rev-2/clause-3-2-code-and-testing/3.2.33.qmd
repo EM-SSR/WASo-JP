@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.33 単体テスト"
+---
+
+<!-- id: 3.2.33 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 8 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 37–41 -->
+
+**3.2.33**
+
+**単体テスト**
+
+個々のソフトウェアユニットのテスト。

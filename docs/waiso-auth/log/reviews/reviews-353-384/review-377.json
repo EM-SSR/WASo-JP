@@ -1,0 +1,342 @@
+{
+ "review": 377,
+ "owner": "語彙の修正 H6 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/math/design-branches.md",
+  "docs/waiso-auth/math/design-branches-tests.md",
+  ".work/tarski-mbom/code-design/criticality.qmd",
+  ".work/tarski-mbom/code-design/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ヘッダーの欄 documents は、今と同じく必須である。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+     "severity": "Minor",
+     "reason": "「今」が、どの版の時点を指すかを示していない。設計の文書は後で読まれるので、指す時点の解釈が一つに定まらない（WI-16、ISO/IEC/IEEE 24765 3.4409、知識の規則にも当たる）。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathrm{Thm}_{\\mathrm{doc}}$ は今と同じである。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+     "severity": "Minor",
+     "reason": "「今」がどの時点の定義を指すかを示していない。この記号は、節「記号」の表にもない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "cwe-reliability など 4 個",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語 CWE の元の用語を、criticality.qmd の略語の表にも本文にも示していない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "形式の文が偽の定理を math-theorems が受理するのは、記録にある全ての枝のテストが誤った合格を出力したときだけである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "reason": "「形式の文が偽の定理を」と「math-theorems が」という二つのガ格が続き、どの語がどこに掛かるのか取りにくい。主語と述語の関係が読み取りにくい文になっている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "\\nu_i\\bigl(\\lambda_i(t)\\bigr) = \\text{合格}",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "reason": "記号 ν_i、λ_i(t)、σ_i(t) が、このファイルの節「記号」にも本文にも定義されていない。REQ-12 の記号だと推測はできるが、定義を参照しないと解釈が一つに決まらない。規格 ISO/IEC/IEEE 24765、箇条 3.4409、水準は知識。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "MC/DC は、$\\mathrm{cap}_{\\text{python}}$ と $\\mathrm{cap}_{\\text{javascript}}$ に入らない。",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "reason": "記号 cap_python と cap_javascript の意味と出典が、この記録の中に示されていない。そのため、何に「入らない」のかが一つに定まらない。規格 ISO/IEC/IEEE 24765、箇条 3.4409、水準は知識。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一時のディレクトリーに、Isabelle の理論のファイル Statement.thy を作成する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "reason": "節「Rocq」では printers/rocq.py を主語にしているが、この文には主語がない。誰がファイルを作成するかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Lean のアダプターは、ビルドの失敗の result の ruleId に、この値を使用する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「ビルドの失敗の result の ruleId」で、「の」が 3 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design-branches.md「試験の設計」の 60 個のケースは、各枝の種類で 4 個の kind の分岐を全て実行する。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "reason": "試験のケースは design-branches-tests.md に移した。design-branches.md の節「試験の設計」は参照先を示すだけで、ケースを記載していない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、2 個の組は $I$ に入る。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "reason": "「2 個の組」が指す (math, math-gui) と (math-gui, math) は、前の節の表にしか書いていない。この段落では、どの組か特定できない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "8 個のコンポーネントの $c_0$ は、全て C である。機能の重大度は、ECSS-Q-ST-80C の附属書 D.1 の I〜IV で記載した。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "reason": "段落は c0 の値から始まるが、その後は機能の重大度の話題に移っている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\alpha(x)$ は TMB-SYRS の記号で、$\\mathrm{rej}(r)$ は design-branches.md の記号である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "reason": "criticality.qmd の略語の表は TMB-SDP を定義するが、TMB-SYRS を定義していない。このファイルの中では、TMB-SYRS の元の用語が示されないまま使用されている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SOS の証明書の JSON は、variables、hypotheses、target を有する",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "reason": "略語の表は SOS を「sum of squares（二乗和）の証明書」と定義している。そのため「SOS の証明書」は「二乗和の証明書の証明書」となり、意味が重なる（design-branches.md の枝の種類の表の「SOS の証明書」も同じ）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SOS の証明書のテストと、SARIF の作成（H4）",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "reason": "criticality.qmd の略語の表は SOS を「sum of squares（二乗和）の証明書」と定義している。そのため「SOS の証明書」は「証明書の証明書」となり、意味が重なる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$H$ は、その文字列の UTF-8 の SHA-256 を 16 進で記載した値である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「その文字列の UTF-8 の SHA-256」と「の」が続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Lean の文の出力の方法は変えないので",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「Lean の文の出力の方法」と「の」が 3 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design-branches-tests.md の枝の種類ごとの 45 個のケースは、9 個の枝の種類のそれぞれで、4 個の kind と $\\bot$ の 5 個の分岐を全て実行する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「の」が繰り返し使われていて、どの語がどの語に掛かるのかが追いにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design-branches-tests.md の枝の種類ごとの 45 個のケースは、9 個の枝の種類のそれぞれで、4 個の kind と $\\bot$ の 5 個の分岐を全て実行する。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "reason": "一文が 60 字を超えていて、修飾が重なっている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "H1〜H4 は、__init__.py の最後の import の行に、新しいモジュールを追加する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "「__init__.py の最後の import の行」と「の」が続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 定理の枝ごとの行と、形式の文の承認の設計",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "reason": "標題は H6 の設計を示すが、文書の中に、標題と関係のない見出し「lint.py の使い方」がある。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分類 R2（2 のべきの述語を追加した実数の理論）",
+     "rule": "Ⅱ-5-ア-(ア)",
+     "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+     "reason": "仮名で書いた「べき」（冪）は、助動詞の「べき」と同じ音と字形で、「2 のべきの述語」が累乗の意味であると読み取りにくい。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "試験のケースは 60 個で、9 個の枝の種類ごとの 45 個と、共通の 15 個から成る。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "reason": "「枝の種類ごとの 45 個」は、枝の種類 1 個につき 45 個とも読める。試験の設計では、枝の種類ごとに 5 個で計 45 個である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design-branches-tests.md には、枝の種類ごとのケースが 45 個ある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "reason": "design-branches-tests.md では、枝の種類ごとのケースは 5 個で、9 種類の計が 45 個である。この文は、枝の種類 1 個につき 45 個あると述べている。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "検証者は、FRM の依存と部品の表で、$t$ と $c_{\\mathrm{leak}}(u(t))$ の組を決定する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "reason": "「FRM の依存」と「部品の表」の 2 個とも、「依存と部品の表」という 1 個の表とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC 5055 の 4 個の特性ごとの CWE の件数のしきい値である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。",
+     "reason": "一つの句に助詞「の」が 4 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": ".work/tarski-mbom/code-design/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "reason": "新しく作ったディレクトリーが 3 階層の深さにあり、基準の 2 階層を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "8 個のコンポーネントの $c_0$ は、全て C である。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。",
+     "reason": "分類の記録の結論（全てのコンポーネントが C）は、本文の後半の節「分類の理由」で初めて示される。節「範囲」には示されていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": ".work/tarski-mbom/code-design/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "reason": "新しく作ったディレクトリーが 3 階層の深さにあり、基準の 2 階層を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-6"
+   },
+   "reason": "指摘はファイルの文の語彙と文の誤りではなく、ディレクトリーの配置に関するものである。このレビューの作業の範囲は、メインエージェントの指示で「内容は変更せず、語彙と文だけを修正する」と決定されている。対象のパス .work/tarski-mbom/code-design/criticality.qmd は、メインエージェントがレビューの対象として指定したパスであり、YAML の identification_number と、src/WAISO-harness/criticality.qmd への移動の手順（範囲の節）がこのパスを前提にしている。また、このディレクトリーは人間が承認する前の案を置く作業領域（.work）であり、承認の後にコンポーネントを src/WAISO-harness/criticality.qmd に移す。G-3 は 2 階層を「基準にする」規則であり、作業領域の案に深さ 3 を使うことは基準からの逸脱として許容される。配置を変えるかの判断は、メインエージェントに報告する。",
+   "decision": "却下",
+   "judge_reason": "対象の README と criticality.qmd は .work/tarski-mbom/code-design/ が承認前の作業領域であることを書くが、3 階層目の code-design が必要な理由も、メインエージェントがこのパスと作業の範囲を指定したことも対象と参照資料に書かれていないため、2 階層の基準を超えるという G-3 の指摘は正しい。"
+  }
+ ]
+}

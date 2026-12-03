@@ -1,0 +1,15 @@
+---
+pagetitle: "FDA-2021-D-0980 VI.B.(1) コードの検証の結果"
+---
+
+<!-- id: VI.B.1 | standard: FDA-2021-D-0980 | kind: body | words: 176 | source: docs/sources/standards/mechanical/simulation/fda-2023-fda-2021-d-0980-credibility-cms.txt 行 476–484 -->
+
+### (1) コードの検証の結果
+
+コードの検証の結果は、ソフトウェアで実装した計算モデルが、基になる数学モデルと、それに関係する数値アルゴリズムの正確な実装であることを示す証拠となる。コードの検証は、シミュレーションの数値の精度に影響するバグがソフトウェアにないことを示すために重要である^37^。モデルの予測と実世界の観察との比較は、コードの検証に含まず、妥当性確認の活動で別に扱う。
+
+**例**
+
+固体力学、流体力学、伝熱、電磁気学、そのほかの偏微分方程式を伴う分野：計算モデルを解析解（例えば、製造解の方法^38^を使って生成した解）と比べた結果。この結果は、空間と時間の離散化の大きさを小さくしたとき、誤差が想定した収束率でゼロに収束することの確認を含む。
+
+37 Salari K and Knupp P. Code verification by the method of manufactured solutions (No. SAND2000-1444), Sandia National Lab, 2000. 38 Aycock KI, Rebelo N and Craven BA. Method of manufactured solutions code verification of elastostatic solid mechanics problems in a commercial finite element solver. Computers & Structures, vol. 229, p. 106175, 2020.

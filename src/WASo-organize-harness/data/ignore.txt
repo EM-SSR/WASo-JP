@@ -1,0 +1,19 @@
+# 検査から外すパスのパターン X。1 行に 1 個。
+# パターンは、ルートからの相対パスか名前に fnmatch で当てる。
+.git
+.work
+.claude
+.venv
+.lake
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+.lia.cache
+node_modules
+__pycache__
+*.pyc
+docs/sources
+models
+.quarto

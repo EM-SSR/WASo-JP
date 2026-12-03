@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7573 3.9 備考"
+---
+
+<!-- id: 3.9 | standard: ISO 7573 | kind: terms | words: 7 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 125–129 -->
+
+### 3.9
+
+**備考**
+
+部品についての追加のコメント。

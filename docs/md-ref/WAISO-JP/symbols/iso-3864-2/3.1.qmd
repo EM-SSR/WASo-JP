@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.1 注意"
+---
+
+<!-- id: 3.1 | standard: ISO 3864-2 | kind: terms | words: 22 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 89–93 -->
+
+**3.1**
+
+**注意**
+
+避けなければ、軽傷又は中程度の傷害を負う可能性がある、潜在的に危険な状況を示すために使うシグナルワード。

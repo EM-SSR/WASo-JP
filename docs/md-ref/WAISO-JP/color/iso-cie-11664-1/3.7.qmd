@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.7 三色表色系"
+---
+
+<!-- id: 3.7 | standard: ISO/CIE 11664-1 | kind: terms | words: 33 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 128–134 -->
+
+**3.7**
+
+**三色表色系**
+
+適切に選んだ三つの原刺激の加法混色による等色に基づき、三刺激値で色刺激を表す体系。
+
+（出典：CIE S 017:— の項目 17-23-036）

@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.4 データムターゲット（TGT）"
+---
+
+<!-- id: 6.4 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 23 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 484–486 -->
+
+### 6.4 データムターゲット（TGT）
+
+データムターゲットと可動データムターゲットは、TGT で表す。例は TGT\wØ25\nA1 である。
+
+TGT\w25 X 25\nA1 *注記：可動の指示は表さない。

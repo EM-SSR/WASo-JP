@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2013-D-1530 XIII. 制限"
+---
+
+<!-- id: XIII | standard: FDA-2013-D-1530 | kind: body | words: 43 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 111–112 -->
+
+### XIII. 制限
+
+前の節で述べた仮定、単純化、感度解析及び不確かさの解析が、計算モデルの出力、結果の解釈及び使用の文脈との関連性にどう影響する可能性があるかについて、詳細を示すことが望ましい。

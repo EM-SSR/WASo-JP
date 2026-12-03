@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.6 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.6 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 40 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 226–232 -->
+
+**6.2.2.6**
+
+ECSS-Q-ST-80_0720088
+
+a. 供給者は、ソフトウェアコンポーネントの重要度分類を確認するために、ソフトウェアの開発のマイルストーンごとに、ソフトウェアのディペンダビリティーと安全性の解析を更新しなければならない。
+
+期待される出力：ソフトウェアのディペンダビリティーと安全性の解析の報告 [PAF、-；CDR、QR、AR]。

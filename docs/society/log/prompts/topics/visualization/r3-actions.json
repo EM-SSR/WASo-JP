@@ -1,0 +1,198 @@
+[
+ {
+  "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "JSON（JavaScript Object Notation）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅰ-6-ク",
+  "quote": "生成 AI（人工知能）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "OMG（Object Management Group）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "BPMN（Business Process Model and Notation）2.0",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "UML（Unified Modeling Language）2.5.1",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "IEEE（Institute of Electrical and Electronics Engineers）1849",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+  "rule": "Ⅰ-6-ク",
+  "quote": "XES（eXtensible Event Stream。イベントログの規格）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/コンテクストの表示と編集",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C（World Wide Web Consortium）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/コンテクストの表示と編集",
+  "rule": "Ⅰ-6-ク",
+  "quote": "PROV-DM（PROV Data Model。誰がどのデータを使い、何を作ったかを記録するデータモデル）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/管理 GUI",
+  "rule": "Ⅰ-6-ク",
+  "quote": "ANSI/ISA-101.01-2015：プロセス制御で使う監視画面の規格。ANSI（American National Standards Institute）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/管理 GUI",
+  "rule": "Ⅰ-6-ク",
+  "quote": "ANSI/ISA-101.01-2015：プロセス制御で使う監視画面の規格。ANSI（American National Standards Institute）と ISA（International Society of Automation）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/人間による利用",
+  "rule": "Ⅰ-6-ク",
+  "quote": "NASA-TLX（米国航空宇宙局（NASA）の Task Load Index。作業負荷を主観で評価する方法）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/監視の分担",
+  "rule": "Ⅰ-6-ク",
+  "quote": "SAGAT（Situation Awareness Global Assessment Technique。状況認識の測り方）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/担当する要件/監視の分担",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "オーケストレーターの操作を管理 GUI 越しに部下へ見せる形を扱う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "トレースとスパンの親子関係を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "人工知能（AI）のうち生成 AI 向けに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/管理 GUI",
+  "rule": "Ⅱ-1",
+  "quote": "監視するとき、チャットで監視する場合と、状態を一覧にした画面で監視する場合では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/調べる問い/管理 GUI",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "人間がエージェントの作業を監視するとき、チャットで監視する場合と、状態を一覧にした画面で監視する場合では、監視の結果がどう違ったか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/visualization/手掛かり/人間による利用",
+  "rule": "Ⅱ-3-ア",
+  "quote": "Horvitz 1999：mixed-initiative（人間と AI のどちらも作業を主導できる形）の画面の原則",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/担当する要件/管理 GUI",
+  "rule": "Ⅲ-3-シ",
+  "quote": "管理システムは、人間とは管理 GUI で、大規模言語モデル（LLM）とは tool calling でやり取りする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/担当する要件/人間による利用",
+  "rule": "Ⅲ-3-オ",
+  "quote": "スキルは人間も使うので、人間が読んで操作できる形にする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/担当する要件/監視の分担",
+  "rule": "Ⅲ-3-サ",
+  "quote": "オーケストレーターの操作を、管理 GUI 越しに、指示を受ける側（依頼の語では「部下」）へ見せる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/調べる問い/状態の可視化",
+  "rule": "Ⅲ-3-シ",
+  "quote": "入れ子のグループと並行の状態を表せる種類を確かめる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅲ-3-イ",
+  "quote": "トレースは一連の処理の記録で、スパンはその中の一つの処理の記録である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅲ-3-キ",
+  "quote": "その中の一つの処理の記録",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/調べる問い/コンテクストの表示と編集",
+  "rule": "Ⅲ-3-イ",
+  "quote": "候補ごとに、作業の進捗をどう分けられるかと、分けた表示の上でコンテクストの供給をどう監視し、編集できるかを調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/手掛かり/状態の可視化",
+  "rule": "Ⅲ-3-キ",
+  "quote": "参加者の中の役割の区切り",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "visualization/既存の調査で扱ったもの",
+  "rule": "Ⅲ-3-オ",
+  "quote": "次の節は、調査のドキュメントでファイル名と節を示して参照する。",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7573 3.3 数量"
+---
+
+<!-- id: 3.3 | standard: ISO 7573 | kind: terms | words: 29 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 81–87 -->
+
+### 3.3
+
+**数量**
+
+一つの特定のアセンブリーに必要な、特定の部品の総数。
+
+注記 1：数量は、部品の数又は材料の量を表すことが可能である。

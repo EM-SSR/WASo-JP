@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.1 ほかの規格の用語"
+---
+
+<!-- id: 3.1 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 37 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 173–179 -->
+
+## 3.1 ほかの規格の用語
+
+a. この規格の目的のため、ECSS-S-ST-00-01 の用語及び定義を適用する。
+
+b. この規格の目的のため、ECSS-E-ST-80 の次の用語及び定義を適用する。
+
+1. セキュリティーの機微性

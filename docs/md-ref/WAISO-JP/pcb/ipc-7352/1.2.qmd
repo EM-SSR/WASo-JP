@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-7352 1.2 分類"
+---
+
+<!-- id: 1.2 | standard: IPC-7352 | kind: scope | words: 23 | source: docs/sources/standards/electronics/pcb/ipc-2023-ipc-7352-toc.txt 行 308–309 -->
+
+### 1.2 分類
+
+このガイドラインは、表面実装部品とスルーホール部品のランドパターンを作るときに関わる、物理設計の一般的な原則を示す。

@@ -1,0 +1,419 @@
+[
+ {
+  "en": "basic linear size specification",
+  "ja": "長さに関わるサイズの基本仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "linear size specification",
+  "ja": "長さに関わるサイズ仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "diameter symbol",
+  "ja": "直径記号",
+  "unit": "toc"
+ },
+ {
+  "en": "assembly drawings",
+  "ja": "組立図",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の assembly drawings に当たった。製図の分野の語の「組立図」で訳した"
+ },
+ {
+  "en": "drawing-specific default specification operator",
+  "ja": "図示標準指定演算子",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。gps-size.md の drawing-specific default specification operator の行の「図示標準指定演算子」で訳した"
+ },
+ {
+  "en": "stacked linear size specifications",
+  "ja": "積み重ねた長さに関わるサイズ仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "indication area",
+  "ja": "指示領域",
+  "unit": "toc"
+ },
+ {
+  "en": "sequence of specification elements",
+  "ja": "指定要素の順序",
+  "unit": "toc"
+ },
+ {
+  "en": "default case",
+  "ja": "標準の場合",
+  "unit": "toc"
+ },
+ {
+  "en": "common toleranced feature",
+  "ja": "共通の公差付き形体",
+  "unit": "toc"
+ },
+ {
+  "en": "fixed restricted portion",
+  "ja": "固定した限定部分",
+  "unit": "toc"
+ },
+ {
+  "en": "specific cross-section",
+  "ja": "特定の横断面",
+  "unit": "toc"
+ },
+ {
+  "en": "filtration",
+  "ja": "フィルタリング",
+  "unit": "toc"
+ },
+ {
+  "en": "proportions",
+  "ja": "比率",
+  "unit": "toc"
+ },
+ {
+  "en": "graphical rules",
+  "ja": "図形の規則",
+  "unit": "toc"
+ },
+ {
+  "en": "data handling",
+  "ja": "データの処理",
+  "unit": "toc"
+ },
+ {
+  "en": "statistical size",
+  "ja": "統計サイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "cone",
+  "ja": "円すい",
+  "unit": "toc"
+ },
+ {
+  "en": "torus",
+  "ja": "トーラス",
+  "unit": "toc"
+ },
+ {
+  "en": "longitudinal section",
+  "ja": "縦断面",
+  "unit": "toc"
+ },
+ {
+  "en": "half plane",
+  "ja": "半平面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "parallel opposite lines",
+  "ja": "対向する平行な線",
+  "unit": "toc"
+ },
+ {
+  "en": "former practices",
+  "ja": "以前の慣行",
+  "unit": "toc"
+ },
+ {
+  "en": "upper limit of size characteristic",
+  "ja": "サイズ特性の上側の限界",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「上の許容サイズ」で訳さない。原文の upper limit of size characteristic の一部に当たった。サイズ特性の限界は、gps-size.md の upper specification limit of size characteristic の行の「上側」に合わせて訳した"
+ },
+ {
+  "en": "lower limit of size characteristic",
+  "ja": "サイズ特性の下側の限界",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「下の許容サイズ」で訳さない。原文の lower limit of size characteristic の一部に当たった。サイズ特性の限界は、gps-size.md の lower specification limit of size characteristic の行の「下側」に合わせて訳した"
+ },
+ {
+  "en": "Information about this document and its use",
+  "ja": "この規格とその使い方に関する情報",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "position in the ISO GPS matrix model",
+  "ja": "ISO GPS マトリックスモデルでの位置付け",
+  "unit": "toc"
+ },
+ {
+  "en": "Related International Standards",
+  "ja": "関連する国際規格",
+  "unit": "toc"
+ },
+ {
+  "en": "syntax",
+  "ja": "構文",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "specification element",
+  "ja": "指定要素",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "modifier",
+  "ja": "指定条件",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "\"between\" symbol",
+  "ja": "「between」の記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "identifier of the section",
+  "ja": "断面の識別子",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "rank-order size specification",
+  "ja": "順位によるサイズ仕様",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "statistical size specification",
+  "ja": "統計サイズ仕様",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "upper and the lower specification limits of size characteristic",
+  "ja": "サイズ特性の上側仕様限界と下側仕様限界",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「許容限界サイズ」で訳さない。原文の specification limits of size characteristic の一部（limits of size）に当たった。gps-size.md のサイズ特性の上側仕様限界と下側仕様限界の行で訳した"
+ },
+ {
+  "en": "A list of all parts",
+  "ja": "全ての部の一覧",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「リスト」で訳さない。用語集の list は、表の形のドキュメントを指す。ここの list は規格の部の一覧を指すので、ほかの ISO の規格の訳文と同じく「一覧」で訳した"
+ },
+ {
+  "en": "two parallel opposite planes",
+  "ja": "対向する平行な 2 平面",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "default specification operator",
+  "ja": "標準指定演算子",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「仕様」で訳さない。原文の specification operator の一部に当たった。gps.md の specification operator の行のとおり「指定演算子」で訳した"
+ },
+ {
+  "en": "set of tools",
+  "ja": "手段の一式",
+  "unit": "1"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "does",
+  "ja": "示さない",
+  "unit": "1",
+  "exception": true,
+  "reason": "検査の誤りである。原文の does が、用語集の DoE の行に、語末の es の当てはめで当たった。原文に DoE はない"
+ },
+ {
+  "en": "For the purposes of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of の決まった句に当たった。JIS の形の「この規格で用いる」「〜では」で訳した"
+ },
+ {
+  "en": "terminology databases",
+  "ja": "用語のデータベース",
+  "unit": "3"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "dimensional parameter",
+  "ja": "寸法のパラメーター",
+  "unit": "3.1"
+ },
+ {
+  "en": "diameter",
+  "ja": "直径",
+  "unit": "3.1"
+ },
+ {
+  "en": "width",
+  "ja": "幅",
+  "unit": "3.1"
+ },
+ {
+  "en": "thickness",
+  "ja": "厚さ",
+  "unit": "3.1"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "two-point diameter",
+  "ja": "2 点間直径",
+  "unit": "3.3"
+ },
+ {
+  "en": "two-point thickness",
+  "ja": "2 点間厚さ",
+  "unit": "3.6.1"
+ },
+ {
+  "en": "two-point width",
+  "ja": "2 点間幅",
+  "unit": "3.6.1"
+ },
+ {
+  "en": "Key",
+  "ja": "記号の説明",
+  "unit": "3.6.1"
+ },
+ {
+  "en": "least-squares associated cylinder",
+  "ja": "当てはめた最小二乗円筒",
+  "unit": "3.6.1"
+ },
+ {
+  "en": "two parallel opposite planes",
+  "ja": "対向する平行な 2 平面",
+  "unit": "3.6.1",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "maximum inscribed sphere",
+  "ja": "最大内接球",
+  "unit": "3.6.2"
+ },
+ {
+  "en": "does",
+  "ja": "適用しない",
+  "unit": "3.6.2",
+  "exception": true,
+  "reason": "検査の誤りである。原文の does が、用語集の DoE の行に、語末の es の当てはめで当たった。原文に DoE はない"
+ },
+ {
+  "en": "cross-section",
+  "ja": "横断面",
+  "unit": "3.6.3"
+ },
+ {
+  "en": "maximum inscribed criterion",
+  "ja": "最大内接の基準",
+  "unit": "3.6.3"
+ },
+ {
+  "en": "total least-squares",
+  "ja": "全最小二乗",
+  "unit": "3.7.1"
+ },
+ {
+  "en": "global linear size",
+  "ja": "長さに関わる全体サイズ",
+  "unit": "3.7.1",
+  "exception": true,
+  "reason": "用語集の訳語「長さに関わるサイズ」が、訳語の中で分かれる。gps-size.md の local linear size と global linear size の行の注記のとおり、「長さに関わる局部サイズ」「長さに関わる全体サイズ」で訳した"
+ },
+ {
+  "en": "without constraint",
+  "ja": "拘束のない",
+  "unit": "3.7.1",
+  "exception": true,
+  "reason": "用語集の訳語「制約」は、ライフサイクルプロセスの語である。GPS の当てはめの拘束は、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した"
+ },
+ {
+  "en": "two parallel opposite planes",
+  "ja": "対向する平行な 2 平面",
+  "unit": "3.7.1",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "In this document",
+  "ja": "この規格では",
+  "unit": "3.7.1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "mating size",
+  "ja": "はめあいサイズ",
+  "unit": "3.7.2"
+ },
+ {
+  "en": "two parallel opposite planes",
+  "ja": "対向する平行な 2 平面",
+  "unit": "3.7.2",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "minimum circumscribed criterion",
+  "ja": "最小外接の基準",
+  "unit": "3.7.3"
+ },
+ {
+  "en": "two parallel opposite planes",
+  "ja": "対向する平行な 2 平面",
+  "unit": "3.7.3",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "material constraint",
+  "ja": "実体の拘束",
+  "unit": "3.7.4",
+  "exception": true,
+  "reason": "用語集の訳語「制約」は、ライフサイクルプロセスの語である。GPS の当てはめの拘束は、gps.md の constraint（当てはめの拘束）の行の「拘束」で訳した"
+ },
+ {
+  "en": "global linear size",
+  "ja": "長さに関わる全体サイズ",
+  "unit": "3.7.4",
+  "exception": true,
+  "reason": "用語集の訳語「長さに関わるサイズ」が、訳語の中で分かれる。gps-size.md の local linear size と global linear size の行の注記のとおり、「長さに関わる局部サイズ」「長さに関わる全体サイズ」で訳した"
+ },
+ {
+  "en": "two parallel opposite planes",
+  "ja": "対向する平行な 2 平面",
+  "unit": "3.7.4",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」は、プリント配線板の導体の層の語である。GPS の幾何の平面は「平面」で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "minimized maximum deviation",
+  "ja": "最小にした最大の偏差",
+  "unit": "3.7.4"
+ }
+]

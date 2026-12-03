@@ -1,0 +1,51 @@
+---
+title: csvsum の製品の木
+type: 製品の木、記述
+domain: MG
+legal_owner: WASo-JP
+identification_number: CSVSUM-PT
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: MG の例-1
+document_type: 記述
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+この製品の木は、コマンド csvsum を構成する製品の要素を記述する。この製品の木は、詳細設計レビューに Updated の成熟度で提出する版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CSVSUM-CONOPS`（`conops.qmd`） | csvsum の運用構想書 | 製品の機能 |
+| `CSVSUM-WBS`（`wbs.qmd`） | csvsum の作業分解構成 | 製品の要素と作業パッケージの対応 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CSV | 値をコンマで区切るテキストの形式 |
+| MG | マネジメントのプロファイルの分野の名前 |
+
+# 製品の要素
+
+| 番号 | 要素 | 親 | 機能 | 作業パッケージ |
+|---|---|---|---|---|
+| P | csvsum | なし | CSV のファイルの列の合計を出力する | 1.1 |
+| P.1 | 読み込みのモジュール | P | CSV のファイルを行に分割する | 1.1 |
+| P.2 | 合計のモジュール | P | 指定した列の数値を合計する | 1.1 |
+| P.3 | コマンドのモジュール | P | 引数を解析し、結果を出力する | 1.1 |
+| P.4 | 試験 | P | 3 個のモジュールの単体試験 | 1.1 |
+
+製品の要素は、全て作業パッケージ 1.1 で開発する。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | MG の例-1 |

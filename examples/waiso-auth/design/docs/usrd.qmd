@@ -1,0 +1,79 @@
+---
+title: 通知を設定する画面のデザインの取扱説明書
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-USRD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Technical specification
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+この説明書は、スマートフォンのアプリで通知を設定する画面（以下、画面）をデザインした成果物の使い方を説明する。読み手は、画面をアプリに組み込む開発者である。この説明書は、取扱説明書（成果物 USRD）の版 A である。この説明書は、詳細設計レビュー（CDR）に Preliminary の成熟度で出す。
+
+この説明書に書いたパスは、examples/waiso-auth/design/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | 画面の部品と要求 |
+| NTF-SET-SDP | 通知を設定する画面の開発の計画 | 設計の規則 |
+| tokens/README.md | 通知を設定する画面のデザイントークン | トークンを使う部品 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| HTML | ウェブページの記述言語（HyperText Markup Language） |
+| SVG | ベクター画像の形式（Scalable Vector Graphics） |
+| PNG | ラスター画像の形式（Portable Network Graphics） |
+| WAV | 音声のファイルの形式（Waveform Audio File Format） |
+| USRD | 成果物の記号。取扱説明書 |
+
+# 成果物
+
+| ファイル | 使い方 |
+|---|---|
+| tokens/base.tokens.json | アプリの色と大きさの値の元にする |
+| styles/settings.css | 画面の見た目を決める。画面の HTML が読む |
+| screens/notification-settings.html | 画面の部品の並びと、部品の属性の手本にする |
+| images/bell.svg | ヘッダーの通知のアイコンに使う |
+| images/notification-settings.png | 画面の見た目を、ブラウザーなしで示す |
+| sounds/notify.wav | 通知が届いたときと、音を試すときに鳴らす |
+
+# 画面を表示する
+
+1. screens/notification-settings.html を、Chromium を使うブラウザーで開く。
+2. ブラウザーの幅を 390 CSS px にすると、スマートフォンでの見た目になる。
+
+# 画面の操作
+
+| 部品 | 操作 | 結果 |
+|---|---|---|
+| スイッチ | 押す | オンとオフが替わる。オンでは、つまみが右に動き、地が青になる |
+| 音を選ぶ欄 | 選ぶ | 「チャイム」か「鳴らさない」を選ぶ |
+| 鳴らすボタン | 押す | 「チャイム」を選んでいるとき、通知の音を 1 回鳴らす |
+| 保存するボタン | 押す | 設定を確定する。保存する処理は、アプリの側で作る |
+
+# 組み込むときの注意
+
+- 色を変えるときは、先にトークンを変え、スタイルシートの変数を同じ値に直す。
+- 色を変えた後は、検査 contrast と color-difference をやり直す。
+- 色差のしきい値（deltaE00-distinct と deltaE00-match）は、人間の承認なしに変えない。
+- 操作の部品の appearance を none のままにする。ブラウザーの既定の外観に戻すと、非テキストのコントラスト比が決まらない。
+- 通知の音の大きさを変えたときは、検査 loudness と true-peak をやり直す。
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

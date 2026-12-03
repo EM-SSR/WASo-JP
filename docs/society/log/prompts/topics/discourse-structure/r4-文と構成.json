@@ -1,0 +1,26 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/ルールの種類と分担",
+      "quote": "神ファイルを指標としきい値の規則（detection strategy）で検出できるなら",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/ルールの種類と分担",
+      "quote": "弱いルールと近いルールが重なる範囲を、先行研究の概念（結束性と一貫性、語の単位と文の単位）で区別できるか",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/遠いルール",
+      "quote": "構造化とは要素を分類して仕分けることだと捉えている",
+      "rule": "Ⅲ-1-ウ",
+      "basis": "このうち、公用文では「である・であろう・であった」を用いる。",
+      "severity": "Minor"
+    }
+  ]
+}

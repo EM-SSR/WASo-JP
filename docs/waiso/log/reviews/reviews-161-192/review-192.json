@@ -1,0 +1,218 @@
+{
+ "review": 192,
+ "owner": "和訳-3",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.1.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.2.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.3.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.4.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.5.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.6.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.7.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.8.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.9.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.10.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.11.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.12.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.13.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.14.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/3.2.15.qmd",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "これは、コンパイルとリンクの指示、パラメーターの構成（例えば、構成ファイルかデータベースでの構成）、ターゲットのコンピューターの環境（例えば、ハードウェアのピンの選択）のどれかによって実現が可能である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "使用の実績を示す証拠がある、市販品のソフトウェアと、市販品を改修したソフトウェア。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「使用の実績を示す証拠がある」が、市販品のソフトウェアだけに係るとも、両方に係るとも読める。原文は両方に係る。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "対象のソフトウェア製品か、対象のソフトウェア製品の運用の構成で",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。「対象のソフトウェア製品」を繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "これは、コンパイルとリンクの指示、パラメーターの構成（例えば、構成ファイルかデータベースでの構成）、ターゲットのコンピューターの環境（例えば、ハードウェアのピンの選択）のどれかによって実現が可能である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "これは、コンパイルとリンクの指示、パラメーターの構成（例えば、構成ファイルかデータベースでの構成）、ターゲットのコンピューターの環境（例えば、ハードウェアのピンの選択）のどれかによって実現が可能である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。WAISO-JP の下が sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/ の 3 階層になり、基準の 2 階層を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "システムか機能単位のテストで、契約上の要件を満たすことを確かめるために、通常は顧客が、設置した後に自分の場所で、供給者も加わって行うもの。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "50～60字ほどになってきたら読みにくくなっていないか意識するとよい。（約 70 字の一文に、修飾節を四つ重ねている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ソフトウェアコンポーネント、ハードウェアコンポーネントか、その両方を組み合わせてテストし、その間の相互作用を評価するテスト。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（原文の to evaluate は、テストの目的を表す。訳文は「テストし、…評価する」と、テストの後の別の行為のように書いている。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "非活性化コードとはみなさない",
+     "rule": "Ⅲ-1-エ",
+     "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "COTS と MOTS のソフトウェア、フリーウェア、オープンソースソフトウェアも含む。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "これは、コンパイルとリンクの指示、パラメーターの構成（例えば、構成ファイルかデータベースでの構成）、ターゲットのコンピューターの環境（例えば、ハードウェアのピンの選択）のどれかによって実現が可能である。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-1"
+   },
+   "reason": "原文（3.2.6.md の注記）は、箇条を持たない一文の段落である。訳文で箇条書にすると、段落と箇条の数が原文と変わり、基-2-(1)-ウ の点で原文の形を崩す。Ⅲ-3-ウ は「箇条書を利用するなどして」とし、ほかの示し方も認める。訳文は、三つの手段を読点で区切り、例を括弧に入れて各手段の直後に置いたので、どの例がどの手段に付くかの取り違えは起きない。同じ理由の反論は、レビュー 191 の 2-1、3-2、4-1 で認められた。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして」としてほかの示し方も認めており、訳文は原文の一文の注記の形を保ったまま三つの手段を読点で区切り、例を括弧で各手段の直後に置いて分かりやすく示しているので、基-2-(1)-ウ に照らして箇条書への変更を求める指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。WAISO-JP の下が sw-process/ecss-q-st-80c-rev-2/clause-3-2-1-to-19/ の 3 階層になり、基準の 2 階層を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-4"
+   },
+   "reason": "訳文の置き場所は、和訳の手順（docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」）が docs/md-ref/WAISO-JP/{群}/{規格}/ と決めている。同じ節は、{規格} の直下が 32 個を超えるときに、箇条ごとに clause-N/ などのディレクトリーに分けると決めている（構造の規則 D-2）。そのため、箇条のディレクトリーは WAISO-JP の下の 3 階層目に置くことになり、既にある product-data/cax-if-gvp-4-6/clause-1/ も同じ深さである。G-3 は 2 階層を「基準にする」とするので、手順が決めたこの深さを外れとはしない。clause-3-2-1-to-19/ は、{規格} の直下の clause-N/ と同じ深さで、それより深い階層は作っていない。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準にする」とするだけで、和訳の手順が {群}/{規格}/ の下を箇条ごとのディレクトリーに分けると決めており、clause-3-2-1-to-19/ はその決めた深さ（既にある clause-1/ と同じ深さ）を超えていないので、指摘は外れとは言えない。"
+  }
+ ]
+}

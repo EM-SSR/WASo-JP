@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.1 受入れテスト"
+---
+
+<!-- id: 3.2.1 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 39 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 183–189 -->
+
+**3.2.1**
+
+**受入れテスト**
+
+システムか機能単位のテストで、契約上の要件を満たすことを確かめるもの。通常は、顧客が、設置した後に自分の場所で、供給者も加わって行う。
+
+注記 ISO/IEC 2382-20:1990 を改変した。

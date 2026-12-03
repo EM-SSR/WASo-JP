@@ -1,0 +1,69 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.5 形状の水準の検証用のプロパティー"
+---
+
+<!-- id: 4.5 | standard: CAx-IF GVP 4.6 | kind: body | words: 833 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 212–262 -->
+
+### 4.5 形状の水準の検証用のプロパティー
+
+重要な合意は、次のとおりである。
+
+エクスポートで検証用のプロパティーに対応する全ての CAD システムは、検証用のプロパティーを部品／製品の水準に付けなければならない。エクスポートする CAD システムが形状の水準の検証用のプロパティーにも対応するときは、形状の水準にも付けてもよい。
+
+この合意の動機は、次のとおりである。
+
+- 全ての CAD システムが検証用のプロパティーを見付けることを保証できるのは、部品／製品の水準に付けたときだけである。システム A が形状の水準にだけ付けるとする。インポートするシステム B が、部品ごとの複数のボディーに対応しないときは、B がその情報を見付けることは不可能である。B は、部品／製品の水準だけを探すからである。
+
+- もう一つの重要な動機は、製品データ管理（PDM）の相互運用性である。アセンブリーを「外部参照」の仕組みでエクスポートするときは、アセンブリーは、一つの構造のファイルと複数の形状のファイルに分かれる。このとき、構造のファイルが検証用のプロパティーを含むのは、部品／製品の水準に付けたときだけである。検証用のプロパティーは、PDM に関係するデータとみなす。形状の水準の検証用のプロパティーは、形状のファイルに格納される。そのため、PDM のシステムからはアクセス不可能である。
+
+製品の形状の中の単一のソリッド、サーフェスか曲線に検証用のプロパティーを付けるには、SHAPE_ASPECT のエンティティーを使う。SHAPE_ASPECT をその幾何の内容に関連付ける方法は、二つある。SHAPE_REPRESENTATION を使う「古い」方法と、GEOMETRIC_ITEM_SPECIFIC_USAGE を使う新しい方法である。
+
+形状の検証用のプロパティーは、次の幾何の項目に関連付けることが可能である。
+
+- MANIFOLD_SOLID_BREP
+
+- BREP_WITH_VOIDS
+
+- SHELL_BASED_SURFACE_MODEL
+
+- GEOMETRICALLY_BOUNDED_WIREFRAME_SHAPE_REPRESENTATION
+
+- OPEN_SHELL
+
+- CLOSED_SHELL
+
+- ADVANCED_FACE
+
+- GEOMETRIC_CURVE_SET
+
+- CURVE
+
+詳細は、以下の 4.5.2 と 4.5.3 を参照する。
+
+注記：エンティティーの型ごとに、適用する検証用のプロパティーの組が違う。ソリッド（境界表現、BREP）では、体積、面積と重心を適用する。シェルとサーフェスでは、面積と点群だけを適用する。曲線とワイヤーフレームでは、曲線の長さと重心を適用する。
+
+**4.5.1 AP242 での SHAPE_ASPECT の識別**<br>AP242 では、4 個のエンティティーのそれぞれに一意性の規則がある。4 個のエンティティーは、SHAPE_ASPECT、DIMENSIONAL_LOCATION、DIMENSIONAL_SIZE と SHAPE_ASPECT_RELATIONSHIP である。この規則は、ID の属性があるときに、属性の組（ID, OF_SHAPE）が一意であることを求める。また、ID の属性があるときに、上のエンティティーの型を集めたインスタンス全体で、ID の属性が一意であることを求める大域の規則もある。この二つの規則は、意味を持つ製品製造情報（PMI）の表現の機能と、外部要素参照（EER）の文脈で導入された。2 番目の規則は、複数のエンティティーの型の間の調整を求めるので、より制限が強い。後方互換性の理由で、AP242 は、ID の属性があることを正式には求めない。
+
+ID の属性は誘導属性なので、ID_ATTRIBUTE のインスタンスを入れなければならない。ID_ATTRIBUTE は、ATTRIBUTE_VALUE に ID の文字列を持ち、IDENTIFIED_ITEM に上のエンティティーの型のどれかを持つ。
+
+AP242 の正式なドキュメントでは、ID_ATTRIBUTE は加えてもよいが、必須ではない。しかし、AP242 のファイルで ID_ATTRIBUTE を省くと、意味を持つ PMI と EER の業務上の合意に反する。また、SHAPE_ASPECT を何の目的に使うかを決めずに済むように、上のエンティティーの全てのインスタンスに ID_ATTRIBUTE を加えることが望ましい。その ATTRIBUTE_VALUE の文字列は、それぞれの PRODUCT_DEFINITION_SHAPE の文脈で、ID_ATTRIBUTE の全てのインスタンスの中で一意であることが望ましい。つまり、上の型のインスタンスを参照する ID_ATTRIBUTE が 8 個あるとする。参照されるインスタンスの全てが、OF_SHAPE の属性で同じ PRODUCT_DEFINITION_SHAPE を参照するときは、ATTRIBUTE_VALUE に 8 個の異なる値がなければならない。
+
+AP203e2（AP203 第 2 版）と AP214 のファイルには、ID_ATTRIBUTE を加える業務上の要件はない。これらのアプリケーションプロトコル（AP）では、意味を持つ PMI と EER が適用範囲の外だからである。ただし、ID_ATTRIBUTE を加えることは、技術的には正しい。
+
+**4.5.2 SHAPE_REPRESENTATION による形状の割当て**<br>この方法は、形状の水準で検証用のプロパティーを付け始めたときから使われている。この方法は、複数の幾何要素を SHAPE_ASPECT に関連付けることが可能であるが、そのために三つのエンティティーを使う。また、追加の REPRESENTATION が多いと、システムの性能に影響することがある。この関係を伝える構造を、次に示す。
+
+**図 2：形状の水準の検証用のプロパティー（SHAPE_REPRESENTATION による）**
+
+**Part 21 の例**
+
+`#21=PRODUCT_DEFINITION('design',$,#20,#9); #217=MANIFOLD_SOLID_BREP('',#216); #224=ADVANCED_BREP_SHAPE_REPRESENTATION('#224',(#217,#223),#219); #231=PRODUCT_DEFINITION_SHAPE('',$,#21); #232=SHAPE_ASPECT('#232','solid #217',#231,.F.); #233=ID_ATTRIBUTE('solid #217 for #231',#232); #246=PROPERTY_DEFINITION('','Shape for Validation Properties',#232); #247=SHAPE_DEFINITION_REPRESENTATION(#246,#245); #245=SHAPE_REPRESENTATION('',(#217),#219); #961=SHAPE_DEFINITION_REPRESENTATION(#231,#224);`
+
+**4.5.3 GEOMETRIC_ITEM_SPECIFIC_USAGE による形状の割当て**<br>AP203 第 2 版と AP214 第 3 版で、新しいエンティティーの型 GEOMETRIC_ITEM_SPECIFIC_USAGE（GISU）が導入された。この型は、それより前のデータモデルにはなかった。GISU では、エンティティーが一つだけで済み、追加の表現も要らないので、実装がずっと効率的になる。形状の検証用のプロパティー（GVP）は形状の水準で割り当てるので、一つの特定の要素（ソリッド、シェル、面、曲線）に割り当てる。そのため、GISU を制限なしに使うことが可能である。
+
+注記：AP242 は、GISU に一意性の規則を導入している。この規則は、SHAPE_ASPECT ごとの GISU のインスタンスの数を一つに制限する。GISU は、単一の幾何の項目にしか関係付けない。そのため、複数の幾何要素を SHAPE_ASPECT に関連付ける必要があるときは、上位の型 ITEM_IDENTIFIED_REPRESENTATION_USAGE を使わなければならない。
+
+**図 3：形状の水準の検証用のプロパティー（GISU による）**
+
+**Part 21 の例**
+
+`#21=PRODUCT_DEFINITION('design',$,#20,#9); #217=MANIFOLD_SOLID_BREP('',#216); #224=ADVANCED_BREP_SHAPE_REPRESENTATION('#224',(#217,#223),#219); #231=PRODUCT_DEFINITION_SHAPE('',$,#21); #232=SHAPE_ASPECT('#232','solid #217',#231,.F.); #233=ID_ATTRIBUTE('solid #217 for #231',#232); #246=GEOMETRIC_ITEM_SPECIFIC_USAGE('Shape for Validation Properties','', #232,#224,#217);`

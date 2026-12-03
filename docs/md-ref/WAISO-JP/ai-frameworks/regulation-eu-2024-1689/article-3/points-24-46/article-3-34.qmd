@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (34) 生体データ"
+---
+
+<!-- id: article-3-34 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 30 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 48–48 -->
+
+- (34) 「生体データ」とは、自然人の身体的、生理的又は行動的な特徴に関する特定の技術的な処理から得られる個人データをいう。例えば、顔の画像、指紋のデータがある。

@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO 9241-112 3.8 メディア"
+---
+
+<!-- id: 3.8 | standard: ISO 9241-112 | kind: terms | words: 24 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 165–175 -->
+
+**3.8**
+
+**メディア（単数形）**
+
+**メディア（複数形）**
+
+人間のユーザー（3.1）に情報を提示する、それぞれに異なる特定の形。
+
+例は、次のとおりである。
+
+メディアは、テキスト、動画、グラフィックス、アニメーション及び音声を含む。

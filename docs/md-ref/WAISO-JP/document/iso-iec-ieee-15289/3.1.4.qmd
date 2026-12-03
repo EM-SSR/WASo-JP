@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.4 一貫した"
+---
+
+<!-- id: 3.1.4 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 5 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 34–36 -->
+
+### 3.1.4
+
+**一貫した**
+
+内部に矛盾がないこと。

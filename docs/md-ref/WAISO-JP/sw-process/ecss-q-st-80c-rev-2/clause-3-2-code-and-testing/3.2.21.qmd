@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.21 回帰テスト（ソフトウェア）"
+---
+
+<!-- id: 3.2.21 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 34 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 329–335 -->
+
+**3.2.21**
+
+**回帰テスト（ソフトウェア）**
+
+システムかコンポーネントに対する選択的な再テスト。この再テストは、変更が意図しない影響を起こしていないことを検証する。また、システムかコンポーネントが、自身について指定された要件をまだ満たしていることも検証する。
+
+[IEEE 610.12:1990]

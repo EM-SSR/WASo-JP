@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.2 条件等色刺激"
+---
+
+<!-- id: 3.2 | standard: ISO/CIE 11664-1 | kind: terms | words: 38 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 78–88 -->
+
+**3.2**
+
+**条件等色刺激（metameric colour stimuli。複数形）**
+
+**条件等色刺激（metamers。複数形）**
+
+指定した表色系で三刺激値が同じになる、分光分布の違う色刺激。
+
+注記 1：これに対応する性質を「条件等色」と呼ぶ。
+
+（出典：CIE S 017:— の項目 17-23-008）

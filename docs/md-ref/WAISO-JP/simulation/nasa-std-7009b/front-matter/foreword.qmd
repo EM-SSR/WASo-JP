@@ -1,0 +1,21 @@
+---
+pagetitle: "NASA-STD-7009B まえがき"
+---
+
+<!-- id: foreword | standard: NASA-STD-7009B | kind: foreword | words: 202 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 30–39 -->
+
+### まえがき
+
+この NASA の技術規格は、米国航空宇宙局（NASA）が発行する。目的は、統一した工学上と技術上の要件を与えることである。この要件は、NASA のプログラムとプロジェクトで開発して使うモデルとシミュレーション（M&S）について、標準として認めたプロセス、手順、慣行及び方法の要件である。この要件には、品目の選定、適用及び設計の基準の要件を含む。NASA は、もともと、2004 年の報告書「A Renewed Commitment to Excellence」のアクション 4 への対応として、この規格を作成した。その際、コロンビア号事故調査委員会（CAIB）の報告書が挙げた関係する所見も考慮した。
+
+この規格は、M&S の開発と使用（又は運用）、及び M&S の結果の解析と提示についての要件と推奨事項を定める。これには、M&S の実務者の適切な教育訓練と、推奨手順の特定も含む。同時に、特に、重大な決定のために、M&S の結果の信頼性を評価し、明確に伝えることを確実にする。
+
+情報の請求は、https://standards.nasa.gov の「Email Feedback」から送る。この規格の変更の請求は、マーシャル宇宙飛行センター（MSFC）の様式 4657「NASA の工学規格の変更請求」か、https://standards.nasa.gov の「Email Feedback」から送る。
+
+原本の署名者は、次のとおりである。
+
+______________________
+
+**Joseph W. Pellicciotti NASA チーフエンジニア**
+
+**2024 年 3 月 5 日 ___________________ 承認日**

@@ -1,0 +1,211 @@
+---
+title: 通知を設定する画面の検査の結果の記録（CDR）
+type: 検査の結果の記録、ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-CHK
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Test report
+document_status: レビュー中
+maturity: Baseline
+checks:
+  - check: tokens-syntax
+    path: tokens/base.tokens.json
+    date: 2026-11-25
+  - check: color-difference
+    path: tokens/base.tokens.json
+    theta: {deltaE00-distinct: 10, deltaE00-match: 2}
+    date: 2026-11-25
+  - check: contrast
+    path: tokens/base.tokens.json
+    theta: {text: 7, large-text: 4.5, non-text: 3}
+    date: 2026-11-25
+  - check: contrast
+    path: styles/settings.css
+    theta: {text: 7, large-text: 4.5, non-text: 3}
+    date: 2026-11-25
+  - check: spacing
+    path: styles/settings.css
+    date: 2026-11-25
+  - check: target
+    path: styles/settings.css
+    date: 2026-11-25
+  - check: contrast
+    path: screens/notification-settings.html
+    theta: {text: 7, large-text: 4.5, non-text: 3}
+    date: 2026-11-25
+  - check: spacing
+    path: screens/notification-settings.html
+    date: 2026-11-25
+  - check: target
+    path: screens/notification-settings.html
+    date: 2026-11-25
+  - check: contrast
+    path: images/bell.svg
+    theta: {text: 7, large-text: 4.5, non-text: 3}
+    date: 2026-11-25
+  - check: contrast
+    path: images/notification-settings.png
+    theta: {text: 7, large-text: 4.5, non-text: 3}
+    date: 2026-11-25
+  - check: loudness
+    path: sounds/notify.wav
+    theta: {target: -23.0, tolerance: 1.0}
+    date: 2026-11-25
+  - check: true-peak
+    path: sounds/notify.wav
+    theta: {max: -1.0}
+    date: 2026-11-25
+  - check: report-items
+    path: evr.qmd
+    date: 2026-11-25
+---
+
+# 範囲
+
+この記録は、スマートフォンのアプリで通知を設定する画面（以下、画面）のデザインの成果物に、Design の 8 個の検査を当てた結果である。全ての検査で指摘の行は 0 行で、判定の値は全て合格であった。この記録は、詳細設計レビュー（CDR）に出す検査の結果の記録（成果物 CHK）の版 A である。記録は、作った後に内容を変えない（規則 WD-17）。記録を直すときは、版 A を変えずに、改訂の記号を進めた新しい版を、別のファイルとして作る。
+
+基本設計レビュー（PDR）に出す検査の結果の記録は、別に作っていない。ライターが、PDR と CDR の成果物を同じ日に作ったからである。PDR の成果物（トークン、スタイルシート、画面）の結果も、この記録にある。
+
+この記録に書いたパスは、examples/waiso-auth/design/ からの相対パスである。ただし、src/ と docs/waiso で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| docs/waiso-auth/design/checks.md | プロファイル Design の検査 | 検査の式、しきい値、指摘の形 |
+| docs/waiso-auth/design/headers.md | 評価の報告書と検査の結果の記録のヘッダー | ヘッダーの欄 checks |
+| NTF-SET-VERP | 通知を設定する画面の検証の計画 | 検査の手順 |
+| docs/waiso/rules/document-items.md | document の規則（項目） | 規則 WD-16、WD-17 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| HTML | ウェブページの記述言語（HyperText Markup Language） |
+| SVG | ベクター画像の形式（Scalable Vector Graphics） |
+| PNG | ラスター画像の形式（Portable Network Graphics） |
+| WAV | 音声のファイルの形式（Waveform Audio File Format） |
+| LUFS | フルスケールを基準にしたラウドネスの単位（Loudness Units relative to Full Scale） |
+| dBTP | true-peak のレベルの単位（decibels True Peak） |
+| CHK | 成果物の記号。検査の結果の記録（check record） |
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+
+# 記録した日と使った道具
+
+記録した日は、2026-11-25 である。使った道具は、次のとおりである。
+
+| 道具 | 版 |
+|---|---|
+| Playwright for Python（Chromium を含む） | 1.65.2 |
+| axe-core | 4.14.1 |
+| colour-science | 0.4.7 |
+| Pillow | 13.0.0 |
+| soundfile | 0.14.0 |
+| pyebur128 | 0.1.1 |
+| Python（検査の関数を呼んだ環境） | 3.10.11 |
+| ハーネスの検査の関数（src/WAISO-harness/waiso_for_design/） | 次の表の 8 個のファイルの版 |
+
+| 検査の関数のファイル | SHA-256（Secure Hash Algorithm 2 の 256 ビット版）の値の先頭 12 字 |
+|---|---|
+| checks/__init__.py | 7e0e6a1c5b99 |
+| checks/contrast.py | b2ca888f19b2 |
+| checks/layout.py | 73ffb77e150b |
+| checks/color_difference.py | 1051c7f68850 |
+| checks/audio.py | 27a335b8e255 |
+| checks/tokens_syntax.py | f7f13d02bed1 |
+| checks/report_items.py | ee872fdf29d7 |
+| runner.py | ffb1f0e9ecf1 |
+
+# 検査の方法
+
+人間は、Design の規則をまだ承認していない。そのため、`waiso_check` は Design の検査を当てない。ライターは、ハーネスの検査の関数を Python から直接呼んだ。しきい値は、docs/waiso-auth/design/checks.md の値である。ライターは、検査 contrast を、次の 3 個の規則のしきい値で、それぞれ呼んだ。
+
+- contrast-aa
+- contrast-aaa
+- contrast-nontext
+
+ヘッダーの theta には、用途ごとに、3 個の規則のうち最も厳しい値を書いた。
+
+ハーネスは、画面とスタイルシートを、幅 390 CSS px、高さ 844 CSS px のビューポートで開いた。この大きさは、評価の報告書（evr.qmd）の欄 screens に書いた。PNG の色の対は、evr.qmd の欄 regions の 5 個の領域から作った。
+
+# 対象の成果物
+
+| 記号 | 識別番号 | 改訂の記号 | ファイル |
+|---|---|---|---|
+| TOK | NTF-SET-TOK | A | tokens/base.tokens.json |
+| STY | NTF-SET-STY | A | styles/settings.css |
+| SCR | NTF-SET-SCR | A | screens/notification-settings.html |
+| VEC | NTF-SET-VEC | A | images/bell.svg |
+| IMG | NTF-SET-IMG | A | images/notification-settings.png |
+| SND | NTF-SET-SND | A | sounds/notify.wav |
+| EVR | NTF-SET-EVR | A | evr.qmd |
+
+各ファイルの SHA-256 の値は、evr.qmd の欄 targets にある。
+
+# 結果
+
+全ての検査で、指摘の行は 0 行であった。判定の値は、全て合格である。
+
+| 検査 | 対象 | 指摘の行 | 判定の値 |
+|---|---|---|---|
+| tokens-syntax | TOK | 0 | 合格 |
+| color-difference | TOK | 0 | 合格 |
+| contrast（3 個のしきい値） | TOK、STY、SCR、VEC、IMG | 0 | 合格 |
+| spacing | STY、SCR | 0 | 合格 |
+| target | STY、SCR | 0 | 合格 |
+| loudness | SND | 0 | 合格 |
+| true-peak | SND | 0 | 合格 |
+| report-items | EVR | 0 | 合格 |
+
+## 測った値
+
+検査は、違反の行だけを返す。合格の余裕を示すために、検査と同じ式で測った値を、次の表に書く。
+
+| 対 | 用途 | コントラスト比 |
+|---|---|---|
+| color.text.default / color.background | text | 17.061 |
+| color.text.default / color.surface | text | 15.503 |
+| color.text.muted / color.background | text | 8.908 |
+| color.text.muted / color.surface | text | 8.094 |
+| color.text.on-primary / color.primary | text | 7.967 |
+| color.primary / color.background | non-text | 7.967 |
+| color.primary / color.surface | non-text | 7.240 |
+| color.border / color.background | non-text | 4.249 |
+| color.icon / color.background | non-text | 8.908 |
+| color.icon / color.surface | non-text | 8.094 |
+
+| 対 | 種類 | $\Delta E_{00}$ | しきい値 |
+|---|---|---|---|
+| color.text.default と color.text.muted | 区別する | 14.92 | 10 以上 |
+| color.primary と color.border | 区別する | 23.21 | 10 以上 |
+| color.icon と color.text.muted | 合わせる | 0.00 | 2 以下 |
+
+PNG の領域ごとの値は、次のとおりである。背景の色は、領域の内側に沿った幅 1 画素の縁で、最も多い画素値である。どの領域にも、前景の色の画素があり、透明な画素はない。
+
+| 領域 | 用途 | 前景の色 | 背景の色 | コントラスト比 |
+|---|---|---|---|---|
+| title | large-text | #1a1c20 | #f3f4f6 | 15.503 |
+| receive-note | text | #454a53 | #ffffff | 8.908 |
+| save-label | text | #ffffff | #1d4e9e | 7.967 |
+| switch-on | non-text | #1d4e9e | #ffffff | 7.967 |
+| switch-off | non-text | #767b85 | #ffffff | 4.249 |
+
+音声の値は、次のとおりである。チャンネルは 1 個、長さは 1.2 秒である。
+
+| 量 | 値 | 目標 |
+|---|---|---|
+| 統合したラウドネス | −23.00 LUFS | −24.0 LUFS 以上 −22.0 LUFS 以下 |
+| true-peak のレベル | −12.21 dBTP | −1.0 dBTP 以下 |
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

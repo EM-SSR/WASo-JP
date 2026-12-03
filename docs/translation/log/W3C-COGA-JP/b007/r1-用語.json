@@ -1,0 +1,54 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "design-guide/introduction",
+      "quote": "デザインとデザインのプロセスのアクセシビリティを高めるための",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "自分が選べる選択肢",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "自分が選べる選択肢",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-each-step-clear",
+      "quote": "選んだ選択肢を、コンテンツを隠したり表示したりするコントロール（アコーディオンなど）の中に置く。",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "自分が選べる選択肢",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "コントロールを見分け、理解し、使うことが簡単にできるようにする。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "例）利用することができる → 利用できる  調査を実施した → 調査した",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "サイト全体を検索する検索ボックス",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

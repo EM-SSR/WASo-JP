@@ -1,0 +1,201 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code#冒頭",
+      "quote": "スキルの要件の次の九つに関わる",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#冒頭",
+      "quote": "- ブロックと差戻し、保留、記録、入力の差し替え\n- 実行中のエージェントへの送信、停止と再開、人間の確認、ツールの提供",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#冒頭",
+      "quote": "管理 GUI は MCP サーバーとして Claude Code につなぎ、親子の関係はフックの入力か OpenTelemetry から組み立てる。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#冒頭",
+      "quote": "確かめたのは 2026-11-16 の公式ドキュメントである。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#冒頭",
+      "quote": "手元の版は Claude Code 2.1.325 で、MCP の仕様は 2026-07-28 版を読んだ。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "まとめると、先行研究は行動の前で関与することを中心にし、AgentSpec は状態の変化と終了で、Magentic-UI は計画と実行中でも関与する。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "まとめると、先行研究は行動の前で関与することを中心にし",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "AEGIS の pending は、実行を止めて 2 秒ごとに人の判断を問い合わせ、5 分で時間切れにする。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#フックの種類",
+      "quote": "入力の JSON を POST し、応答の本文を同じ形の JSON で読む",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/claude-code#フックの種類",
+      "quote": "まとめると、Claude Code のフックは、許可、拒否、人の確認の三つの結果を PreToolUse で全て持つ。",
+      "rule": "Ⅲ-2-ウ",
+      "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#フックの種類",
+      "quote": "三つの結果を PreToolUse で全て持つ",
+      "rule": "Ⅲ-3-サ",
+      "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#Claude Code の仕組みとフック",
+      "quote": "まとめると、Claude Code のフックは、許可、拒否、人の確認の三つの結果を PreToolUse で全て持つ。",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#八つの関与の操作と要件ごとの実装",
+      "quote": "SubagentStart の入力に、親を示す項目は書かれていない",
+      "rule": "Ⅲ-3-ケ",
+      "basis": "「言われる」「述べられる」のように、動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#送る前の検閲",
+      "quote": "同期のフックは返るまで Claude を止めるので、HTTP フックで管理システムに判定を任せれば、AEGIS の pending と同じ保留になる。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#送る前の検閲",
+      "quote": "AskUserQuestion も、入力の `questions` を PreToolUse で読める。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#送る前の検閲",
+      "quote": "トランスクリプトと Claude が見る文は元のままで",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#送る前の検閲",
+      "quote": "流れる文の行のまとまりごとに動き",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "Agent ツールの呼出しは毎回新しいインスタンスを作り、SendMessage は終わったサブエージェントを履歴ごと再開する。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "これをシステムプロンプトとタスクのメッセージで渡し、`omitClaudeMd` を付け、`skills` と SendMessage を外すと、$C_{\\mathrm{rev}}$ のほかに入るのは managed policy の CLAUDE.md、git status、環境の情報になる。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "$C_{\\mathrm{rev}}$ のほかに入るのは managed policy の CLAUDE.md、git status、環境の情報になる。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#状態の記録",
+      "quote": "SubagentStart の入力に、親を示す項目は書かれていない",
+      "rule": "Ⅲ-3-ケ",
+      "basis": "「言われる」「述べられる」のように、動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#状態の記録",
+      "quote": "`subagent_completed`、`OTEL_LOG_RAW_API_BODIES` でシステムプロンプトとメッセージを含むリクエストの本文",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#状態の記録",
+      "quote": "InstructionsLoaded は CLAUDE.md の読み込みを、TaskCreated と TaskCompleted はタスクの作成と完了を記録する。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#管理 GUI からの指示と停止",
+      "quote": "Claude が作業中に届いた通知は、次のターンにまとめて届く。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#通信と設定の保護",
+      "quote": "PreToolUse のフックで `agent_type` のない Edit と Write の呼出しを見て",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#通信と設定の保護",
+      "quote": "まとめると、ツールの呼出しは EndConversation を除いて PreToolUse で仲介でき、チャットの文は表示の後に差し戻す。",
+      "rule": "Ⅲ-2-ウ",
+      "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#八つの関与の操作と要件ごとの実装",
+      "quote": "まとめると、ツールの呼出しは EndConversation を除いて PreToolUse で仲介でき",
+      "rule": "Ⅲ-4-イ",
+      "basis": "最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code#これから確かめる問い",
+      "quote": "強いルールの違反の追加",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    }
+  ]
+}

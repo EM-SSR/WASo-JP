@@ -1,0 +1,82 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "design-guide/introduction",
+      "quote": "規定である WCAG [WCAG22] には含められず、ほかの方法でも扱われない可能性があるバリアーに対処することを意図している。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "このユーザーは、このサイトでは買物ができず、サイトは情報を提供しているだけだと思うかもしれない。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "覚えにくい三つ目のページに進むと、認知負荷が大きくなりすぎて、ユーザーはタスクを完了できなくなる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "テーマに含まれるのは、見出しのスタイルとフォントの選び方、アイコンと色である。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "標準の青と紫の色のリンク",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "コントロールやセクションの見出しのような重要なコンテンツに、使い慣れたアイコン、画像、シンボルを添える。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "言葉の理解、学習、読むことに困難がある人は",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "シンボルは、文字が詰まって、ごちゃごちゃしたページを、画面で読みにくいと感じる高齢者にも役立つ。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "重要なテキストと見出しの隣に、一般的なアイコンを置く。メディアのセクションと、「お問合せ」と「ヘルプ」のボタンの隣も同じである。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "メディアのセクションと、「お問合せ」と「ヘルプ」のボタンの隣も同じである。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-2",
+      "quote": "分かりやすいサイトの構造と階層を用意し",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    }
+  ]
+}

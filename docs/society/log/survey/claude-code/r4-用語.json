@@ -1,0 +1,68 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code",
+      "quote": "送る前の文章を校正者が読み",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+      "quote": "コードのエージェントで危険な実行の 90 % 超を防いだ",
+      "rule": "Ⅱ-6-ア",
+      "basis": "誰に向けた文書であるかに留意して用語を選択する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/四つの仕組みに入れられるもの",
+      "quote": "フックはそのエージェントが動く間だけ動き",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装",
+      "quote": "`-p` では `defer`",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+      "quote": "流れる文を行のまとまりごとに受け取り",
+      "rule": "Ⅱ-6-ア",
+      "basis": "誰に向けた文書であるかに留意して用語を選択する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+      "quote": "文を流すアシスタントのメッセージの全てで動く",
+      "rule": "Ⅱ-6-ア",
+      "basis": "誰に向けた文書であるかに留意して用語を選択する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+      "quote": "定義ファイルに書いた `Agent(型)` の型の一覧は無視される。起動できる型を絞るには",
+      "rule": "Ⅱ-6-ア",
+      "basis": "誰に向けた文書であるかに留意して用語を選択する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/仲介できる範囲",
+      "quote": "検閲と regimentation の関係",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/これから確かめる問い",
+      "quote": "レビューの回の数は、管理システムで数える",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

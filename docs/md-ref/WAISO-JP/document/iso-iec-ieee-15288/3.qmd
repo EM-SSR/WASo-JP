@@ -1,0 +1,19 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3 用語、定義及び略語"
+---
+
+<!-- id: 3 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 70 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 7–17 -->
+
+### 3 用語、定義及び略語
+
+この規格で用いる用語及び定義は、次による。
+
+ISO、IEC 及び IEEE は、標準化で使う用語のデータベースを、次のアドレスで管理している。
+
+- https://www.iso.org/obp にある ISO Online browsing platform
+
+- https://www.electropedia.org/ にある IEC Electropedia
+
+- https://dictionary.ieee.org/ にある IEEE Standards Dictionary Online
+
+注記 システムエンジニアリングとソフトウェアエンジニアリングで使うほかの用語の定義は、ISO/IEC/IEEE 24765 で見付けることが可能である。ISO/IEC/IEEE 24765 は、www.computer.org/sevocab で入手可能である。

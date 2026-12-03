@@ -1,0 +1,83 @@
+---
+title: 通知を設定する画面の検証の報告
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-VERR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Report
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+この報告は、スマートフォンのアプリで通知を設定する画面（以下、画面）のデザインを、検証の計画（docs/verp.qmd）に従って検証した結果である。この報告は、検証の報告（成果物 VERR）の版 A である。この報告は、詳細設計レビュー（CDR）に Preliminary の成熟度で出す。検証の結論は、画面のデザインが要求仕様の 16 個の要求を全て満たすことである。
+
+このドキュメントに書いたパスは、examples/waiso-auth/design/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | 要求と合否の基準 |
+| NTF-SET-VERP | 通知を設定する画面の検証の計画 | 検証の手順と道具 |
+| NTF-SET-CHK | 通知を設定する画面の検査の結果の記録（CDR） | 検査の結果と測った値 |
+
+# 定義
+
+| 用語 | 意味 |
+|---|---|
+| 色差 $\Delta E_{00}$ | ISO/CIE 11664-6 の CIEDE2000 の式で求めた、2 色の見た目の差。値が大きいほど、2 色は違って見える |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| CIE | 国際照明委員会（Commission internationale de l'éclairage） |
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| HTML | ウェブページの記述言語（HyperText Markup Language） |
+| LUFS | フルスケールを基準にしたラウドネスの単位（Loudness Units relative to Full Scale） |
+| dBTP | true-peak のレベルの単位（decibels True Peak） |
+| REQ | 要求（requirement）の記号に付ける接頭辞 |
+| VERR | 成果物の記号。検証の報告 |
+
+# 検証の結果
+
+検証した日は 2026-11-25 である。方法の名前は、要求仕様の 9.5.18 と同じである。
+
+| 要求 | 方法 | 結果 | 判定 |
+|---|---|---|---|
+| REQ-1 | 目視の検査 | 画面の HTML は、role が switch の要素を 3 個持つ。各要素は、要求仕様の 9.5.5 が挙げる通知の種類に 1 個ずつ当たる | 合格 |
+| REQ-2 | 目視の検査 | 音を選ぶ欄の選択肢は、「チャイム」と「鳴らさない」の 2 個である | 合格 |
+| REQ-3 | 実演 | 鳴らすボタンを押す前、audio 要素の属性 paused は真であった。押してから 0.3 秒後、paused は偽であった。再生の位置は 0.238 秒であった | 合格 |
+| REQ-4 | 試験 | しきい値 text が 7 の検査 contrast で、違反の行は 0 行であった。最も小さいコントラスト比は 7.967（保存するボタンの文字）である | 合格 |
+| REQ-5 | 試験 | しきい値 large-text が 4.5 の検査 contrast で、違反の行は 0 行であった。大きな文字は題名で、コントラスト比は 15.503 である | 合格 |
+| REQ-6 | 試験 | しきい値 non-text が 3 の検査 contrast で、違反の行は 0 行であった。最も小さいコントラスト比は 4.249（オフのスイッチの枠線）である | 合格 |
+| REQ-7 | 試験 | 検査 target で、違反の行は 0 行であった | 合格 |
+| REQ-8 | 試験 | 検査 spacing で、違反の行は 0 行であった | 合格 |
+| REQ-9 | 試験 | 統合したラウドネスは −23.00 LUFS であった | 合格 |
+| REQ-10 | 試験 | true-peak のレベルは −12.21 dBTP であった | 合格 |
+| REQ-11 | 試験 | color.primary と color.border の $\Delta E_{00}$ は 23.21 であった | 合格 |
+| REQ-12 | 試験 | color.text.default と color.text.muted の $\Delta E_{00}$ は 14.92 であった | 合格 |
+| REQ-13 | 試験 | color.icon と color.text.muted の $\Delta E_{00}$ は 0.00 であった | 合格 |
+| REQ-14 | 試験 | html 要素の scrollWidth は 390、scrollHeight は 844 であった | 合格 |
+| REQ-15 | 目視の検査 | 画面の HTML は、「保存する」と表示するボタンを持つ | 合格 |
+| REQ-16 | 目視の検査 | スタイルシートは、オンのスイッチのつまみを、transform の translateX(20px) で、オフのときより 20 CSS px 右に置く | 合格 |
+
+各検査の値は、検査の結果の記録（chk-cdr.qmd）にある。
+
+# 結論
+
+画面のデザインは、要求仕様の 16 個の要求を全て満たす。この結論は、ハーネスの検査の関数を直接呼んで得た結果に基づく。人間は、Design の規則をまだ承認していない。規則の承認の後に、メインエージェントが `waiso_check` で審査し直す。結果が変わったときは、この報告の新しい版を作る。
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

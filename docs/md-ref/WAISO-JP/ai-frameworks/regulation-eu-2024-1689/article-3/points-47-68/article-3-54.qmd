@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (54) サンドボックス計画"
+---
+
+<!-- id: article-3-54 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 31 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 38–38 -->
+
+- (54) 「サンドボックス計画」とは、サンドボックスの中で行う活動について、次の 5 点を記述したドキュメントをいう。1 点目は、目的である。2 点目は、条件である。3 点目は、期間である。4 点目は、方法論である。5 点目は、要件である。このドキュメントは、参加する提供者と所管当局が合意したものである。

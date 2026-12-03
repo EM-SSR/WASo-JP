@@ -1,0 +1,11 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 C"
+---
+
+<!-- id: glossary-c | standard: NIST AI 100-2e2025 | kind: terms | words: 82 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 35–39 -->
+
+**C**
+
+分類（classification）：入力が、離散のカテゴリーの集合のどれに属するかを予測するタスク。（5 ページ）
+
+畳み込みニューラルネットワーク（convolutional neural networks）：少なくとも一つの畳み込み層を含む順伝搬型ニューラルネットワークの一種で、CNN と呼ぶ。畳み込み層では、特徴検出器（カーネル又はフィルターと呼ぶ。）が、入力データの全体で特定の特徴を検出する。CNN は、主に画像のような格子状のデータの処理に使う。CNN は、画像分類、物体検出、画像セグメンテーションのようなタスクに特に有効である。（5、31 ページ）

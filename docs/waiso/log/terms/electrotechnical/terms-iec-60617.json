@@ -1,0 +1,15 @@
+[
+ {"en": "graphical symbol", "ja": "図記号", "unit": "catalog-abstract"},
+ {"en": "electrotechnical", "ja": "電気技術の", "unit": "catalog-abstract"},
+ {"en": "classified view", "ja": "分類した表示", "unit": "catalog-abstract"},
+ {"en": "search facility", "ja": "検索機能", "unit": "catalog-abstract"},
+ {"en": "connecting devices", "ja": "接続部品", "unit": "catalog-abstract"},
+ {"en": "basic passive components", "ja": "基礎受動部品", "unit": "catalog-abstract"},
+ {"en": "semiconductor devices", "ja": "半導体デバイス", "unit": "catalog-abstract"},
+ {"en": "electron tubes", "ja": "電子管", "unit": "catalog-abstract"},
+ {"en": "switchgear, controlgear, and protective devices", "ja": "開閉装置、制御装置、保護装置", "unit": "catalog-abstract"},
+ {"en": "measuring instruments, lamps, and signalling devices", "ja": "計器、ランプ、信号装置", "unit": "catalog-abstract"},
+ {"en": "peripheral equipment", "ja": "周辺機器", "unit": "catalog-abstract"},
+ {"en": "architectural and topographical installation plans", "ja": "建築物と地形に設けた設備の配置図", "unit": "catalog-abstract"},
+ {"en": "horizontal standard", "ja": "水平規格", "unit": "catalog-abstract"}
+]

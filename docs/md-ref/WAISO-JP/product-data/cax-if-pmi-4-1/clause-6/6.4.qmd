@@ -1,0 +1,35 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.4 公差と複数の形体の関連付け"
+---
+
+<!-- id: 6.4 | standard: CAx-IF PMI 4.1 | kind: body | words: 360 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1144–1186 -->
+
+### 6.4 公差と複数の形体の関連付け
+
+公差かデータムを、複数の形体に関連付ける必要がある場合は多い。例えば、データムの形状に基づく面を、スロットかほかの形体が分割した場合である。この場合は、関連付ける形体を composite_group_shape_aspect の下にまとめる。この機能の実装に必要な STEP のエンティティーを、図 31 に示す。この場合を「形体のパターン」の場合（後を参照）と区別するために、composite_group_shape_aspect の name の属性は、文字列 “multiple elements” にしなければならない。
+
+**図 31：複数の形体の構成**
+
+**Part 21 の例** `#10341=PRODUCT_DEFINITION_SHAPE('',$,#17); #10396=SHAPE_ASPECT('',$,#10341,.T.); #10403=GEOMETRIC_ITEM_SPECIFIC_USAGE('', 'single feature', #10396, #5500, #5423); #10400=SHAPE_ASPECT('',$,#10341,.T.); #10403=GEOMETRIC_ITEM_SPECIFIC_USAGE('', 'single feature', #10400, #5500, #5411); #10404=COMPOSITE_GROUP_SHAPE_ASPECT('', 'multiple elements', #10341,.T.); #10405=SHAPE_ASPECT_RELATIONSHIP('',$,#10404,#10396); #10406=SHAPE_ASPECT_RELATIONSHIP('',$,#10404,#10400);`
+
+#### 6.4.1 公差と形体のパターンの関連付け
+
+複数の形体の構成の使い方の一つは、形体のパターンに適用した公差の交換である。これを通常の場合と区別するために、composite_group_shape_aspect.description の属性に、文字列 “pattern of features” を入れる。
+
+例えば、`#299=COMPOSITE_GROUP_SHAPE_ASPECT('', 'pattern of features',#246,.T.);` と書く。
+
+#### 6.4.2 全周の修飾子の適用
+
+composite_shape_aspect のエンティティーには、all_around_shape_aspect という下位の型がある。この型を使って、次に示す概念を表すことが可能である。
+
+**図 32：全周の修飾子を持つ公差の例**
+
+#### 6.4.3 between の修飾子の適用
+
+composite_shape_aspect のエンティティーには、between_shape_aspect という別の下位の型もある。この型は、次に示す概念を伝えるのに使う。
+
+**図 33：between の修飾子を持つ公差の例**
+
+この構成のインスタンス化の例を、図 34 に示す。一般に、この方法では、「ここからここまで」という指示の代わりに、その結果として限られた領域を定める。始めと終わりの形体は、該当するときに、加えて与えてもよい。geometric_representation_item で定める始めと終わりの形体は、通常は edge_curve であるが、advanced_face の場合もある。ほかの実装では、補助形状を参照して始めと終わりの形体を定める場合もある。connected_face_set は、限られた領域を定めるために使う。また、影響を受ける領域が複数の面をまたぐ場合も、connected_face_set で扱う。between の修飾子の最終的な実装は、CAD システムの表現によって変わる。
+
+**図 34：between の修飾子を持つ公差のインスタンス化**

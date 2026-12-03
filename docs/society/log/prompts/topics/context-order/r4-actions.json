@@ -1,0 +1,44 @@
+[
+ {
+  "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+  "rule": "Ⅰ-1",
+  "quote": "そのうえで、この記述と、重要で抽象的なことを先に置く順序が両立する条件を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/指示の階層",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "システムプロンプトの指示とユーザーの指示が食い違う場合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅱ-3-ア",
+  "quote": "（位置の偏り）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/連結の定式化",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "連結の定式化：コンテクストの連結を式で扱った研究を探す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+  "rule": "Ⅲ-3-ク",
+  "quote": "そのうえで、この記述と、重要で抽象的なことを先に置く順序が両立する条件を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/強調と強弱",
+  "rule": "Ⅲ-3-サ",
+  "quote": "モデルが、強い言い回しで強調した指示を対象外の場面に当てはめた例を集める。",
+  "action": "修正",
+  "decision": null
+ }
+]

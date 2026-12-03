@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7200 3.6 ページ"
+---
+
+<!-- id: 3.6 | standard: ISO 7200 | kind: terms | words: 28 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 57–59 -->
+
+### 3.6
+
+**ページ**
+
+ドキュメントを構成する低レベルの物理的な下位構造に含まれる部分で、表示に応じてドキュメントの内容を区切るもの。主にテキストベースのドキュメントで用いる。

@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (8) 事業者"
+---
+
+<!-- id: article-3-8 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 13 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 22–22 -->
+
+- (8) 「事業者」とは、提供者、製品の製造業者、導入者、認定代理人、輸入者又は流通業者をいう。

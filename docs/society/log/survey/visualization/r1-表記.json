@@ -1,0 +1,96 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "StateFlow（Wu ら, COLM 2024）",
+      "rule": "Ⅰ-5-(1)-ア",
+      "basis": "句点には「。」（マル）、読点には「、」（テン）を用いることを原則とするが、横書きでは事情に応じて「，」（コンマ）を用いることもできる。ただし、両者が混在しないよう留意する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "(6) 自動の機能を直接起動し、止められる、(9) 結果を共同で仕上げる、(11) 最近のやり取りを覚えておく",
+      "rule": "Ⅰ-5-(1)-ウ",
+      "basis": "法令や公用文で用いる括弧は、（）と「」を基本とする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "5 つの問いに答えて作る progress ledger",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "5 つの美的基準",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "48 名を 6 つのシステムに分け",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "テキストの上限 maxTextSize が 50000",
+      "rule": "Ⅰ-4-イ",
+      "basis": "四桁以上の数は三桁ごとにコンマで区切って書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "作業の段階（待ち、執筆、校正、差し戻し、完了）",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Endsley の SAGAT",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "配置のアルゴリズムが ELK である",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "使いやすさは SUS（Brooke 1996）で",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "作業負荷は NASA-TLX で測る",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "XES（IEEE 1849-2023）はイベントログの規格で",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "W3C の PROV-DM は、entity、activity、agent の三つで来歴を記録する",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

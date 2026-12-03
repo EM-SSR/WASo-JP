@@ -1,0 +1,212 @@
+:root {
+  --color-surface: #f3f4f6;
+  --color-background: #ffffff;
+  --color-text-default: #1a1c20;
+  --color-text-muted: #454a53;
+  --color-text-on-primary: #ffffff;
+  --color-primary: #1d4e9e;
+  --color-border: #767b85;
+  --color-icon: #454a53;
+  --space-small: 8px;
+  --space-medium: 16px;
+  --space-large: 24px;
+  --size-target: 44px;
+  --size-switch-width: 52px;
+  --size-switch-height: 32px;
+  --size-border-width: 2px;
+  --size-radius: 12px;
+  --font-family: "Noto Sans JP", "Yu Gothic UI", "Hiragino Sans", sans-serif;
+  --font-size-body: 16px;
+  --font-size-note: 14px;
+  --font-size-title: 24px;
+  --motion-duration: 150ms;
+  --motion-easing: cubic-bezier(0.2, 0, 0, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-surface);
+  color: var(--color-text-default);
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  line-height: 1.5;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-small);
+  padding: var(--space-small) var(--space-medium);
+  background-color: var(--color-surface);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: var(--font-size-title);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.header .icon {
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+}
+
+.back {
+  appearance: none;
+  min-width: var(--size-target);
+  min-height: var(--size-target);
+  padding: 0 var(--space-small);
+  border: var(--size-border-width) solid var(--color-border);
+  border-radius: var(--size-radius);
+  background-color: var(--color-background);
+  color: var(--color-text-default);
+  font: inherit;
+  cursor: pointer;
+}
+
+main {
+  padding: 0 var(--space-medium) var(--space-large);
+}
+
+.card {
+  margin: 0 0 var(--space-medium);
+  padding: var(--space-small) var(--space-medium);
+  border-radius: var(--size-radius);
+  background-color: var(--color-background);
+}
+
+.card h2 {
+  margin: var(--space-small) 0;
+  font-size: var(--font-size-body);
+  font-weight: 700;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-medium);
+  min-height: 64px;
+  padding: var(--space-small) 0;
+}
+
+.item .label {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.item .name {
+  display: block;
+}
+
+.item .note {
+  display: block;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-note);
+}
+
+.switch {
+  appearance: none;
+  position: relative;
+  flex: 0 0 auto;
+  width: var(--size-switch-width);
+  height: var(--size-switch-height);
+  padding: 0;
+  border: var(--size-border-width) solid var(--color-border);
+  border-radius: calc(var(--size-switch-height) / 2);
+  background-color: var(--color-background);
+  cursor: pointer;
+  transition: background-color var(--motion-duration) var(--motion-easing);
+}
+
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--color-border);
+  transition: transform var(--motion-duration) var(--motion-easing);
+}
+
+.switch[aria-checked="true"] {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+}
+
+.switch[aria-checked="true"]::after {
+  background-color: var(--color-background);
+  transform: translateX(20px);
+}
+
+.select {
+  appearance: none;
+  min-width: 136px;
+  min-height: var(--size-target);
+  padding: 0 40px 0 var(--space-medium);
+  border: var(--size-border-width) solid var(--color-border);
+  border-radius: var(--size-radius);
+  background-color: var(--color-background);
+  color: var(--color-text-default);
+  font: inherit;
+}
+
+.select-wrap {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.select-wrap::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--color-icon);
+  border-bottom: 2px solid var(--color-icon);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+
+.secondary {
+  appearance: none;
+  min-height: var(--size-target);
+  padding: 0 var(--space-medium);
+  border: var(--size-border-width) solid var(--color-primary);
+  border-radius: var(--size-radius);
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.save {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  border: var(--size-border-width) solid var(--color-primary);
+  border-radius: var(--size-radius);
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.switch:focus-visible,
+.select:focus-visible,
+.secondary:focus-visible,
+.save:focus-visible,
+.back:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}

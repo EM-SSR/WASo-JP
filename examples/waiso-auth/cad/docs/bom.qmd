@@ -1,0 +1,58 @@
+---
+title: 穴付きの板の部品表
+legal_owner: WASo-JP
+identification_number: PLATE-BOM
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Bill-of-material
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）の部品表（成果物 BOM）である。板は 1 個の部品から成るので、部品表の行は 1 行である。この版 A は、CDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ISO 7573 | Technical product documentation — Parts lists | 部品表の欄（照合番号、数量、部品名） |
+| PLATE-ARCH | システムの構造と参照指定の表（穴付きの板） | 参照指定 |
+| PLATE-MDL | 穴付きの板の 3D モデル（../model/plate.step） | 部品の形状 |
+| PLATE-DRW | 穴付きの板の 2D 図面（../drawing/plate.pdf） | 部品の図面 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| EN AW | 欧州規格のアルミニウム合金の展伸材の記号の接頭辞 |
+| CDR | 詳細設計レビュー |
+| BOM、ARCH、MDL、DRW | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 部品表
+
+| 照合番号 | 参照指定 | 部品名 | 数量 | 単位 | 材料 | 図面の番号 | 3D モデル |
+|---|---|---|---|---|---|---|---|
+| 1 | -U1 | 穴付きの板 80 × 30 × 6 | 1 | 個 | EN AW-5754 | PLATE-DRW | PLATE-MDL（../model/plate.step） |
+
+板を支えるピンと台は、システムの範囲の外にあるので、部品表に入れない（要求仕様 PLATE-SYRS の 9.5.3）。
+
+# 部品の値
+
+| 項目 | 値 | ソース |
+|---|---|---|
+| 体積 | 13928.76 mm³ | 3D モデルの STEP の GVP |
+| 質量 | 37.6 g | 体積と、材料のカード AlMg3F24 の密度 2700 kg/m³ の積（PLATE-SYRS の 9.5.19.2） |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。PDR と CDR に出す | 例の作成-2 |

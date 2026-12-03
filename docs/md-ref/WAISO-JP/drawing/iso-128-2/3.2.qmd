@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 128-2 3.2 点"
+---
+
+<!-- id: 3.2 | standard: ISO 128-2 | kind: terms | words: 21 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-2-lines-preview.md 行 160–166 -->
+
+### 3.2
+
+**点**
+
+長さが幅 d と等しい図形の基本要素（3.1）。
+
+注記 1：図 A.2 を参照。

@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6 PMI 表現の実装指針"
+---
+
+<!-- id: 6 | standard: CAx-IF PMI 4.1 | kind: body | words: 31 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1104–1109 -->
+
+### 6 PMI 表現の実装指針
+
+後の節では、公差を次のものに関連付ける方法を推奨する。
+
+\1. 形体。
+
+\2. 寸法。
+
+\3. 部品の水準。
+
+\4. 複数の形体。

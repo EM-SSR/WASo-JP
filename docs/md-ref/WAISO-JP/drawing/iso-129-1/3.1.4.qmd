@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 129-1 3.1.4 起点記号"
+---
+
+<!-- id: 3.1.4 | standard: ISO 129-1 | kind: terms | words: 15 | source: docs/sources/standards/mechanical/drawing/iso-2018-129-1-dimensions-tolerances-preview.md 行 192–198 -->
+
+### 3.1.4
+
+**起点記号**
+
+累進寸法記入法又は座標寸法記入法の起点を示す円。
+
+**3.2 寸法**

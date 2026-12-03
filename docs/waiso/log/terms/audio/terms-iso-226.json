@@ -1,0 +1,139 @@
+[
+ {
+  "en": "Formula",
+  "ja": "式",
+  "unit": "toc"
+ },
+ {
+  "en": "sound pressure level",
+  "ja": "音圧レベル",
+  "unit": "toc"
+ },
+ {
+  "en": "Annex",
+  "ja": "附属書",
+  "unit": "toc"
+ },
+ {
+  "en": "pure tones",
+  "ja": "純音",
+  "unit": "toc"
+ },
+ {
+  "en": "free-field listening conditions",
+  "ja": "自由音場の聴取条件",
+  "unit": "toc"
+ },
+ {
+  "en": "Experimental data",
+  "ja": "実験データ",
+  "unit": "toc"
+ },
+ {
+  "en": "frequency dependent parameters",
+  "ja": "周波数に依存するパラメーター",
+  "unit": "toc"
+ },
+ {
+  "en": "phon",
+  "ja": "フォン",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "systematic errors",
+  "ja": "系統誤差",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "systematic error",
+  "ja": "系統誤差",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "測定データの系統誤差に当たった。用語集の systematic error の行（ISO/PAS 8800 の決定論的原因の誤り）は、機能安全のフォールトによる誤りで、別の概念である"
+ },
+ {
+  "en": "free progressive plane wave",
+  "ja": "自由進行平面波",
+  "unit": "1"
+ },
+ {
+  "en": "binaural",
+  "ja": "両耳",
+  "unit": "1"
+ },
+ {
+  "en": "preferred frequencies",
+  "ja": "優先周波数",
+  "unit": "1"
+ },
+ {
+  "en": "one-third-octave series",
+  "ja": "1/3 オクターブ系列",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "音源",
+  "unit": "1",
+  "exception": true,
+  "reason": "音源（source of sound、sources）に当たった。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ },
+ {
+  "en": "specification",
+  "ja": "規定",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の動詞 specifies と名詞 specifications（規定）に当たった。「規定する」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "ear canals",
+  "ja": "外耳道",
+  "unit": "3.1"
+ },
+ {
+  "en": "ototoxic drugs",
+  "ja": "耳毒性のおそれがある薬剤",
+  "unit": "3.1"
+ },
+ {
+  "en": "familial hearing loss",
+  "ja": "家族性の難聴",
+  "unit": "3.1"
+ },
+ {
+  "en": "sound field",
+  "ja": "音場",
+  "unit": "3.2"
+ },
+ {
+  "en": "reference sound",
+  "ja": "基準の音",
+  "unit": "3.3"
+ },
+ {
+  "en": "sinusoidal plane wave",
+  "ja": "正弦波の平面波",
+  "unit": "3.3"
+ }
+]

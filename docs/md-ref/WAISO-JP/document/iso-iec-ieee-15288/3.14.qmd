@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.14 設計特性"
+---
+
+<!-- id: 3.14 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 21 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 85–87 -->
+
+### 3.14
+
+**設計特性**
+
+設計の属性又はほかと区別する特徴であって、製品（3.32）又はサービス（3.42）の測定可能な記述に関係するもの。

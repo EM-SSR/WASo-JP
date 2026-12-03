@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2013-D-1530 XV. 参考文献"
+---
+
+<!-- id: XV | standard: FDA-2013-D-1530 | kind: body | words: 19 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 115–116 -->
+
+### XV. 参考文献
+
+CM&S の研究を支援するために使った、適切な参考文献のリストを示すことが望ましい。

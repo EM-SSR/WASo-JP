@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.5 図記号要素"
+---
+
+<!-- id: 3.5 | standard: ISO 22727 | kind: terms | words: 13 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 101–105 -->
+
+**3.5**
+
+**図記号要素**
+
+特定の意味を持つ、図記号の部分。

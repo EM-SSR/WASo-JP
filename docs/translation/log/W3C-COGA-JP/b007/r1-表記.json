@@ -1,0 +1,124 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "design-guide/introduction",
+      "quote": "デザインとデザインのプロセスのアクセシビリティを高めるための",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/introduction",
+      "quote": "コンテンツのアクセシビリティを高められることがある",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "WAI-ARIA のオーサリングのベストプラクティス [wai-aria-practices-1.2]",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "覚えにくい3つ目のページに進むと",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "ウェブサイトにある2つの送信ボタンが",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "ページにレベル2の見出しが6つある。そのうち4つは Times New Roman で、2つは Helvetica でスタイルを付けてある。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "3つのページに送信ボタンがある。1つはフォームの一番上に、1つは一番下に、1つはサイドバーに置かれている。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "コントロールに一般的なスタイルを使う（例えば、リンクに下線を引く）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "（例えば、リンクをクリックすると、そのページに移動する）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "（境界を付ける例として、ヘルプのアイコンがある）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "（リンクの文字の色は、サイトのリンクではないテキストには使わない）",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "例えば、2つのスクロールバーを近くに置かない。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "コンテンツを2つのページに分ける。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "2つ目の検索ボックスは、蔵書目録を検索する。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "ページの1つのセクションに、スクロールバーが必要である。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "ある1つのセクションのためのコントロールなのに",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "それぞれ1つの意味だけを伝えるものにし",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    }
+  ]
+}

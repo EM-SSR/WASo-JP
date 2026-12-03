@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 3864-2 3.6 ハザード"
+---
+
+<!-- id: 3.6 | standard: ISO 3864-2 | kind: terms | words: 49 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 127–135 -->
+
+**3.6**
+
+**ハザード**
+
+危害の潜在的な源。
+
+（出典：ISO/IEC Guide 51:2014 の 3.2 を変更した。）
+
+注記 1：ハザードという用語は、一般に、その起源又は予想される危害の性質を明確にする修飾語を付けて使う（例えば、感電のハザード、押し潰しのハザード、切断のハザード、毒性のハザード、火災のハザード、溺水のハザード）。

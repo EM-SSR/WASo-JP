@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (62) 重要インフラ"
+---
+
+<!-- id: article-3-62 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 17 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 51–51 -->
+
+- (62) 「重要インフラ」とは、指令 (EU) 2022/2557 の第 2 条 (4) 号で定義する重要インフラをいう。

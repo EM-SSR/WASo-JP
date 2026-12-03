@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.8 クリティカルソフトウェア"
+---
+
+<!-- id: 3.2.8 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 20 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 231–237 -->
+
+**3.2.8**
+
+**クリティカルソフトウェア**
+
+重要度分類が A、B、C のどれかのソフトウェア。
+
+注記 ECSS-Q-ST-80 の附属書 D.1「ソフトウェアの重要度分類」を参照する。

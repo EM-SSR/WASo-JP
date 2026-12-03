@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3.6 残響時間"
+---
+
+<!-- id: 3.6 | standard: ISO 7731 | kind: terms | words: 23 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 147–151 -->
+
+**3.6**
+
+**残響時間**
+
+音源の放射が止まった後に、音圧レベルが 60 dB 下がるのに必要な時間。

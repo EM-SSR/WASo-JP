@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 16792 3.1.1 絶対座標系"
+---
+
+<!-- id: 3.1.1 | standard: ISO 16792 | kind: terms | words: 53 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 20–28 -->
+
+### 3.1.1
+
+**絶対座標系**
+
+アクティブな CAD モデルで、その CAD モデルのデジタルの要素の位置を定めるために使う、最初のモデル座標系。
+
+注記 1：アクティブな CAD モデルは、部品、サブアセンブリー又はアセンブリーのことがある。
+
+注記 2：この絶対座標系の絶対原点は、0,0,0 である。

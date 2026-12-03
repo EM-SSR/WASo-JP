@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "no-double-negative-ja": true,
+    "no-doubled-joshi": true,
+    "ja-no-redundant-expression": true,
+    "ja-hiragana-keishikimeishi": true,
+    "ja-hiragana-fukushi": {
+      "rulePath": "ja-hiragana-fukushi.yml"
+    },
+    "ja-hiragana-hojodoushi": true,
+    "joyo-kanji": true,
+    "ja-no-mixed-period": true
+  }
+}

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.14 シグナルワード"
+---
+
+<!-- id: 3.14 | standard: ISO 3864-2 | kind: terms | words: 18 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 187–191 -->
+
+**3.14**
+
+**シグナルワード**
+
+製品安全ラベルに注意を引き、リスクの区分を示す語。

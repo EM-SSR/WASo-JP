@@ -1,0 +1,91 @@
+---
+title: 有限和の公式の検証の計画
+type: 計画、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-VERP
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Plan
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、SUMS-SYRS の要求を検証する方法を規定する。この計画は、CDR に Updated の成熟度で提出する検証の計画（成果物 VERP）の版 A である。検証の結果は、SUMS-VERR に記載する。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| ISO/IEC/IEEE 15289 | Systems and software engineering, Content of life-cycle information items | 10.72 の検証の計画の項目 |
+| math/checks.md | Math のテストと規則の候補を規定するファイル（docs/waiso-auth/math/checks.md） | テストの入力と kind |
+| software/languages.md | Software の言語のアダプター（docs/waiso-auth/software/languages.md） | Lean の証明のテスト |
+| SUMS-SYRS | 有限和の公式の要求仕様 | 検証する要求 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC、IEEE | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission）、米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| SARIF | 静的解析の結果を交換する形式（Static Analysis Results Interchange Format） |
+| VERP | 成果物の記号。検証の計画を指す（software/process.md の成果物の表） |
+
+# 目的
+
+この計画の目的は、SUMS-SYRS の REQ-1〜REQ-7 が満たされることを、テストと検査で示すことである。
+
+# 活動
+
+| 要求 | 対象 | テストか検査 | 合格の条件 |
+|---|---|---|---|
+| REQ-1 | SUMS-THM | math-theorems | no-record の行がない |
+| REQ-2 | SUMS-SRC、SUMS-THM | sw-proof、math-theorems | proof.sarif の result が 0 件で、proof-rejected の行がない |
+| REQ-3 | lean/lakefile.toml | 検査 | require の行がない |
+| REQ-4 | SUMS-THM | math-theorems | not-approved と statement-changed の行がない |
+| REQ-5 | SUMS-FRM、SUMS-SYM | math-symbols | undefined-symbol と duplicate-symbol の行がない |
+| REQ-6 | SUMS-MML | math-mathml | math-mathml が出力する指摘の行が 0 件である |
+| REQ-7 | SUMS-NUM | math-recompute | mismatch-op の行がない |
+
+# 日程
+
+検証は、CDR の版の成果物に対して、2026-11-30 に実施する。人間が定理の文を承認した後に、REQ-4 の検証を再び実施する。
+
+# 方法
+
+検証者は、管理システムの waiso_check を、プロファイル Math で実行する。sw-proof の SARIF は、次のコマンドで作成する。
+
+```
+py -3.12 -m waiso_for_software.adapters lean examples/waiso-auth/math/lean examples/waiso-auth/math/out
+```
+
+REQ-3 の検査では、ライターが lakefile.toml を参照し、require の行がないことを確認する。
+
+# 責任
+
+| 役割 | 担当 | 責任 |
+|---|---|---|
+| 検証者 | ライターのエージェント「Math の例-1」と「Math の例-2」 | テストと検査の実行と、結果の記録 |
+| 承認者 | 人間 | 定理の文の承認と、検証の結果の承認 |
+
+# 資源
+
+- Lean 4.36.0 と lake 5.0.0
+- WASo-JP の管理システムの waiso_check
+
+# リスク
+
+| リスク | 対応 |
+|---|---|
+| テストのツールがなく、判定の値が情報不足になる | SUMS-VERR に、情報不足の規則と理由を記載する |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

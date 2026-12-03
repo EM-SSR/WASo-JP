@@ -1,0 +1,184 @@
+{
+ "review": 109,
+ "owner": "和訳-3",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/iso-286-1/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.3.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.4.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.5.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.1.6.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.3.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.3.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.4.qmd",
+  "docs/md-ref/WAISO-JP/iso-286-1/3.2.5.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "サイズのサイズ差では",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。用語集で deviation を「サイズ差」と訳すので、size deviations を「サイズのサイズ差」とすると「サイズ」が重なる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "定義していることに注意することが望ましい",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。「…ことに注意することが」と「こと」を重ねた回りくどい言い方になっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一般の目的のための公差クラスの標準の選択肢を与える",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の種類の形体の長さに関わるサイズのための",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "また、この規格は、姿勢及び位置の拘束のない二つのサイズ形体の間のはめあいについて基本の用語を定義し、「基準穴」及び「基準軸」の原則を説明する。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "一文が長くなると、その構造は複雑になりやすい。50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "許容限界サイズ自体も、この間に含む。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語との呼応が読み取れるようにする。「許容限界サイズ自体も」に対して能動の「含む」が続き、含まれるものか含むものかが読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "サイズのサイズ差では",
+     "rule": "基-2-(3)-イ",
+     "basis": "読み手が違和感を抱かないように書く。size deviations の訳で「サイズ」が重なり、読み手に違和感を与える。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "4.1 基本の概念及び呼び方",
+     "rule": "基-2-(1)-ウ",
+     "basis": "用語集 drawing.md の designation の行の注記は、JIS B 0401-1（ISO 286-1 の IDT）が ISO 286-1 の目次 4.1 の designations を『記号』と訳すとしていて、決定 10 は概念が同じなら JIS の訳語を使うとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "4.1 基本の概念及び呼び方",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（用語集 drawing.md の designation の行の注記は、ISO 286-1 の目次 4.1 の designations を JIS B 0401-1 が『記号』と訳すとしている。この訳文は「呼び方」と訳している。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 286-1 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 286-1 目次」だが、見出しは「2 回目のレビューの結果の報告」「レビューの方法の経緯」「新しい方法の提案」で、標題と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO 286-1 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 286-1 目次」だが、見出しは「2 回目のレビューの結果の報告」「レビューの方法の経緯」「新しい方法の提案」で、標題と呼応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-3"
+   },
+   "reason": "指摘が引いた見出し「2 回目のレビューの結果の報告」「レビューの方法の経緯」「新しい方法の提案」は、訳文 docs/md-ref/WAISO-JP/iso-286-1/toc.qmd にない。ファイルは pagetitle の YAML、ユニットの HTML コメント、目次の箇条だけからなり、見出しは一つもない（grep で「レビュー」「提案」を探しても該当はない）。標題「ISO 286-1 目次」と中身の目次は呼応している。指摘の前提の事実が誤りである。",
+   "decision": "認める",
+   "judge_reason": "指摘が引く見出し「2 回目のレビューの結果の報告」などは対象 toc.qmd にも示されたほかのファイルにもなく、toc.qmd は標題「ISO 286-1 目次」と呼応する目次の箇条だけからなるので、Ⅲ-2-オ の違反という指摘は前提の事実を誤っている。"
+  }
+ ]
+}

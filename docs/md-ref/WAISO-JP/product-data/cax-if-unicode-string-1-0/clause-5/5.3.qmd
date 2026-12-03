@@ -1,0 +1,25 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 5.3 角括弧の中の文字"
+---
+
+<!-- id: 5.3 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 158 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 375–384 -->
+
+### 5.3 角括弧の中の文字
+
+角括弧の中に数値の寸法を書いた DIM は、理論的に正確な寸法を表す（6.1 参照）。角括弧を付けた FCF は、理論的に正確な寸法か自由度を表す（以下を参照）。角括弧を付けた TXT は、四角で囲んだテキストを表す。
+
+#### 5.3.1 自由度
+
+記号：[x,y,z,u,v,w] を任意の組合せで使う。データム形体シミュレーターが拘束する自由度を示すのに使い、既定の条件を上書きすることがある。6 個の記号を全て表示しなくてもよい。公差記入枠の中で角括弧として表示するために、TXT の区切り文字を付けなくてもよい。
+
+FCF\w \w3.75\wD[z,u,v]\wEⓂ [x]\wF[y,w]
+
+#### 5.3.2 特別な場合：理論的に正確な寸法
+
+記号：[BSC] と [BASIC]。[BASIC]、[BSC] と [値] は、データム形体シミュレーターの既定のサイズ／境界を上書きする方法である。[BSC] は [BASIC] の略で、理論的に正確なサイズ／形状を意味する。公差記入枠の中で使うときは、TXT の区切り文字を付けなくてもよい。
+
+FCF\w \w4.5 1.5 \wA\wB[BASIC]\wC
+
+FCF\w \w4.5 1.5 \wA\wB[BSC]\wC
+
+FCF\w \w4.5 1.5 \wA\wB[Ø10.505][\wC

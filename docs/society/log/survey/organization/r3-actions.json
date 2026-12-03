@@ -1,0 +1,226 @@
+[
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "基-2-(1)-ア",
+  "quote": "ほかの三つのルールは、ジャーゴン、まとまりのない散文、神ファイルを扱い、判定に解釈が要る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/これから確かめる問い",
+  "rule": "基-2-(1)-ア",
+  "quote": "依頼は、オーケストレーションを人間が行うと書く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/要件との対応",
+  "rule": "基-2-(1)-ウ",
+  "quote": "仲介層が全ての発言を配送の前に検査する方式（regimentation）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/規範と制度",
+  "rule": "基-2-(1)-ウ",
+  "quote": "regimentation は、全ての行為を仲介層が制御するときに成り立つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/リードエージェントが自分で行う作業",
+  "rule": "基-2-(1)-ア",
+  "quote": "このスキルでは、メインエージェントに当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/役割を分けた構成と単一のエージェント",
+  "rule": "基-2-(1)-ア",
+  "quote": "人の修正 10 対 2.5",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームと「エージェント・ソサエティ」",
+  "rule": "Ⅰ-1",
+  "quote": "執行は、中央の仕組みでも、ピアどうしの自己規制でもよい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "Ⅰ-4-エ",
+  "quote": "performative（22 種）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#スウォームと「エージェント・ソサエティ」",
+  "rule": "Ⅰ-4-エ",
+  "quote": "25 体のエージェントが住む町を作る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "organization#メッセージに持たせる項目",
+  "rule": "Ⅰ-6-ク",
+  "quote": "| 項目 | KQML | FIPA ACL（Agent Communication Language） | A2A 1.0.0 | MCP の tools/call |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/失敗の分類",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "タスクの目的を確かめる高い水準の検証を足すと、15.6 % 上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "検閲は、経路の上では regimentation であり、判定の精度の上では enforcement である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization",
+  "rule": "Ⅱ-2-イ",
+  "quote": "検閲は、経路の上では regimentation であり",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "Ⅱ-2-イ",
+  "quote": "ほかの三つのルールは、ジャーゴン、まとまりのない散文、神ファイルを扱い、判定に解釈が要る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/これから確かめる問い",
+  "rule": "Ⅱ-2-イ",
+  "quote": "弱いルールの見逃しは、何回の差戻しで許せる水準になるか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/失敗の分類",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "| 区分 | 割合 | 多い失敗 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/宛先と、読めるメッセージの範囲",
+  "rule": "Ⅱ-3-ア",
+  "quote": "全ノードへの放送、一部への放送、1ノードへの送信から選ぶ ／ 発言は全員に放送し、コンテクストを共有する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+  "rule": "Ⅱ-3-ア",
+  "quote": "平ら A↔B↔C（完全グラフ）：10.5 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization",
+  "rule": "Ⅲ-3-キ",
+  "quote": "メッセージには、既存のプロトコルの項目に、検閲の結果の項目を足す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization",
+  "rule": "Ⅲ-4-イ",
+  "quote": "役割と階層の分け方は、結果と誤りの広がりをどう変えるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/宛先と、読めるメッセージの範囲",
+  "rule": "Ⅲ-3-オ",
+  "quote": "| MetaGPT | 役割のプロファイルで購読する | 前提の成果物が全てそろうと動く |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/仲介する仕組みを通すやり取り/ログと検査の段階",
+  "rule": "Ⅲ-3-オ",
+  "quote": "次に動くエージェントを中央で選ぶと、正答率の差を 1 ポイント未満に保ち、トークンが 0.22〜0.34 倍になった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/役割を分けた構成と単一のエージェント",
+  "rule": "Ⅲ-3-オ",
+  "quote": "実行できる度合いでは、MetaGPT が 3.75、ChatDev が 2.25 である。品質では、ChatDev が 0.3953、MetaGPT が 0.1523 である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+  "rule": "Ⅲ-3-キ",
+  "quote": "全ての MAS の相対の差が −39〜−70 % である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+  "rule": "Ⅲ-3-サ",
+  "quote": "二つの対策を組み合わせると、失った性能を最大 96.4 % 取り戻した。Challenger は、各エージェントがほかの出力に異議を唱える仕組みである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/リードエージェントが自分で行う作業",
+  "rule": "Ⅲ-3-オ",
+  "quote": "同じ LLM が自分でツールを使うと、ずっと良かった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-イ",
+  "quote": "強いルールは、禁止する語と言い回しを定め、ルールベースで判定できる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "ほかの三つのルールは、ジャーゴン、まとまりのない散文、神ファイルを扱い、判定に解釈が要る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-キ",
+  "quote": "三つのルールの検閲の効果は、監視の精度で決まる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+  "rule": "Ⅲ-3-シ",
+  "quote": "この検閲は、enforcement と同じ性質を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/メッセージに持たせる項目",
+  "rule": "Ⅲ-3-キ",
+  "quote": "内容と送り手と宛先を記述する任意の引数",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/organization/メッセージに持たせる項目",
+  "rule": "Ⅲ-3-オ",
+  "quote": "それでも、エージェントの間の不整合は、同じフレームワークに属し、自然言語でやり取りするときにも起こる。",
+  "action": "修正",
+  "decision": null
+ }
+]

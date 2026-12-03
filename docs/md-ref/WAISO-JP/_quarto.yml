@@ -1,0 +1,17 @@
+# WAISO-JP の訳文を HTML に描画する設定である。
+# 次のコマンドを、リポジトリーのルートで実行すると描画する。
+#   quarto render docs/md-ref/WAISO-JP
+# HTML は .work/quarto/WAISO-JP/ に出し、リポジトリーには入れない。
+# README.md は、Quarto が描画の対象から外す。
+# embed-resources は、CSS と JavaScript を各 HTML に埋め込む設定である。
+# 埋め込まないと、訳文のディレクトリーに空の *_files ディレクトリーが残る。
+
+project:
+  type: default
+  output-dir: ../../../.work/quarto/WAISO-JP
+
+lang: ja
+
+format:
+  html:
+    embed-resources: true

@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7.1 表面性状の記号のレイアウト"
+---
+
+<!-- id: 7.1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 140 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 514–520 -->
+
+### 7.1 表面性状の記号のレイアウト
+
+表面仕上げの記号を Unicode 文字列で表すため、記号を、区域と呼ぶ個別の領域に分ける。ASME Y14.36-2018 の図 4-2 にある表面性状の記号のレイアウトを示す。区域は、この図で付けた名前のとおりに配置する。
+
+情報は、プレーンテキストとして扱う。表面性状を表すときは、記号を使わない。
+
+アノテーションに区画を使う慣例に従い、表面仕上げの Unicode 文字列は、\w を使って区域の情報を分ける。次の例では、最初の 2 個の \w\w が示すとおり、区域 1 と 2 は空である。
+
+SRFMRR\w\w\wTURN\w0.8 / Ra 3.2\n⏊ 2.5 / Wt 0.8 区域 1 と 2 は、意図して空にしている。
+
+表面性状の記号の区切り文字は、情報を置く区域の順に、以降の箇条で挙げる。

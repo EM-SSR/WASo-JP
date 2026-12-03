@@ -1,0 +1,161 @@
+---
+title: フェーズ 3 のコードの重要度の分類の記録
+type: 重要度の分類の記録、記録
+legal_owner: WASo-JP
+identification_number: src/WAISO-harness/criticality.qmd
+revision_index: 1
+date_of_issue: 2026-11-28
+language_code: ja
+responsible_department: WAISO-Auth
+creator: コードの設計-1-1
+document_type: 記録
+document_status: Baseline
+root: "."
+sources:
+  - waiso_for_docs
+  - waiso_for_management
+  - waiso_for_math
+components:
+  - id: docs
+    language: python
+    units: [waiso_for_docs]
+    functions:
+      - {name: Docs の 10 個の検査と、ドキュメントのブロックの解析, severity: III, compensation: 人間の承認と認証官の審査}
+    c0: C
+    reason: docs の検査が誤ると、ライターは不適合のドキュメントを提出できる。認証官の審査と人間の承認が、誤りを補償する（仮説）。
+    interferes: [management, math]
+    separations: []
+    c: C
+    proposer: コードの設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-28
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T17:13:00
+    justified: {}
+  - id: management
+    language: python
+    units: [waiso_for_management]
+    functions:
+      - {name: MG の 13 個の検査と、計画の計算（CPM、EVM、JCL）, severity: III, compensation: 人間の承認}
+      - {name: タスクの 4 個の記録と、作業中に移る条件, severity: IV, compensation: 人間がタスクを取り下げる操作}
+    c0: C
+    reason: management の検査が誤ると、管理システムは受理してはいけない計画を受理できる。作業中に移る条件の誤りは、時間とトークンの損失になる。最も重い機能の重大度は III である（仮説）。
+    interferes: []
+    separations: []
+    c: C
+    proposer: コードの設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-28
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T17:13:00
+    justified: {}
+  - id: math
+    language: python
+    units: [waiso_for_math]
+    functions:
+      - {name: Math の 8 個の検査と、定理の受理の条件, severity: III, compensation: 人間による定理の文の承認}
+      - {name: 定理の文の承認の書き込み, severity: III, compensation: organize の P-4 による THM の要更新}
+    c0: C
+    reason: 検査の誤りで、受理してはいけない定理を受理できる。定理の文は人間が承認するので、承認が誤りを補償する（仮説）。
+    interferes: []
+    separations: []
+    c: C
+    proposer: コードの設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-28
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T17:13:00
+    justified: {}
+---
+
+## 範囲
+
+この記録は、フェーズ 3 で作る 3 個のパッケージの重要度の分類である（決定 45）。ユーザーは、2026-11-28 に分類としきい値を承認した（決定 67）。欄は [criticality-record.md](../../docs/waiso-auth/software/criticality-record.md) の欄である。案の記録は .work/waiso-auth/code-design/criticality.qmd にある。欄 root、sources、units のパスは、src/WAISO-harness からの相対パスである。
+
+## 参照するドキュメント
+
+| ドキュメント | 内容 |
+|---|---|
+| [criticality-record.md](../../docs/waiso-auth/software/criticality-record.md) | 記録の欄 |
+| [software/formalization.md](../../docs/waiso-auth/software/formalization.md) | 分類の式 $c(x)$ と、出典にしきい値がない量 |
+| [bootstrap-docs-management-math-design.md](../../docs/waiso-auth/profiles/bootstrap-docs-management-math-design.md) | 3 個のパッケージの外の変更 |
+
+## 干渉の組
+
+$(x, y) \in I$ は、$x$ が $y$ の故障を起こせることを表す。案の組は、次のとおりである。
+
+| 組 | 故障の伝搬か共有の資源 |
+|---|---|
+| (docs, management) | management の mg-items は、docs の items.py を呼ぶ。docs の誤りは、mg-items の誤りになる |
+| (docs, math) | math の formulas.py と math-theorems は、docs の blocks.py を呼ぶ |
+
+## 共有の資源
+
+管理システムのサーバーのプロセスは、3 個のパッケージと、既にあるパッケージ（waiso_auth、waiso_for_software など）を動かす。そのため、3 個のパッケージの init が例外を送ると、society/plugins.py の読み込みが止まり、既にあるパッケージも動かない。
+
+欄 interferes には、この記録のコンポーネントの id を書く（criticality-record.md）。既にあるパッケージは、この記録のコンポーネントの外にあるので、その組を interferes に書かない。既にあるパッケージの分類は、既にあるパッケージの記録を作るときに、この共有の資源を組にして決める。
+
+## 分離の手段
+
+ECSS-Q-ST-80C の 6.2.2.10 の注記は、分離の手段として、次の 3 個を挙げる。
+
+- 別のハードウェア
+- プロセスの隔離
+- 共有メモリーの禁止
+
+3 個のパッケージは、同じプロセスで動き、メモリーを共有する。そのため、この記録の組は、どの分離の手段も持たず、欄 separations は空である。
+
+## 分類の理由
+
+3 個のコンポーネントの $c_0$ は、全て C である。機能の重大度は、ECSS-Q-ST-80C の附属書 D.1 の I〜IV で書いた。検査が誤ると、次のどちらかが起きる。
+
+- ライターが、不適合の成果物を提出する
+- 検査が、受理してはいけない定理を受理する
+
+この結果は、人命や任務の喪失に至らず、認証の差戻しとやり直しの工数になる。そこで、重大度を III にした（仮説）。補償の手段は、人間の承認と認証官の審査である。$c(\text{docs})$ は、$I^{*}$ でたどれる management と math の $c_0$ も C なので、C である。
+
+## しきい値の理由
+
+分類 C の網羅率としきい値は、出典に値がない（software/formalization.md「しきい値」）。そこで、評価の前に、次の値を案として書いた。
+
+| しきい値 | 値 | 理由 |
+|---|---|---|
+| stmt、dec | 0.90、0.80 | 分類 A と B の値 1 より低い値にした。各パッケージの設計の「試験の設計」は、全ての検査の関数に、違反の例と合格の例の試験を置く。この試験で、この値を満たせる（仮説） |
+| lint、type | 0 | 新しく書くコードなので、診断を 0 件にしてから提出する |
+| cwe-reliability など 4 個 | 0 | 同上 |
+
+MC/DC（修正条件判定網羅。Modified Condition/Decision Coverage）の網羅率は、Python のアダプターが測れる網羅の種類の集合 $\mathrm{cap}_{\text{python}}$ に入らない。そのため、mcdc のしきい値は書かない。complexity_reason を書かないので、$\theta_{\mathrm{cx}} = 10$ である。
+
+## 変更の履歴
+
+| 日付 | 変更 |
+|---|---|
+| 2026-11-28 | 最初の版（案） |
+| 2026-11-28 | ユーザーが承認した（決定 67）。status を承認に、approver をユーザーにした |

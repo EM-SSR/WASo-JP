@@ -1,0 +1,89 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/context-order",
+      "quote": "# コンテクストを連結する順序と強調",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/担当する要件",
+      "quote": "調べることは次の三つである。",
+      "rule": "Ⅲ-4-エ",
+      "basis": "自分が伝えたいことを優先するのではなく、読み手の立場になって、求められる情報を見極め、整理した上で文書作成に入りたい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/担当する要件",
+      "quote": "一般化した問題は、コンテクストに置く情報の順序と強調が、LLM の出力をどう変えるかである。",
+      "rule": "Ⅲ-4-イ",
+      "basis": "重要な点を優先して伝えるようにし、具体例、細目等は、後に示すか、分量が多くなるようであれば別途添えるなどの工夫をする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/担当する要件",
+      "quote": "メインエージェントが markdown ファイルを連結する手順は、この問題の答えから導く。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い",
+      "quote": "- 順序の効果の大きさ：同じ内容を並べ替えると、LLM の出力はどれだけ変わるか。",
+      "rule": "Ⅲ-2-ウ",
+      "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/抽象から具体への順序",
+      "quote": "2万トークンを超える資料を前に、質問を最後に置くと",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/階層のある指示",
+      "quote": "システムプロンプトとユーザーの指示の優先順位のように、階層のある指示を、モデルはどう扱うか。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/手掛かり",
+      "quote": "Lu ら 2022 \"Fantastically Ordered Prompts and Where to Find Them\"、Zhao ら 2021 \"Calibrate Before Use\"、Chen ら 2024 \"Premise Order Matters in Reasoning with Large Language Models\"",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/手掛かり",
+      "quote": "Liu ら 2023 \"Instruction Position Matters in Sequence Generation with Large Language Models\"、Hsieh ら 2024 \"Found in the Middle\"、Levy ら 2024 \"Same Task, More Tokens\"",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+      "quote": "調査のドキュメントでは、ファイル名と節を示して参照する。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+      "quote": "長い資料を前に、質問を最後に置く",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+      "quote": "Liu ら \"Lost in the Middle\"、Shi ら GSM-IC、Chroma \"Context Rot\"",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    }
+  ]
+}

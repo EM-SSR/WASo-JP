@@ -1,0 +1,1863 @@
+{
+ "version": "2.1.0",
+ "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "radon"
+    }
+   },
+   "results": [
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "is_defective の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 46
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "write_csv の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 69
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "read_csv の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 77
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "measure の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 55
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "generate の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 59
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "standardize の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 83
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "main の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 87
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "true_size の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 35
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "Part の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/data.py"
+        },
+        "region": {
+         "startLine": 29
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "summary の循環的複雑度 7"
+     },
+     "properties": {
+      "complexity": 7
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/evaluate.py"
+        },
+        "region": {
+         "startLine": 61
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "write_records の循環的複雑度 6"
+     },
+     "properties": {
+      "complexity": 6
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/evaluate.py"
+        },
+        "region": {
+         "startLine": 39
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "main の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/evaluate.py"
+        },
+        "region": {
+         "startLine": 74
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "decide の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/evaluate.py"
+        },
+        "region": {
+         "startLine": 24
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "confidences の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/evaluate.py"
+        },
+        "region": {
+         "startLine": 28
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "save_arrays の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/evaluate.py"
+        },
+        "region": {
+         "startLine": 33
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "main の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/export.py"
+        },
+        "region": {
+         "startLine": 16
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "gradient の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 89
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "init の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 52
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "batch_gradient の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 108
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "Adam の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 29
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "hidden_layer の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 67
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "flatten の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 79
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "train の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 115
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "update の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 39
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "sigmoid の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 60
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "logit の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 71
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "unflatten の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 83
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "loss の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 99
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "from_dict の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 132
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "Mlp の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "predict の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 75
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "to_dict の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 128
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "hidden の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/mlp.py"
+        },
+        "region": {
+         "startLine": 24
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "run の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/onnx_model.py"
+        },
+        "region": {
+         "startLine": 65
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "initializers の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/onnx_model.py"
+        },
+        "region": {
+         "startLine": 25
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "standardization の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/onnx_model.py"
+        },
+        "region": {
+         "startLine": 38
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "build の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/onnx_model.py"
+        },
+        "region": {
+         "startLine": 46
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "layers の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/onnx_model.py"
+        },
+        "region": {
+         "startLine": 31
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "classification の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "calibration の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "fairness の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 25
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "quantization の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 29
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "neurobench の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 37
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "write の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 41
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "common の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 13
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "ratio の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/records.py"
+        },
+        "region": {
+         "startLine": 33
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "confusion の循環的複雑度 9"
+     },
+     "properties": {
+      "complexity": 9
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 18
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "calibration の循環的複雑度 9"
+     },
+     "properties": {
+      "complexity": 9
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 39
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "rates_by_group の循環的複雑度 6"
+     },
+     "properties": {
+      "complexity": 6
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 50
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "fairness の循環的複雑度 6"
+     },
+     "properties": {
+      "complexity": 6
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 61
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "quantization の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 71
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "classification の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 27
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "bin_index の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 34
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "Confusion の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/scores.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "main の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/train.py"
+        },
+        "region": {
+         "startLine": 33
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "fit の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/train.py"
+        },
+        "region": {
+         "startLine": 26
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "Settings の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "partcheck/train.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_defect_follows_tolerance の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_mass_follows_volume の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 23
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_main_writes_both_splits の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 44
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_csv_round_trip の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 31
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_command_line の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 50
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_generate_is_reproducible の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_standardize_nominal_is_zero の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_data.py"
+        },
+        "region": {
+         "startLine": 40
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_gradient_matches_finite_difference の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 23
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_train_main_writes_weights の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 55
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_sigmoid_both_signs の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_train_command_line の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 67
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_flatten_round_trip の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 37
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_training_reduces_loss の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 42
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_dict_round_trip の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 50
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "small_model の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_mlp.py"
+        },
+        "region": {
+         "startLine": 13
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_fp32_model_matches_python の循環的複雑度 8"
+     },
+     "properties": {
+      "complexity": 8
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_onnx_model.py"
+        },
+        "region": {
+         "startLine": 27
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_evaluate_writes_records の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_onnx_model.py"
+        },
+        "region": {
+         "startLine": 51
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_fp16_model_is_close の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_onnx_model.py"
+        },
+        "region": {
+         "startLine": 42
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_command_lines の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_onnx_model.py"
+        },
+        "region": {
+         "startLine": 62
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "trained の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_onnx_model.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_classification_from_counts の循環的複雑度 7"
+     },
+     "properties": {
+      "complexity": 7
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 10
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_calibration_two_bins の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_record_bodies の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 62
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_fairness_two_groups の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 30
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_quantization_errors の循環的複雑度 4"
+     },
+     "properties": {
+      "complexity": 4
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 39
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_record_has_common_keys の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 46
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_record_is_not_overwritten の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_scores.py"
+        },
+        "region": {
+         "startLine": 54
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

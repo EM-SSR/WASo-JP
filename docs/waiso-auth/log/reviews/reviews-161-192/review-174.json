@@ -1,0 +1,514 @@
+{
+ "review": 174,
+ "owner": "スキル-1",
+ "kind": "document",
+ "paths": [
+  ".work/waiso-auth/skills/waiso-for-design/SKILL.md",
+  ".work/waiso-auth/skills/waiso-for-software/SKILL.md",
+  ".work/waiso-auth/skills/waiso-for-neuralware/SKILL.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "8 個の検査の規則の判定者は P である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。判定者の記号 P の元の用語も意味も、文書内に示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "11 行は、PCB と CAD の表と同じ成果物である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。PCB と CAD は、略語の表にも本文にも元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| PDR | 7.4 設計の解の作成（構想） |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。description では SRR と ORR だけを示していて、PDR、CDR、QR、AR は元の用語がないまま使われている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "regions の領域は、次の 4 個の鍵を持つ。",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。YAML のキーを日常語の「鍵」で書いていて、関連するスキルの「キー」とも合わない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "11 行は、CAD の表のうち PCB の表と共通の行と同じ成果物である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。CAD と PCB は、略語の表にも本文にも元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| PDR | TS、DDF、DJF、MGT |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。略語の表は ECSS のファイルの略語を挙げているが、レビューの略語 PDR、CDR、QR、AR は元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての検査の規則の判定者は P である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。判定者の記号 P の元の用語も意味も、文書内に示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "中身が十分かは、Neuralware の L か H の規則で判定する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。判定者の記号 L と H の意味が、文書内に示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "interactive を true にし、hai に指針 G1〜G18 ごとに「適用」「違反」「対象外」のどれかを書く",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。欄の名前 hai の元の用語と、指針 G1〜G18 の出典が示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規則：分野が 0、SW、NW の規則",
+     "rule": "Ⅱ-4-イ",
+     "basis": "意味がよく知られていない語は、内容を明確にする。分野の値「0」が何を指すかが説明されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ベクター画像（SVG）、スタイルシート（CSS）、画面（HTML）、ラスター画像（PNG）、音声（WAV）を作るときにも使う。コントラスト比、文字の間隔、ポインターの的の大きさ、色差、ラウドネスと true-peak を検査するときにも使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Python、C、C++、Rust、Haskell、Lean のソースから、試験の結果（JUnit XML）、網羅率の記録（LCOV）、診断の記録（SARIF）を作るときに使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分類の指標、校正の誤差、攻撃の成功率、公平性、量子化の誤差、頑健性、NeuroBench の量、エネルギーを、成果物が書いたしきい値と比べるときにも使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ハーネスが読む欄は、type、sources と、コンポーネントの id、language、units、c0、c、status、interferes、thresholds、justified である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "画像や音声や時系列や制御のモデル",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "11 行は、CAD の表のうち PCB の表と共通の行と同じ成果物である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "11 行は、PCB と CAD の表と同じ成果物である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（PCB の表と CAD の表の両方と同じか、両者に共通の行か判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査は、言語のアダプターとプログラムの判定の 2 段に分かれる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（直後の手順 2 では「検査」が 2 段目の判定だけを指し、主語の指すものが文の間で変わっている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の版 1 を書くライターは、LH に理由を添える。人間は、その値を承認する。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「その値」が何の値を指すか分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "提供の繰り返しでは、最終成果物を含む成果物の集合は、人間の評定がそろうまで待つ。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "LCOV と SARIF の成果物は、成果物のディレクトリーから親へたどって最初に見付けた、重要度の分類の記録を使う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の判定の値は、違反、人の確認、情報不足の順で、行の区分から決まる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「の順で」が優先の順か、並びの順か判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ONNX のモデルの初期値の重み",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "c0、reason",
+     "rule": "N-4",
+     "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。waiso-for-software の重要度の分類の記録の欄の名前 c0 は、分類を省略形で表している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "c | 干渉するコンポーネントの分類を引き継いだ後の分類",
+     "rule": "N-4",
+     "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。欄の名前 c は 1 文字で、記録の中で長く使う欄なので、使う範囲の短い変数には当たらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "出典に値がないしきい値（stmt、dec、mcdc、lint、type、cwe-特性）",
+     "rule": "N-4",
+     "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。thresholds のキー stmt と dec は、命令（statement）と判定（decision）の網羅の省略形である。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "fg | 前景の色。",
+     "rule": "N-4",
+     "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。waiso-for-design の評価の報告書の regions のキー fg は、前景（foreground）の省略形である。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "美しさ、分かりやすさ、色の調和の規則を、人間とエディターが評定するときにも使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "型は、トークンの $type、先祖のグループの $type、参照先のトークンの型の順に探す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "最終成果物は、成果物の表で、その成果物の行が目標にする成熟度が Final の成果物である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB、CAD | プリント基板（Printed Circuit Board）、機械の設計（Computer-Aided Design）",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物が、評価の前に、重要度の分類の記録の thresholds に書く（決定 42）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC 5055 の特性は、信頼性、セキュリティー、性能効率、保守性の 4 個である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "上の表の検査の規則の判定者は P である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "モデルカード、データの記録、影響評価、技術ドキュメント、レッドチーミングの報告書、モデルの評価の報告書を qmd で書き、項目を検査するときにも使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "言語のアダプター、重要度の分類、ECSS のレビューの列は、Software のプロファイルが定める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "中身が十分かは、判定者がエディター（L）か人間（H）の Neuralware の規則で判定する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "しきい値の既定の値は、次のとおりである（docs/waiso-auth/software/formalization.md の「しきい値」）。",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "中見出しや小見出しを適切に活用する。「## 検査」の節に、検査の一覧、ISO/IEC 5055 の特性、判定者、しきい値、記録の探し方という複数の論点が小見出しなしで続く。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "DPD、DPR、EOD | 選択率の差、選択率の比、均等オッズの差",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。ほかの行は元の英語の用語を添えているが、この行は略語の元になった用語（Demographic Parity Difference など）を示さず、訳した意味だけを書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "RB、TS、DDF、DJF、MGT、MF、OP | ECSS の成果物のファイル。要求のベースライン、技術仕様、設計定義、設計正当化、管理、保守、運用",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。この行は略語の元になった英語の用語を示しておらず、文字と用語の対応を読み手がたどれない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "管理システムは、分野の依存の辺 (NW, SW) を登録する。",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。文書のほかの地の文では全角の（）を使っているが、ここだけ地の文に半角の丸括弧を使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ラウドネスの差の単位（Loudness Unit）",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "国際電気通信連合",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "画面は、評価の報告書のディレクトリーの下から探す。報告書がないときは、スタイルシートの親の親のディレクトリーの下から探す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "途中の成果物では、成果物のファイルで `waso_review` を受ける。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "提供の繰り返しでは、最終成果物を含む成果物の集合について、工程は人間の評定がそろうまで待つ。",
+     "rule": "Ⅲ-3-エ",
+     "basis": "日本語では、「いつ」「どこで」「誰が」「何を」「どうした」という順で書かれることが多い。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規則は、成果物のファイルで `waso_review` を受けるときに判定される。",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "パスは全て、記録のディレクトリーからの相対パスである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "c は、interferes でたどれる全てのコンポーネントの c0 のうち、最も高い分類にする",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## 使うツール",
+     "rule": "Ⅲ-2-エ",
+     "basis": "どのような順で情報を得るのが読み手にとって都合よいのかを意識しながら文書を構成する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "c0、reason",
+    "rule": "N-4",
+    "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。waiso-for-software の重要度の分類の記録の欄の名前 c0 は、分類を省略形で表している。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-1"
+   },
+   "reason": "c0 は、ハーネスの src/WAISO-harness/waiso_for_software/components.py が読む YAML の欄の名前で、docs/waiso-auth/software/criticality-record.md が定める。スキルは、ライターが書く記録の欄を実装のとおりに示す文書で、欄の名前を変えると検査が記録を読めなくなる。サブエージェントは src/WAISO-harness を変えない。N-4 は、この文書が付ける名前ではなく、実装の名前に当たる。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは、c0 を docs/waiso-auth/software/criticality-record.md が定め、ハーネスが読む欄として挙げ、サブエージェントは src/WAISO-harness を変えないと書いているので、c0 はこの文書が付ける名前ではなく実装の名前を示したものであり、N-4 の指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "c | 干渉するコンポーネントの分類を引き継いだ後の分類",
+    "rule": "N-4",
+    "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。欄の名前 c は 1 文字で、記録の中で長く使う欄なので、使う範囲の短い変数には当たらない。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-2"
+   },
+   "reason": "c は、ハーネスの src/WAISO-harness/waiso_for_software/components.py が読む YAML の欄の名前で、docs/waiso-auth/software/criticality-record.md が定める。スキルは、ライターが書く記録の欄を実装のとおりに示す文書で、欄の名前を変えると検査 sw-crit が記録を読めなくなる。サブエージェントは src/WAISO-harness を変えない。名前を付けたのはこの文書ではない。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは、欄の一覧を docs/waiso-auth/software/criticality-record.md の定めとして示し、c をハーネスが読む欄に挙げ、サブエージェントは src/WAISO-harness を変えないと書いているので、c は実装が決めた欄の名前をそのまま写したものであり、この文書が付けた名前として N-4 の違反を問うことはできない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "出典に値がないしきい値（stmt、dec、mcdc、lint、type、cwe-特性）",
+    "rule": "N-4",
+    "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。thresholds のキー stmt と dec は、命令（statement）と判定（decision）の網羅の省略形である。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-3"
+   },
+   "reason": "stmt、dec、mcdc は、重要度の分類の記録の thresholds のキーで、ハーネスの components.py が読む名前である（docs/waiso-auth/software/criticality-record.md の「記録の欄」）。キーの名前を変えると、検査がしきい値を読めず、判定の値が情報不足になる。スキルは実装のキーをそのまま示す文書で、名前を付けたのはこの文書ではない。",
+   "decision": "認める",
+   "judge_reason": "stmt と dec は、ハーネスが読む thresholds のキーの名前で、名前を付けたのはこの文書ではない。このことは、対象のファイル（「ハーネスが読む欄」に thresholds がある）と、そこで参照された docs/waiso-auth/software/criticality-record.md に書かれているので、スキルが実装の名前をそのまま示すことに N-4 は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "fg | 前景の色。",
+    "rule": "N-4",
+    "basis": "N-4 は「名前には、省略形や1文字より単語を使う。」と定める。waiso-for-design の評価の報告書の regions のキー fg は、前景（foreground）の省略形である。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-4"
+   },
+   "reason": "fg は、評価の報告書の欄 regions のキーで、docs/waiso-auth/design/headers.md が定め、ハーネスの検査 contrast が読む名前である。キーの名前を変えると、検査が PNG の前景の色を読めなくなる。スキルは実装のキーをそのまま示す文書で、名前を付けたのはこの文書ではない。表の「中身」の列で、前景の色と意味を示している。",
+   "decision": "認める",
+   "judge_reason": "fg は、対象が参照する docs/waiso-auth/design/headers.md が定め、検査 contrast が読む評価の報告書の YAML のキーであり、名前を付けたのはこの文書ではないので N-4 は当たらず、文書は実装のキーをそのまま示し、「中身」の列で前景の色と意味も書いている。"
+  }
+ ]
+}

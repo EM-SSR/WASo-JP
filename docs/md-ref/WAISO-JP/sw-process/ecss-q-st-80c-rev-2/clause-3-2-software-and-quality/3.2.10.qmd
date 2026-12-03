@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.10 既存ソフトウェア"
+---
+
+<!-- id: 3.2.10 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 42 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 247–251 -->
+
+**3.2.10**
+
+**既存ソフトウェア**
+
+この規格を適用する業務の合意の外で開発した、全てのソフトウェア。供給者が提供した、前の開発のソフトウェアと、顧客が提供した、前の開発のソフトウェアを含む。COTS と MOTS のソフトウェアも含む。フリーウェアとオープンソースソフトウェアも含む。

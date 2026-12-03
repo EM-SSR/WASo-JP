@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (3) 提供者"
+---
+
+<!-- id: article-3-3 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 62 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 17–17 -->
+
+- (3) 「提供者」とは、自然人若しくは法人、公的当局、専門機関又はその他の団体で、次の両方に当たるものをいう。一つは、AI システム又は汎用目的 AI モデルを開発するか、開発させることである。もう一つは、それを上市するか、AI システムを使用開始することである。上市と使用開始は、どちらも自らの名前又は商標で行うものに限る。有償か無償かを問わない。

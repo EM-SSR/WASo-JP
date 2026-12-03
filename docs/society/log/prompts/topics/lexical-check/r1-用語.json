@@ -1,0 +1,40 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+      "quote": "メモリーを「記憶」と書く例",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "語の珍しさと難しさを測る次の三つの方法は、それぞれどの程度の精度か。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+      "quote": "それぞれの精度はどの程度か。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+      "quote": "ジャーゴンの指摘の精度はどう変わるか。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "形態素解析の結果の上のパターンで、どこまで書けるか。",
+      "rule": "Ⅱ-6-ア",
+      "basis": "誰に向けた文書であるかに留意して用語を選択する。",
+      "severity": "Minor"
+    }
+  ]
+}

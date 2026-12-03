@@ -1,0 +1,47 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "手を加える操作は、次の四つである。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/校正者",
+      "quote": "ここでの「コンテクスト」が何を指すかは、surveyor.md で決まっていない。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/状態の可視化",
+      "quote": "状態機械の状態は、全て可視化する。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/フック",
+      "quote": "指摘ごとの対応は、docs/translation/log/{doc}/{batch}/r{k}-actions.json に次の形で並べてください。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/フック",
+      "quote": "最後の訳文と、全ての回の指摘、反論、判定をメインエージェントに渡す。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/校正者",
+      "quote": "校正者が使えるツールを読み取りのツールに限り、文章を直す役を書き手に残す方法も確かめる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "まとめると、先行研究は関与の位置をツールの呼出しの前に置き、許可、拒否、人の確認の三つの結果を決定的な規則か LLM の判定器で選ぶ。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "出典の記録では、AgentSpec のトリガーは state_change、before_action、agent_finish で、Magentic-UI は co-planning と実行中の一時停止を持つ。同じ節の表も「状態の変化、行動の前、終了」「行動の前、計画、実行中」と書いている。AgentSpec の強制には llm_self_examine と invoke_action もあり、結果は三つに収まらない。"
+    },
+    {
+      "unit": "survey/claude-code#八つの関与の操作",
+      "quote": "プロンプトを置き換えるのは PreToolUse の Agent の入力だけ",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "出典の記録では、入力を書き換えられるのは PreToolUse、PermissionRequest、PostToolUse で、PermissionRequest も allow のとき updatedInput で入力を変える。「PreToolUse の Agent の入力だけ」は記録と食い違う。"
+    },
+    {
+      "unit": "survey/claude-code#八つの関与の操作",
+      "quote": "フックの入力に親のエージェントがない",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "出典の記録が親の項目を書いていないとするのは SubagentStart の入力だけである。フックの入力全体に広げると、「状態の記録」の節の「フックの入力だけで親子の木を作れる」とも食い違う。"
+    },
+    {
+      "unit": "survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "このとき校正者のコンテクストは、$C_{\\mathrm{rev}}$、git status、環境の情報の三つになる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "出典の記録では、omitClaudeMd を付けても managed policy の CLAUDE.md は入り、事前に読み込むスキルとほかのエージェントの一覧も条件によって入る。三つになる条件が書かれておらず、記録と食い違う。また docs/translation/standard/context.md は出典の記録にない。"
+    },
+    {
+      "unit": "survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "Wang ら、Shi ら、Yuan ら 2026、Mozannar ら 2025",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "4本の論文の著者名は出典の記録にない（記録にあるのは arXiv の番号、ICSE '26、arXiv の版の日付だけ）。表と出典の一覧の両方に出てくる。"
+    },
+    {
+      "unit": "survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "AEGIS（Yuan ら 2026） | ツールの実行の前 | パターンとスキーマ",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "AEGIS の判定を「パターンとスキーマ」とする記述は出典の記録にない。記録にあるのは extract、scan、policy の三段の pipeline である。"
+    },
+    {
+      "unit": "survey/claude-code#実行時に外部から関与する仕組みの研究",
+      "quote": "方針を広げる更新は人の承認を要し",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "出典の記録は「明示の承認」（requiring explicit approval）で、承認するのが人だとは書いていない。"
+    },
+    {
+      "unit": "survey/claude-code#四つの仕組みに入れられるもの",
+      "quote": "Claude Agent SDK | コールバックのフック",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "SDK のフックがコールバックだという記述は出典の記録にない。"
+    },
+    {
+      "unit": "survey/claude-code#フックの種類",
+      "quote": "prompt と agent が使えるのは PreToolUse、PostToolUse、Stop、SubagentStop、TaskCompleted などの 12 のイベントである。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "出典の記録に挙がっているのは PreToolUse、PostToolUse、Stop、SubagentStop で、TaskCompleted がこの 12 に入ることは記録にない。"
+    },
+    {
+      "unit": "survey/claude-code#送る前の検閲",
+      "quote": "続けての差戻しは 8 回が上限で、回数はツールを呼ぶと 0 に戻る。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "出典の記録では、上限は CLAUDE_CODE_STOP_HOOK_BLOCK_CAP で変えられる。8 回は既定の値で、固定の上限と読める。"
+    },
+    {
+      "unit": "survey/claude-code#これから確かめる問い",
+      "quote": "SubagentStop と Stop の `block`、続けての差戻しの上限 8 回",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "上と同じく、8 回は既定の値で、CLAUDE_CODE_STOP_HOOK_BLOCK_CAP で変えられる。"
+    },
+    {
+      "unit": "survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "起動できる型を絞るには PreToolUse で `subagent_type` を見る。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "出典の記録には、Agent(名前) の deny のルールで使えるサブエージェントを減らせるともある。PreToolUse が唯一の方法と読める。"
+    },
+    {
+      "unit": "survey/claude-code#校正者の起動と受け取るもの",
+      "quote": "校正者の出力の形を、Claude Code は決めない。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "この主張は出典の記録にない。"
+    },
+    {
+      "unit": "survey/claude-code#状態の記録",
+      "quote": "SubagentStart に親の項目がない",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "出典の記録は「親を示す項目は書かれていない」で、ないとは言っていない。"
+    },
+    {
+      "unit": "survey/claude-code#管理 GUI からの指示と停止",
+      "quote": "チャンネルのサーバーは、ローカルの HTTP のポートが受けた内容を `notifications/claude/channel` の通知にしてセッションに送る。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "出典の記録でローカルの HTTP のポートで受けるのは Webhook のチャンネルで、チャンネル全般ではない。"
+    },
+    {
+      "unit": "survey/claude-code#管理 GUI からの指示と停止",
+      "quote": "通知は次のターンにまとめて届き",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor",
+      "note": "出典の記録では、イベントは届いた順に処理し、次のターンにまとめて渡すのは忙しい間に届いたものである。直後の表の「チャンネル | メインのセッション | 次のターン」も同じ。"
+    },
+    {
+      "unit": "survey/claude-code#管理 GUI からの指示と停止",
+      "quote": "自作のチャンネルは、リサーチプレビューの間は開発用のフラグで読み込む。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "「リサーチプレビューの間は」という期間の条件は出典の記録にない。記録は、自作のチャンネルは許可の一覧になく、--dangerously-load-development-channels で試す、である。"
+    },
+    {
+      "unit": "survey/claude-code#通信と設定の保護",
+      "quote": "`allowManagedHooksOnly` で managed のフックだけを動かす",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "出典の記録で止まるのは、ユーザー、プロジェクト、ローカル、プラグインのフックである。スキルとサブエージェントのフロントマターのフックが止まるかは記録にない。"
+    },
+    {
+      "unit": "survey/claude-code#通信と設定の保護",
+      "quote": "まとめると、ツールの呼出しは Claude Code で完全に仲介でき",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "出典の記録では、PreToolUse は EndConversation では動かず、Read と Edit の deny のルールはサブプロセスに効かない。「完全に」は記録を超える。"
+    },
+    {
+      "unit": "survey/claude-code#要件との対応",
+      "quote": "HTTP フックで全イベントを送り",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "出典の記録で http が使えると分かるのは、五つの種類が使える 12 のイベントと、SubagentStart、MessageDisplay、ConfigChange などである。33 のイベントの全てで http が使えるとは記録にない。"
+    },
+    {
+      "unit": "survey/claude-code#要件との対応",
+      "quote": "タスクのメッセージ、システムプロンプト、事前に読むスキル、SubagentStart、Agent の `updatedInput` の五つがある",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "出典の記録では、CLAUDE.md も最初のコンテクストに入り、PreToolUse と PostToolUse の additionalContext もサブエージェントに文を渡す。「五つ」は網羅の主張として記録と食い違う。"
+    },
+    {
+      "unit": "survey/claude-code#これから確かめる問い",
+      "quote": "`prompt` と `$ARGUMENTS` で入力を決める",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "`$ARGUMENTS` は出典の記録にない。"
+    }
+  ]
+}

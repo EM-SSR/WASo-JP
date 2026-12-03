@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/CIE 11664-6 目次"
+---
+
+<!-- id: toc | standard: ISO/CIE 11664-6 | kind: toc | words: 27 | source: docs/sources/standards/design/color/iso-cie-2022-11664-6-ciede2000-preview.md 行 10–20 -->
+
+- まえがき
+- 序文
+- 1 適用範囲
+- 2 引用規格
+- 3 用語及び定義
+- 4 記号
+- 5 基準条件
+- 6 計算方法
+- 7 パラメトリック係数
+- 附属書 A 3 成分の微小空間
+- 参考文献

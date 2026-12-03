@@ -1,0 +1,40 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "prompts/topics/discourse-structure/担当する要件",
+      "quote": "近いルールと遠いルールを別の校正者が判定できるかを調べる。各校正者が読む文章の範囲も、ここで扱う。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "LLM に文章のまとまりや構造の良し悪しを判定させたとき、人の判定とどれだけ一致するか。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "近いルールは関係する内容を集め、遠いルールは文章を分ける。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い",
+      "quote": "同じディレクトリにベタベタとファイルを並べたり",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+      "quote": "「公用文作成の考え方」の解説（docs/md-ref/Official-Docs-JP/解説/Ⅲ_伝わる公用文のために/）",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    }
+  ]
+}

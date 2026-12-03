@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 128-2 3.3 線"
+---
+
+<!-- id: 3.3 | standard: ISO 128-2 | kind: terms | words: 26 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-2-lines-preview.md 行 168–174 -->
+
+### 3.3
+
+**線**
+
+一つ以上の図形の基本要素（3.1）の集まりで、長さが幅より長いもの。
+
+注記 1：図 A.3 を参照。

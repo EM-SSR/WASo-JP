@@ -1,0 +1,27 @@
+---
+pagetitle: "IEC 60617 販売ページの概要"
+---
+
+<!-- id: catalog-abstract | standard: IEC 60617 | kind: catalog-abstract | words: 103 | source: docs/sources/standards/electronics/documentation/iec-2026-60617-db-webstore.md 行 10–20 -->
+
+IEC 60617 DB は、電気技術の線図に使う、1,500 個を超える図記号を収める。図記号のファイルの形式は、GIF、DWG、EPS である。データベースは、形と機能で分類した表示と、検索機能を備える。
+
+データベースが扱う分野は、次のとおりである。
+
+- 導体と接続部品
+
+- 基礎受動部品
+
+- 半導体デバイスと電子管
+
+- 電気エネルギーの発生と変換
+
+- 開閉装置、制御装置、保護装置
+
+- 計器、ランプ、信号装置
+
+- 電気通信の伝送装置、交換装置、周辺機器
+
+- 建築物と地形に設けた設備の、配置図と線図
+
+IEC 60617:2012 DB は、IEC Guide 108 に従い、水平規格の位置付けを持つ。

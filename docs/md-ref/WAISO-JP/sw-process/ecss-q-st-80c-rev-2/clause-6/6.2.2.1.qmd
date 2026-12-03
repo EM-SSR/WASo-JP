@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.1 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.1 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 43 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 182–188 -->
+
+**6.2.2.1**
+
+ECSS-Q-ST-80_0720082
+
+a. ソフトウェア製品の重要度を分類するためのシステムレベルの解析には、ECSS-Q-ST-40 の箇条 6.5.6.3 と ECSS-Q-ST-30 の箇条 5.4 を適用しなければならない。この分類は、故障の結果の重大さに基づく。
+
+期待される出力：ソフトウェア製品の重要度の分類 [PAF、-；SRR、PDR]。

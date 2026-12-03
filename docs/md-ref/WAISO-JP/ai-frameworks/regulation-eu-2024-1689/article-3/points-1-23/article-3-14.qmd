@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (14) 安全コンポーネント"
+---
+
+<!-- id: article-3-14 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 41 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 28–28 -->
+
+- (14) 「安全コンポーネント」とは、製品又は AI システムのコンポーネントで、次のどちらかに当たるものをいう。一つは、その製品又は AI システムのために安全機能を果たすものである。もう一つは、その故障又は誤作動が人又は財産の健康及び安全を危うくするものである。

@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 5457 1 適用範囲"
+---
+
+<!-- id: 1 | standard: ISO 5457 | kind: scope | words: 36 | source: docs/sources/standards/mechanical/drawing/iso-1999-5457-drawing-sheets-preview.md 行 37–39 -->
+
+### 1 適用範囲
+
+この規格は、あらゆる工学の分野の製図に使う印刷済みのシートについて、サイズとレイアウトを規定する。コンピューターで作成するシートも、対象とする。この規格は、ほかの技術ドキュメントにも適用する。

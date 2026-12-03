@@ -1,0 +1,47 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "送る前の全てのメッセージにかける",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+      "quote": "自動で見つけた研究はあるか",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "文中の難しい語を見つける課題",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+      "quote": "条件付きエントロピー",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/手掛かり",
+      "quote": "shared task（日本語を含む）",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/手掛かり",
+      "quote": "BEA 2024 の多言語の語彙平易化の shared task",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

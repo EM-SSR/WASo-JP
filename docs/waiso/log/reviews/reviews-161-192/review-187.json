@@ -1,0 +1,167 @@
+{
+ "review": 187,
+ "owner": "和訳-1",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-pure-decoration.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-relative-luminance.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-state.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-style-property.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-target.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-text.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-user-agent.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-user-interface-component.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/README.md",
+  "docs/md-ref/WAISO-JP/web/README.md"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ここでの「コンポーネント」は、プログラミングの技法と結び付くものではなく、ユーザーが別々のコントロールとして知覚するものを指す。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではなく（否定で説明する文。何であるかを肯定の文で書く）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "それぞれを個別に設定する必要がある",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の be settable independently は「個別に設定できる」ことを求めており、「個別に設定する必要がある」では意味が変わる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "これらは、それぞれに名前を付け、それぞれを個別に設定する必要があるので、それぞれが一つの「ユーザーインターフェースコンポーネント」になる。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。一つの文で「それぞれ」を3回繰り返し、「個別に」とも重なっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ユーザーエージェントがコンテンツの要素を描画する（例えば、画面に、スピーカーで、点字ディスプレイで）ときの、その要素の提示（例えば、フォント、色、サイズ、位置、パディング、音量、合成音声の韻律）を値で決めるプロパティー。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "一文が長くなると、その構造は複雑になりやすい。50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "群は src/WAISO-harness/data/standards.tsv の group の列で、この群の値は web である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語との呼応が読み取れるようにする。主語「群は」に対して述語「列で」が呼応せず、群が列であるという関係になっている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "辞書の表紙のページの背景に",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（「の」が 3 回続いている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "状態は、例えば、フォーカス、ホバー、選択、押下、チェック、訪問済みと未訪問、展開と折りたたみを含む。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（七つの状態を一文の中に並べている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値で、コンテンツの要素の提示（例えば、フォント、色、サイズ、位置、パディング、音量、合成音声の韻律）を決めるプロパティー。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "係り受けの関係がある語は、近くに置くと関係が分かりやすい。（「値で」と、それを受ける「決める」の間に、長い括弧書きが入っている。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ユーザーとシステムのインタラクションの可能性を表す",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "状態は、例えば、フォーカス、ホバー、選択、押下、チェック、訪問済みと未訪問、展開と折りたたみを含む。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（七つの状態を一文の中に並べている。）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-2"
+   },
+   "reason": "原文は Examples include focus, hover, select, press, check, visited/unvisited, and expand/collapse. で、段落の中の一文である。箇条書にすると、訳文の箇条の数が原文と変わる。レビュー 183 の反論 2159 から 2174 で、同じ理由の反論が認められている。Ⅲ-3-ウ は「箇条書を利用するなどして」とし、箇条書は必須ではない。訳文は、短い語を読点で並べた原文の一文の形を保つ。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の解説は「箇条書を利用するなどして」として箇条書を必須とはしておらず、訳文は段落の中の一文として短い語を読点で並べた原文の形と内容を保っているので、原文にない箇条書への構成の変更を求める指摘は当たらない。"
+  }
+ ]
+}

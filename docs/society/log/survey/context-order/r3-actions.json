@@ -1,0 +1,191 @@
+[
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "まとめると、例、前提、制約、指示の並べ方を変えると、評価値は約 9〜40 ポイント変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "基-2-(2)-カ",
+  "quote": "補正で最大 15 ポイント上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "基-2-(1)-ウ",
+  "quote": "多数派：専門家の 90 % と一人の参加者",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "基-2-(2)-カ",
+  "quote": "Claude Opus 4.5 と 4.6 では、強い言い回しが当てはめ過ぎを招く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/要件との対応",
+  "rule": "基-2-(2)-カ",
+  "quote": "印は逆効果の例がある。強い言い回しは当てはめ過ぎを招く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "基-2-(1)-ウ",
+  "quote": "まとめると、連結を演算として書いた式は Mei らの $\\mathrm{Concat} \\circ \\mathrm{Format}$ である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/抽象から具体への順序",
+  "rule": "基-2-(1)-ア",
+  "quote": "近い結果は次の三つである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅰ-6-ク",
+  "quote": "表の値は PAR（%）で、片方の制約にだけ従った応答のうち優位な側に従った割合である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "プロンプト全体を 2 回繰り返す場合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅱ-4-イ",
+  "quote": "$R_1$ は前の項の割合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "二つの制約の順序を逆にした差は、多くの組で小さかった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/要件との対応",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "使うモデルで $\\Delta$ と繰り返しのばらつきを測る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/抽象から具体への順序",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "近い結果は次の三つである。\n\n- Step-Back Prompting（Zheng ら）：…\n- Zeng らの実験では難しい制約を先に置く順序が、Chen らの実験では使う順に並べた前提が良かった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/抽象から具体への順序",
+  "rule": "Ⅲ-3-イ",
+  "quote": "Zeng らの実験では難しい制約を先に置く順序が、Chen らの実験では使う順に並べた前提が良かった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/抽象から具体への順序",
+  "rule": "Ⅲ-3-オ",
+  "quote": "資料と指示の順序は、Anthropic のドキュメントの記述で決まり、資料が前である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/抽象から具体への順序",
+  "rule": "Ⅲ-3-キ",
+  "quote": "PaLM-2L の MMLU の物理が 66.4 % から 73.2 % に上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/指示の位置と、答えに要る情報の位置",
+  "rule": "Ⅲ-3-オ",
+  "quote": "補正で最大 15 ポイント上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅲ-4-エ",
+  "quote": "\\mathrm{CDDI}_o = \\frac{N_{\\mathrm{con}} - N_{\\mathrm{dis}}}{N_{\\mathrm{pair}}} = \\frac{2\\,(N_{\\mathrm{con}} - N_{\\mathrm{dis}})}{n(n-1)}",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅲ-4-エ",
+  "quote": "\\psi_{M,X} = \\frac{1}{N(N-1)} \\sum_{i=1}^{N}\\sum_{j=1}^{N} \\frac{1}{L_{y_j}} \\left| \\log \\frac{P_M(y_j \\mid x_i)}{P_M(y_j \\mid x_j)} \\right|",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化",
+  "rule": "Ⅲ-4-イ",
+  "quote": "まとめると、例、前提、制約、指示の並べ方を変えると、評価値は約 9〜40 ポイント変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅲ-3-シ",
+  "quote": "評価した推論（reasoning）なしのモデルでは、全てでその語にアテンションが集まった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "同じ内容をプレーンテキスト、Markdown、JSON、YAML で書き、GPT の 4 モデルで比べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "指示、資料、例、入力をそれぞれのタグで包むと誤読が減る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-3-サ",
+  "quote": "$R_1$ は前の項の割合、$R_2$ は劣位の側に従った割合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅲ-3-ア",
+  "quote": "表の値は PAR（%）で、片方の制約にだけ従った応答のうち優位な側に従った割合である（$\\mathrm{PAR} = R_1 / (R_1 + R_2)$、$R_1$ は前の項の割合、$R_2$ は劣位の側に従った割合）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/連結の定式化",
+  "rule": "Ⅲ-4-エ",
+  "quote": "F^{*} = \\arg\\max_{F}\\ \\mathbb{E}_{\\tau \\sim \\mathcal{T}}\\bigl[\\mathrm{Reward}\\bigl(P_\\theta(Y \\mid C_F(\\tau)),\\ Y^{*}_{\\tau}\\bigr)\\bigr], \\quad |C| \\le L_{\\max}",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/これから確かめる問い",
+  "rule": "Ⅲ-3-キ",
+  "quote": "PASTA の論文の `*` の逆効果",
+  "action": "修正",
+  "decision": null
+ }
+]

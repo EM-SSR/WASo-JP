@@ -1,0 +1,158 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.9 公差記入枠（1）"
+---
+
+<!-- id: 6.9#01 | standard: CAx-IF PMI 4.1 | kind: body | words: 1249 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1502–1703 -->
+
+### 6.9 公差記入枠
+
+幾何公差の STEP のファイルでの実装には、後の節に示すエンティティーを使う。各節は、場合ごとに必要なエンティティーを示す。その場合とは、修飾子とデータムのない公差の場合である。また、データムを持つ公差の場合と、修飾子を持つ公差の場合もこれに当たる。なお、公差を付ける形体へのリンクは、図 31 と図 36 で扱う。
+
+注記：全ての geometric_tolerance のエンティティーは、description という名前の任意の属性を持つ。この属性は、公差に関連付けたテキストのうち、意味を持つ値や修飾子で扱わないものに使う。
+
+なお、geometric_tolerance.magnitude が与える値の表示の仕方は、length_measure_with_unit を qualified_representation_item との複合エンティティーに広げて、修飾が可能である。詳しくは、箇条 5.4 を参照する。これは、この節で述べる全ての種類の geometric_tolerance に当てはまる。
+
+この節は、次の種類の公差記入枠を扱う。
+
+- 6.9.1：修飾子とデータムのない幾何公差
+
+- 6.9.2：公差域（影響を受ける平面を持つ公差域、突出公差域、一様でない公差域を含む）
+
+- 6.9.3：修飾子を持つ幾何公差
+
+- 6.9.4：不均等に配分した幾何公差
+
+- 6.9.5：最大値を持つ幾何公差
+
+- 6.9.6：単位当たりの幾何公差
+
+- 6.9.7：データムを持つ幾何公差
+
+- 6.9.8：共通データム（ISO）か複数のデータム形体（ASME） 0:
+
+- 複合幾何公差
+
+#### 6.9.1 修飾子とデータムのない幾何公差
+
+この場合は、次の種類の公差だけで起こる可能性がある。
+
+- 真円度、円筒度、平面度、位置度、線の輪郭度、面の輪郭度、真直度。この例では、位置度公差を示す。公差の値を伝えるには、length_measure_with_unit のエンティティーを使う。
+
+**Part 21 の例**
+
+**図 48：修飾子とデータムのない公差**
+
+`#274=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(0.1),#4);`
+
+`#277=POSITION_TOLERANCE('',$,#274,#264);`
+
+#### 6.9.2 公差域
+
+公差の値についての追加の情報を伝えるには、tolerance_zone と tolerance_zone_form のエンティティーを使わなければならないとされている。図 49 は、これらのエンティティーを、幾何公差のエンティティー（つまり position_tolerance）との関係でどう使うかを示す。
+
+**図 49：公差域**<br>特別な記号を持つ公差の種類の例を、次に示す。
+
+**図 50：公差域の例**
+
+name の属性の有効な値を、表 13 に挙げる。これらの値は、それぞれ ISO 1101:2017 と ASME Y14.5-2018 が定めている。公差域の種類は多いが、特別な記号が関連付いているのは一部だけである。必要なら、追加の情報を伝えるために、name の属性にほかの文字列の値を使ってもよい。文字列を空にしてもよい。ほかの公差域の例を、次の図 51 に示す。
+
+どの名前も、「…の間／内の空間」を意味する。例えば、“within a cone” は「円すいの内の空間」を意味する。唯一の例外は “spherical” の値で、そのため “within a sphere” も含めている。「…の間／内の空間」は、境界をなすエンティティーも含む。
+
+注記：特に指定がない限り、形状で定めていないか、ユーザーが知らないときは、tolerance_zone_form.name の属性の値は “unknown” にすることが望ましい。
+
+**Tolerance_zone_form.name** “within a circle”
+
+“within a cylinder” “cylindrical or circular”
+
+“spherical” “within a sphere” * “between two concentric circles” “between two equidistant curves” “between two coaxial cylinders” “between two equidistant surfaces”
+
+“non uniform” “between two parallel circles on a conical surface” * “between two parallel circles of the same diameter” * “between two equidistant complex lines or two parallel straight lines” * “between two non-equidistant complex lines or two non-parallel
+straight lines” * “within a cone” * “within a single complex surface” * “between two equidistant complex surfaces or two parallel planes” * “between two non-equidistant complex surfaces or two non-parallel
+planes” * “unknown”
+
+**関連付いた記号 直径 [ ] 直径 [ ] 直径 [ ]**
+
+**球の直径 [ ]**
+
+**表 13：公差域**
+
+注記：* を付けた値は、AP242 の第 2 版で加えた。tolerance_zone_form.name は文字列の値なので、これらの値は AP242 の第 1 版でも使うことが可能であるが、where 規則の違反を起こす。
+
+cylindrical_ surface
+advanced_face
+feature being toleranced
+geometric_item_ specific_usage
+symmetric_ shape_aspect
+related_shape_aspect
+shape_aspect_ deriving_
+relationsip
+relating_shape_aspect
+centre_of_ symmetry
+toleranced_shape_aspect
+straightness_ tolerance
+magnitude
+length_ measure_ with_unit
+defining_tolerance
+tolerance_zone form
+tolerance_ zone_form
+name “within a cylinder”
+advanced_face
+feature being toleranced
+geometric_item_ specific_usage
+shape_aspect
+toleranced_shape_aspect
+runout_ tolerance
+defining_ tolerance
+magnitude
+length_ measure_ with_unit
+tolerance_zone
+form
+tolerance_ zone_form
+zone
+runout_zone_ definition
+orientation
+runout_zone_ orientation
+angle
+plane_angle_ measure_ with_unit
+
+**図 51：その他の公差域**
+
+#### 6.9.2.1 影響を受ける平面を持つ公差域
+
+公差域には、姿勢平面か交差平面で定めるものがある。公差域を定めるのに使う交差平面の例を、次に示す。
+
+**図 52：影響を受ける平面を持つ公差域の例**
+
+この概念を伝えるには、図 53 に示すとおり、shape_aspect_relationship のエンティティーを使う。description の属性の値は、文字列 “affected plane association” を含むことが望ましい。影響を受ける平面は、線の要素と、公差を付ける形体の垂直な交わりで定める。
+
+**図 53：交差平面が影響する公差域**
+
+なお、線の要素を表すポリラインの代わりに、axis2_placement_3d のエンティティーを使って平面の要素を表してもよい。この場合は、axis2_placement_3d のエンティティーで定めた x-y 平面が、使う実際の交差平面である。また、shape_aspect.description の属性は、文字列の値 “representative plane element” を持つ。
+
+影響を受ける平面を関連付ける別の例を、次の図 54 に示す。この例では、影響を受ける平面を示すのに寸法を参照する公差があり、この公差が作る公差域を、姿勢平面を使って定める。この場合の影響を受ける平面は、公差を付ける形体の中心を通り、二つの寸法線に平行な平面で定める。交差平面と同じく、axis2_placement_3d のエンティティーで定めた x-y 平面が、実際に使う、影響を受ける平面である。
+
+**図 54：姿勢平面が影響する公差域**
+
+**6.9.2.2 突出公差域**　公差記入枠の中の突出公差の例を、次に示す。
+
+**図 55：突出公差域を持つ位置度公差の例**
+
+突出公差を伝えるには、文字 P を円で囲んだ特別な記号を使う。この概念を表すには、図 56 に示すとおり、projected_zone_definition のエンティティーと、箇条 6.9.2 で述べた tolerance_zone のエンティティーを使う。
+
+**図 56：突出公差域**
+
+突出の長さは、projected_zone_definition のエンティティーの projected_length の属性を通して、length_measure_with_unit のエンティティーで捉える。突出の起点として使う形体は、projected_zone_definition のエンティティーの projection_end の属性を通して、幾何公差に関係付ける。
+
+例えば、平らな面を貫通する、突出公差を持つ円筒の穴（上の図 55）は、次のように表す。公差を付ける形体は、cylindrical_surface を参照する advanced_face である。突出の起点の形体は、cylindrical_surface と交わる平面を参照する advanced_face である。
+
+公差を付ける形体と突出の起点の形体が共有する edge_curve のエンティティーに注意する。この共有する edge_curve のエンティティーは、公差を付ける形体と、突出の起点の形体が交わるところを定める境界である。現在、projected_zone_definition のエンティティーの boundaries の属性は使わない。
+
+なお、shape_aspect のエンティティーと、関連付けた位相（つまり advanced_face）の関係は一対一である。そのため、この形状の表現の文脈で、ほかにこのような関係を定めないことが望ましい。
+
+**Part 21 の例** `#74=(BOUNDED_SURFACE()B_SPLINE_SURFACE(2,1,((#53,#60),(#54,#61), (#55,#62),(#56,#63),(#57,#64),(#58,#65),(#59,#66)), .CYLINDRICAL_SURF.,.T.,.F.,.U.)B_SPLINE_SURFACE_WITH_KNOTS((3,2, 2,3),(2,2),(0.0,1.732050807568900,3.464101615137800, 5.196152422706600),(0.0,1.0),.UNSPECIFIED.) GEOMETRIC_REPRESENTATION_ITEM()RATIONAL_B_SPLINE_SURFACE(((1.0, 1.0),(0.500000000000000,0.500000000000000),(1.0,1.0), (0.500000000000000,0.500000000000000),(1.0,1.0), (0.500000000000000,0.500000000000000),(1.0,1.0))) REPRESENTATION_ITEM('F1')SURFACE()); #121=ADVANCED_FACE('F1',(#120),#74,.F.); #891=QUASI_UNIFORM_SURFACE('F10',1,1,((#887,#889),(#888,#890)), .PLANE_SURF.,.F.,.F.,.U.); #931=ADVANCED_FACE('F10',(#913,#927,#930),#891,.T.); #1244=SHAPE_ASPECT('FC5',$,#41,.T.); #1247=GEOMETRIC_ITEM_SPECIFIC_USAGE(‘FC5’,$,#1244,#42,#121); #1639=SHAPE_ASPECT('FC5',$,#41,.T.); #1642=GEOMETRIC_ITEM_SPECIFIC_USAGE(‘FC5’,$,#1639,#42,#931); #1752=(GEOMETRIC_TOLERANCE('FC5',$,#1747,#1244) GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE((#1751)) GEOMETRIC_TOLERANCE_WITH_MODIFIERS(.MAXIMUM_MATERIAL_REQUIREMENT.) POSITION_TOLERANCE()); #1753=TOLERANCE_ZONE_FORM('cylindrical or circular’); #1754=TOLERANCE_ZONE('FC5',$,#41,.F.,(#1752),#1753); #1755=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(60.5),#28); #1756=PROJECTED_ZONE_DEFINITION(#1754,(),#1639,#1755);`
+
+**6.9.2.3 一様でない公差域**　一様でない公差域の例を、次に示す。
+
+**図 57：一様でない公差域の例**
+
+この概念を表すのに使う STEP のエンティティーは、non_uniform_zone_definition という。このエンティティーは、tolerance_zone のエンティティーを参照して使う。参照の仕方は、上に示した projected_zone_definition のエンティティーと同じである。

@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-6012 1.1 適用範囲の記述"
+---
+
+<!-- id: 1.1 | standard: IPC-6012 | kind: scope | words: 21 | source: docs/sources/standards/electronics/pcb/ipc-2023-ipc-6012f-toc.txt 行 695–696 -->
+
+### 1.1 適用範囲の記述
+
+この仕様書は、リジッドプリント配線板の製造について、認定と性能の要件を定め、定義する。

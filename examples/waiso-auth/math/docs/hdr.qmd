@@ -1,0 +1,95 @@
+---
+title: 各ドキュメントのヘッダーの欄の記録（有限和の公式）
+type: 記録、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-HDR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-2
+document_type: Report
+document_status: Baseline
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、有限和の公式の例の各ドキュメントが先頭に有するヘッダーの欄と、その値を記録する。このドキュメントは、CDR に Baseline の成熟度で提出する各ドキュメントのヘッダー（成果物 HDR）の版 A である。各ドキュメントの識別番号と題名は、SUMS-DOCL（docl.qmd）にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| SUMS-DOCL | 有限和の公式のドキュメントの一覧 | 各ドキュメントの識別番号、題名、改訂の記号 |
+| ISO 7200 | Technical product documentation, Data fields in title blocks and document headers | ヘッダーのデータフィールド |
+| ISO 29845 | Technical product documentation, Document types | document_type の値 |
+| math/process.md | Math の工程と成果物の表 | 成果物の記号 |
+| math/checks.md | Math のテストと規則の候補を規定するファイル（docs/waiso-auth/math/checks.md） | テストが読み込む欄 |
+
+math/process.md と math/checks.md は、WASo-JP のリポジトリーの docs/waiso-auth/ の下にある。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| YAML | データを記載する形式の名前（YAML Ain't Markup Language） |
+| HDR | 成果物の記号。各ドキュメントのヘッダーを指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 記録した日と対象
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-30 |
+| 対象の成果物 | SUMS-DOCL の「ドキュメント」の表の 12 個のドキュメント（全て版 A） |
+| 使用したツール | なし。各ドキュメントのヘッダーを参照して記載した |
+
+# ヘッダーの欄
+
+各ドキュメントの先頭の YAML のヘッダーは、ISO 7200 のデータフィールドとして、次の欄を有する。
+
+| 欄 | ISO 7200 の箇条 | 値 |
+|---|---|---|
+| legal_owner | 5.1.2 | WASo-JP |
+| identification_number | 5.1.3 | SUMS- と成果物の記号 |
+| revision_index | 5.1.4 | A |
+| date_of_issue | 5.1.5 | 2026-11-30 |
+| language_code | 5.1.8 | ja |
+| title | 5.2.2 | SUMS-DOCL の表の題名 |
+| responsible_department | 5.3.2 | WAISO-Auth の例 |
+| creator | 5.3.5 | 作成したライターの名前。Math の例-1 か Math の例-2 である |
+| document_type | 5.3.6 | ISO 29845 のドキュメントの種類の名前 |
+| document_status | 5.3.8 | CDR で求める成熟度 |
+
+全てのドキュメントのヘッダーは、ほかに次の 3 個の欄を有する。
+
+| 欄 | 値 |
+|---|---|
+| type | WAISO-Auth の審査の型。型を「、」で区切って複数記載できる |
+| domain | 審査する分野。この例では Math である |
+| maturity | CDR で求める成熟度 |
+
+テストが読み込むドキュメントは、更に次の欄を有する。
+
+| ドキュメント | 欄 | 欄を読み込むテスト |
+|---|---|---|
+| SUMS-FRM | symbol_tables、thresholds、results | math-symbols、math-recompute |
+| SUMS-SYM | symbols | math-symbols |
+| SUMS-THM | documents、project、proof、theorems | math-theorems |
+
+記録の SUMS-THM と SUMS-SAN は、記録した日と対象について、次の欄も有する。
+
+- recorded：記録した日
+- target：記録の対象
+- tool：使用したツール
+- tool_version：ツールの版
+- result：結果の要約
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-2 |

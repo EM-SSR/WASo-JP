@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF GVP 4.6 A.1 AP214 第 3 版"
+---
+
+<!-- id: A.1 | standard: CAx-IF GVP 4.6 | kind: body | words: 22 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 780–781 -->
+
+### A.1 AP214 第 3 版
+
+AP214 のスキーマは、述べたとおりの機能の実装に対応する。スキーマは、次から入手可能である。
+
+- https://www.mbx-if.de/documents/AP214E3_2010.zip

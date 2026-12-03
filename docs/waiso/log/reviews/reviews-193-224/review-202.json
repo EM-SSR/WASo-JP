@@ -1,0 +1,274 @@
+{
+ "review": 202,
+ "owner": "和訳-3",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-code-and-testing/README.md",
+  "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-software-and-quality/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-code-and-testing/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs の下に md-ref、WAISO-JP、sw-process、ecss-q-st-80c-rev-2、clause-3-2-code-and-testing と 5 階層あり、基準を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3.2.7 COTS と MOTS のソフトウェア",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "手順は、訳文を docs/md-ref/WAISO-JP/{群}/{規格}/ に置き、規格の直下の要素が 32 個を超えるときは、箇条ごとのディレクトリーに分けると決めている。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。（clause-3-2-code-and-testing/README.md：中止法「置き、」で二つの決まりを一文につなぎ、文が 80 字を超えている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "手順は、訳文を docs/md-ref/WAISO-JP/{群}/{規格}/ に置き、規格の直下の要素が 32 個を超えるときは、箇条ごとのディレクトリーに分けると決めている。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。（clause-3-2-software-and-quality/README.md：同じ長い文がある）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3.2.7 COTS と MOTS のソフトウェア（COTS は市販品、MOTS は市販品を改修したもの）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| 3.2.1.qmd | 3.2.1 受入れテスト |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/md-ref/WAISO-JP/{群}/{規格}/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3.2 この規格に固有の用語のうち、コード、テスト、検証と妥当性確認の用語",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（clause-3-2-code-and-testing/README.md の見出しで、コード、テスト、検証、妥当性確認の四つを一続きに並べている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3.2 この規格に固有の用語のうち、ソフトウェア、品質とアシュアランスの用語",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（clause-3-2-software-and-quality/README.md の見出しは、「ソフトウェア、品質、アシュアランス」の三つを並べたとも、「ソフトウェア」と「品質とアシュアランス」の二つを並べたとも読める。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C Rev.2 の訳文のうち、このディレクトリーのユニットの一覧である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（どちらの README.md にもあり、「このディレクトリーのユニットの一覧」で「の」が続いている。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# ECSS-Q-ST-80C Rev.2 の訳文の一覧：3.2 この規格に固有の用語のうち、ソフトウェア、品質とアシュアランスの用語",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。標題では主題を示す（Ⅲ-2-ア）が、このディレクトリーには「3.2.13 移行」「3.2.15 運用の」「3.2.17 処理装置」「3.2.20 リアルタイム」のように、標題が示す主題（ソフトウェア、品質とアシュアランス）に当たらない用語が入っている。標題と中身が合わず、残りの用語を集めただけの分け方になっている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このディレクトリーは、和訳の手順（[translation.md](../../../../../waiso/translation.md) の「訳文と用語集のディレクトリー構成」）に従って置いた。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。このディレクトリーは docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-…/ で、基準を大きく超える深さにあり、箇条の 3.2 を二つに分けたことでさらに 1 階層深くなっている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-code-and-testing/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs の下に md-ref、WAISO-JP、sw-process、ecss-q-st-80c-rev-2、clause-3-2-code-and-testing と 5 階層あり、基準を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-1"
+   },
+   "reason": "訳文の置き場所は、和訳の手順（docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」）が docs/md-ref/WAISO-JP/{群}/{規格}/ と決めており、{規格} の直下が 32 個を超えるときは、その下を箇条ごとのディレクトリー（clause-N/ など）に分けると決めている。clause-3-2-code-and-testing/ は、既にある product-data/cax-if-gvp-4-6/clause-1/ と同じ深さで、手順が決めた深さを超えていない。G-3 は 2 階層を「基準にする」とするので、手順が決めた深さを外れとはしない。同じ理由の反論は、レビュー 192 の 2-4（rebut 2232）、レビュー 198 の 1-5（rebut 2273）、レビュー 200 の 1-5（rebut 2278）で認められた。",
+   "decision": "却下",
+   "judge_reason": "反論が根拠とする docs/waiso/translation.md の決まりは対象の 2 つの README に書かれておらず、そこから参照もされていないので、document の判定の基準では根拠と認められず、パスが G-3 の基準の 2 階層を超えているという指摘はルールの本文に照らして正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "3.2.7 COTS と MOTS のソフトウェア",
+    "rule": "Ⅰ-6-ク",
+    "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-1"
+   },
+   "reason": "指摘の行は、ファイル 3.2.7.qmd の内容を示す一覧の 1 行で、内容の欄には原文の用語の項目の見出し（COTS, MOTS software）の訳をそのまま書いた。3.2.7 は、この略語を定義する用語の項目で、リンク先の訳文が「市販品のソフトウェアと、市販品を改修したソフトウェア」と元の用語を示している。一覧の見出しを原文の見出しから変えると、訳文のファイルの pagetitle と一覧が一致しなくなる。COTS の元の用語は、用語集（glossary/software/ecss.md の COTS, MOTS software の行と information-items.md の Commercial-Off-The-Shelf の行）にもある。",
+   "decision": "却下",
+   "judge_reason": "対象の README.md は COTS と MOTS の元の用語をどこにも書いておらず、表のファイル名はリンクではなく、反論が根拠とする用語集もこのファイルからは参照されていないため、元の用語が示されているという根拠は対象のファイルにも、そこで参照された資料にもない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "| 3.2.1.qmd | 3.2.1 受入れテスト |",
+    "rule": "Ⅲ-2-エ",
+    "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-2"
+   },
+   "reason": "このファイルは、一つのディレクトリーのファイルの一覧で、本文の見出しは標題の 1 個だけである。標題「ECSS-Q-ST-80C Rev.2 の訳文の一覧：3.2 この規格に固有の用語のうち、コード、テスト、検証と妥当性確認の用語」が、一覧の主題と性格を示している。表の各行は、ファイル名と、そのファイルが訳す用語の項目の番号と用語（「3.2.1 受入れテスト」など）を示しており、表を上から読めば、このディレクトリーにどの用語があるかがつかめる。指摘の行に、内容と流れをつかめなくする点は見当たらない。",
+   "decision": "認める",
+   "judge_reason": "指摘の行は見出しではなく一覧表の行であり、このファイルの見出しは主題と性格を示す標題だけで、表は項目の番号と用語を原文の順に並べているため、Ⅲ-2-エが求める「見出しを追えば全体の内容がつかめる」ことを損なう点は対象のファイルに見当たらない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/{群}/{規格}/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-3"
+   },
+   "reason": "1 回目の 1-1 の判定（rebut 2281 の却下）の理由は、手順の資料が README から参照されていないことであった。2 回目に、両方の README に、和訳の手順（[translation.md](../../../../../waiso/translation.md) の「訳文と用語集のディレクトリー構成」）へのリンクと、手順が訳文を docs/md-ref/WAISO-JP/{群}/{規格}/ に置き、規格の直下が 32 個を超えるときは箇条ごとのディレクトリーに分けると決めていることを書いた。指摘の「docs/md-ref/WAISO-JP/{群}/{規格}/」は、この手順が決めた置き場所を引いた文で、深さは手順で決まっている。G-3 は 2 階層を「基準にする」とするので、参照した手順が決めた深さを外れとはしない。",
+   "decision": "認める",
+   "judge_reason": "両方の README に、和訳の手順（translation.md の「訳文と用語集のディレクトリー構成」）へのリンクと、手順が訳文を docs/md-ref/WAISO-JP/{群}/{規格}/ に置き、32 個を超えるときは箇条ごとのディレクトリーに分けると決めていることが書かれているので、深さの根拠は対象のファイルと参照された資料にあり、2 階層を「基準にする」G-3 の外れとはしない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "このディレクトリーは、和訳の手順（[translation.md](../../../../../waiso/translation.md) の「訳文と用語集のディレクトリー構成」）に従って置いた。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。このディレクトリーは docs/md-ref/WAISO-JP/sw-process/ecss-q-st-80c-rev-2/clause-3-2-…/ で、基準を大きく超える深さにあり、箇条の 3.2 を二つに分けたことでさらに 1 階層深くなっている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-5"
+   },
+   "reason": "3 回目の 3-3 と同じ箇所への同じ指摘で、その反論（rebut 2285）は認められた。README は和訳の手順（translation.md の「訳文と用語集のディレクトリー構成」）にリンクし、手順が訳文を docs/md-ref/WAISO-JP/{群}/{規格}/ に置き、規格の直下が 32 個を超えるときは箇条ごとのディレクトリーに分けると決めていることを書いている。clause-3-2-code-and-testing/ と clause-3-2-software-and-quality/ は {規格} の直下にあり、clause-3/ や clause-6/ と同じ深さで、3.2 を分けたことで階層は深くなっていない（clause-3/ の下には置いていない）。G-3 は 2 階層を「基準にする」とするので、手順が決めた深さを外れとはしない。",
+   "decision": "認める",
+   "judge_reason": "対象の README は、深さの根拠を和訳の手順（translation.md の「訳文と用語集のディレクトリー構成」）へのリンクと、その要約（{群}/{規格}/ に置き、32 個を超えたら箇条ごとに分ける）で示しており、clause-3-2-… は規格の直下にあるので 3.2 を分けたことで 1 階層深くなったという指摘は事実と合わず、G-3 は「基準にする」なので手順が決めた深さは外れとはしない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# ECSS-Q-ST-80C Rev.2 の訳文の一覧：3.2 この規格に固有の用語のうち、ソフトウェア、品質とアシュアランスの用語",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。標題では主題を示す（Ⅲ-2-ア）が、このディレクトリーには「3.2.13 移行」「3.2.15 運用の」「3.2.17 処理装置」「3.2.20 リアルタイム」のように、標題が示す主題（ソフトウェア、品質とアシュアランス）に当たらない用語が入っている。標題と中身が合わず、残りの用語を集めただけの分け方になっている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-4"
+   },
+   "reason": "標題を中身に合わせて「ソフトウェアと製品の用語」に直し、規格の README.md の分類の説明に、移行と運用、処理装置とリアルタイムの方式、ソフトウェアの問題、ミッションプロダクトの項目を足した。このディレクトリーの 25 個の用語は、全てソフトウェアそのもの（種類、構成要素、製品、問題）か、ソフトウェアが動く方式と環境（処理装置、リアルタイム、運用、移行）か、ソフトウェア製品の性質と保証（品質特性、メトリクス、脅威とぜい弱性、プロダクトアシュアランス）を定義する。もう一つのディレクトリーは、コードとテストの用語だけを集めた。二つは主題で分けており、残りを集めただけの分け方ではない。",
+   "decision": "認める",
+   "judge_reason": "指摘は標題（ソフトウェア、品質とアシュアランス）と中身（移行、運用の、処理装置、リアルタイム）が合わないことでしたが、ライターは標題を「ソフトウェアと製品の用語」に直し、分類の説明を規格の README.md に足しており、コードとテストの用語のディレクトリーと主題で分けた形になっているので、D-6 の指摘はもう当たりません。"
+  }
+ ]
+}

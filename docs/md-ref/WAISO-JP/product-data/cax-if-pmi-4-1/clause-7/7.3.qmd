@@ -1,0 +1,46 @@
+---
+pagetitle: "CAx-IF PMI 4.1 7.3 PMI の表現と表示のリンク"
+---
+
+<!-- id: 7.3 | standard: CAx-IF PMI 4.1 | kind: body | words: 561 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2141–2184 -->
+
+### 7.3 PMI の表現と表示のリンク
+
+PMI のデータを転送する基本の方法は、表現と表示の二つである。二つは、どちらも完全に定義されていても、STEP のファイルの中に互いに関係なく並べて置くことが可能である。それでも、二つをリンクすると、得るものが多い。
+
+PMI の表現と表示をリンクした形で含む STEP のファイルは、表現を使う後のプロセスと、表示を使うドキュメンテーションの目的の両方に使うことが可能である。さらに重要な点として、このファイルでは、後でモデルを変更したときに、表示の要素を個別に更新することが可能になる。
+
+この場合、表現は、PMI の編集が可能な定義を与える。表現にリンクした表示は、表示した要素の位置、スタイル設定と構成についてのデータを与える。これによって、更新したデータのための新しい表示の要素を作り、古い要素の振る舞いを保ったまま置き換えることが可能になる。
+
+表現と表示の間のリンクは、n:m の関係になることが多い。一つの表示の要素に、表現の要素を幾つか表示することがあるからである（例えば、データムを付けた寸法）。逆に、一つの表現の要素に対して、表示の要素が幾つかあることもある。例えば、ビューによって違う形で表示する場合である。
+
+このリンクを作る中心のエンティティーは、draughting_model_item_association（DMIA）である。その属性は、次のように使う。
+
+**DMIA の属性／name**
+
+**使い方／‘PMI representation to presentation link’**
+description／definition／used_representation／identified_item
+
+**（任意）／PMI の表現の要素／「全体の」draughting_model（箇条 9.2 を参照）／PMI の表示の要素（draughting_callout か annotation_occurrence）**
+
+**表 16：表現と表示をリンクする DMIA の使い方**
+
+表示の側では、対象のエンティティーは、常に draughting_callout か annotation_occurrence である。この二つは、図形による表示か、意味を持つ完全な表示（3D テキスト）かに関係なく、どの表示の要素についても「アンカー」になる。表現の側では、definition の属性は、次のエンティティーの型（とその複合インスタンス）の参照が可能である。
+
+- dimensional_location（shape_aspect_relationship） ◦ dimensional_location_with_path ◦ dimensional_location_with_datum_feature ◦ angular_location
+
+- dimensional_size ◦ dimensional_size_with_path ◦ dimensional_size_with_datum_feature ◦ angular_size
+
+- geometric_tolerance ◦ geometric_tolerance_with_defined_unit ▪ geometric_tolerance_with_defined_area_unit ◦ geometric_tolerance_with_modifiers ▪ geometric_tolerance_with_maximum_tolerance ◦ modified_geometric_tolerance ◦ unequally_disposed_geometric_tolerance ◦ cylindricity_tolerance ◦ flatness_tolerance ◦ line_profile_tolerance ◦ position_tolerance ◦ roundness_tolerance ◦ straightness_tolerance ◦ surface_profile_tolerance ◦ geometric_tolerance_with_datum_reference ▪ angularity_tolerance ▪ circular_runout_tolerance ▪ coaxility_tolerance ▪ concentricity_tolerance ▪ parallelism_tolerance ▪ perpendicularity_tolerance ▪ symmetry_tolerance ▪ total_runout_tolerance
+
+- datum_feature（shape_aspect） ◦ placed_datum_target_feature（datum_target\<=shape_aspect）
+
+この方法は、下の箇条 9.3 で定める仕組みとよく似ている。箇条 9.3 の仕組みは、表示の要素と、その要素を関連付けた形状をリンクする。draughting_model_item_association の意図は、その definition の属性で決まる。つまり、この属性が PMI の表現の要素を指すか、形状の一部を定める shape_aspect を指すかで決まる。
+
+下の図 76 は、寸法とその表示の間のリンクがどうなるかを示す。この例では、表現の側でプラス／マイナスの公差を持つ寸法を定め、この寸法を一つのポリラインによる表示の要素として表示する。二つは、互いにリンクしている。
+
+なお、draughting_callout が PMI の表示のプレースホルダーを含むときは、代わりに下位の型 draughting_model_item_association_with_placeholder を使い、annotation_placeholder_occurrence を参照しなければならないとされている。
+
+この箇条の初めに述べたとおり、表現と表示の関係は、n:m の関係になることがある。ただし、どの表現の要素についても、関連付けた表示の要素とのリンクは、一度だけ作るようにしなければならない。つまり、DMIA.definition と DMIA.identified_item の組合せは一意である。
+
+**図 76：PMI の表現と表示のリンク**

@@ -1,0 +1,769 @@
+{
+ "review": 93,
+ "owner": "アドオンの実装-1",
+ "kind": "document",
+ "paths": [
+  "src/FreeCAD-WAISO/README.md",
+  "src/FreeCAD-WAISO/freecad_waiso/README.md",
+  "src/FreeCAD-WAISO/freecad_waiso/pmi/README.md",
+  "src/FreeCAD-WAISO/freecad_waiso/export/README.md",
+  "src/FreeCAD-WAISO/freecad_waiso/gui/README.md",
+  "src/FreeCAD-WAISO/xcaf_writer/README.md",
+  "src/FreeCAD-WAISO/tests/README.md",
+  "src/FreeCAD-WAISO/Init.py",
+  "src/FreeCAD-WAISO/InitGui.py",
+  "src/FreeCAD-WAISO/install.py",
+  "src/FreeCAD-WAISO/freecad_waiso/__init__.py",
+  "src/FreeCAD-WAISO/freecad_waiso/api.py",
+  "src/FreeCAD-WAISO/freecad_waiso/pmi/__init__.py",
+  "src/FreeCAD-WAISO/freecad_waiso/pmi/vocabulary.py",
+  "src/FreeCAD-WAISO/freecad_waiso/pmi/feature.py",
+  "src/FreeCAD-WAISO/freecad_waiso/pmi/create.py",
+  "src/FreeCAD-WAISO/freecad_waiso/pmi/gvp.py",
+  "src/FreeCAD-WAISO/freecad_waiso/export/__init__.py",
+  "src/FreeCAD-WAISO/freecad_waiso/export/payload.py",
+  "src/FreeCAD-WAISO/freecad_waiso/export/runner.py",
+  "src/FreeCAD-WAISO/freecad_waiso/export/step_export.py",
+  "src/FreeCAD-WAISO/freecad_waiso/gui/__init__.py",
+  "src/FreeCAD-WAISO/freecad_waiso/gui/commands.py",
+  "src/FreeCAD-WAISO/freecad_waiso/gui/dialogs.py",
+  "src/FreeCAD-WAISO/xcaf_writer/__init__.py",
+  "src/FreeCAD-WAISO/xcaf_writer/__main__.py",
+  "src/FreeCAD-WAISO/xcaf_writer/payload.py",
+  "src/FreeCAD-WAISO/xcaf_writer/document.py",
+  "src/FreeCAD-WAISO/xcaf_writer/dimtol.py",
+  "src/FreeCAD-WAISO/xcaf_writer/presentation.py",
+  "src/FreeCAD-WAISO/xcaf_writer/views.py",
+  "src/FreeCAD-WAISO/xcaf_writer/gvp.py",
+  "src/FreeCAD-WAISO/xcaf_writer/step_file.py",
+  "src/FreeCAD-WAISO/xcaf_writer/model_fixes.py",
+  "src/FreeCAD-WAISO/tests/box_with_hole.py",
+  "src/FreeCAD-WAISO/tests/run_test.py",
+  "src/FreeCAD-WAISO/tests/sfa_counts.py"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "NominalValue の単位は、長さなら mm、角度なら °である。",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "単位を表す符号を用いる場合は、文書内で用法を統一して使う。（同じ角度の単位を、README.md と create.py では「度」と書き、ここだけ「°」と書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| 誤り | SFA 5.54 の指摘 | 状態 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（README.md では SFA の元の名前を示していない。元の名前は tests/sfa_counts.py にしかない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "GVP は、CAx-IF の推奨手順「Geometric and Assembly Validation Properties」の",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（CAx-IF の元の名前は、どの対象でも示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1. FreeCAD の中で、立体を BREP のファイルに、PMI とビューと GVP を JSON のファイルに書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（BREP の元の名前を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "def add_dimension(doc, references, kind, nominal, second_references=(), upper_deviation=0.0,",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。（doc と obj は、引数と変数としてモジュール全体で長い範囲に使われている省略形である）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "dimtol = DimTolWriter(model)",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "sub = self.sub_shape(reference)",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAx-IF の PMI の推奨手順 4.1 の表 18 の、表示する PMI の型の名前を返す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "一時的なディレクトリーを FreeCAD のユーザーのデータのディレクトリー（環境変数",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "辞書には、XCAF に書いた数と、書いた STEP のファイルの実体の数が入る。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書けない。XCAF には足すが、STEPCAFControl_Writer 7.8.1 は XCAFView を読まないので、CAMERA_MODEL の実体がない",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書き出しで最初に呼ぶ関数。`export_ap242` と、FreeCAD の「エクスポート」が呼ぶ `export`",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "誤りは、SFA 5.54 の構文の検査で見付けた。",
+     "rule": "C-4",
+     "basis": "コメントは、後で保守者が読むために書く。ライターの作業の報告と弁明は、コミットメッセージとログに書く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分け方：addon.md の部分ごとに分ける。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。freecad_waiso/README.md が参照する addon.md にリンクがない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（addon.md「PMI と GVP のプロパティー」）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。pmi/README.md が参照する addon.md にリンクがない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "分け方：addon.md「AP242 の書き出し」の表の行ごとに、1 ファイルを置く。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。xcaf_writer/README.md が参照する addon.md にリンクがない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "addon.md の式の左辺と右辺が、全ての回で一致し、回同士の結果も同じなら、終了コードは 0 である。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。tests/README.md が参照する addon.md にリンクがない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "アドオンは、これらを OCCT（Open CASCADE Technology）の XCAF（Extended Common Application Framework）に書き、STEP AP242 で書き出す。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。冒頭は保存したビューも STEP AP242 で書き出すとし、GUI の表も「立体、PMI、ビュー、GVP を STEP AP242 で書き出す」とするが、「書き出せる範囲」の表は保存したビューを「書けない」とし、同じ文書の中で記述が食い違う。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "置く場所を替えてから",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異字同訓の漢字を使い分ける。「「異字同訓」の漢字の使い分け例」では、前と異なる状態にする意味（位置をかえる）は「変える」と書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "これらを OCCT（Open CASCADE Technology）の XCAF（Extended Common Application Framework）に書き、STEP AP242 で書き出す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。PMI、GVP、OCCT、XCAF には元の用語を示しているが、STEP と AP242 には元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アドオンを入れ、モデルを書き出し、SFA の数と比べる",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。tests/README.md では、SFA の元の用語を手順 3 で示しているが、それより前の表で SFA を使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "cadquery-ocp 7.8.1 は落ちる",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "日常では別の意味で使われる語は、混同を避けるようにする。「落ちる」は異常終了の意味の俗語で、日常の意味と取り違えるおそれがある。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "dimtol_writer = DimTolWriter(model)",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。dimtol は dimension と tolerance を省略した形である。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "tool_tip = \"立体、PMI、保存したビュー、GVP を STEP AP242 で書き出す。\"",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "ToolTip = \"PMI、保存したビュー、GVP を付けて、STEP AP242 で書き出す。\"",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "OCCT 7.8.1 の STEPCAFControl_Writer には、次の制限がある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表の SFA は、NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer（版 5.54）である。このうち、xcaf_writer は 2 件を",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA（NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer）で書いた STEP を読み、CSV を数える。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "runner.py は、次のコマンドで動かす。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 個の部分形状を選び、位置の寸法にするときは、1 個目と 2 個目に分ける。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "寸法の許容差の値の型の名前がない",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "最終の結果の立体の GVP を計算し、プロパティーに書く",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OCCT 7.8.1 の STEPCAFControl_Writer が作る STEP のモデルの誤りを、書く前に直す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "writer.cxx は\n  \"POSITIVE_LENGTH_MEASURE\" の 9 字目から後の \"_LENGTH_MEASURE\" を名前にするが、その名前は\n  選択の型にないので、設定されない。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP は、CAx-IF（CAx Implementor Forum。STEP の実装を相互に試験する団体）の推奨手順「Geometric and Assembly Validation Properties」の\n体積、表面積、重心である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "公差等級 IT{grade} の数字を、OCCT 7.8.1 は誤って書く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分け方：[addon.md](../../../docs/waiso-auth/cad/addon.md)「AP242 の書き出し」の表の行ごとに、1 ファイルを置く。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。dimtol.py には「addon.md「AP242 の書き出し」の表の上の 3 行に当たる。」とあり、表の行ごとに 1 ファイルを置くという分け方の説明と、実際の分け方が合っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "そのため長めにする（秒）。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」などの時期に関わる言葉は、意味が曖昧になりがちである。数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "初回は、uv が cadquery-ocp を取りに行くので長めにする（秒）。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」などの時期に関わる言葉は、意味が曖昧になりがちである。数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAx-IF の PMI の推奨手順 4.1 の 8.1.1 節と 8.4 節は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "名前は、PMI の推奨手順（CAx-IF、版 4.1）の表 18 から取る。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "# CAx-IF の GVP の推奨手順で、検証用のプロパティーの PROPERTY_DEFINITION が持つ名前。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAx-IF の PMI の推奨手順 4.1 の 8.1.1 節",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書き出しの 3 段（最初に呼ぶ関数、交換のファイル、外の Python の起動）を、1 ファイルに 1 段ずつ置く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "XCAF のドキュメントを組む段（交換のファイル、ドキュメント、PMI、表示、ビュー、GVP、STEP の書き出し）ごとに、1 ファイルを置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "穴のある直方体に寸法 2 個、幾何公差 1 個、データム 1 個、保存したビュー 1 個を付けて書き出し、SFA で数える。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーの SFA は、NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": ".FCStd を開くとき、FreeCAD は feature.py のモジュールのパスとクラスの名前でプロキシーを作り直すので、feature.py の名前は変えない。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アドオンを入れていない端末で開いた。FeaturePython のプロキシーは、アドオンのモジュールから作り直される",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "python install.py --target C:/Users/<ユーザー>/AppData/Roaming/FreeCAD/v1-1/Mod",
+     "rule": "Ⅲ-4-ア",
+     "basis": "何を、どのような目的で、どのような根拠に基づいて、誰に向けて発信しようとしているのか、整理しておく。これらを踏まえて、その都度構成の仕方を工夫する。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "値の定義は、CAx-IF の推奨手順",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA 5.54 の構文の検査は、どの誤りも、誤りか警告として示す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アドオンを入れ、試験のモデルを書き出し、SFA の数と FreeCAD のプロパティーの数を比べる。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "モデルを作る時間を足して 1200 秒にする",
+     "rule": "Ⅰ-4-イ",
+     "basis": "四桁以上の数は三桁ごとにコンマで区切って書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "次のどれでもない：{', '.join(choices)}",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。……ただし、一つの文書内でどちらかに統一する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "STEP の名前 'thickness' にする",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "辞書には、XCAF に足したオブジェクトの数と、書いた STEP の実体を型ごとに数えた値が入る。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "立体と、ドキュメントの全ての PMI とビューを、STEP AP242 に書き出す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "どの関数も、ユーザーが取り消すと Cancelled を投げる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "IT0 と IT1 は、この方法では書けない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "公差等級 IT{grade} を STEP に書くと、OCCT 7.8.1 は誤った数字を書く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "カレントディレクトリーは、アドオンのルート（src/FreeCAD-WAISO）にする。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "環境変数 FREECAD_USER_DATA を一時的なディレクトリーにし、install.py でアドオンを入れる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ユーザーがダイアログを取り消すか、入力が誤りのときは、そのトランザクションを捨てる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "前者には DRAUGHTING_CALLOUT と同じ名前を、後者には表 18 にある「表示する PMI の型の名前」を付ける。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA 5.54 の構文の検査は、どの誤りも、誤りか警告として示す。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表 18 の名前が、vocabulary.py の幾何特性の名前と違うものだけを並べる。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "選んだ PMI か、全ての PMI を出す。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA は、名前の長い CSV を、STEP のファイルの横でなく、ホームのディレクトリー（Documents）に書く。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、表現を工夫して伝える。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "{document_object.Label} を書き出す立体に入れていない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "注記を、最初に参照する形体の中心を通る XY 平面に置く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "XCAFDoc_ShapeTool::AddShape は、配置を持つ形状を参照のラベルにし、参照のラベルには",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "1 は読むだけで、ユーザーは値を変えられない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "試験のモデルの CSV は、全て STEP のファイルの横に書かれる。",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "FreeCAD を起動し直すと読み込まれる。",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "今の 3D ビューのカメラの位置、向き、上の向き、投影、窓の大きさを返す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "理由は xcaf_writer/dimtol.py の MIN_WRITABLE_GRADE の前のコメントにある",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 1101 の 15 個の幾何特性の tolerance の型。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`--user-mod` を付けると、ユーザーの本当のデータのディレクトリーでも実行する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 個の形体の間の位置の寸法にするか",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このモジュールは、FreeCAD の「ファイル」→「エクスポート」の書き出しのモジュールでもある。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "FreeCAD のプロパティーの編集の状態。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "寸法と公差の値の入力の範囲と、小数の桁。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "幾何公差のデータム系の position 番目に、文字 letter のデータムを置く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP G(M) を、立体のラベルの XCAF の属性にする。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "--no-project は、上のディレクトリーにある pyproject.toml を uv に読ませない。",
+     "rule": "C-3",
+     "basis": "コメントには、コードが何をするかと、なぜそうするかを書く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### PMI のプロパティー",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "def add_dimension(doc, references, kind, nominal, second_references=(), upper_deviation=0.0,",
+    "rule": "N-4",
+    "basis": "名前には、省略形や1文字より単語を使う。（doc と obj は、引数と変数としてモジュール全体で長い範囲に使われている省略形である）",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "1-5"
+   },
+   "reason": "doc と obj は、FreeCAD の Python の API が決めた名前である。FreeCAD の FeaturePython のプロキシーの関数は execute(self, obj) の形で呼ばれ、FreeCAD の Mod の全てのコード（Draft、Part、Fem など）と FreeCAD のウィキの例が、ドキュメントを doc、ドキュメントのオブジェクトを obj と書く。このアドオンの関数は freecad-mcp と FreeCAD のユーザーが呼ぶので、FreeCAD の慣習の名前にそろえると、読み手の技術者に意味が一意に伝わる。N-4 は省略形より単語を求めるが、doc と obj は FreeCAD の API の語として定着した名前で、ほかの意味に取られない。",
+   "decision": "却下",
+   "judge_reason": "N-4 は短い名前を使う範囲の短い変数にしか認めず、FreeCAD の API に合わせる名前の例外は定めていない。doc と obj は create.py などで長い範囲に使われ、反論が根拠とする FreeCAD の Mod のコードとウィキの慣習は、対象のファイルにも、そこで参照された資料にも書かれていない。"
+  }
+ ]
+}

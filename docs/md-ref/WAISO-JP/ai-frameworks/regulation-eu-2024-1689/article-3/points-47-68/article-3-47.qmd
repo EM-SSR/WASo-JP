@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (47) AI オフィス"
+---
+
+<!-- id: article-3-47 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 50 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 27–27 -->
+
+- (47) 「AI オフィス」とは、2024 年 1 月 24 日の欧州委員会決定に定める、欧州委員会の機能をいう。この機能は、AI システムと汎用目的 AI モデルの実施、監視及び監督と、AI ガバナンスに寄与する。この規則の中で AI オフィスと書いた箇所は、欧州委員会と読み替えるものとする。

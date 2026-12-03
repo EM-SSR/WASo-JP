@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.10 残留リスク"
+---
+
+<!-- id: 3.10 | standard: ISO 3864-2 | kind: terms | words: 17 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 159–165 -->
+
+**3.10**
+
+**残留リスク**
+
+リスク低減の方策を実施した後に残るリスク。
+
+（出典：ISO/IEC Guide 51:2014 の 3.8）

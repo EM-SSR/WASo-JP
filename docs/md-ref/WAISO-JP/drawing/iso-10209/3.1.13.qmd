@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 10209 3.1.13 CAD モデル"
+---
+
+<!-- id: 3.1.13 | standard: ISO 10209 | kind: terms | words: 50 | source: docs/sources/standards/mechanical/drawing/iso-2022-10209-vocabulary-preview.md 行 158–164 -->
+
+### 3.1.13
+
+**CAD モデル**
+
+表すオブジェクト（例えば、建物、機械の機器）の物理的な部品に従って編成した、構造化したコンピューター支援設計（CAD）のデータファイル（一つ以上）。
+
+注記 1：モデルは、2 次元のことも 3 次元のこともあり、オブジェクトに付けた図形のデータと図形でないデータの両方を含むことがある。

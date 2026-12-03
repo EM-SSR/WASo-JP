@@ -1,0 +1,11 @@
+---
+pagetitle: "Regulation (EU) 2026/1744 第 4 条 発効及び適用"
+---
+
+<!-- id: article-4 | standard: Regulation (EU) 2026/1744 | kind: body | words: 30 | source: docs/sources/standards/neuralware/frameworks/eu-2026-ai-act-amendment-2026-1744.md 行 64–68 -->
+
+## 第 4 条
+
+**発効及び適用**
+
+この規則は、欧州連合官報に公布された日の後の 3 日目に発効するものとする。

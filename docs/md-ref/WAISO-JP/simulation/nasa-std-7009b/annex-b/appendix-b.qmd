@@ -1,0 +1,7 @@
+---
+pagetitle: "NASA-STD-7009B 附属書 B：推奨事項の採用マトリックス"
+---
+
+<!-- id: appendix-b | standard: NASA-STD-7009B | kind: body | words: 5 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 687–687 -->
+
+### 附属書 B：推奨事項の採用マトリックス

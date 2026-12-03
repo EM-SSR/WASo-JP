@@ -1,0 +1,172 @@
+[
+ {
+  "en": "Foreword",
+  "ja": "まえがき",
+  "unit": "toc"
+ },
+ {
+  "en": "Scope",
+  "ja": "適用範囲",
+  "unit": "toc"
+ },
+ {
+  "en": "Normative references",
+  "ja": "引用規格",
+  "unit": "toc"
+ },
+ {
+  "en": "Terms and definitions",
+  "ja": "用語及び定義",
+  "unit": "toc"
+ },
+ {
+  "en": "General",
+  "ja": "一般",
+  "unit": "toc"
+ },
+ {
+  "en": "title block",
+  "ja": "表題欄",
+  "unit": "toc"
+ },
+ {
+  "en": "identifying data fields",
+  "ja": "識別のデータフィールド",
+  "unit": "toc"
+ },
+ {
+  "en": "legal owner",
+  "ja": "法的な所有者",
+  "unit": "toc"
+ },
+ {
+  "en": "identification number",
+  "ja": "識別番号",
+  "unit": "toc"
+ },
+ {
+  "en": "revision index",
+  "ja": "改訂記号",
+  "unit": "toc"
+ },
+ {
+  "en": "date of issue",
+  "ja": "発行日",
+  "unit": "toc"
+ },
+ {
+  "en": "language code",
+  "ja": "言語コード",
+  "unit": "toc"
+ },
+ {
+  "en": "descriptive data fields",
+  "ja": "記述のデータフィールド",
+  "unit": "toc"
+ },
+ {
+  "en": "title",
+  "ja": "表題",
+  "unit": "toc"
+ },
+ {
+  "en": "supplementary title",
+  "ja": "補足の表題",
+  "unit": "toc"
+ },
+ {
+  "en": "administrative data fields",
+  "ja": "管理のデータフィールド",
+  "unit": "toc"
+ },
+ {
+  "en": "responsible department",
+  "ja": "責任部門",
+  "unit": "toc"
+ },
+ {
+  "en": "technical reference",
+  "ja": "技術の照会先",
+  "unit": "toc"
+ },
+ {
+  "en": "approval person",
+  "ja": "承認者",
+  "unit": "toc"
+ },
+ {
+  "en": "creator",
+  "ja": "作成者",
+  "unit": "toc"
+ },
+ {
+  "en": "key words",
+  "ja": "キーワード",
+  "unit": "toc"
+ },
+ {
+  "en": "document status",
+  "ja": "ドキュメントの状態",
+  "unit": "toc"
+ },
+ {
+  "en": "paper size",
+  "ja": "用紙サイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "title block arrangement",
+  "ja": "表題欄の配置",
+  "unit": "toc"
+ },
+ {
+  "en": "edition",
+  "ja": "版",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "technically revised",
+  "ja": "技術的な内容を改訂した",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "header",
+  "ja": "ヘッダー",
+  "unit": "1"
+ },
+ {
+  "en": "technical product document",
+  "ja": "技術製品ドキュメント",
+  "unit": "1"
+ },
+ {
+  "en": "compatibility",
+  "ja": "互換性",
+  "unit": "1"
+ },
+ {
+  "en": "cross-use and re-use",
+  "ja": "相互利用と再利用",
+  "unit": "1"
+ },
+ {
+  "en": "class / subclass",
+  "ja": "クラス／サブクラス",
+  "unit": "3.1"
+ },
+ {
+  "en": "bounded area",
+  "ja": "範囲を区切った領域",
+  "unit": "3.2"
+ },
+ {
+  "en": "presentation-dependent",
+  "ja": "表示に応じて",
+  "unit": "3.6"
+ },
+ {
+  "en": "text-based document",
+  "ja": "テキストベースのドキュメント",
+  "unit": "3.6"
+ }
+]

@@ -1,0 +1,167 @@
+{
+ "review": 34,
+ "owner": "和訳-2",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/iso-7200/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.3.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.4.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.5.qmd",
+  "docs/md-ref/WAISO-JP/iso-7200/3.6.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "手作業による設計作業とコンピューターによる設計作業の両方",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "あるコンピューターのプロセスから別のコンピューターのプロセスへ",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "（主に、テキストベースのドキュメントで用いる）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "あるコンピューターのプロセスから別のコンピューターのプロセスへ",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ドキュメントの低レベルの物理的な下位構造の部分",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この規格は、手作業での設計とコンピューターを使う設計の両方を対象とし、製品のライフサイクルの全ての段階と全ての工学分野で、あらゆる製品のあらゆるドキュメントに適用する。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規格は、手作業での設計とコンピューターを使う設計の両方を対象とし、製品のライフサイクルの全ての段階と全ての工学分野で、あらゆる製品のあらゆるドキュメントに適用する。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製品のライフサイクルの全ての段階",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "フィールドの名前、内容及び長さ（文字数）を定めることで、ドキュメントの交換を容易にし、互換性を確保することである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 3,
+   "finding": {
+    "quote": "フィールドの名前、内容及び長さ（文字数）を定めることで、ドキュメントの交換を容易にし、互換性を確保することである。",
+    "rule": "Ⅲ-3-ウ",
+    "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "3-1"
+   },
+   "reason": "原文の適用範囲は 1 段落の文章で、「field names, their contents and their length」は文の中の短い名詞の並びである。箇条書にすると、訳文の段落と箇条の数が原文と変わり、和訳の検査「形が同じ」に反する。基-2-(1)-ウ に従い、原文の形のままにした。並べた 3 語はどれも短く、読み手が取り違えるおそれは小さい。",
+   "decision": "認める",
+   "judge_reason": "Ⅲ-3-ウ の趣旨は並んだ情報を分かりやすく示すことであり、「名前、内容及び長さ」は短い名詞が 3 語並ぶだけで既に分かりやすく、和訳で原文の 1 段落を箇条書に変えると原文の形から外れるため、反論は妥当である。"
+  }
+ ]
+}

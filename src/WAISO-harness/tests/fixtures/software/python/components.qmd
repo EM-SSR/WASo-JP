@@ -1,0 +1,22 @@
+---
+type: 重要度の分類の記録
+domain: SW
+sources: [calc]
+components:
+  - id: calc
+    language: python
+    units: [calc]
+    functions: [{name: 四則演算, severity: IV, compensation: なし}]
+    c0: C
+    reason: 試験に使う小さなパッケージで、故障が人と機器に及ばない。
+    interferes: []
+    separations: []
+    c: C
+    proposer: ライター
+    status: 承認
+    approver: 試験
+    date: 2026-11-25
+    thresholds: {stmt: 0.9, dec: 0.9, lint: 0, type: 0, written: 2026-11-01}
+---
+
+試験に使う重要度の分類の記録である。分類 C の網羅率のしきい値は、出典にないので、この記録が評価の前に書く（決定 42）。

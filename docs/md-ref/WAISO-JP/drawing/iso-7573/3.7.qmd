@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7573 3.7 部品名"
+---
+
+<!-- id: 3.7 | standard: ISO 7573 | kind: terms | words: 8 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 111–115 -->
+
+### 3.7
+
+**部品名**
+
+部品の、文字による呼び方。

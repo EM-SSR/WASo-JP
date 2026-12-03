@@ -1,0 +1,434 @@
+{
+ "review": 162,
+ "owner": "定式化-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/formalization/tree.md",
+  "docs/waiso-auth/formalization/review.md",
+  "docs/waiso-auth/formalization/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\delta$ に当たる行がないとき、または $\\mu^{*}(\\delta, k^{*}_d)$ がないとき",
+     "rule": "Ⅰ-1",
+     "basis": "〔漢字を使って書く接続詞〕 及び  又は  並びに  若しくは",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| threshold | 文字列 \"artifact\" | 成果物が書く印 |",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "型が 2 個になるのは、保存したビューを持つ AP242 の STEP のファイルだけである",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "type には、型を「、」で並べられる（部品表のドキュメントは「部品表、ドキュメント」）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分野 $d$ の審査が使う検査、型、規則は、$d$ とその祖先のプロファイルの和である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の表の行 $q^{\\circ}$ は、WAISO の規則の列に 4 列（$\\eta$、$d$、$\\mathrm{maj}$、$n_q$）を足した組である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値は P、L、H、LH のどれかで、LH の意味は [review.md](review.md)「成熟度で変わる判定者」にある。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{prof}$ は、pcb、cad、design、software、neuralware を、PCB、CAD、Design、SW、NW に写す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "列は、organize、waiso、auth、pcb、cad、design、software、neuralware の順である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "society/plugins.py の HARNESSES の列は、依存される部分を先に置く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ツールの名前は今のままにする。",
+     "rule": "C-4",
+     "basis": "ライターの作業の報告と弁明は、コミットメッセージとログに書く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "審査の式は、次のものからなる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "違反の条件の三つの項は、順に、成果物が書いた値と記録から計算した値の差、しきい値、しきい値を書いた日付である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$Q^{\\varnothing}$ の規則の所見では、証拠 $\\mathrm{ev}(f)$ の $\\theta_q$ の項に、$\\theta_q$ の JSON と、$\\theta_q(\\delta)$、$t_\\theta(\\delta)$、$v_q(\\delta)$、$t_{\\mathrm{eval}}(\\delta)$ を書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の版 1 を書くライターが、規則ごとに $\\mathrm{maj}(q)$ を理由と共に付け、人間が承認する。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規則の表の印",
+     "rule": "Ⅲ-2-イ",
+     "basis": "内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。review.md で同じ見出し「規則の表の印」が二つの節に使われ、見出しから二つの論点を区別できない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ECSS のモデルでは、成果物は $\\varphi(\\delta)$ のレビューで最終成果物になり",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要素は（PMI の型、値の文字列）の組である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "今の WAISO は、規則の文をエディターのコンテクストに置く（rules.censor_text）",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "waiso_rules を waiso に置くと、waiso が auth を読み込む。この読み込みは、「依存の木と部分の場所」の節の $E^{+}$ の向きと逆である。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（waiso_rules を auth に置く理由であることを、読み手が推し量らないと分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間の判定が違反で、規則の水準が $\\ell(q) \\ge \\text{無料}$ なら、その所見は不適合で、扱いは差戻しである。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "society/plugins.py の HARNESSES の列では、依存される部分が先に来る。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。（次の式は TOOLS($a$) と TOOLS($b$) が交わらない条件も持つが、本文はこの条件と TOOLS を説明していない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルは、WAISO-Auth の 7 個の部分の構成について、次のものを定める。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになり、おのずから標題と関連し対応するものとなる。冒頭で定めるものを列挙しているが、節「ツールを置く部分」の中身が一覧に入っていない（README.md の tree.md の行にも入っていない）。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "FDA 2016 と FDA 2023 は、FDA が 2016 年と 2023 年に出した、医療機器の計算モデルについてのガイダンスである。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\delta$ に当たる行がないとき、又は $\\mu^{*}(\\delta, k^{*}_d)$ がないとき、$\\bar\\mu(\\delta)$ はなく、$\\delta$ は途中の成果物である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "当てる規則は、分野とその祖先の規則である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### 判定の値",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$H(\\delta)$ はファイルの SHA-256 である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "分類 $\\chi$ は 17021-1 の 4 区分で",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "保存したビューを持つ AP242 の STEP のファイル",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "値は P、L、H、LH のどれかである。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "解析の報告書がレビュー $k$ までに終える FDA 2023 の手順の番号",
+     "rule": "Ⅰ-6-ク",
+     "basis": "文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要素は（PMI の型、値の文字列）の組である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NASA、FDA、NIST、CAx-IF、NAFEMS、日本計算工学会",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "qmd では、YAML のヘッダーにある type の値で決める。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分野 $d$ とその祖先の検査、型、規則の和",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\delta$ に当たる行がないとき、又は $\\delta$ を承認しておらず $\\mu^{*}(\\delta, k^{*}_d)$ がないとき、$\\bar\\mu(\\delta)$ はなく、$\\delta$ は途中の成果物である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "当てる規則は、型が $\\delta$ に合い、人間が承認した規則のうち、分野が $0$、$d(\\delta)$、$d(\\delta)$ の祖先のどれかである規則である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\eta^{\\circ}(q)$ は、規則の表の「判定者」の列の値である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の表の「判定者」の列の値（P、L、H、LH）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$k^{*}_d$ は、分野 $d$ の現在の工程のレビューである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## 成果物の型と、当てる規則",
+     "rule": "G-1",
+     "basis": "G-1 は「1 ファイルに一つの主題を書く」とし、F-3 も「1つのファイルには、1つの主題を書く」とする。この節は、成果物の型と当てる規則 Q(δ) という審査の主題を、主題が「部分の構成」の tree.md に置いている。review.md も、型を決める方法を tree.md へ参照している（Ⅲ-2-オ「標題と見出しを呼応させる」にも当たる）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO-Auth の審査、許諾、コンテクストの組立ての定式化",
+     "rule": "G-1",
+     "basis": "G-1 は「1 ファイルに一つの主題を書く」とする。この標題は、審査、許諾、コンテクストの組立ての三つの主題を一つのファイルに並べている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## プロファイルが出すデータ",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ は「見出しを追えば全体の内容がつかめるようにする」とする。この節は、プロファイルの依存の辺、祖先 anc(d)、K_d・Y*_d・Q_d の和、型が互いに素であるなどの三つの制約も定めるが、見出しには表れていない。README の tree.md の説明にある「プロファイルの祖先」に当たる見出しもない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": "## 成果物の型と、当てる規則",
+    "rule": "G-1",
+    "basis": "G-1 は「1 ファイルに一つの主題を書く」とし、F-3 も「1つのファイルには、1つの主題を書く」とする。この節は、成果物の型と当てる規則 Q(δ) という審査の主題を、主題が「部分の構成」の tree.md に置いている。review.md も、型を決める方法を tree.md へ参照している（Ⅲ-2-オ「標題と見出しを呼応させる」にも当たる）。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-15"
+   },
+   "reason": "tree.md の節「成果物の型と、当てる規則」は、6 個のファイルが節の名前で参照している（profiles/generalization.md、cad/formalization.md、design/formalization.md、software/formalization.md、review.md、src/WAISO-harness/waiso_auth/artifact.py）。design と software の 2 個は、今ほかのライターが書いている。節を review.md に移すと、これらの参照が全て切れる。移す作業は、メインエージェントの指示の範囲（tree.md、review.md、README.md の 3 個）の外にある。また、この節は、各部分が出す型の集合 Y_d と祖先 anc(d) から、成果物の分野 d(δ) を決める。部分の構成の式から導く内容である。README.md の表は、tree.md の中身に「成果物の型と当てる規則」を挙げ、見出しと対応している。",
+   "decision": "認める",
+   "judge_reason": "tree.md は冒頭の一覧と README.md の表で「成果物の型と、当てる規則」を中身に挙げており、この節の d(δ) と Q(δ) は同じファイルで定めた Y_d、anc*(d)、Q_d から導く式なので、「部分の構成」という一つの主題の中にあり、G-1 の違反とは言えない。"
+  }
+ ]
+}

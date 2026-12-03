@@ -1,0 +1,26 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "discourse-structure/要件との対応",
+      "quote": "一通のメッセージの構造",
+      "rule": "Ⅰ-4-ア",
+      "basis": "横書きでは、算用数字を使う。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "discourse-structure/局所的な一貫性と、まとまりのない箇所の検出/実際の文章と、箇所の特定",
+      "quote": "Lai & Tetreault 2018（GCDC）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "discourse-structure/関係する内容の距離と、話題の切れ目/話題の切れ目",
+      "quote": "TextTiling（境目を多く置く設定 LC）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

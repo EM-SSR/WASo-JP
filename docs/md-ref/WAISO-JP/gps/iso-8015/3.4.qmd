@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 8015 3.4 代替標準 GPS 仕様"
+---
+
+<!-- id: 3.4 | standard: ISO 8015 | kind: terms | words: 12 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 108–112 -->
+
+### 3.4
+
+**代替標準 GPS 仕様**
+
+ほかの手段で定めた標準 GPS 仕様。

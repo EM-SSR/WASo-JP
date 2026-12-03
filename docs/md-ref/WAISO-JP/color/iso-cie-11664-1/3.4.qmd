@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.4 等エネルギースペクトル"
+---
+
+<!-- id: 3.4 | standard: ISO/CIE 11664-1 | kind: terms | words: 71 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 100–110 -->
+
+**3.4**
+
+**等エネルギースペクトル（equi-energy spectrum）**
+
+**等エネルギースペクトル（equal energy spectrum）**
+
+波長の関数として表した放射量の分光分布が、可視域の全体で一定である放射のスペクトル。
+
+注記 1：等エネルギースペクトルの放射は、イルミナントとして扱うことがある。そのときは、記号 $E$ で表す。
+
+（出典：CIE S 017:— の項目 17-23-023 を変更した。定義の末尾の「（$\varphi_{\lambda}(\lambda)$ = constant）」を削除した。）

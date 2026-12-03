@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.9 銅はく重量"
+---
+
+<!-- id: 1.4.9 | standard: IPC-2152 | kind: terms | words: 30 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 545–547 -->
+
+### 1.4.9 銅はく重量
+
+銅はくの単位面積当たりの質量。一般に、平方フィート当たりのオンス又は平方センチメートル当たりのグラムで表す（これらの単位は等価でない。）。

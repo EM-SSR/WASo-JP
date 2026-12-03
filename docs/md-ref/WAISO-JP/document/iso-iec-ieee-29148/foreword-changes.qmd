@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO/IEC/IEEE 29148 | kind: foreword-changes | words: 63 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 23–25 -->
+
+この第 2 版は、第 1 版（ISO/IEC/IEEE 29148:2011）を技術的に改訂したもので、第 1 版を取り消し、置き換える。
+
+ISO/IEC/IEEE 29148 のこの改訂での変更は、ISO/IEC/IEEE 15288 と ISO/IEC/IEEE 12207 の改訂に対応して作成したものである。これらの改訂の目的は、アセスメントの関係者の要件を支えながら、二つの規格の構成と内容を整合させることである。

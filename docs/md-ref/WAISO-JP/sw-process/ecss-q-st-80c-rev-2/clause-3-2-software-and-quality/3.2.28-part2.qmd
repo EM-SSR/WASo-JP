@@ -1,0 +1,7 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.28 ソフトウェアプロダクトアシュアランス（定義）"
+---
+
+<!-- id: 3.2.28-part2 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 35 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 9–9 -->
+
+ソフトウェア製品の生涯にわたる、アクティビティー、標準、管理、手順の全体。これらは、引き渡したソフトウェア製品か、引き渡した製品の品質に影響するソフトウェアが、顧客の要件に適合するという信頼を確立する。

@@ -1,0 +1,231 @@
+{
+ "review": 199,
+ "owner": "和訳-4",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-o.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-p.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-q.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-r.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-s.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-t.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/nist-ai-100-2e2025/glossary-u.qmd"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "特に、検索拡張生成アプリケーションのような生成 AI システムで問題になる。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文は particularly for GenAI systems such as retrieval-augmented generation applications で、「問題になる」に当たる語句は原文にない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "特に、検索拡張生成アプリケーションのような生成 AI システムで問題になる。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。（原文は particularly for GenAI systems such as retrieval-augmented generation applications で、「問題になる」に当たる語はない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "攻撃者は、プログラムの実行中に、プログラムの機能でない特性（例えば、実行時間かメモリー）を観測するか、システムかそのハードウェアの間接的で偶発的な作用（例えば、消費電力の変動、電磁的な放射）を測定するか突く。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "特に、検索拡張生成アプリケーションのような生成 AI システムで問題になる。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "メモリーセルに格納された被害者の秘密の情報を推論することが可能になる",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "AML（敵対的機械学習）の文脈で",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。ここでは、元になった用語より先に略語の AML を示している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "通常、攻撃モデルは、シャドウモデルのラベル付きの入力と出力で訓練する。（25 ページ）\\\nサイドチャネル（side channel）",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "又は、システムかそのハードウェアの間接的で偶発的な作用（例えば、消費電力の変動、電磁的な放射）を測定するか、突く。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この変更は、検出が難しく、無害に見えることがあるが、攻撃者の合図で、システムの意図した機能を変え、攻撃者が望む悪意のある振る舞いを起こすことがある。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "見付ける対象には、予見しないか望ましくないシステムの振る舞いと、システムの誤使用に伴う潜在的なリスクを含む",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "また、モデルがアクセスする機微な情報も含まれる。その例は、生成 AI の検索拡張生成（RAG）アプリケーションの知識ベースである。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は「restricted or proprietary information that is part of an AI system, including …; or sensitive information that the model accesses」で、モデルがアクセスする機微な情報を、AI システムの一部である情報と並ぶ別の対象として挙げている。訳文は「この情報には…も含まれる」とし、知識ベースなどを AI システムの一部である情報に含めているので、範囲が原文から変わっている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、悪意のある訓練データを挿入する（データポイズニング）か、訓練のプロセス自体を変える（モデルポイズニング）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。この文には主語がなく、前の文の「干渉する」の手段の例であることも示していない。そのため、誰が挿入するか変えるのかと、前の文とどう関係するのかが、文からは読み取れない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "通常、攻撃モデルは、シャドウモデルのラベル付きの入力と出力で訓練する。（25 ページ）\\",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "通常、攻撃モデルは、シャドウモデルのラベル付きの入力と出力で訓練する。（25 ページ）\\\nサイドチャネル（side channel）",
+    "rule": "Ⅲ-4-ア",
+    "basis": "文書の性格に応じて構成を工夫する。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-2"
+   },
+   "reason": "原文（.work/units/waiso/nist-ai-100-2e2025/glossary-s.md）では、shadow model の続きの文と、side channel から system prompt までの 5 項目が、改行のない 1 段落になっている。訳文は、段落の数を原文と同じにしないと和訳の検査「形が同じ」に外れるので、1 段落のまま保った（基-2-(1)-ウ）。そのうえで、行末の「\\」で改行を入れ、項目ごとに行が分かれて見えるようにした。",
+   "decision": "認める",
+   "judge_reason": "和訳では構成を原文に合わせるのが前提であり（基-2-(1)-ウ）、原文が1段落である箇所を段落の数を変えずに保ち、行末の「\\」で項目ごとに行を分けて読みやすくしているので、構成の工夫を求めるⅢ-4-アの指摘は当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "通常、攻撃モデルは、シャドウモデルのラベル付きの入力と出力で訓練する。（25 ページ）\\",
+    "rule": "Ⅲ-4-ア",
+    "basis": "文書の性格に応じて構成を工夫する。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-3"
+   },
+   "reason": "2 回目の指摘 2-2 と同じ箇所の指摘で、2-2 の反論はジャッジが認めた。原文の glossary-s.md では、shadow model の続きの文と、side channel から system prompt までの 5 項目が改行のない 1 段落になっている。段落の数を原文と同じにしないと和訳の検査「形が同じ」に外れるので、1 段落のまま保ち（基-2-(1)-ウ）、行末の「\\」で項目ごとに行を分けた。",
+   "decision": "認める",
+   "judge_reason": "和訳の構成は原文に従うもので、原文で 1 段落になっている箇所を段落の数を変えずに保ち、行末の「\\」で項目ごとに行を分けた処置は、基-2-(1)-ウ に沿った妥当なものであり、Ⅲ-4-ア を根拠に構成の変更を求める指摘は当たらない。"
+  }
+ ]
+}

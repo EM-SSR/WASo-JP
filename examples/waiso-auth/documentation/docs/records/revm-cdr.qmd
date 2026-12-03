@@ -1,0 +1,79 @@
+---
+title: charcount のレビューの議事録（詳細設計レビュー）
+type: 記録
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-REVM
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 記録
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: examples/waiso-auth/documentation の 15 個のドキュメントの版 A
+tool: 管理システムのツール waso_review
+tool_version: 2026-11-30 に使用した管理システム
+result: エディターの 4 回の指摘と、強い規則の 1 回の指摘を修正した後、レビュー 357 の状態は確認待ちになった
+---
+
+# 範囲
+
+この議事録は、ドキュメントのレビュー 357 を記録する。ライターは、詳細設計レビューの前に、このレビューを受けた。この議事録は、レビューの議事録の版 A である。詳細設計レビューがこの議事録に求める成熟度は、Baseline である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-REVP`（`../revp.qmd`） | charcount のレビューの計画 | レビューの方法と合格の基準 |
+| `CHARCOUNT-DOCL`（`../docl.qmd`） | charcount のドキュメントの一覧 | レビューした qmd のファイル |
+| `docs/waiso-auth/log/reviews/reviews-353-384/review-357.json` | レビュー 357 の記録 | 回ごとの指摘と判定 |
+
+`docs/waiso-auth/` を先頭に有するパスは、リポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CR | 復帰（Carriage Return）。改行に使用する制御文字の一つである |
+| qmd | Quarto で描画する Markdown のファイルの形式（Quarto Markdown） |
+
+# 対象と参加者
+
+レビュー 357 の対象は、次の 15 個のファイルである。パスは、`examples/waiso-auth/documentation/` からの相対パスである。
+
+- `docs/` の 12 個の qmd。ドキュメントの一覧 `CHARCOUNT-DOCL` の表の 1〜12 行目のファイルである
+- `docs/README.md`
+- `charcount/README.md`
+- `charcount/samples/README.md`
+
+参加者は、次のとおりである。
+
+| 役割 | 参加者 |
+|---|---|
+| ライター | Docs の例-1 |
+| エディター | 管理システムが回ごとに起動した 3 体のエージェント |
+
+# 回ごとの結果
+
+| 回 | 指摘の数 | 主な指摘 | ライターの対応 |
+|---|---:|---|---|
+| 1 | 35 | 禁止の語「読む」、略語の元の用語、手順の段の指示の数、表記の誤り | 全ての指摘を修正した |
+| 2（強い規則） | 3 | 強い規則の指摘。助詞「に」の重なりと、冗長な表現 | 全ての指摘を修正した |
+| 2 | 14 | 括弧の中の句点、重言、係り方の曖昧な表現 | 全ての指摘を修正した |
+| 3 | 11 | 略語 CR の定義、助詞「の」の連続、参照の不足 | 全ての指摘を修正した |
+| 4 | 15 | 助詞「の」の連続、3 個以上の並立、参照の不足 | 全ての指摘を修正した |
+
+ライターは、反論を提出していない。回ごとの指摘の全文は、レビュー 357 の記録にある。
+
+# 結論
+
+4 回目の修正の後、レビュー 357 の状態は確認待ちになった。15 個のファイルに、修正していない指摘はない。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

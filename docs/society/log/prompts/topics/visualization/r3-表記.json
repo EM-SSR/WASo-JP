@@ -1,0 +1,96 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/visualization/調べる問い/状態の可視化",
+      "quote": "JSON（JavaScript Object Notation）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+      "quote": "生成 AI（人工知能）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+      "quote": "OMG（Object Management Group）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+      "quote": "BPMN（Business Process Model and Notation）2.0",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+      "quote": "UML（Unified Modeling Language）2.5.1",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+      "quote": "IEEE（Institute of Electrical and Electronics Engineers）1849",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/状態の可視化",
+      "quote": "XES（eXtensible Event Stream。イベントログの規格）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/コンテクストの表示と編集",
+      "quote": "W3C（World Wide Web Consortium）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/コンテクストの表示と編集",
+      "quote": "PROV-DM（PROV Data Model。誰がどのデータを使い、何を作ったかを記録するデータモデル）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/管理 GUI",
+      "quote": "ANSI/ISA-101.01-2015：プロセス制御で使う監視画面の規格。ANSI（American National Standards Institute）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/管理 GUI",
+      "quote": "ANSI/ISA-101.01-2015：プロセス制御で使う監視画面の規格。ANSI（American National Standards Institute）と ISA（International Society of Automation）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/人間による利用",
+      "quote": "NASA-TLX（米国航空宇宙局（NASA）の Task Load Index。作業負荷を主観で評価する方法）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/監視の分担",
+      "quote": "SAGAT（Situation Awareness Global Assessment Technique。状況認識の測り方）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

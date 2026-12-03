@@ -1,0 +1,135 @@
+{
+ "review": 103,
+ "owner": "和訳-2",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/iso-22081/toc.qmd",
+  "docs/md-ref/WAISO-JP/iso-22081/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/iso-22081/1.qmd",
+  "docs/md-ref/WAISO-JP/iso-22081/3.qmd",
+  "docs/md-ref/WAISO-JP/iso-22081/3.1.qmd",
+  "docs/md-ref/WAISO-JP/iso-22081/3.2.qmd",
+  "docs/md-ref/WAISO-JP/iso-22081/3.3.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "これらの形体は「外殻形体」と呼び",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。主語の「形体は」は「呼ぶ」の主体ではなく、主語と述語が呼応していない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "これらの形体は「外殻形体」と呼び、加工物の物理的な部分のうち、特定の機能を持つ部分、特に隣接する加工物と接触する部分のモデルである。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。呼び名と、形体が何のモデルかという二つの論点を中止法でつないで一文にしている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "加工物の物理的な部分のうち",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の \"the different physical parts\" の different（それぞれ異なる）が訳されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "外殻形体は、例えば次のもので識別する場合がある。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。「外殻形体は」が「識別する」の主語にも読め、外殻形体が識別される側であることが分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 22081 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 22081 目次」だが、見出しは「管理 GUI を起動する手順」「管理 GUI を開く」などで、標題と呼応しない。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 3,
+   "finding": {
+    "quote": "pagetitle: \"ISO 22081 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「ISO 22081 目次」だが、見出しは「管理 GUI を起動する手順」「管理 GUI を開く」などで、標題と呼応しない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "3-1"
+   },
+   "reason": "指摘が挙げた見出し「管理 GUI を起動する手順」「管理 GUI を開く」は、docs/md-ref/WAISO-JP/iso-22081/toc.qmd のどこにもない。本文は ISO 22081 の目次の箇条（まえがき、1 適用範囲、…、参考文献）で、標題「ISO 22081 目次」と呼応している。ISO 8015 の目次への同じ指摘（反論 877）も、同じ理由で認められている。",
+   "decision": "認める",
+   "judge_reason": "指摘が挙げた見出し「管理 GUI を起動する手順」「管理 GUI を開く」は toc.qmd に存在せず、本文は ISO 22081 の目次の箇条（まえがき～参考文献）で標題「ISO 22081 目次」と呼応しているため、Ⅲ-2-オ 違反という指摘は誤りである。"
+  }
+ ]
+}

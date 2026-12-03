@@ -1,0 +1,108 @@
+[
+ {
+  "en": "experimental uncertainty analysis",
+  "ja": "実験の不確かさの解析",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "family of problems",
+  "ja": "問題の系統",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "interpolation/extrapolation",
+  "ja": "内挿や外挿",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "Committee Roster",
+  "ja": "委員会の名簿",
+  "unit": "toc"
+ },
+ {
+  "en": "Section",
+  "ja": "箇条",
+  "unit": "toc"
+ },
+ {
+  "en": "nomenclature",
+  "ja": "記号",
+  "unit": "toc"
+ },
+ {
+  "en": "Sampling (Global) Methods",
+  "ja": "サンプリング（大域）法",
+  "unit": "toc"
+ },
+ {
+  "en": "Monte Carlo approach",
+  "ja": "モンテカルロ法",
+  "unit": "toc"
+ },
+ {
+  "en": "finned-tube assembly、fin-tube assembly",
+  "ja": "フィン付き管の組立品",
+  "unit": "toc"
+ },
+ {
+  "en": "total heat transfer rate",
+  "ja": "全伝熱量",
+  "unit": "toc"
+ },
+ {
+  "en": "contact conductance",
+  "ja": "接触熱コンダクタンス",
+  "unit": "toc"
+ },
+ {
+  "en": "mesh refinement",
+  "ja": "メッシュの細分化",
+  "unit": "toc"
+ },
+ {
+  "en": "probability distribution function",
+  "ja": "確率分布関数",
+  "unit": "toc"
+ },
+ {
+  "en": "backward facing step",
+  "ja": "後ろ向きステップ",
+  "unit": "toc"
+ },
+ {
+  "en": "explosive detonation",
+  "ja": "爆発物の爆ごう",
+  "unit": "toc"
+ },
+ {
+  "en": "Mandatory Appendices",
+  "ja": "附属書（規定）",
+  "unit": "toc"
+ },
+ {
+  "en": "Nonmandatory Appendices",
+  "ja": "附属書（参考）",
+  "unit": "toc"
+ },
+ {
+  "en": "source",
+  "ja": "要因",
+  "unit": "toc",
+  "exception": true,
+  "reason": "誤差の要因（sources of error、error source）を指す。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ },
+ {
+  "en": "interface",
+  "ja": "界面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "フィンと管の境目（Fin/Tube Interface）を指す。用語集の interface（物の境目）の行の「界面」で訳した"
+ },
+ {
+  "en": "V&V",
+  "ja": "V&V",
+  "unit": "toc",
+  "exception": true,
+  "reason": "委員会の名前の V&V 20 Committee に当たった。規格の名前は英字のまま書いた"
+ }
+]

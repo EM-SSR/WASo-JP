@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.17 処理装置"
+---
+
+<!-- id: 3.2.17 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 63 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 297–303 -->
+
+**3.2.17**
+
+**処理装置**
+
+ソフトウェアを実行するように定めた機能。
+
+注記 この用語は、ハードウェアの機能を含む。例えば、処理コア、グラフィックス処理装置（GPU）、ビジョン処理装置（VPU）、テンソル処理装置（TPU）、ニューラル処理装置（NPU）、物理演算処理装置（PPU）、デジタル信号プロセッサー（DSP）、画像信号プロセッサー（ISP）である。この用語は、インタープリター、エミュレーター、仮想マシンなどの、ソフトウェアの処理装置も含む。

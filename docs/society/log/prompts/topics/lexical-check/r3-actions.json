@@ -1,0 +1,86 @@
+[
+ {
+  "unit": "prompts/topics/lexical-check/担当する要件/弱いルール",
+  "rule": "基-2-(1)-ウ",
+  "quote": "弱いルールの校正は、校正者の主な仕事である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "基-2-(2)-ウ",
+  "quote": "強いルールのチェックは、次の三つの検閲の対象の全てに、送る前に掛ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+  "rule": "Ⅰ-2",
+  "quote": "その位置の条件付きエントロピーとの差",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "lexical-check/調べる問い",
+  "rule": "Ⅱ-3-ア",
+  "quote": "局所的な典型性 $\\lvert s(w_t) - H(W_t \\mid w_{<t}) \\rvert$（語の surprisal と、その位置の条件付きエントロピーとの差） ／ 手掛かり：Meister らの局所的な典型性 ／ 既存の調査で扱ったもの：Meister らの局所的な典型性",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "lexical-check/調べる問い",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "制御言語のチェッカー",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅲ-2-エ",
+  "quote": "強いルールのチェックは、次の三つの検閲の対象の全てに、送る前に掛ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅲ-3-キ",
+  "quote": "次の三つの検閲の対象の全てに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+  "rule": "Ⅲ-3-キ",
+  "quote": "文脈の中での語の珍しさ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "その方法で、適合率と再現率はどの程度だったか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+  "rule": "Ⅲ-3-シ",
+  "quote": "範囲の広さと、文脈の飛躍を指摘する割合の関係を調べた研究はあるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/標題",
+  "rule": "Ⅲ-3-シ",
+  "quote": "禁止する語と言い回し、ジャーゴンを検出する方法（調査の指示）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+  "rule": "Ⅲ-3-ア",
+  "quote": "外来語で自然に言える語を不自然に直訳した語（コンピューターのメモリーを「記憶」と書く例）を、自動で見付けた研究はあるか。",
+  "action": "修正",
+  "decision": null
+ }
+]

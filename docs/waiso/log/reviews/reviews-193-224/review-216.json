@@ -1,0 +1,208 @@
+{
+ "review": 216,
+ "owner": "和訳-5",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-24.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-25.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-26.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-27.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-28.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-29.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-30.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-31.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-32.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-33.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-34.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/article-3-35.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/points-24-46/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "個人の生体データを、データベースに蓄えた個人の生体データと比べて",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文の biometric data of that individual の that（身元を確定する当の自然人を指す語）が訳されておらず、比べる元のデータが誰のデータかが読み取れない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "その目的には、特に、未学習又は過学習を防ぐことがある。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「ことがある」は、目的の一つを挙げる意味と、時々起こるという意味の両方に読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "固定の分割又は可変の分割による、別個のデータセット又は訓練データセットの一部をいう。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「固定の分割又は可変の分割による」が「別個のデータセット」に係るのか、「訓練データセットの一部」だけに係るのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "個人の生体データを、データベースに蓄えた個人の生体データと比べて、自然人の身元を確定することである。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の biometric data of that individual は、身元を確定する対象の自然人のデータを指す。訳文の「個人の生体データ」では、この指示が抜けている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "身体的、生理的、行動的又は心理的な人の特徴の自動の認識",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"Regulation (EU) 2024/1689 第 3 条 (24) CE マーキング\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は CE マーキングの定義だが、ファイルの中の見出しは「2 回目のレビューの結果の報告」「新しい方法の提案」で、標題と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "個人の生体データを、データベースに蓄えた個人の生体データと比べて",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。原文の biometric data of that individual の that（その自然人の）が訳されておらず、識別する対象の個人と、データベースの個人の区別が付かない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "分割には、固定の分割と可変の分割がある。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（原文の either as a fixed or variable split は、検証データセットが固定か可変の分割として作られることを述べる。訳文は分割一般の事実を述べる文に変わり、前の文の検証データセットとの関係が読み取れない。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "検証データセットは、固定の分割か可変の分割として作る。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。原文は either as a fixed or variable split で分け方を述べるだけで、「作る」という動作は原文にない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「テストデータ」とは、AI システムの上市又は使用開始の前に、そのシステムの期待されるパフォーマンスを確認するために、AI システムを独立して評価するのに使うデータをいう。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "システムが出力を生成するもとになるものをいう",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「基」は常用漢字表に訓「もと」があり、仮名で書く例外にも当たらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "pagetitle: \"Regulation (EU) 2024/1689 第 3 条 (24) CE マーキング\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は CE マーキングの定義だが、ファイルの中の見出しは「2 回目のレビューの結果の報告」「新しい方法の提案」で、標題と呼応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-6"
+   },
+   "reason": "article-3-24.qmd には、「2 回目のレビューの結果の報告」「新しい方法の提案」の見出しはない。このファイルは、pagetitle の YAML のヘッダー、ユニットの ID を書いた HTML コメント、第 3 条 (24) の定義の 1 個の箇条だけでできている。見出しを持たないので、標題と見出しが呼応しない箇所はない。標題「第 3 条 (24) CE マーキング」は、ファイルの内容である CE マーキングの定義と一致している。",
+   "decision": "認める",
+   "judge_reason": "article-3-24.qmd には指摘が挙げる「2 回目のレビューの結果の報告」「新しい方法の提案」の見出しはなく、ファイルは見出しを持たない定義 1 項だけなので Ⅲ-2-オ の標題と見出しの不呼応は生じず、標題「第 3 条 (24) CE マーキング」は内容と一致している。"
+  }
+ ]
+}

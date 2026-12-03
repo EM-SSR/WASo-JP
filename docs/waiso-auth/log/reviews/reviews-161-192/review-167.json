@@ -1,0 +1,508 @@
+{
+ "review": 167,
+ "owner": "計画-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/profiles/bootstrap.md",
+  "docs/waiso-auth/profiles/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "レビューの略語（SRR、PDR、CDR）は、[generalization.md](generalization.md) の略語の表にある。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ライターは、無料の原文と、OBP の試し読みのページ（決定 36）を保存する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "特に専門的な知識を持たない人に向けて書く文書においては、略語だけを用いることのないようにする。文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示す。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "p3[\"3 Auth、SW、Design のコード（済み）\"] --> p4[\"4 NW のコード\"]",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "判定者 LH（決定 41）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "5 個の言語のアダプターが、言語ごとの小さなプロジェクトで、共通の形式の出力を返す",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7、水準は知識。要求の文は、範囲の決まらない語で、値や条件を表さない。合否の条件の「小さな」は範囲が決まらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "・Software：小さな Python のパッケージ。",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7、水準は知識。要求の文は、範囲の決まらない語で、値や条件を表さない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "・Neuralware：小さな分類のモデル（ONNX）と、モデルを動かす Python のソース。",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7、水準は知識。要求の文は、範囲の決まらない語で、値や条件を表さない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Software のツールとして、cargo-llvm-cov、llvm-tools-preview、WSL の Kani、hlint、LiquidHaskell、z3（D:\\Programs\\z3）を入れた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Design のツールとして、uv の環境（colour-science、pyebur128、Pillow、Playwright）、axe-core 4.14.1、Chromium を入れた",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "9 個のフェーズの、作るものと書き手、置くディレクトリー、合否の条件を書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "test_design.py は 10 件が通った",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。（合否の条件の列に、条件でなく作業の結果の報告が入っている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "waiso_for_neuralware。neuralware/ の artifact-checks.md と metrics.md の 14 個の検査と、$\\Pi_{\\text{NW}}$ の登録である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "HARNESSES の列が tree.md「読み込みの順序」の 8 個の列に一致し、部分の間で $\\mathrm{TOOLS}$ が互いに素である",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "tree.md「読み込みの順序」の 8 個の列に一致し",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。（HARNESSES の 1 個の列が「8 個の列」に一致するとも、8 個の要素から成る列に一致するとも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "threshold が artifact の規則が、review.md の $Q^{\\varnothing}$ の式を満たす。LH の規則が $r(q) \\ne S$ を満たす",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。（一つの箇条に、別々の規則の集合についての二つの条件がある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての $q$ が $(s, c, \\ell, \\eta, d)$ と、$\\mathrm{maj}(q)$ と $n_q$ の理由を持つ",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「理由」が $n_q$ だけに係るのか、$\\mathrm{maj}(q)$ にも係るのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "群が design、software、neuralware の行の規格の集合が、3 個の formalization.md の「規格」の表の集合に一致する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 3 個のプロファイルを作る順序の計画（ブートストラップ）",
+     "rule": "WD-14",
+     "basis": "WD-14（ISO/IEC/IEEE 15289 7.3、知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。この計画には、書き手（責任）の節はあるが、日程、資源、リスクの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/profiles/bootstrap.md",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。対象のファイルは docs/waiso-auth/profiles/ にあり、深さが 3 階層である。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LH：規則の表の判定者の列の値。人間とエディターの両方が評定する規則に書く（決定 41）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LH：規則の表の判定者の列の値。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が4回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個の分野の全ての規則の $\\sigma_q$ が、承認か廃止である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が3回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・Auth：依存の木の 3 個のプロファイル（society/plugins.py、waiso_auth の artifact.depends と lineage）、判定者 LH（決定 41）、成果物が書くしきい値（決定 42、waiso_auth/thresholds.py）、指摘の行の区分 $z$",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。4 個の項目が括弧書きと共に1行に並んでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・人間の承認：フェーズ 1 の $T$ と $V$ の版、フェーズ 5 の規則、フェーズ 7 のスキルの登録、フェーズ 8 の重要度の分類と LH の評定",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。4 個の項目が1行に並んでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーには、3 個のプロファイルの一般化、ユーザーへの質問、作る順序の計画を置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間が戻る先の活動 $p$ を選び",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「人間が」が「戻る」に係り、人間が戻るとも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| [docs/waiso/rules/README.md](../../waiso/rules/README.md) | 規則の表の形 |",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7、知識：各ドキュメントは参照するドキュメントの節を持つ。本文が参照する ../bootstrap.md、../requirements.md、../decisions.md、tools/segment/README.md、../formalization/gui.md、translation/standard/review.md が、参照するドキュメントの表に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/profiles/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/profiles は 3 階層で、基準より深い。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "プロファイルは、waiso-for-design、waiso-for-software、waiso-for-neuralware である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "原文、訳文、規則の表、例は、ライターが書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "美しさ、分かりやすさ、色の調和の規則は LH である（決定 41）",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "メインエージェントとサブエージェントは、前のフェーズの成果物で次のフェーズを確認しながら進める。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "OBP のページか無料の原文を入手できない規格がある。IEC の 4 本では、配信元のサーバーが 403 を返した。そのときは、販売ページの概要を訳す",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠の節の一覧の全ての節が、どれかのユニットに入る",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NW の分野の Python のソースを審査すると",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design/formalization.md の $z_q$ の式の 4 個の場合が、画面から入れた評定で再現する",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの 4 個の言語は、フェーズ 3 で測った",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 48 は、この計画を書いた時点で decisions.md に足している最中である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "9 個のフェーズからなる",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1(3)ウ：成る→なる（「１万円になる」。 ただし、「歩が金に成る」「本表と付表から成る」などは漢字で書く。）構成を表す「から成る」は漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "群は、standards.tsv の group の列の値である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "やり直しの後の通ったレビューの集合が",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ライターは、次のものを書く。\n\n- 原文の写し\n- 訳文\n- 規則の表\n- 例",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（フェーズ 1 と 7 では、ライターが切り分けのスクリプト、根拠の節の一覧、用語集 T、対応表 V、SKILL.md の下書きも書くので、この一覧と合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかの 4 個の言語のアダプターは、メインエージェントがフェーズ 3 で測った",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（この例で Python 以外の言語を扱わないことを、読み手が推し量らないと分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロファイルは、waiso-for-design、waiso-for-software、waiso-for-neuralware である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "スキル waiso-for-design、waiso-for-software、waiso-for-neuralware の SKILL.md を書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 33〜47 に合わせて、参照するドキュメントと generalization.md の節の名前を直した",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「参照するドキュメント」を直したのか、その「節の名前」を直したのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- 3 個の分野の規則で、LLM と人の判定の一致 $a(L, H) \\ge a(H, H)$ を測ったものはない（generalization.md「判定者の分け方」）。そのため、規則の判定者は P、H、LH のどれかになり、人間の評定の数が増える見込みである（仮説）\n## 和訳（フェーズ 0〜2）",
+     "rule": "Ⅲ-2-カ",
+     "basis": "見出しを目立たせるよう工夫する。リストの直後に空行を置かずに見出しを続けており、見出しの前後に空行を求める markdown の lint の検査（MD022）にも当たる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "しきい値を持つ 10 個の検査で、$z_q$ が review.md「しきい値と記録による判定」の 4 値を、それぞれの条件の例で返す",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。参照するドキュメントには formalization/review.md と translation/standard/review.md の 2 個の review.md があり、フェーズ 2 では後者にリンクしているが、ここ（とフェーズ 5 の「review.md「規則の表のパラメーターの列」」）ではリンクがなく、どちらの review.md を指すかが読み手に分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/md-ref/WAISO-JP/{群}/{規格}/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。計画が訳文を置くとするディレクトリーは docs の下に 4 階層あり、基準の 2 階層を大きく超える。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 3 個のプロファイルを作る順序の計画（ブートストラップ）",
+    "rule": "WD-14",
+    "basis": "WD-14（ISO/IEC/IEEE 15289 7.3、知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。この計画には、書き手（責任）の節はあるが、日程、資源、リスクの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-18"
+   },
+   "reason": "このファイルは、メインエージェントの指示で、既にある docs/waiso-auth/bootstrap.md と同じ形（フェーズ、作るものと書き手、置くディレクトリー、合否の条件）で書く作業の順序の計画である。15289 の計画の情報項目として認証官に出す成果物ではない。また、根拠の WD-14 は水準が知識で、所見は懸念事項にとどまる。日程と資源の節を足すと、決まっていない日付と量を書くことになり、ユーザーの決定にない内容を足すことになる。",
+   "decision": "却下",
+   "judge_reason": "対象のファイルは題名で「計画」と名乗り、README.md でも「作る順序の計画」と書かれているので WD-14 の対象であり、日程、資源、リスクの節がないことは本文から確かめられ、指摘は既に Minor の重大度で水準の知識に見合っており、決まっていない日程などは未定と書けば足りるので、反論の理由では指摘を退けられない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/waiso-auth/profiles/bootstrap.md",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。対象のファイルは docs/waiso-auth/profiles/ にあり、深さが 3 階層である。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-19"
+   },
+   "reason": "置き場所の docs/waiso-auth/profiles/ は、メインエージェントの指示が指定したディレクトリーである。このディレクトリーには、既に generalization.md と questions.md があり、ほかのファイルからリンクされている。同じ主題（3 個のプロファイル）の計画を同じディレクトリーに置くと、主題ごとにファイルを分ける構造の要件に合う。移すと既にあるリンクが切れる。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とする規則であり、docs/waiso-auth/profiles/README.md から、このディレクトリーが bootstrap.md より前（2026-11-24）に作られ、同じ主題の generalization.md と questions.md を持つことが確かめられるため、同じ主題の計画をそこに置くのは正当であり、bootstrap.md だけを移すとまとまりが崩れる。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "docs/waiso-auth/profiles/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/profiles は 3 階層で、基準より深い。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-9"
+   },
+   "reason": "1 回目の指摘 1-19（同じ G-3、同じディレクトリー）への反論 2061 は、ジャッジが認めた。docs/waiso-auth/profiles/ は 2026-11-24 に作られ、同じ主題の generalization.md と questions.md を既に持つ。G-3 は 2 階層を基準とする規則で、同じ主題の計画をここに置くとまとまりが保たれる。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とする規則で、対象の README.md の変更の履歴と「ファイル」の表から、docs/waiso-auth/profiles/ は 2026-11-24 に作られ、同じ主題の generalization.md と questions.md を既に持つことが確かめられるため、同じ主題の計画をここに置くという反論の根拠は対象のファイルにある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/{群}/{規格}/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。計画が訳文を置くとするディレクトリーは docs の下に 4 階層あり、基準の 2 階層を大きく超える。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-11"
+   },
+   "reason": "docs/md-ref/WAISO-JP/{群}/{規格}/ は、この計画が新しく決めた置き場所ではない。docs/waiso/translation.md「訳文と用語集のディレクトリー構成」が定めた既にある構成で、document、pcb、drawing、gps などの群が既にこの形で置かれている。計画は、その手順に従って 3 個の群を足すだけである。G-3 は 2 階層を基準とする規則で、既にある訳文と同じ構成にそろえると、群ごとのまとまりが保たれる。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは和訳の手順として docs/waiso/translation.md とその節「訳文と用語集のディレクトリー構成」を参照しており、docs/md-ref/WAISO-JP/{群}/{規格}/ は計画が新しく決めた深さではなく、参照先にある既存の構成に群を足すものなので、2 階層を「基準」とする G-3 の違反として計画に求めるのは当たらない。"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "en": "help",
+  "ja": "役立つ、助ける",
+  "unit": "*",
+  "reason": "How it Helps と動詞の help は、用語集の注記どおり「どう役立つか」「役立つ」と訳した。機能としての help は出てこない。"
+ },
+ {
+  "en": "action",
+  "ja": "行動",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+  "reason": "take action は画面の操作ではなく、誰が行動すべきかという一般の意味なので「行動」と訳した。"
+ },
+ {
+  "en": "form",
+  "ja": "形",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice",
+  "reason": "the simplest form of verbs は動詞の形で、入力欄のフォームではない（用語集の注記）。"
+ },
+ {
+  "en": "control",
+  "ja": "制御",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "reason": "制御の意味の control なので、用語集の注記どおり「制御」と訳した。"
+ },
+ {
+  "en": "symbol",
+  "ja": "記号",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "reason": "numbers, and symbols、unfamiliar symbols は文字や数字と並ぶ字形の記号（MathML の例を伴う）で、概念を絵で表すシンボルではないので「記号」と訳した。"
+ },
+ {
+  "en": "symbol",
+  "ja": "記号",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+  "reason": "用語集の注記どおり、このパターンの symbols は「記号」と訳した。"
+ },
+ {
+  "en": "process",
+  "ja": "処理",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background",
+  "reason": "動詞の process（語やテキストを処理する）で、一連のステップの意味のプロセスではない。"
+ },
+ {
+  "en": "clearly",
+  "ja": "分かりやすく",
+  "unit": "design-guide/objective-3/separate-each-instruction",
+  "reason": "用語集の注記どおり副詞の clearly を「分かりやすく」と訳した。活用形のため、terms.py の文字列「分かりやすい」に当たらない。"
+ }
+]

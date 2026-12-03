@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>WASo 管理</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="summary" class="bar" aria-label="全体の状態"></header>
+  <nav id="tabs" class="tabs" aria-label="ビュー"></nav>
+
+  <main>
+    <section id="view-agents" class="view" data-view="agents" aria-label="エージェント">
+      <div id="flow" class="flow"></div>
+      <aside class="inspector">
+        <div id="agent-head"></div>
+        <div id="context-panel"></div>
+        <details class="agent-list">
+          <summary>エージェントの一覧</summary>
+          <nav id="agent-tree" class="tree" aria-label="エージェントの木"></nav>
+        </details>
+      </aside>
+    </section>
+
+    <section id="view-messages" class="view" data-view="messages" aria-label="メッセージ" hidden>
+      <div id="messages"></div>
+    </section>
+
+    <section id="view-work" class="view columns" data-view="work" aria-label="タスクと指示" hidden>
+      <div>
+        <h2 class="section-title">タスク</h2>
+        <div id="tasks"></div>
+        <h2 class="section-title">確認待ちのレビュー</h2>
+        <div id="reviews"></div>
+      </div>
+      <div>
+        <h2 class="section-title">メインエージェントへの指示</h2>
+        <div id="instructions"></div>
+      </div>
+    </section>
+
+    <section id="view-machines" class="view" data-view="machines" aria-label="状態機械" hidden>
+      <div id="machines"></div>
+    </section>
+
+    <section id="view-history" class="view" data-view="history" aria-label="遷移の履歴" hidden>
+      <div id="history"></div>
+    </section>
+
+    <section id="view-trial" class="view" data-view="trial" aria-label="試験" hidden>
+      <div id="trial"></div>
+    </section>
+
+    <section id="view-stats" class="view" data-view="stats" aria-label="統計" hidden>
+      <div id="stats"></div>
+    </section>
+  </main>
+
+  <dialog id="text-dialog" aria-labelledby="text-dialog-title">
+    <div class="dialog-head">
+      <h2 id="text-dialog-title"></h2>
+      <button type="button" class="button" data-close>閉じる</button>
+    </div>
+    <p class="hint" data-note></p>
+    <pre class="text-body" data-body></pre>
+  </dialog>
+
+  <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="figure-dialog-title">
+    <div class="dialog-head">
+      <h2 id="figure-dialog-title"></h2>
+      <button type="button" class="button" data-close>閉じる</button>
+    </div>
+    <div data-figure></div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

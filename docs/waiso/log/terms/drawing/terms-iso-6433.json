@@ -1,0 +1,49 @@
+[
+ {
+  "en": "Identifiers",
+  "ja": "識別子",
+  "unit": "toc"
+ },
+ {
+  "en": "Appearance",
+  "ja": "外観",
+  "unit": "toc"
+ },
+ {
+  "en": "Identical parts",
+  "ja": "同じ部品",
+  "unit": "toc"
+ },
+ {
+  "en": "Positioning",
+  "ja": "配置",
+  "unit": "toc"
+ },
+ {
+  "en": "Related parts",
+  "ja": "関係する部品",
+  "unit": "toc"
+ },
+ {
+  "en": "Numbering sequence",
+  "ja": "番号の順序",
+  "unit": "toc"
+ },
+ {
+  "en": "assembly representations",
+  "ja": "アセンブリーを表すもの",
+  "unit": "1"
+ },
+ {
+  "en": "constituent parts",
+  "ja": "構成部品",
+  "unit": "1"
+ },
+ {
+  "en": "drawing",
+  "ja": "組立図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の assembly drawings の一部に当たった。製図の語の「組立図」で訳した"
+ }
+]

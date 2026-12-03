@@ -1,0 +1,65 @@
+---
+title: charcount の取扱説明書の評価の報告
+type: 報告
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-DEVR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 報告
+document_status: Preliminary
+maturity: Preliminary
+---
+
+# 範囲
+
+この報告は、取扱説明書 `CHARCOUNT-USRD` の版 A を、読み手が使用できるかの観点で評価した結果を記載する。この報告は、ドキュメントの評価の報告の版 A である。詳細設計レビューがこの報告に求める成熟度は、Preliminary である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-USRD`（`usrd.qmd`） | charcount の取扱説明書 | 評価の対象 |
+| `CHARCOUNT-VERR`（`verr.qmd`） | charcount の検証の報告 | 例の出力を比較した試験の結果 |
+| `CHARCOUNT-REVM`（`records/revm-cdr.qmd`） | charcount のレビューの議事録 | ドキュメントのレビューの結果 |
+| `ISO/IEC/IEEE 26513` | ユーザー向けの情報の試験とレビューの規格 | 評価の観点 |
+| `docs/waiso/rules/docs/sentences.md` | Docs の規則の表（語と文と言語） | 規則 `WI-38` |
+
+`docs/waiso/` を先頭に有するパスは、リポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| R | 要求の識別子の接頭辞 |
+
+# 対象
+
+評価の対象は、取扱説明書 `CHARCOUNT-USRD` の版 A である。評価の観点は、`ISO/IEC/IEEE 26513` の試験とレビューに従い、次の 3 個にした。
+
+1. 読み手が、説明書の例を実行して同じ出力を得られるか
+2. 読み手が、誤りのときに終了の状態から原因を特定できるか
+3. 説明書の文が、書き方の方針を満たすか
+
+# 結果
+
+| 観点 | 方法 | 結果 |
+|---|---|---|
+| 1 | 説明書の例のコマンドを、試験で実行した | 2 個の例の出力が一致した（`CHARCOUNT-VERR` の R-6） |
+| 2 | 説明書の表を、`charcount` の 3 個の終了の状態と比較した | 3 個の終了の状態の全てに、条件と出力の記載がある |
+| 3 | テスト `waiso_check` と、ドキュメントのレビュー `waso_review` を行った | 差戻しの所見はない。和文の読みやすさは、記録がないので評価していない |
+
+規則 `WI-38` は、和文の読みやすさを、jReadability の記録から計算した値で判定する。jReadability は、日本語の文章の読みやすさを測定する Web のツールである。この評価では、jReadability の記録を作成していない。
+
+# 結論
+
+取扱説明書の版 A は、観点 1〜3 を満たす。和文の読みやすさの評価には、jReadability の記録が必要である。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

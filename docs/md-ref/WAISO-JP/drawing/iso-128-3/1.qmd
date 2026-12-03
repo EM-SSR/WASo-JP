@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 128-3 1 適用範囲"
+---
+
+<!-- id: 1 | standard: ISO 128-3 | kind: scope | words: 79 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-3-views-sections-preview.md 行 127–131 -->
+
+### 1 適用範囲
+
+この規格は、ISO 5456-2 が規定する正投影法に従って、投影図、断面及び断面図を表記するための一般的な原則を規定する。この原則は、各種の製図（例えば、機械、電気、建築、土木）に適用する。造船の製図の投影図と断面は、ISO 128-15 で扱う。3D モデルの投影図と断面は、ISO 16792 で扱う。
+
+この規格では、ISO 6428 によるマイクロコピーを含めて、複写の要件にも配慮した。

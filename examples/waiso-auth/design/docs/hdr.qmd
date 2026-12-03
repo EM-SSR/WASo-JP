@@ -1,0 +1,87 @@
+---
+title: 通知を設定する画面の各ドキュメントのヘッダーの記録
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-HDR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントには、スマートフォンのアプリで通知を設定する画面（以下、画面）の各ドキュメントが持つ、ヘッダーの値を記録する。このドキュメントは、成果物 HDR である。このドキュメントは、詳細設計レビュー（CDR）に Baseline の成熟度で出す。ドキュメントの一覧（成果物 DOCL）は、docs/docl.qmd にある。
+
+このドキュメントは、版 A である。HDR は記録の型の成果物なので、作った後に内容を変えない（規則 WD-17）。記録を直すときは、版 A を変えずに、改訂の記号を進めた新しい版を、別のファイルとして作る。
+
+このドキュメントに書いたパスは、examples/waiso-auth/design/ からの相対パスである。ただし、docs/waiso で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-DOCL | 通知を設定する画面のドキュメントの一覧 | 対象のドキュメント |
+| docs/waiso/rules/document-items.md | document の規則（項目） | 規則 WD-5〜WD-7、WD-16、WD-17 |
+| ISO 7200:2004 | Technical product documentation — Data fields in title blocks and document headers | ヘッダーのデータフィールド |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| YAML | qmd のヘッダーに使うデータの形式（YAML Ain't Markup Language） |
+| qmd | Quarto が読む Markdown のファイルの形式（Quarto Markdown） |
+| HDR | 成果物の記号。各ドキュメントのヘッダー（headers） |
+| DOCL | 成果物の記号。ドキュメントの一覧（document list） |
+
+# 記録した日と使った道具
+
+この版を記録した日は、2026-11-25 である。ライターは、各 qmd の YAML のヘッダーを Python のスクリプトで読み、値をそのまま書き写した。使った道具は、次のとおりである。
+
+| 道具 | 版 |
+|---|---|
+| Python | 3.10.11 |
+| PyYAML | 6.0.2 |
+
+# ヘッダー
+
+各 qmd の YAML のヘッダーは、ISO 7200 のデータフィールドを持つ（規則 WD-5〜WD-7）。全ての qmd に共通の値は、次のとおりである。
+
+| データフィールド | YAML の欄 | 値 |
+|---|---|---|
+| 法的所有者 | legal_owner | WASo-JP |
+| 発行日 | date_of_issue | 2026-11-25 |
+| 言語コード | language_code | ja |
+| 責任部署 | responsible_department | WAISO ケーススタディー |
+| 作成者 | creator | 例-1 |
+| ドキュメントの状態 | document_status | レビュー中 |
+
+qmd ごとに違う値は、次のとおりである。対象の成果物は、この表の 11 個の qmd である。
+
+| identification_number | title | revision_index | document_type | maturity | ファイル |
+|---|---|---|---|---|---|
+| NTF-SET-CTX | 通知を設定する画面の利用の状況の記述 | A | Technical specification | Updated | docs/ctx.qmd |
+| NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | A | Requirement specification | Updated | docs/urq.qmd |
+| NTF-SET-SDP | 通知を設定する画面の開発の計画 | A | Plan | Updated | docs/sdp.qmd |
+| NTF-SET-REVP | 通知を設定する画面のレビューの計画 | A | Plan | Updated | docs/revp.qmd |
+| NTF-SET-VERP | 通知を設定する画面の検証の計画 | A | Plan | Updated | docs/verp.qmd |
+| NTF-SET-VERR | 通知を設定する画面の検証の報告 | A | Report | Preliminary | docs/verr.qmd |
+| NTF-SET-DOCL | 通知を設定する画面のドキュメントの一覧 | A | Document list | Baseline | docs/docl.qmd |
+| NTF-SET-HDR | 通知を設定する画面の各ドキュメントのヘッダーの記録 | A | Document list | Baseline | docs/hdr.qmd |
+| NTF-SET-USRD | 通知を設定する画面のデザインの取扱説明書 | A | Technical specification | Preliminary | docs/usrd.qmd |
+| NTF-SET-CHK | 通知を設定する画面の検査の結果の記録（CDR） | A | Test report | Baseline | chk-cdr.qmd |
+| NTF-SET-EVR | 通知を設定する画面の評価の報告書 | A | Report | Preliminary | evr.qmd |
+
+Design の検査は、欄 type の値から、成果物の型を決める。各 qmd の欄 type は、「ドキュメント」を含む。そのため、各 qmd には、document の規則も当たる。
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

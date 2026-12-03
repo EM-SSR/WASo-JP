@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 5457 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 5457 | kind: foreword-changes | words: 26 | source: docs/sources/standards/mechanical/drawing/iso-1999-5457-drawing-sheets-preview.md 行 33–35 -->
+
+この第 2 版は、第 1 版（ISO 5457:1980）を技術的に改訂したもので、第 1 版を取り消して置き換える。
+
+この規格の附属書 A は、参考の情報である。

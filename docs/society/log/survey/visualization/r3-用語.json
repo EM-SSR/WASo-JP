@@ -1,0 +1,75 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "密度 6 で 50 ノード以上、密度 2 で 100 ノード超になると",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "支援エージェントの透明性を3段階で比べた",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "XES のトレースは、一つのケースのイベントをまとめる。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "20 頂点を超えると",
+      "rule": "Ⅱ-2-ア",
+      "basis": "また、専門家同士で使っている用語で、その用語でなくても意味が表せるものは、一般的な言葉に言い換えることが求められる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "ログから作る遷移の一覧は、観測した後続関係の範囲に収まる。",
+      "rule": "Ⅱ-4-ア",
+      "basis": "専門用語は、その定義や意味を丁寧に説明することが不可欠である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "AgentOps（Dong ら 2024）は 17 個のツールを調べ、全てがトレースの機能を持つと報告した。",
+      "rule": "Ⅱ-5-ア-(ア)",
+      "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "Langfuse は同じトレースを、手順の名前ごとのグラフ（ループは閉路）と、呼出しごとの DAG の二通りに描く。",
+      "rule": "Ⅱ-5-ア-(ア)",
+      "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "1 問の平均時間は、ツリーマップと Windows Explorer が同じ水準だった。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "LLM の精度はグラフの書き方で大きく変わり",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "状態の図をいつも更新するとき",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」「しばしば」「しばらく」などの時期に関わる言葉は、意味が曖昧になりがちである。",
+      "severity": "Minor"
+    }
+  ]
+}

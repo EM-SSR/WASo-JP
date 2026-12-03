@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7573 3.5 参照指定"
+---
+
+<!-- id: 3.5 | standard: ISO 7573 | kind: terms | words: 32 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 97–103 -->
+
+### 3.5
+
+**参照指定**
+
+特定のオブジェクトの、そのオブジェクトを構成要素とするシステムに対する識別子で、そのシステムの一つ以上のアスペクトに基づくもの。
+
+（出典：IEC 61346-1）

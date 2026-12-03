@@ -1,0 +1,404 @@
+{
+ "review": 153,
+ "owner": "用語集-3",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/glossary.md",
+  "docs/md-ref/WAISO-JP/glossary/pcb.md",
+  "docs/md-ref/WAISO-JP/glossary/documents.md",
+  "docs/md-ref/WAISO-JP/glossary/gps.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ASME の V&V の規格 5 本",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "STEP のエンティティーの名前は英字のまま書く",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IEC の 4 本については、無料プレビューの PDF を取得できず、用語と定義の原文がない。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "interface を「界面」と訳した箇所は、検査「訳語がそろう」で interface（インターフェース）の外れとして出るので、organization と同じく terms/ のログに例外として書く。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルには、次の 4 点を書いた。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。冒頭で示した 4 点にない「訳文のレビューの手順」の節がファイルに入っていて、冒頭の案内と見出しが対応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 対象の語",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。「対象の語」の節にはバージョン 1 とバージョン 2 の小見出ししかなく、バージョン 3 で足した機械の規格の語（417 行）とバージョン 4 で足した語の対象が見出しから分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### バージョン 4 の変更点",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。「バージョン」の節の小見出しは、バージョン 4、バージョン 2 の決めた値、バージョン 2 の追記、バージョン 2 の変更点の順で、新しい順とも古い順ともそろわず、バージョン 3 の小見出しがない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "適用範囲や引用規格のように、規格の章立てと決まった文に出る語である。",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。「規格の構成の語」の節に、規格ではない CAx-IF の推奨手順と FDA のガイダンスの this document の行があり、見出しと節の中身が対応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ドキュメントと線図の語（ISO 29845、ISO 7200、IEC の線図の規格、IPC-2611、IPC-2612）と、規格の構成の語",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。documents.md にはバージョン 4 で CAx-IF の推奨手順と FDA のガイダンスの行を足したが、ファイルの一覧の中身の説明に出てこない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "次の 2 本では、用語の行はほとんど読めなかった。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」「しばしば」「しばらく」などの時期に関わる言葉は、意味が曖昧になりがちである。数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS B 0419:1991 は ISO 2768-2:1989 の IDT である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "同じ日に決めた注記の中の may の文末の形は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAx-IF の推奨手順と FDA のガイダンスの this document の行も入れた",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。FDA の元の用語が、このファイルにも用語集のほかのファイルにも示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAx-IF の推奨手順と FDA のガイダンスの this document の行も入れた",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。CAx-IF は documents.md で何を出す組織かを説明しているが、元の用語は示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JSA Webdesk のサーバーは応答を返さなかった",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。JSA の元の用語が示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規格の構成の語には、CAx-IF の推奨手順と FDA のガイダンスの this document の行も入れた",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "バージョン 3 では、機械（CAD、CAE）の規格の語の表 6 本（417 行）を足した。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "強調したい言葉であってもむやみに繰り返さない。（同じ中身を、冒頭の段落、「バージョン 3 で足した語」の節、バージョンの表、「バージョン 3 の変更点」の節で 4 回書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "部品の向き（IPC の orientation）は、pcb.md の行のとおり「向き」と訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（pcb.md には orientation の行がなく、「向き」を含む行は zero component orientations だけなので、参照先が誤っている）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "2 番目の用語は、「データムを設定するための当てはめ形体」と訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（glossary.md の列の意味は「「、」で並べた語は、同じ訳語で訳す」とし、この行の訳語は「当てはめ形体」の一つなので、注記と食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "メインエージェントは、2026-11-21 に、略語の 4 語の元の用語をバージョン 2 に足すと決めた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（直後の表とバージョンの表では、足した行は 3 行で、TH は既存の行の注記を直しただけなので、4 語の元の用語を足したことにはならない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC の 4 本は、無料のプレビューの PDF を取得できなかった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（「IEC の 4 本は」に「取得できなかった」が掛かり、取得しようとした主体が分からない。また、この節では「IEC の 4 本」がどの規格かを先に示していない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ただし、15288 の 3.32 は、参照に product と work product の両方が使われているので、work product を仮に「許容」にした。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。（「15288 の 3.32 は」で始めた文が、書き手が主体の「「許容」にした」で終わる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "general の訳語「普通」は、JIS B 0405 と JIS B 0419 の題名の『普通公差』（general tolerances）に合わせた。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（訳語「普通」が「合わせた」の主体になっている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS C 0452-1 の対応国際規格は IEC 61346-1:1996 で、IEC 81346-1:2022 の定義とは照らしていない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。（前半は「対応国際規格は」が主語で、後半の「照らしていない」は書き手が主体になる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、pcb.md と assembly.md の定義を読んでいない語は 119 行ある。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "係り受けの関係がある語は、近くに置くと関係が分かりやすい。（「そのため」の理由に当たる JIS のプレビューの内容は、定義を読んでいない語の数の理由ではなく、次の文の「根拠を「新規」にした」の理由である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAx-IF（CAx Implementor Forum）の推奨手順と、米国食品医薬品局（FDA。Food and Drug Administration）のガイダンスの決まった文に出る this document の行も、この節に入れた。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "50～60字ほどになってきたら読みにくくなっていないか意識するとよい。（括弧を含めて 100 字を超え、「決まった文に出る」が推奨手順にも掛かるのかが読み取りにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルの冒頭のファイルの一覧にある",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "STEP（製品データの交換の規格 ISO 10303）のエンティティーの名前は、英字のまま書く",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 1101:2017 は、幾何仕様を指示する枠を、目次 8.2 でこの用語で呼ぶ。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。（「目次 8.2 で」「この用語で」と「で」が続く）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/md-ref/WAISO-JP/glossary/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 規格の構成の語",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。この節は規格でない CAx-IF の推奨手順と FDA のガイダンスの this document の行も含み、見出しが中身と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [glossary/gps.md](glossary/gps.md) | 幾何公差とデータムの語（ISO 8015、1101、5459、22081） | 74 |",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。一覧の中身の説明が、gps.md の標題「GPS の基本原則、幾何公差、データム、普通仕様の用語」と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 英語 | 訳語 | 種類 | 箇条 | 根拠 | 水準 | 注記 |",
+     "rule": "基-1-(1)-エ",
+     "basis": "一つの文書の中で、同じ用語に幾つもの表記が混在することのないようにする。glossary.md の「列の意味」は「概念の番号」の列を定めるが、gps.md は同じ列を「箇条」と呼ぶ。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 114,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「層間剝離」は、積層板の層の間が離れる不具合を指す、プリント配線板の分野の語である。glossary.md の「バージョン 2 で選んだ訳語の理由」の節は、delamination の訳語の候補として JIS C 5603 の本文で確かめる語を、この語で挙げている。候補の語そのものを示す文なので、ほかの語に替えると、JIS で確かめる対象が分からなくなる。読み手はプリント配線板の技術者である。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の「バージョン 2 で選んだ訳語の理由」の節は、「層間剝離」を JIS C 5603 の本文で確かめる訳語の候補として語そのものを挙げ、同じ文で「積層板の層の間が離れる意味」と意味も書いているので、ほかの語に替えると確かめる対象が失われるという反論は対象のファイルで裏付けられる。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 114,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary.md",
+    "censor": "S",
+    "fid": "S1-2"
+   },
+   "reason": "「層間剝離」は、積層板の層の間が離れる不具合を指す、プリント配線板の分野の語である。glossary.md の「バージョン 2 で選んだ訳語の理由」の節は、JIS の訳語が「層間剝離」であれば訳語を変えると書く。JIS で確かめる候補の語そのものを示す文なので、ほかの語に替えると、条件の意味が変わる。読み手はプリント配線板の技術者である。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の「バージョン 2 で選んだ訳語の理由」の節は、「層間剝離」を、JIS C 5603 の本文で確かめる訳語の候補として書いており、同じ節が積層板の層の間が離れる意味も説明しているので、ほかの語に替えると訳語を変える条件の意味が変わる。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "このファイルには、次の 4 点を書いた。",
+    "rule": "Ⅲ-2-エ",
+    "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。冒頭で示した 4 点にない「訳文のレビューの手順」の節がファイルに入っていて、冒頭の案内と見出しが対応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-5"
+   },
+   "reason": "対象の 4 本のファイル（glossary.md、glossary/pcb.md、glossary/documents.md、glossary/gps.md）に、「訳文のレビューの手順」という節はない。glossary.md の「##」の見出しは「対象の語」「訳語の選び方」「列の意味」「バージョン」の 4 個で、冒頭の「次の 4 点」の箇条と一対一に対応する。pcb.md、documents.md、gps.md の冒頭の 4 点は、glossary.md に書いた 4 点を指し、これも同じ 4 個の見出しと対応する。",
+   "decision": "認める",
+   "judge_reason": "対象の 4 本のファイルに「訳文のレビューの手順」という節はなく、glossary.md の「##」の見出しは「対象の語」「訳語の選び方」「列の意味」「バージョン」の 4 個で冒頭の 4 点と一対一に対応するので、見出しと冒頭の案内が対応しないとする指摘は対象のファイルに根拠がない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/md-ref/WAISO-JP/glossary/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-14"
+   },
+   "reason": "docs/md-ref/WAISO-JP/glossary/ は、バージョン 2 で作り、docs/waiso/translation.md の「訳文と用語集のディレクトリー構成」の節で決めた既存のディレクトリーである。tools/check/terms.py と tools/segment/glossary_subset.py は、glossary.md からリンクした glossary/ の表を読む。この依頼は表の行を直す依頼で、ディレクトリーを動かすとリンクと検査の入力が壊れる。今回のレビューで直す対象ではない。",
+   "decision": "認める",
+   "judge_reason": "glossary.md 自体が、バージョン 2 で表を glossary/ の主題ごとのファイルに分け、そこへリンクしたことと、和訳の手順を参照先の translation.md に書いたことを記しており、G-3 は 2 階層を「基準」とするにとどまるので、表の行を直す今回の対象で既存のディレクトリー構成を指摘することは当たらない。"
+  }
+ ]
+}

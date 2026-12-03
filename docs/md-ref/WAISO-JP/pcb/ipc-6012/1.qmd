@@ -1,0 +1,7 @@
+---
+pagetitle: "IPC-6012 1 適用範囲"
+---
+
+<!-- id: 1 | standard: IPC-6012 | kind: scope | words: 2 | source: docs/sources/standards/electronics/pcb/ipc-2023-ipc-6012f-toc.txt 行 694–694 -->
+
+### 1 適用範囲

@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.2 機能の説明"
+---
+
+<!-- id: 3.2 | standard: ISO/IEC 11581-10 | kind: terms | words: 55 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 158–166 -->
+
+**3.2**
+
+**機能の説明**
+
+アイコンが表すオブジェクトと機能の一方又は両方をユーザーへ明らかにするための、言語に依存する語の集合。
+
+注記 1：機能の説明は、アイコンのラベルが示す意味を詳しく説明するために使う。
+
+注記 2：ISO/IEC TR 11580:2007 の「description（記述）」の定義（2.9）を基にした。

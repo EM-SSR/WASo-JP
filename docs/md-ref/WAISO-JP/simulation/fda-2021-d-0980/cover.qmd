@@ -1,0 +1,17 @@
+---
+pagetitle: "FDA-2021-D-0980 表紙"
+---
+
+<!-- id: cover | standard: FDA-2021-D-0980 | kind: cover | words: 85 | source: docs/sources/standards/mechanical/simulation/fda-2023-fda-2021-d-0980-credibility-cms.txt 行 2–7 -->
+
+**医療機器の申請における計算によるモデル化とシミュレーションの信頼性の評価**
+
+**産業界と食品医薬品局の職員向けのガイダンス**
+
+ドキュメントの発行日は、2023 年 11 月 17 日である。このガイダンスの案の発行日は、2021 年 12 月 23 日であった。
+
+このガイダンスについての質問は、科学・工学研究所室（OSEL）（電子メール OSEL_CDRH@fda.hhs.gov、電話 (301)-796-2530）か、Pras Pathmanathan（電話 (301) 796-3490、電子メール pras.pathmanathan@fda.hhs.gov）に問い合わせる。
+
+**米国保健福祉省 食品医薬品局**
+
+**医療機器・放射線保健センター**

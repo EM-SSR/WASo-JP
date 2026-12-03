@@ -1,0 +1,22 @@
+[
+ {
+  "en": "relevance and adequacy",
+  "ja": "関連性と十分性",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "framework",
+  "ja": "フレームワーク",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "modeler pedigree",
+  "ja": "モデル作成者の経歴",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "subcommittee",
+  "ja": "分科委員会",
+  "unit": "catalog-abstract"
+ }
+]

@@ -1,0 +1,147 @@
+---
+pagetitle: "CAx-IF PMI 4.1 9.4 保存ビュー（5）"
+---
+
+<!-- id: 9.4#05 | standard: CAx-IF PMI 4.1 | kind: body | words: 1305 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 3036–3211 -->
+
+#### 9.4.3 断面ビュー
+
+部品、特に内部の形体を 3D で完全に記述するには、ある方法で切り開いたモデルを示す保存ビューの定義が必要になることがある。CAD モデルの断面に付けた PMI のデータは、例えば穴について、製造の情報を与える重要な方法である。
+
+この機能は、通常「sectioning」と呼ぶ。STEP では、「clipping」と呼ぶ。この推奨手順では、二つの用語を同じ意味で使う。
+
+注記：この機能に対応するのは、AP203e2 と AP242 だけである。必要なカメラのモデルの下位の型 camera_model_d3_multi_clipping が、AP214 にないからである（国際規格（International Standard、IS）と第 3 版のどちらにもない。）。
+
+camera_model_d3 のエンティティーには、さらに多くの下位の型がある。これらの下位の型を使うと、隠線と隠面の消去（camera_model_d3_with_hlhsr）や光源（camera_model_with_light_sources）などの、ほかの機能の実装が可能である。これらは、遠い将来に検討することがある。
+
+**一つの平面を使う方法**
+
+上で述べたとおり、断面ビューは、camera_model_d3_multi_clipping のエンティティーの型を使って定める。9.4.2 で示した、ビューの向きとズームの倍率についての推奨は、全てそのまま当てはまる。この下位の型は、断面の形状を定める追加の属性を持つ。断面の形状は、最も単純な場合には、一つの平面である。下の図 103 は、エンティティーの構造を示す。
+
+**図 103：一つの平面を使った断面ビューの定義**
+
+断面の形状がモデルを切り開く箇所には、モデルに追加の面ができる。この面は、明示的な形状として転送せず、受け手のシステムが決めなければならない。この推奨手順の後の版で、これらの面にスタイルを設定する方法（例えば、ハッチング）の推奨を示す予定である。
+
+**高度な断面の定義**
+
+多くの場合、クリッピングには、より複雑な形状を使う。STEP は、このような形状を、平面の組合せ（和集合と共通部分）で定める手段を与える。この方法は、デジタルの製品定義の規格（ISO 16792 など）が与える要件を全て満たす。さらに、CAx-IF での議論で、主な CAD システムは全て、似た方法か、STEP の方法との間で曖昧さなくマッピングが可能な方法を使うことが分かった。相互運用性を確保するために、平面の組合せを使うときは、次の制限を守らなければならない。
+
+注記：ビューの断面の形状の定義に使う全ての平面は、ある一つの平面に垂直でなければならない。
+
+これによって、できた断面の形状は、ポリラインを押し出しても作れるものになる。一部の CAD システムは、任意の切断の形状（例えば球）も使える。これは、この推奨手順の範囲外である。
+
+**図 104：起こり得るクリッピングの場合の模式的な表現**
+
+上の図 104 に示すとおり、各平面は、二つの半空間（正と負）を定める。正の側は、法線が向く側である。断面を適用すると、負の半空間の内容は取り除かれ、正の半空間の内容は見えたまま残る。二つ以上の平面を組み合わせる操作は、次の二つである。
+
+- 和集合：参照する平面のどれかの正の半空間に含まれる形状を、全て表示する（図 104b を参照）。
+
+- 共通部分：参照する全ての平面の正の半空間に共通して含まれる形状だけを表示する（図 104c を参照）。
+
+図 104c に示すとおり、camera_model_d3_multi_clipping が適用するデフォルトの操作は、共通部分である。図 104b に示す和集合を適用するには、下位の型 camera_model_d3_multi_clipping_union を使う。これらの操作を組み合わせて、いわゆる「段」（図 104d を参照）のような、より複雑な場合を作ることが可能である。なお、幾つかの平面を混ぜて使うと、特に共通部分を使うときに、ビューが簡単に空になる（できた「正の」空間に、部品の形状が何も残らない。）ことがある。そのため、この方法は注意して使うことが望ましい。また、一部の CAD システムには、断面ビューで扱う平面の数に上限がある。例えば、NX と Inventor は、平面を二つまでしか扱わない。そのため、これらのシステムでは、例「d」は範囲外である。
+
+下の図 105 は、図 104 の例を実装する方法を示す。
+
+なお、shape_clipping の属性の要素数は、camera_model_d3_multi_clipping と、その和集合と共通部分の下位の型とで違う。もちろん、例えば、三つ以上の平面の和集合を一度に定めることも、camera_model_d3_multi_clipping で幾つかの平面を直接使うことも可能である。
+
+Fig.91b
+
+'Union Plane 1 + Plane 2'
+name
+camera_ model_d3_
+multi_ clipping
+
+Fig.91c
+
+'Intersection Plane 1 + Plane 2'
+name
+camera_ model_d3_
+multi_ clipping
+shape_clipping S[1:?]
+camera_ model_d3_
+multi_ clipping_
+union
+plane
+shape_clipping S[1:?]
+plane
+name
+name
+
+'Plane 1'
+
+'Plane 2'
+plane
+shape_clipping S[1:?]
+plane
+name
+name
+
+'Plane 1'
+
+'Plane 2'
+
+'Intersection Plane 3 + (Union Plane 1 + Plane 2)'
+name
+camera_ model_d3_
+multi_ clipping
+
+Fig.91d
+camera_ model_d3_
+multi_ clipping_
+union
+plane
+shape_clipping S[1:?]
+shape_clipping S[1:?]
+plane
+name
+
+'Plane 3'
+plane
+name
+name
+
+'Plane 1'
+
+'Plane 2'
+
+**図 105：平面の組合せを使った保存ビューの定義**
+
+#### 9.4.4 draughting_model の関係付け
+
+前に述べたとおり、名前の付いた draughting_model は、ファイルで定めた形状とアノテーションの部分集合を定める。このような draughting_model が annotation_plane を参照するときは、その annotation_plane の要素の集合にある全ての draughting_callout を集合に加える。annotation_plane にリンクしたアノテーションの一部だけを参照する必要があるときは、draughting_model は、その特定の draughting_callout を直接参照する。
+
+全体の draughting_model（9.2 を参照）と、表示する要素の集合を定める draughting_model も、互いに関係付ける。
+
+なお、アノテーションは、幾つかの保存ビューに含まれることがあり、その場合は何度も参照される。全体の draughting_model から 1 回参照され、そのアノテーションを含む表示の項目の集合ごとに 1 回ずつ参照される。受け手のシステムでは、それでも、これらのアノテーションを 1 回だけ表示しなければならない。
+
+選んだ項目の集合の各 draughting_model は、mechanical_design_and_draughting_relationship（MDADR。representation_relationship の下位の型）で、全体の draughting_model に関係付けなければならない。このとき、全体のビューは常に rep_2 の属性で参照し、保存ビューは rep_1 で参照する（下の図 106 を参照）。
+
+なお、この推奨手順の前のバージョン（4.0 より前）では、MDADR.rep_1 と rep_2 の属性の使い方が、上の記述と逆であった。しかし、MDADR は definitional_representation_relationship の下位の型でもある。definitional_representation_relationship について、Part 43 は、「rep_1 が示す表現は、rep_2 が示す定義の一部である」と述べる。関係付けた draughting_model の役割を区別する方法はほかにもあるので（下の表 20 を参照）、この推奨手順のバージョン 4.0 で、この定義に合わせて属性を逆にした。
+
+なお、エンティティーの型 mechanical_design_and_draughting_relationship は、AP214 の第 3 版に含まれない。そのため、AP214 のファイルでは、この目的には上位の型 representation_relationship を使うことを推奨する。AP242 へのインポートでは、この上位の型に対応しなければならない。
+
+**図 106：全体のビューと保存ビューの関係付け**
+
+次の表は、全体の draughting_model と保存ビューの draughting_model の違いを示す。
+
+**プロパティー draughting_model.name／関係するアノテーション／camera_model_d3／camera_model_d3.name／MDADR の属性**
+
+**全体：''（空の文字列）／全ての annotation_plane／なし／関係しない／rep_2(\*\*)**
+
+**保存ビュー**
+
+**ビューで表示する要素の集合の名前**
+
+**一部の annotation_plane と、保存ビューの定義による追加のアノテーションの要素／項目の集合に一つ又は幾つか(\*)**
+
+**CAD システムで定めた保存ビューの名前／rep_1(\*\*)／draughting_model_item_association：アノテーションの要素ごとに一つ（全体）、なし（保存ビュー）**
+
+**(\*)：draughting_model の項目の集合に camera_model_d3 を含めることは、必須でない。しかし、保存ビューの定義の完成には、camera_model_d3 が必要である。camera_model_d3 が二つ以上あることは、同じ要素の集合を表示する保存ビューが幾つかあることを意味する。**
+
+**(\*\*)：この二つの属性は、この推奨手順の前のバージョン（4.0 より前）では逆であった。**
+
+**表 20：全体のビューと保存ビューの draughting_model のプロパティー**
+
+#### 9.4.5 高度な保存ビューの実装
+
+注記：この箇条は削除した。記述していた機能（「flat to screen」のアノテーションへの対応など）を完全に実装し、ほかの表示の方法と一貫したものにするには、AP242 のデータモデルの更新が必要だからである。これらの更新が利用可能になったら、この箇条を戻す。現在、そのための目標の日付はない。

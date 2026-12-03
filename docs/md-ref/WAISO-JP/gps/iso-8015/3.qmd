@@ -1,0 +1,9 @@
+---
+pagetitle: "ISO 8015 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 8015 | kind: terms | words: 30 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 82–84 -->
+
+### 3 用語及び定義
+
+この規格で用いる用語及び定義は、ISO 17450-1、ISO 17450-2、ISO/IEC Guide 98-3 及び ISO/IEC Guide 99 によるほか、次による。

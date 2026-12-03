@@ -1,0 +1,324 @@
+[
+ {
+  "unit": "glossary/glossary#Autistic",
+  "rule": "基-2-(1)-ウ",
+  "quote": "COGA は disorder を含む名前を避けて Autistic を選んでいる。DSM-5 の日本語の病名のうち、「障害」を含まない形を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Attention Deficit (Hyperactivity) Disorder、AD(H)D",
+  "rule": "基-2-(1)-ウ",
+  "quote": "注意欠陥・多動性障害",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#cognitive disability",
+  "rule": "基-2-(1)-ウ",
+  "quote": "COGA では、新しい情報や複雑な情報を理解する力が下がった状態を広く指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Mild Cognitive Impairment、MCI",
+  "rule": "基-2-(2)-カ",
+  "quote": "正常な加齢と認知症の間の段階を指すことを示す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Objective",
+  "rule": "基-2-(1)-ア",
+  "quote": "解説書の Goal に「目標」を当てている",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#control",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ボタンなど、画面の部品を指す名詞である。動詞の control は「制御する」と訳す（WAIC の 1.4.2 音声の制御）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#distraction",
+  "rule": "基-2-(1)-ウ",
+  "quote": "動詞の distract と形容詞の distracted は「気が散る」と訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/interruptions",
+  "rule": "Ⅰ-2",
+  "quote": "公用文の送り仮名の付け方では、複合語の名詞は送り仮名を省いた「割込み」の形になる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/age-related-forgetfulness",
+  "rule": "Ⅰ-1",
+  "quote": "加齢に伴うもの忘れ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/anxiety-disorders",
+  "rule": "Ⅰ-1",
+  "quote": "COGA が Disorder を名前に残しているので「障害」の形をとった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/working-memory",
+  "rule": "Ⅰ-1",
+  "quote": "コンピュータのメモリと取り違えにくい WAIC の訳をとった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/user-story",
+  "rule": "Ⅰ-1",
+  "quote": "アジャイル開発のユーザーストーリーと同じ形をとる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/interactive-voice-response",
+  "rule": "Ⅰ-3",
+  "quote": "電話のキー操作や音声で、コンピュータのシステムを操作する仕組みを指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/memory-impairment",
+  "rule": "Ⅰ-3",
+  "quote": "memory をコンピュータの「メモリ」と訳すと、意味が変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/memory-impairment",
+  "rule": "Ⅰ-3",
+  "quote": "memory をコンピュータの「メモリ」と訳すと、意味が変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/working-memory",
+  "rule": "Ⅰ-3",
+  "quote": "コンピュータ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/working-memory",
+  "rule": "Ⅰ-3",
+  "quote": "心理学では「ワーキングメモリ」とも呼ぶが、コンピュータのメモリと取り違えにくい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/memory",
+  "rule": "Ⅰ-3",
+  "quote": "コンピュータの「メモリ」と訳すと、意味が変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/memory",
+  "rule": "Ⅰ-3",
+  "quote": "コンピュータの「メモリ」と訳すと、意味が変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/neurodiversity",
+  "rule": "Ⅰ-3",
+  "quote": "ニューロダイバーシティ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/extension",
+  "rule": "Ⅰ-3",
+  "quote": "ブラウザ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/objective",
+  "rule": "Ⅰ-4-カ",
+  "quote": "COGA の8つの Objective を指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/attention-deficit-hyperactivity-disorder",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "「注意欠陥・多動性障害（AD(H)D。多動を伴わない ADD を含む）」",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/anxiety-disorders",
+  "rule": "Ⅰ-6-ク",
+  "quote": "日本精神神経学会の DSM-5 の病名は「不安症／不安障害」で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "WAIC による",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "WCAG 2.2 の訳に訳語がある語は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C WAI の日本語訳の順に探す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Use Clear and Understandable Content",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "分かりやすく理解しやすいコンテンツを使う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Autistic",
+  "rule": "Ⅱ-7-イ",
+  "quote": "COGA は disorder を含む名前を避けて Autistic を選んでいる。DSM-5 の日本語の病名のうち、「障害」を含まない形を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#help",
+  "rule": "Ⅱ-5-イ-(ウ)",
+  "quote": "動詞の help は、文脈に合わせて「助ける」「役立つ」などと訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#page",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "COGA は page だけで書くことが多いので、「ページ」を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#site",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "COGA は site だけで書くことが多いので、「サイト」を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#distraction",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "COGA の distraction は、通知や広告のように注意をそらす物事を指すことが多い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/glossary#Neurodiversity",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "日本でもカタカナで定着している語を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/title",
+  "rule": "Ⅲ-2-ア",
+  "quote": "# 用語集",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/intro",
+  "rule": "Ⅲ-3-シ",
+  "quote": "既存の訳がない語には、日本の技術者や医療の分野で使われている語を当てる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Anxiety Disorders",
+  "rule": "Ⅲ-3-イ",
+  "quote": "日本精神神経学会の DSM-5 の病名は「不安症／不安障害」で、COGA が Disorder を名前に残しているので「障害」の形をとった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Autistic",
+  "rule": "Ⅲ-3-オ",
+  "quote": "形容詞で、Autistic people は「自閉スペクトラム症の人」と訳す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Cognitive and Learning Disabilities",
+  "rule": "Ⅲ-3-オ",
+  "quote": "COGA の learning disability はこれより広く、英国の用法では知的障害に近い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/dyslexia",
+  "rule": "Ⅲ-3-オ",
+  "quote": "reading disability とは訳し分ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Mild Cognitive Impairment、MCI",
+  "rule": "Ⅲ-3-イ",
+  "quote": "初出では「軽度認知障害（MCI）」と書き、正常な加齢と認知症の間の段階を指すことを示す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/Help Users Understand What Things are and How to Use Them",
+  "rule": "Ⅲ-3-シ",
+  "quote": "それぞれが何で、どう使うかをユーザーが理解できるようにする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/user",
+  "rule": "Ⅲ-3-オ",
+  "quote": "技術者が設計書で使う語で、User Story と User Need の訳語ともそろうので、「ユーザー」を当てた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/interruptions",
+  "rule": "Ⅲ-3-オ",
+  "quote": "WCAG 2.1 の訳は「割り込み」と書く",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/interruptions",
+  "rule": "Ⅲ-3-オ",
+  "quote": "公用文の送り仮名の付け方では、複合語の名詞は送り仮名を省いた「割込み」の形になる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "glossary/directions",
+  "rule": "Ⅲ-3-オ",
+  "quote": "instructions（指示）と取り違えやすい。",
+  "action": "修正",
+  "decision": null
+ }
+]

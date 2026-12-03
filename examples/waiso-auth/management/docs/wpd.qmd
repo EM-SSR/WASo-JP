@@ -1,0 +1,102 @@
+---
+title: csvsum の作業パッケージの記述
+type: WPD、記述
+domain: MG
+legal_owner: WASo-JP
+identification_number: CSVSUM-WPD
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: MG の例-1
+document_type: 記述
+document_status: Final
+maturity: Final
+project: csvsum の開発のプロジェクト
+work_package_title: csvsum の開発（1.1）
+supplier: WAISO-Auth の例
+manager: MG の例-1
+supplier_country: 日本
+product: csvsum
+start_event: 開始のマイルストーン（2026-11-24）
+end_event: 終了のマイルストーン（2026-12-04）
+schedule: ../plan/sch.xml
+elements:
+  - {id: "1", parent: null}
+  - {id: "1.1", parent: "1"}
+---
+
+# 範囲
+
+この記述は、csvsum の作業分解構成の作業パッケージ 1.1 を記述する。この記述は、詳細設計レビューに Final の成熟度で提出する版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CSVSUM-WBS`（`wbs.qmd`） | csvsum の作業分解構成 | 作業パッケージのコード |
+| `CSVSUM-SCH`（`../plan/sch.xml`） | csvsum の日程 | 作業の日付 |
+| `CSVSUM-CONOPS`（`conops.qmd`） | csvsum の運用構想書 | 入力 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CSV | 値をコンマで区切るテキストの形式 |
+| MG | マネジメントのプロファイルの分野の名前 |
+| XML | データを記述する形式の名前 |
+
+# 目標
+
+この作業パッケージの目標は、試験に成功した csvsum を開発することである。
+
+# 作業
+
+| 作業 | 所要の日数 |
+|---|---|
+| 要求の定義 | 2 |
+| 設計 | 2 |
+| 実装 | 3 |
+| 試験 | 2 |
+
+# 入力
+
+入力は、運用構想書 `CSVSUM-CONOPS` と、CSV のファイルの形式の仕様である。
+
+# ほかの作業との関係
+
+この作業パッケージは、プロジェクトの唯一の作業パッケージである。そのため、ほかの作業パッケージとの関係はない。
+
+# 制約、要求、規格、法規
+
+| 種類 | 内容 |
+|---|---|
+| 制約 | 予算 360,000 円、終了の日 2026-12-04 |
+| 要求 | 運用構想書の有効性の目標の値 |
+| 規格 | CSV のファイルの形式の仕様 |
+| 法規 | 該当する法規はない |
+
+# 期待する出力
+
+期待する出力は、csvsum のソースコードと、全ての試験が成功した試験の結果である。
+
+# 納品物
+
+| 納品物 | 形式 |
+|---|---|
+| csvsum のソースコード | Python のパッケージ |
+| 試験の結果 | JUnit XML のファイル |
+
+# 納品の場所
+
+納品物は、リポジトリーのディレクトリー `examples/waiso-auth/management/` の下に保存する。
+
+# 除く作業
+
+csvsum の配布と、ユーザーの教育は、この作業パッケージに含まない。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | MG の例-1 |

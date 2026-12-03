@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.2 コードの自動生成"
+---
+
+<!-- id: 3.2.2 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 14 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 191–195 -->
+
+**3.2.2**
+
+**コードの自動生成**
+
+モデルから、ツールを使ってソースコードを生成すること。

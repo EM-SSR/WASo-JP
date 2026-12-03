@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "survey/context-order",
+      "quote": "繰り返しは 70 の組合せのうち 47 で有意に勝ち、負けは 0。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Major"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "推論ありでは、5 勝 1 敗 22 分けであった。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "まとめると、書式の違いで評価値は数十ポイント変わり、良い書式はモデルごとに違う。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "survey/context-order",
+      "quote": "書式で数十ポイント変わる。境目の印が効く",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    }
+  ]
+}

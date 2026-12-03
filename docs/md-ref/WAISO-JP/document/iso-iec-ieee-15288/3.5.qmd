@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.5 アーキテクチャー"
+---
+
+<!-- id: 3.5 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 51 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 37–40 -->
+
+### 3.5
+
+**アーキテクチャー**
+
+環境（3.16）の中にあるシステム（3.46）の基本的な概念又は特性、並びにそのシステムとそれに関係するライフサイクル（3.21）プロセス（3.27）の実現及び進化の指針となる原則。
+
+（出典：ISO/IEC/IEEE 42020:2019 の 3.3 を変更した。「エンティティー」を「システム」に置き換え、注記を削除した。）

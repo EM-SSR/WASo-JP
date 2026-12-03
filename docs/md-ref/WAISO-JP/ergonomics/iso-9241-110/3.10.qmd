@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 9241-110 3.10 ユーザーインターフェース"
+---
+
+<!-- id: 3.10 | standard: ISO 9241-110 | kind: terms | words: 28 | source: docs/sources/standards/design/ergonomics/iso-2020-9241-110-interaction-principles-preview.md 行 212–216 -->
+
+**3.10**
+
+**ユーザーインターフェース**
+
+ユーザーがインタラクティブシステムで特定のタスクを達成するための情報とコントロールを提供する、インタラクティブシステムの全ての構成要素の集合。

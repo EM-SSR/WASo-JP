@@ -1,0 +1,47 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/visualization/担当する要件/監視の分担",
+      "quote": "オーケストレーターの操作を管理 GUI 越しに部下へ見せる形を扱う",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+      "quote": "トレースとスパンの親子関係を調べる。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い/コンテクストの表示と編集",
+      "quote": "人工知能（AI）のうち生成 AI 向けに",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い/管理 GUI",
+      "quote": "監視するとき、チャットで監視する場合と、状態を一覧にした画面で監視する場合では",
+      "rule": "Ⅱ-1",
+      "basis": "前提となる条件が二つある場合には、大きい条件を「場合」で、小さい条件を「とき」で表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/調べる問い/管理 GUI",
+      "quote": "人間がエージェントの作業を監視するとき、チャットで監視する場合と、状態を一覧にした画面で監視する場合では、監視の結果がどう違ったか。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/visualization/手掛かり/人間による利用",
+      "quote": "Horvitz 1999：mixed-initiative（人間と AI のどちらも作業を主導できる形）の画面の原則",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    }
+  ]
+}

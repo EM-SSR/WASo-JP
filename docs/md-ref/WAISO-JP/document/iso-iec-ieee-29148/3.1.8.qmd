@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.8 利用状況"
+---
+
+<!-- id: 3.1.8 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 28 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 119–122 -->
+
+### 3.1.8
+
+**利用状況**
+
+ユーザー（3.1.35）、タスク、装置（ハードウェア、ソフトウェア及び資材）、並びに製品を使う物理的な環境と社会的な環境。
+
+（出典：ISO/IEC 25000:2014 の 4.2）

@@ -1,0 +1,154 @@
+---
+title: 通知を設定する画面の評価の報告書
+type: 評価の報告書、ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-EVR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Report
+document_status: レビュー中
+maturity: Preliminary
+targets:
+  - path: tokens/base.tokens.json
+    sha256: b74035b8fc5ebec694de36c4e59a70f3ea4b00669e76fb185507178c2c4194ea
+  - path: styles/settings.css
+    sha256: f0c1d219cb5362f7712c7abc2636e79c748e14839445d6141e7c0006166e5928
+  - path: screens/notification-settings.html
+    sha256: 76efe36eb0fc221f15217fad794fd323d8a53a3eb75dfd9542b35d27d5dc72b4
+  - path: images/bell.svg
+    sha256: 3da1a8926c000b1a37ef18b5f851121fc9f9380d8942d235d8c92891cf07de74
+  - path: images/notification-settings.png
+    sha256: bf3980a43c602d5b9dfb4f09d0501355d11a8a5cb6ba20a862b93666dc059cce
+  - path: sounds/notify.wav
+    sha256: bf909021c2d698e827f3908fad00cfbe90c37ae92f5d2b1293cf0243bb67de82
+context: docs/ctx.qmd
+requirements: docs/urq.qmd
+method: 8 個の検査を、ハーネスの検査の関数で当てた。エディターが、waso_review で、成果物を評定した。
+checks: chk-cdr.qmd
+ratings: []
+screens:
+  - path: screens/notification-settings.html
+    viewport: [390, 844]
+regions:
+  - path: images/notification-settings.png
+    regions:
+      - id: title
+        box: [72, 10, 128, 40]
+        use: large-text
+        fg: "#1a1c20"
+      - id: receive-note
+        box: [28, 141, 266, 22]
+        use: text
+        fg: "#454a53"
+      - id: save-label
+        box: [100, 530, 190, 36]
+        use: text
+        fg: "#ffffff"
+      - id: switch-on
+        box: [300, 118, 64, 44]
+        use: non-text
+        fg: "#1d4e9e"
+      - id: switch-off
+        box: [300, 246, 64, 44]
+        use: non-text
+        fg: "#767b85"
+---
+
+# 範囲
+
+この報告書は、スマートフォンのアプリで通知を設定する画面（以下、画面）のデザインを、利用の状況の記述（docs/ctx.qmd）とユーザーの要求（docs/urq.qmd）に照らして評価した結果である。評価は、ISO 9241-210 の箇条 7.5 の活動である。評価の結論は、画面のデザインが、利用の状況の記述が挙げる制約と、要求仕様の要求を満たすことである。この報告書は、評価の報告書（成果物 EVR）の版 A である。この報告書は、詳細設計レビュー（CDR）に Preliminary の成熟度で出す。
+
+Design の検査は、ヘッダーの次の欄を読む（docs/waiso-auth/design/headers.md）。
+
+- targets
+- screens
+- regions
+
+欄 targets の SHA-256（Secure Hash Algorithm 2 の 256 ビット版）の値は、評価したときの各成果物の値である。
+
+この報告書に書いたパスは、examples/waiso-auth/design/ からの相対パスである。ただし、docs/waiso-auth で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-CTX | 通知を設定する画面の利用の状況の記述 | ユーザー、作業、制約 |
+| NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | 要求 |
+| NTF-SET-CHK | 通知を設定する画面の検査の結果の記録（CDR） | 8 個の検査の結果 |
+| NTF-SET-VERR | 通知を設定する画面の検証の報告 | 要求ごとの検証の結果 |
+| docs/waiso-auth/design/formalization.md | プロファイル Design の定式化 | 判定者と評定の記録 |
+| docs/waiso-auth/design/headers.md | 評価の報告書と検査の結果の記録のヘッダー | 検査が読む欄 |
+| ISO 9241-210:2019 | Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems | 箇条 7.5 の活動 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| PNG | ラスター画像の形式（Portable Network Graphics） |
+| WAV | 音声のファイルの形式（Waveform Audio File Format） |
+| SHA-256 | ハッシュ関数の一つ（Secure Hash Algorithm 2 の 256 ビット版） |
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| SVG | ベクター画像の形式（Scalable Vector Graphics） |
+| LUFS | フルスケールを基準にしたラウドネスの単位（Loudness Units relative to Full Scale） |
+| dBTP | true-peak のレベルの単位（decibels True Peak） |
+| LH | 判定者の記号。成果物によって、エディター（L）か人間（H）が判定する |
+| EVR | 成果物の記号。評価の報告書（evaluation report） |
+
+# 評価の方法
+
+評価は、次の二つの方法で行った。
+
+1. 検査：Design の 8 個の検査を、ハーネスの検査の関数で成果物に当てた。結果は、検査の結果の記録（chk-cdr.qmd）にある。
+2. 評定：エディターが、`waso_review` で、成果物を評定した。
+
+判定者が LH の規則では、エディターか人間が、次の 3 個の性質を判定する。
+
+- 美しさ
+- 分かりやすさ
+- 色の調和
+
+人間は、これらの規則をまだ承認していない。そのため、欄 ratings に書く評定の記録の ID は、まだない。規則の承認の後に、エディターと人間が評定し、評定の記録の ID を欄 ratings に足した新しい版を作る。
+
+# 評価の結果
+
+## 要求仕様の要求
+
+要求仕様（docs/urq.qmd）の 16 個の要求は、検証の報告（docs/verr.qmd）の表のとおり、全て合格であった。
+
+## 利用の状況の制約
+
+| 制約 | 結果 |
+|---|---|
+| C-1 文字のコントラスト比 | 文字のコントラスト比は、全て 7 以上である。最も小さい値は 7.967 で、保存するボタンの文字である |
+| C-2 スイッチのオンとオフ | オンとオフは、つまみの位置と地の色で示す。2 色の $\Delta E_{00}$ は 23.21 である |
+| C-3 文字の間隔 | 文字の間隔を広げても、内容は切れない |
+| C-4 押せる大きさ | スイッチは 52 × 32 CSS px、ほかの操作の部品の高さは 44 CSS px 以上である |
+| C-5 音の大きさ | 統合したラウドネスは −23.00 LUFS、true-peak のレベルは −12.21 dBTP である |
+
+## エディターの評定
+
+エディターは、レビュー 243 と 248 で、次の 6 個の成果物を評定した。
+
+- トークン
+- スタイルシート
+- 画面
+- SVG
+- PNG
+- WAV
+
+エディターの指摘は、トークンの説明の文と、画面の説明の文に対するものであった。ライターは、指摘を全て直した。見た目と聞こえ方への指摘はなかった。ただし、レビュー 248 で、1 体のエディターは、画像とスペクトログラムを読む道具を持たないと報告した。そのため、見た目と聞こえ方の評定は、人間の評定で補う必要がある。
+
+# 結論
+
+画面のデザインは、利用の状況の記述（docs/ctx.qmd）が挙げる制約 C-1〜C-5 と、要求仕様の 16 個の要求を満たす。この結論は、検査と検証の結果に基づく。エディターの評定では、見た目と聞こえ方への指摘はなかった。LH の規則による評定は、規則の承認の後に行う。そのため、この報告書の成熟度は Preliminary である。
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

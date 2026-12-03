@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3.1 暗騒音"
+---
+
+<!-- id: 3.1 | standard: ISO 7731 | kind: terms | words: 16 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 87–91 -->
+
+**3.1**
+
+**暗騒音**
+
+信号受信領域の音のうち、危険信号の発信器が出す音以外の全ての音。

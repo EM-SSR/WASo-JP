@@ -1,0 +1,19 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "design-guide/objective-1/make-each-step-clear",
+      "quote": "複数のステップからなるプロセスの構成の中で",
+      "rule": "Ⅰ-1",
+      "basis": "成る→なる（「１万円になる」。 ただし、「歩が金に成る」「本表と付表から成る」などは漢字で書く。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-each-step-clear",
+      "quote": "複数のステップからなるプロセスでは、次のものを示すことも、これに含まれる。",
+      "rule": "Ⅰ-1",
+      "basis": "成る→なる（「１万円になる」。 ただし、「歩が金に成る」「本表と付表から成る」などは漢字で書く。）",
+      "severity": "Minor"
+    }
+  ]
+}

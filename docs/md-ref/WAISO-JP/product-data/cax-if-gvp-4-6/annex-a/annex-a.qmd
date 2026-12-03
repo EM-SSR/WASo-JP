@@ -1,0 +1,7 @@
+---
+pagetitle: "CAx-IF GVP 4.6 附属書 A 実装スキーマの入手"
+---
+
+<!-- id: annex-a | standard: CAx-IF GVP 4.6 | kind: body | words: 6 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 779–779 -->
+
+### 附属書 A 実装スキーマの入手

@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.3 単色刺激"
+---
+
+<!-- id: 3.3 | standard: ISO/CIE 11664-1 | kind: terms | words: 16 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 90–98 -->
+
+**3.3**
+
+**単色刺激（monochromatic stimulus）**
+
+**単色刺激（spectral stimulus）**
+
+単色放射から成る刺激。
+
+（出典：CIE S 017:— の項目 17-23-011）

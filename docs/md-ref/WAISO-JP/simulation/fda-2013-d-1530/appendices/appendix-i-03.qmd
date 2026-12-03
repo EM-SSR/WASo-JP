@@ -1,0 +1,29 @@
+---
+pagetitle: "FDA-2013-D-1530 対象分野の附属書 I – 数値流体力学及び物質輸送（3）"
+---
+
+<!-- id: appendix-i#03 | standard: FDA-2013-D-1530 | kind: body | words: 392 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 263–274 -->
+
+**XII. 制限**
+
+前の節で述べた仮定／単純化が、計算モデルとシミュレーションの出力、結果の解釈及び研究の目的との関連性にどう影響する可能性があるかについて、詳細を示すことが望ましい。
+
+モデルの機器の作成、シミュレーションの実行及び解析の解釈では仮定と単純化を行うので、計算モデルの使用と結果の解釈の制限を記述することが重要である。したがって、仮定／単純化がモデル及びシミュレーションの出力にどう影響する可能性があるかを論じることが望ましい。また、仮定／単純化が、機器の性能及び安全性に対する出力の関連性の解釈をどう変える可能性があるかを論じる。
+
+例えば、血液ポンプの小さな隙間を通る血流のシミュレーションが、公称寸法に基づくか、製造した部品の公差の限界を含むかを知ることが重要である。結果がモデルの仮定及び／又は単純化に大きく依存すると考える場合は、その仮定と単純化に関係する計算モデルのパラメーターについて、感度解析の実施を検討することが望ましい。
+
+**XIII. 考察／結論**
+
+使用の文脈に関して CM&S の研究を要約することが望ましい。また、その研究が規制上の申請とどう関係するか（例えば、模擬した使用条件で性能が最悪になると予想される機器のサイズを選ぶこと、ベンチ試験の荷重条件を定めること）を要約する。実験の結果、文献の結果及び／又は以前の製品の性能がある場合は、結果がそれらと比べてどうであるかを論じる。モデルに対して行った仮定及び単純化と、それらが結果及び結果の解釈にどう影響すると予想されるかを論じる。モデルについて特定した制限の観点から、結論の強さを論じる。該当する場合は、結果が、in vivo での製品の許容可能な性能をどう伝えるかを論じる。
+
+**XVI. 参考文献**
+
+CM&S の研究を支援するために使った、適切な参考文献のリストを示す。
+
+**参考文献一覧**
+
+[1] ASME V&V20-2009, Standard for Verification and Validation in Computational Fluid Dynamics and Heat Transfer
+
+[2] Oberkampf, W.L., Trucano, T.G., and Hirsch, C., 2004 “Verification, validation, and predictive capability in computational engineering and physics,” Applied Mechanics Reviews, 57, pp. 345–384.
+
+[3] Oberkampf W.L. and Barone M.F., 2006 “Measures of agreement between computation and experiment: Validation metrics,” Journal of Computational Physics, 217, pp. 5-36.

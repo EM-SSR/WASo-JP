@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 3864-2 3.4 一般警告標識"
+---
+
+<!-- id: 3.4 | standard: ISO 3864-2 | kind: terms | words: 46 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 109–117 -->
+
+**3.4**
+
+**一般警告標識**
+
+一般的なハザードを示すために使う安全標識。
+
+注記 1：一般警告標識は、ISO 7010-W001 として標準化され、登録されている。
+
+注記 2：この安全標識を使って、製品安全ラベルに注意を引くことが可能である（図 A.5 参照）。

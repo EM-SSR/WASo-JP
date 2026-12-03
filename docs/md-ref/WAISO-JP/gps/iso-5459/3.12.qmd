@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 5459 3.12 可動データムターゲット"
+---
+
+<!-- id: 3.12 | standard: ISO 5459 | kind: terms | words: 10 | source: docs/sources/standards/mechanical/gps/iso-2024-5459-datums-preview-2.md 行 133–137 -->
+
+### 3.12
+
+**可動データムターゲット**
+
+制御した動きを持つデータムターゲット。

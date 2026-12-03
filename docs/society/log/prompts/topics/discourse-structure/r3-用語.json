@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "discourse-structure/調べる問い",
+      "quote": "1トピックを1ファイルに書く方式の効果",
+      "rule": "Ⅱ-5-ア-(ア)",
+      "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "discourse-structure/手掛かり",
+      "quote": "Hearst 1997 の TextTiling（語の結束による話題の区切り）",
+      "rule": "Ⅱ-4-イ",
+      "basis": "意味がよく知られていない語は、内容を明確にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "discourse-structure/調べる問い",
+      "quote": "文章全体に点数を付ける評価で、LLM の点数と人の点数がどれだけ一致したかも集める。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "discourse-structure/調べる問い",
+      "quote": "先行研究の区分（結束性と一貫性、語の単位と文の単位）で分けられるか",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

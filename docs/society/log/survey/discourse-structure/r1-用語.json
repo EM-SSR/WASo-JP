@@ -1,0 +1,103 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+      "quote": "DECOR と CoheSentia は、つながらない理由を結束性、矛盾（consistency）、関連（relevance）に分けた。",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "これらの言い換え語では、上記のような意味を十分に伝えることができない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/要件との対応",
+      "quote": "理由を結束性、矛盾、関連で返させる",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "これらの言い換え語では、上記のような意味を十分に伝えることができない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+      "quote": "文の順を入れ替えた文章は英語で 9 割近く見分けられ",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+      "quote": "LLM が文ごとに前の文脈とのつながりを判定すると F1 は 0.7 前後で",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/要件との対応",
+      "quote": "文ごとの判定は F1 0.7 前後、段落全体の点数は F1 0.24",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/これから確かめる問い",
+      "quote": "英語の LLM は文ごとに F1 0.7 前後",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+      "quote": "TextTiling（境目を多めに置く）",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」「しばしば」「しばらく」などの時期に関わる言葉は、意味が曖昧になりがちである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+      "quote": "TextTiling（境目を少なめに置く）",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」「しばしば」「しばらく」などの時期に関わる言葉は、意味が曖昧になりがちである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/モジュール分割の指標とドキュメントへの当てはめ",
+      "quote": "### 神ファイルの検出",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/関係する内容の距離と、話題の切れ目",
+      "quote": "学習したモデルの $P_k$ は 22.13（無作為 53.09）で",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/局所的な一貫性と、まとまりのない箇所の検出",
+      "quote": "（ICC 0.968 対 0.804）",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/LLM による一貫性と構造の判定",
+      "quote": "GPT-4 と人の QWK 0.78〜0.82",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/要件との対応",
+      "quote": "近いルール（万有引力）",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/discourse-structure/要件との対応",
+      "quote": "検閲の対象（メッセージ）",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

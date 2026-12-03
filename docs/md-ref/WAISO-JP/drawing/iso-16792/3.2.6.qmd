@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 16792 3.2.6 分類コード 5"
+---
+
+<!-- id: 3.2.6 | standard: ISO 16792 | kind: terms | words: 32 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 96–102 -->
+
+### 3.2.6
+
+**分類コード 5**
+
+アノテーション付きモデルからなるデータセット。
+
+注記 1：分類コード 5 は、全てのデータ要素が、モデルを含むデータセットにあることを示す。図面はない。

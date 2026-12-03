@@ -1,0 +1,198 @@
+[
+ {
+  "unit": "prompts/surveyor/ドキュメントの形",
+  "rule": "基-2-(1)-ウ",
+  "quote": "要件の各項目に、どの研究のどの結果が対応するかを表にする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/オーケストレーションの要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "オーケストレーションに使うチャットのセッションで動くエージェントを、オーケストレーターと呼ぶ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/オーケストレーションの要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "チャットの機能は、オーケストレーションには足りない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/オーケストレーションの要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "作業の進捗は、ノードとエッジから成るグラフで表示し、グラフをコンパートメントに分ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "書き手のサブエージェントの文章は、その下の段のサブエージェントが校正する。LLM の相互監視には、この構成が必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "強いルールの違反は、ルールベースのエージェントに加えて、校正者も指摘に追加できる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/調査の目的と方針",
+  "rule": "基-2-(1)-ウ",
+  "quote": "スウォームは、多数のエージェントを並列に動かす形を指す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/文体と書式",
+  "rule": "基-2-(1)-ウ",
+  "quote": "文体を整えるときは、asd-ste100 スキル、meiseki スキル、そのほか役に立つスキルを自分で参照し、適宜使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/文体と書式",
+  "rule": "基-2-(1)-ウ",
+  "quote": "曖昧な点なんて何も残さないでください。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅰ-1",
+  "quote": "利用者は、これを万有引力にたとえている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/調査の目的と方針",
+  "rule": "Ⅰ-3",
+  "quote": "「エージェント・ソサエティ」",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/オーケストレーションの要件",
+  "rule": "Ⅱ-4-イ",
+  "quote": "オーケストレーションに使うチャットのセッションで動くエージェントを、オーケストレーターと呼ぶ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件",
+  "rule": "Ⅱ-1",
+  "quote": "（以下「管理 GUI」という。）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅱ-4-イ",
+  "quote": "管理システムへの記載",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅱ-3-ア",
+  "quote": "利用者のチャットへのメッセージ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅱ-4-イ",
+  "quote": "レビューのルールは、docs/translation/standard/review.md の「ルール」と docs/md-ref/Official-Docs-JP/ にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "LLM の相互監視には、この構成が必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "校正者が読む範囲は、近くの語のつながりである。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/オーケストレーションの要件",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "メインエージェントが自分で書くファイルは、少なめにする。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/surveyor/調べ方",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "ダウンロードしたファイルは、自分のスクラッチパッドに新しく作った空のディレクトリーに置く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/調査の目的と方針",
+  "rule": "Ⅲ-4-イ",
+  "quote": "## 調査の目的と方針 / WASo-JP では、文章の執筆と校正をサブエージェントに分担させる Claude スキルを作る。…スキルは、docs/md-ref/W3C-COGA-JP の和訳の残り（119ユニットのうち62ユニット）にも使う。ユニットは、原文を和訳のために分けた単位である（docs/translation/standard/units.md）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅲ-4-イ",
+  "quote": "四つのルールは、それぞれ別の校正者が担当する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/オーケストレーションの要件",
+  "rule": "Ⅲ-2-エ",
+  "quote": "### 検閲と可視化の要件 … ### オーケストレーションの要件 … **コンテクストの表示と編集** … 管理 GUI は、どのエージェントがどのコンテクストを持っているかを階層で表示する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/文体と書式",
+  "rule": "Ⅲ-2-イ",
+  "quote": "## 文体と書式 … 語は、日本の技術者が設計書や会議で使うものを選ぶ。… 文章は構造化する。見出しと表を使い、インデントと区切りも使う。 … 数式を中心に書く。 … ドキュメントの読み手は人間である。 … 見出しとファイル名には、内容を表す語を使う。 … パスは、リポジトリーのルートからの相対パスで書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/文体と書式",
+  "rule": "Ⅲ-3-シ",
+  "quote": "手本は、プロフェッショナルな人間の研究者が書く文章である。 … 文末の形に変化を付ける。改行は段落の区切りに使う。手本は利用者の文章で、.work/society/request.md で読める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅲ-3-シ",
+  "quote": "校正者が返すのは、違反の箇所とルールの一覧である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅲ-3-オ",
+  "quote": "強いルールは、完全に禁止する語と言い回しである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+  "rule": "Ⅲ-3-キ",
+  "quote": "書き手のサブエージェントの文章は、その下の段のサブエージェントが校正する。",
+  "action": "修正",
+  "decision": null
+ }
+]

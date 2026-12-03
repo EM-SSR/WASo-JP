@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.8 原刺激"
+---
+
+<!-- id: 3.8 | standard: ISO/CIE 11664-1 | kind: terms | words: 100 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 136–146 -->
+
+**3.8**
+
+**原刺激（複数形）**
+
+三色表色系の基になる三つの色刺激。
+
+注記 1：これらの刺激は、実在する色刺激か、実在する色刺激の線形結合で定めた理論上の刺激である。
+
+注記 2：CIE 標準表色系では、原刺激を、次の組のどれかの記号で表す。組は、$[\mathrm{R}]$、$[\mathrm{G}]$、$[\mathrm{B}]$ の組、$[\mathrm{X}]$、$[\mathrm{Y}]$、$[\mathrm{Z}]$ の組、$[\mathrm{R}_{10}]$、$[\mathrm{G}_{10}]$、$[\mathrm{B}_{10}]$ の組、$[\mathrm{X}_{10}]$、$[\mathrm{Y}_{10}]$、$[Z_{10}]$ の組である。
+
+（出典：CIE S 017:— の項目 17-23-037 を変更した。「set of three」を「three」に変え、注記 2 の「and」を「or」に変えた。）

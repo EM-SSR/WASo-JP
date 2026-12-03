@@ -1,0 +1,13 @@
+---
+pagetitle: "NASA-STD-7009B 2.1 一般"
+---
+
+<!-- id: 2.1 | standard: NASA-STD-7009B | kind: body | words: 62 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 81–84 -->
+
+### 2.1 一般
+
+2.1.1 この箇条に挙げたドキュメントは、本文で引用したとおり、この規格の要件を構成する規定を含む。引用したドキュメントについては、特定のバージョンを指定していない限り、最新の発行版を適用する。指定と異なるバージョンを使うときは、委任を受けた NASA の技術権限者の承認を得なければならない。
+
+2.1.2 適用するドキュメントは、https://standards.nasa.gov で入手する。
+
+注記：参考文献は、附属書 C に示す。

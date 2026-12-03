@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-3 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 3864-3 | kind: foreword-changes | words: 58 | source: docs/sources/standards/design/symbols/iso-2024-3864-3-graphical-symbols-design-preview.md 行 52–58 -->
+
+この第 3 版は、第 2 版（ISO 3864-3:2012）を取り消して置き換える。この版は、第 2 版の内容を技術的に改訂したものである。
+
+主な変更点は、次のとおりである。
+
+- 序文に、指示対象の翻訳のリストと、ISO Online Browsing Platform への参照を追加した。
+- 引用規格を更新した。
+- 7.4.4 の警告標識の除外区域を明確にした。

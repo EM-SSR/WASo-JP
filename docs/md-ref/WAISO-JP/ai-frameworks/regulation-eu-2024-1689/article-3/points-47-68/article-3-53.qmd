@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (53) 実環境のテストの計画"
+---
+
+<!-- id: article-3-53 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 26 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 37–37 -->
+
+- (53) 「実環境のテストの計画」とは、実環境の条件でのテストについて、次の 6 点を記述したドキュメントをいう。1 点目は、目的である。2 点目は、方法論である。3 点目は、地理、対象となる人及び時間についての範囲である。4 点目は、監視である。5 点目は、組織である。6 点目は、実施である。

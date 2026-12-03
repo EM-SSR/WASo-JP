@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7573 3.1 アセンブリー"
+---
+
+<!-- id: 3.1 | standard: ISO 7573 | kind: terms | words: 13 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 65–69 -->
+
+### 3.1
+
+**アセンブリー**
+
+特定の機能を果たすために組み合わせた、複数の構成部品。

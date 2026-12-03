@@ -1,0 +1,28 @@
+[
+ {
+  "en": "Index of terms",
+  "ja": "用語の索引",
+  "unit": "toc"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ }
+]

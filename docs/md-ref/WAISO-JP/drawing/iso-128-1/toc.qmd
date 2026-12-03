@@ -1,0 +1,20 @@
+---
+pagetitle: "ISO 128-1 目次"
+---
+
+<!-- id: toc | standard: ISO 128-1 | kind: toc | words: 47 | source: docs/sources/standards/mechanical/drawing/iso-2020-128-1-fundamental-requirements-preview.md 行 10–23 -->
+
+- まえがき
+- 1 適用範囲
+- 2 引用規格
+- 3 用語及び定義
+- 4 ISO 128 シリーズの構成
+- 5 基本の要件
+- 6 製図の基本のエンティティー
+  - 6.1 一般
+  - 6.2 機械工学
+  - 6.3 建設工学
+  - 6.4 造船
+  - 6.5 材料とプロセス
+- 7 ISO 128 シリーズの使い方
+- 参考文献

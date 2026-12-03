@@ -1,0 +1,133 @@
+[
+ {
+  "en": "Arrangement of the ISO 128 series",
+  "ja": "ISO 128 シリーズの構成",
+  "unit": "toc"
+ },
+ {
+  "en": "Fundamental requirements",
+  "ja": "基本の要件",
+  "unit": "toc"
+ },
+ {
+  "en": "Basic entities of technical drawings",
+  "ja": "製図の基本のエンティティー",
+  "unit": "toc"
+ },
+ {
+  "en": "Mechanical engineering",
+  "ja": "機械工学",
+  "unit": "toc"
+ },
+ {
+  "en": "Construction engineering",
+  "ja": "建設工学",
+  "unit": "toc"
+ },
+ {
+  "en": "Shipbuilding",
+  "ja": "造船",
+  "unit": "toc"
+ },
+ {
+  "en": "Materials and processes",
+  "ja": "材料とプロセス",
+  "unit": "toc"
+ },
+ {
+  "en": "Using the ISO 128 series",
+  "ja": "ISO 128 シリーズの使い方",
+  "unit": "toc"
+ },
+ {
+  "en": "index",
+  "ja": "索引",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "execution of technical drawings",
+  "ja": "製図の作成",
+  "unit": "1"
+ },
+ {
+  "en": "construction",
+  "ja": "建設",
+  "unit": "1"
+ },
+ {
+  "en": "manual",
+  "ja": "手作業の",
+  "unit": "1"
+ },
+ {
+  "en": "computer-based",
+  "ja": "コンピューターを使う",
+  "unit": "1"
+ },
+ {
+  "en": "total package of documentation",
+  "ja": "ドキュメンテーションの全体",
+  "unit": "1"
+ },
+ {
+  "en": "technical installation",
+  "ja": "技術的な設備",
+  "unit": "3.1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "architecture",
+  "ja": "建築",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「アーキテクチャー」で訳さない。建築の分野を指す。用語集の architecture（システムのアーキテクチャー）とは別の意味である"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "list",
+  "ja": "一覧",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「リスト」で訳さない。ISO のウェブサイトの部の一覧（A list of all parts）や GPS 規格の一覧を指し、ドキュメントの種類の list（リスト）とは別の意味である"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ }
+]

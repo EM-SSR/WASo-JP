@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (41) 遠隔生体識別システム"
+---
+
+<!-- id: article-3-41 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 41 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 19–19 -->
+
+- (41) 「遠隔生体識別システム」とは、自然人を、本人の能動的な関与なしに識別することを目的とする AI システムをいう。通常は、離れた場所から、人の生体データを参照用のデータベースにある生体データと比べて識別する。

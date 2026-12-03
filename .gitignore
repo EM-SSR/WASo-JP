@@ -1,0 +1,18 @@
+.work/
+
+# KenLM の重み（3 GB）。取り方は src/WASo-JP-harness/models/README.md
+src/WASo-JP-harness/models/kenlm/
+
+# SKiDL が実行したディレクトリーに書く記録
+skidl_REPL.*
+
+# Quarto が描画のときに作るキャッシュ
+.quarto/
+
+# Python のキャッシュ
+*.pyc
+
+# 売っていた規格書とかをリークしちゃだめだよ！
+docs/sources
+docs/md-ref/WAISO-JP/**/*.en.md
+docs/md-ref/WAISO-JP/sw-vocabulary/iso-iec-ieee-24765/term-list.md

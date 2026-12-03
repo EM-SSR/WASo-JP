@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 9241-11 3.1.10 目標"
+---
+
+<!-- id: 3.1.10 | standard: ISO 9241-11 | kind: terms | words: 4 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 113–117 -->
+
+**3.1.10**
+
+**目標**
+
+意図した結果。

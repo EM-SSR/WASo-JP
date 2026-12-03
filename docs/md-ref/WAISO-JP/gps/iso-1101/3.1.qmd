@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 1101 3.1 公差域"
+---
+
+<!-- id: 3.1 | standard: ISO 1101 | kind: terms | words: 33 | source: docs/sources/standards/mechanical/gps/iso-2017-1101-geometrical-tolerancing-preview-2.md 行 37–43 -->
+
+### 3.1
+
+**公差域**
+
+一つ又は二つの理想の線又は表面で限られ、その線又は表面を含む空間であって、公差と呼ぶ一つ以上の長さ寸法で特徴付けたもの。
+
+注記 1：4.4 も参照する。

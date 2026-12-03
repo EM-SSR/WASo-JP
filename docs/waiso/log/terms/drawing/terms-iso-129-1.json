@@ -1,0 +1,259 @@
+[
+ {
+  "en": "Out of scale dimensions",
+  "ja": "尺度どおりでない寸法",
+  "unit": "toc"
+ },
+ {
+  "en": "Auxiliary dimensions",
+  "ja": "参考寸法",
+  "unit": "toc"
+ },
+ {
+  "en": "Symmetrical dimensions",
+  "ja": "対称な寸法",
+  "unit": "toc"
+ },
+ {
+  "en": "Positioning of dimensions",
+  "ja": "寸法の配置",
+  "unit": "toc"
+ },
+ {
+  "en": "Origin presentation",
+  "ja": "起点の表記",
+  "unit": "toc"
+ },
+ {
+  "en": "Alpha numerical characters",
+  "ja": "英数字",
+  "unit": "toc"
+ },
+ {
+  "en": "Tabular dimensioning",
+  "ja": "表による寸法記入",
+  "unit": "toc"
+ },
+ {
+  "en": "Complementary indication",
+  "ja": "補足の指示",
+  "unit": "toc"
+ },
+ {
+  "en": "Limit dimensioning",
+  "ja": "許容限界寸法による記入",
+  "unit": "toc"
+ },
+ {
+  "en": "Between",
+  "ja": "区間",
+  "unit": "toc"
+ },
+ {
+  "en": "Presentation of levels",
+  "ja": "レベルの表記",
+  "unit": "toc"
+ },
+ {
+  "en": "developed views",
+  "ja": "展開した投影図",
+  "unit": "toc"
+ },
+ {
+  "en": "thin parts",
+  "ja": "薄い部品",
+  "unit": "toc"
+ },
+ {
+  "en": "restricted areas",
+  "ja": "限定した領域",
+  "unit": "toc"
+ },
+ {
+  "en": "surfaces of revolution",
+  "ja": "回転面",
+  "unit": "toc"
+ },
+ {
+  "en": "Chain dimensioning",
+  "ja": "直列寸法記入法",
+  "unit": "toc"
+ },
+ {
+  "en": "Parallel dimensioning",
+  "ja": "並列寸法記入法",
+  "unit": "toc"
+ },
+ {
+  "en": "Unidirectional and bidirectional running dimensions",
+  "ja": "一方向と両方向の累進寸法",
+  "unit": "toc"
+ },
+ {
+  "en": "Cartesian coordinate dimensioning",
+  "ja": "直交座標による寸法記入法",
+  "unit": "toc"
+ },
+ {
+  "en": "Polar coordinate dimensioning",
+  "ja": "極座標による寸法記入法",
+  "unit": "toc"
+ },
+ {
+  "en": "Flag notes",
+  "ja": "旗記号付きの注記",
+  "unit": "toc"
+ },
+ {
+  "en": "textual instructions",
+  "ja": "テキスト形式の指示",
+  "unit": "toc"
+ },
+ {
+  "en": "Chamfers",
+  "ja": "面取り",
+  "unit": "toc"
+ },
+ {
+  "en": "Countersinks",
+  "ja": "皿穴",
+  "unit": "toc"
+ },
+ {
+  "en": "Wedges",
+  "ja": "くさび",
+  "unit": "toc"
+ },
+ {
+  "en": "Cones",
+  "ja": "円すい",
+  "unit": "toc"
+ },
+ {
+  "en": "Screw threads",
+  "ja": "ねじ",
+  "unit": "toc"
+ },
+ {
+  "en": "surface indicator",
+  "ja": "表面指示記号",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "nominal model",
+  "ja": "図示モデル",
+  "unit": "1"
+ },
+ {
+  "en": "skin model",
+  "ja": "スキンモデル",
+  "unit": "1"
+ },
+ {
+  "en": "axis",
+  "ja": "軸線",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "centre plane",
+  "ja": "中心面",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "angular distance",
+  "ja": "角度距離",
+  "unit": "3.2.1"
+ },
+ {
+  "en": "linear distance",
+  "ja": "長さに関わる距離",
+  "unit": "3.2.4"
+ },
+ {
+  "en": "tolerance limits",
+  "ja": "公差の限界",
+  "unit": "3.2.2"
+ },
+ {
+  "en": "permissible deviations",
+  "ja": "許容差",
+  "unit": "3.2.2"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "list",
+  "ja": "一覧",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「リスト」で訳さない。ISO のウェブサイトの部の一覧（A list of all parts）や GPS 規格の一覧を指し、ドキュメントの種類の list（リスト）とは別の意味である"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "DoE",
+  "ja": "（訳語なし）",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「実験計画法」で訳さない。原文の does に当たった。用語集の DoE（実験計画法）は原文にない"
+ },
+ {
+  "en": "surface model",
+  "ja": "表面モデル",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「サーフェスモデル」で訳さない。GPS の非理想の表面モデル（スキンモデル）を指す。用語集の surface model（CAD のサーフェスモデル）とは別の意味である"
+ },
+ {
+  "en": "plane",
+  "ja": "切断面、中心面、アノテーション平面",
+  "unit": "3.1.1",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」で訳さない。原文の cutting plane、centre plane、annotation plane の一部に当たった。それぞれ用語集の行か、図形の平面の意味で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "list",
+  "ja": "一覧",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「リスト」で訳さない。ISO のウェブサイトの部の一覧（A list of all parts）や GPS 規格の一覧を指し、ドキュメントの種類の list（リスト）とは別の意味である"
+ },
+ {
+  "en": "DoE",
+  "ja": "（訳語なし）",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「実験計画法」で訳さない。原文の does に当たった。用語集の DoE（実験計画法）は原文にない"
+ }
+]

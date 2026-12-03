@@ -1,0 +1,20 @@
+---
+pagetitle: "EBU R 128 参考文献"
+---
+
+<!-- id: references | standard: EBU R 128 | kind: body | words: 192 | source: docs/sources/standards/design/audio/ebu-2023-r-128-loudness-normalisation.md 行 60–73 -->
+
+## 参考文献
+
+- [1] EBU Tech 3205-E「国際伝送の制御のための EBU 標準ピーク番組メーター」
+- [2] ITU-R BS.645「国際音声番組回線で使う試験信号とメーター」
+- [3] ITU-R BS.1770「音声の番組ラウドネスとトゥルーピーク音声レベルを測定するアルゴリズム」
+- [4] EBU Tech 3341「ラウドネスのメーター：EBU R 128 によるラウドネス正規化を補う「EBU モード」のメーター」
+- [5] EBU Tech 3344「EBU R 128 による番組の配信と再生の指針」
+- [6] EBU Tech 3342「ラウドネスレンジ：EBU R 128 によるラウドネス正規化を補う測定量」
+- [7] EBU R 128 s1「短尺のコンテンツ（広告、プロモーションなど）のラウドネスのパラメーター」EBU R 128 の補遺 1
+- [8] EBU R 128 s2「ストリーミングのラウドネス」、EBU R 128 の補遺 2
+- [9] EBU R 128 s3「ラジオのラウドネス」、EBU R 128 の補遺 3
+- [10] EBU Tech 3401「EBU R 128 によるラジオの制作と配信の指針」
+- [11] EBU R 128 s4「映画のコンテンツのラウドネス正規化」、EBU R 128 の補遺 4
+- [12] EBU Tech 3343「EBU R 128 による番組の制作の指針」

@@ -1,0 +1,219 @@
+[
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "基-2-(1)-ウ",
+    "quote": "調査では、この部分を、LLM エージェントの実行時の監視と介入の問題に一般化する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "基-2-(1)-ウ",
+    "quote": "監視と介入は、エージェントの実行基盤が外からエージェントの動作に加える、次の三つの操作を指す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+    "rule": "基-2-(1)-ウ",
+    "quote": "検閲で置き換えた文が、トランスクリプトと Claude の読む文にも入るか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/校正者",
+    "rule": "基-2-(1)-ウ",
+    "quote": "サブエージェントは、自分の書いた文章を、自分で起動したサブエージェントに校正させる。目的は、書き手を WASo-JP の基準から逸らさないことである。相互監視が必要である。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/校正者",
+    "rule": "基-2-(1)-ウ",
+    "quote": "校正者が返すのは、違反ごとに箇所とルールを書いた一覧である。直し方を考えて直すのは、書き手である。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/状態の可視化",
+    "rule": "基-2-(1)-ウ",
+    "quote": "可視化は、オーケストレーションに使うチャットのセッションにとっても、オペレーターの人間にとっても、分かりやすく、何より操作しやすいものにする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/作業の分担",
+    "rule": "基-2-(1)-ウ",
+    "quote": "仕事は、ガイドの中身で切り分けて分担する。例えば、文法のルールと語彙のルールは別のサブエージェントが扱う。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/コンテクストの表示と編集",
+    "rule": "基-2-(1)-ウ",
+    "quote": "作業の進捗は、グラフベースのコンパートメントに分けて表示する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/フック",
+    "rule": "基-2-(1)-ウ",
+    "quote": "直すべき指摘がなくなるまで、回を繰り返すこと",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/一次資料",
+    "rule": "Ⅰ-1",
+    "quote": "Claude Code のバージョンと MCP の仕様の版が上がるたびに変わる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅰ-1",
+    "quote": "差し戻すたびに新しい校正者を起動させ、ルールとコンテクストの二つを渡す方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/校正者",
+    "rule": "Ⅰ-1",
+    "quote": "差し戻すたびに、新しい校正者を起動させる方法はあるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/Claude Code の仕組み",
+    "rule": "Ⅰ-5-(1)-エ",
+    "quote": "プラグイン（フックとエージェントを含められる）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅰ-5-(1)-ア",
+    "quote": "送る側と受け取る側の両方を調べる",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/フック",
+    "rule": "Ⅰ-5-(2)-イ",
+    "quote": "surveyor.md の「ルールの種類と分担」では",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "ルールとコンテクストの二つ",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "検閲の対象の三つを、送る前にフックで止める方法。校正者の結果が出るまで止めておき",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅱ-5-イ-(イ)",
+    "quote": "メインエージェントが書くファイルを少なめにする方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "フックが校正者の結果を確かめてから送る形にできるかを確かめる",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/通信",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "サブエージェントがほかのエージェントへ送るメッセージを、管理システムの MCP ツールで送る形にできるか",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/コンテクストの連結",
+    "rule": "Ⅱ-3-ア",
+    "quote": "Agent ツールの入力（依頼の文）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/手掛かり",
+    "rule": "Ⅱ-3-ア",
+    "quote": "エージェントが使えるツールを、権限の規則で制限する仕組み",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅲ-3-ス",
+    "quote": "管理用のグラフィカルユーザーインターフェース（管理 GUI）と、大規模言語モデル（LLM）のやり取り",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅲ-3-キ",
+    "quote": "LLM エージェントの実行時の監視と介入の問題に一般化する",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/一次資料",
+    "rule": "Ⅲ-3-イ",
+    "quote": "確かめたバージョンと日付は、次のように記録する。 … ドキュメントで答えが決まらない点は、調査のドキュメントの「これから確かめる問い」に入れる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅲ-3-イ",
+    "quote": "スキルがフックを用意し、サブエージェントにはフックを使う権限を与え、フックの作成と変更を防ぐ方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅲ-3-オ",
+    "quote": "フックの作成と変更を防ぐ方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い",
+    "rule": "Ⅲ-2-ウ",
+    "quote": "## 調べる問い … - Claude Code の仕組み（全ての項目に共通する問い） … - **検閲の対象** … - **フック**",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/作業の分担",
+    "rule": "Ⅲ-3-シ",
+    "quote": "メインエージェントのファイルの編集を、権限の設定かフックで扱えるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/フック",
+    "rule": "Ⅲ-3-サ",
+    "quote": "この起動の仕方を、フックとサブエージェントの定義ファイルで決められるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-キ",
+    "quote": "公式ドキュメントの hooks のページの内容を、二次資料で確かめている",
+    "action": "修正",
+    "decision": null
+  }
+]

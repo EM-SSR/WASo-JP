@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.3 弁別性"
+---
+
+<!-- id: 3.3 | standard: ISO/IEC 11581-10 | kind: terms | words: 38 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 168–174 -->
+
+**3.3**
+
+**弁別性**
+
+あるアイコンを、空間、時間又は文脈で近くに現れる可能性があるほかのアイコンから区別する容易さ。
+
+注記 1：弁別性は、テキスト形式でない表現と、アイコンのラベルの両方に当てはまる。

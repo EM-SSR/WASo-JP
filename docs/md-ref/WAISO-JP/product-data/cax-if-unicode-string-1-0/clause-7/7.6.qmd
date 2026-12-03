@@ -1,0 +1,31 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7.6 表面仕上げの筋目の記号"
+---
+
+<!-- id: 7.6 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 91 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 573–597 -->
+
+### 7.6 表面仕上げの筋目の記号
+
+筋目の記号は、表面仕上げを施した表面で、加工の跡が付いた方向を示す。筋目の記号は、表面仕上げの記号の区域 4 で指定する。この記号は、2 行目の最初の文字である。一部の記号は GD&T で使う記号と同じであるが、ASME Y14.36-2018 との一貫性を保つため、プレーンテキストとして表す。
+
+筋目の記号と例は、次のとおりである。
+
+交差（X）。
+
+SRFAPAN\w\w\w\w\nX
+
+同心円（C）。
+
+SRF\w\w\w\w\nC
+
+多方向（M） 平行（PRL） 粒子状（P）。
+
+SRF\w\w\w\w\nM SRF\w\w\w\w\nPRL SRF\w\w\w\w\nP
+
+直角（PERP）。
+
+SRF\w\w\w\w\nPERP
+
+放射状（R）。
+
+SRF\w\w\w\w\nR

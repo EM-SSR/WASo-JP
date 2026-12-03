@@ -1,0 +1,14 @@
+---
+pagetitle: "ISO 226 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 226 | kind: foreword-changes | words: 57 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 29–36 -->
+
+この第 3 版は、第 2 版（ISO 226:2003）を技術的に改訂したもので、第 2 版を取り消して置き換える。
+
+主な変更点は、次のとおりである。
+
+- 序文で、適用範囲を明確にした。
+- 参考文献を更新した。
+- 0 フォンのデータについて、ISO 389-7 と整合させた。
+- データ全体に最大 0.6 dB の小さな変化を生じる系統誤差を訂正した。

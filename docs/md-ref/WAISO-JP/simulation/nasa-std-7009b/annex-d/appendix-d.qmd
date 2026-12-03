@@ -1,0 +1,7 @@
+---
+pagetitle: "NASA-STD-7009B 附属書 D：M&S の重要性の評価"
+---
+
+<!-- id: appendix-d | standard: NASA-STD-7009B | kind: body | words: 5 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 1063–1063 -->
+
+### 附属書 D：M&S の重要性の評価

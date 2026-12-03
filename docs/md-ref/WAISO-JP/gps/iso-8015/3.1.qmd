@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 8015 3.1 ISO GPS システム"
+---
+
+<!-- id: 3.1 | standard: ISO 8015 | kind: terms | words: 18 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 86–92 -->
+
+### 3.1
+
+**ISO GPS システム**
+
+**GPS システム**
+
+ISO で ISO/TC 213 が開発した、製品の幾何特性仕様及び検証のシステム。

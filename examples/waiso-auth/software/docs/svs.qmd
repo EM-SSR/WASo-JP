@@ -1,0 +1,62 @@
+---
+title: unitconv の妥当性確認の仕様
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-SVS
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Test specification
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+この仕様は、パッケージ unitconv を、要求仕様 UNITCONV-SYRS の要求に対して確認する試験ケースを定める。試験では、呼出し側と同じく関数 unitconv.convert を呼ぶ。この仕様は、CDR に Baseline の成熟度で出す妥当性確認の仕様（成果物 SVS）の版 A である。
+
+妥当性確認の進め方は、UNITCONV-SVALP にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SYRS | unitconv の要求仕様 | 確認する要求 REQ-1〜REQ-6 |
+| UNITCONV-SVALP | unitconv の妥当性確認の計画 | 妥当性確認の進め方と合格の基準 |
+| UNITCONV-ICD | unitconv のインターフェース管理ドキュメント | 呼出し側とのインターフェース |
+| ISO/IEC/IEEE 29119-1 | Software and systems engineering — Software testing — Part 1: General concepts | 3.85（試験ケースの定義） |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| SVS | 成果物の記号。妥当性確認の仕様を指す（docs/waiso-auth/software/process.md の成果物の表） |
+| ISO、IEC、IEEE | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission）、米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+
+# 試験ケース
+
+全ての試験ケースの事前条件は、unitconv を import できることである。試験は、tests/test_convert.py にある。
+
+| ID | 入力 | 期待する結果 | 要求 |
+|---|---|---|---|
+| VT-1 | unitconv.__all__ と unitconv.convert を読む | __all__ が ["convert"] で、unitconv.convert が unitconv.convert.convert と同じ関数である | REQ-1 |
+| VT-2 | 6 個の単位 u ごとに、123.456 m を u に換算し、その値を m に戻す | 戻した値と 123.456 の相対誤差が 1 × 10^−12^ 以下である | REQ-1、REQ-2 |
+| VT-3 | (0, km, in) | 0.0 を返す | REQ-1 |
+| VT-4 | ("1", m, mm)、(−1, m, mm)、(正の無限大, m, mm)、(1, yd, mm) | 1 個目は TypeError を、ほかの 3 個は ValueError を送出する | REQ-3、REQ-4、REQ-5、REQ-6 |
+
+VT-2 は往復の換算を試験するので、表の値が誤っていても合格する。単位の表の値は、UNITCONV-SRS の REQ-102 の検査（I）で確認する。UT-7 と UT-8 も、表の値を使う換算を確認する。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

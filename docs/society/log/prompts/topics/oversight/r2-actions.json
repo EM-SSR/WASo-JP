@@ -1,0 +1,184 @@
+[
+ {
+  "unit": "prompts/topics/oversight/調べる問い/指示を受ける側からの監視",
+  "rule": "基-2-(1)-ウ",
+  "quote": "監視される状態を、指示を出す側に強制する方法",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/校正者",
+  "rule": "基-2-(1)-ウ",
+  "quote": "目的は、書き手を WASo-JP の基準から逸らさないことである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+  "rule": "基-2-(1)-ア",
+  "quote": "LLM が出す指摘の多さと見逃し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/監視のコスト",
+  "rule": "基-2-(1)-ア",
+  "quote": "見つかった誤りの割合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/指示を受ける側からの監視",
+  "rule": "Ⅰ-1",
+  "quote": "部署どうしや組織どうし",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+  "rule": "Ⅰ-6-ク",
+  "quote": "（MQM を中心に5種類）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/担当する要件/監視の分担",
+  "rule": "Ⅰ-5-(1)-イ",
+  "quote": "グラフィカルユーザーインターフェース",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "AI が付けた誤りの箇所を下書きとして見せる方式（ESA^AI）を調べた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+  "rule": "Ⅱ-2-イ",
+  "quote": "校正者が違反を全て挙げる方針は、見逃しを減らす側の設定に当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "ルールとコンテクストの二つを渡す場合と、書き手の推論の過程や依頼の経緯も渡す場合を比べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+  "rule": "Ⅱ-2-イ",
+  "quote": "比べる値は、見つけた誤りの割合と、誤った指摘の割合である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/調べる問い/監視のコスト",
+  "rule": "Ⅱ-2-イ",
+  "quote": "見つかった誤りの割合",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+  "rule": "Ⅱ-3-ア",
+  "quote": "長い文脈の中央にある情報をモデルが使いにくい結果（Liu ら）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+  "rule": "Ⅱ-2-イ",
+  "quote": "CriticGPT と prover-verifier game",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-ス",
+  "quote": "指示を受ける側が、指示を出す側を監視する仕組みの先例を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-ス",
+  "quote": "書き手が校正者を起動するときに、校正者の独立性を保つ条件を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-ク",
+  "quote": "サブエージェントは、自分の書いた文章を、自分で起動したサブエージェントに校正させる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-シ",
+  "quote": "違反の一覧の形と、直し方を書き手に任せる分担は、既存の調査で扱った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-2-ウ",
+  "quote": "- 人間と機械の判断の分け方：オーケストレーションを人間が行う前提で、人間が持つ判断と LLM に任せる判断を、どう分けるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "監督制御（supervisory control）は、人間が機械に目標を与え、機械の動きを監視し、必要なときに介入する制御である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-オ",
+  "quote": "untrusted monitoring では、監視される側と同じモデルを別に起動し、そのモデルが監視する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-イ",
+  "quote": "debate は、二つのモデルが反対の答えを主張し合い、それを読んだ人間かモデルが正しい答えを選ぶ方式である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-キ",
+  "quote": "セキュリティー設計の原則での特権の分離",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-シ",
+  "quote": "起動の手順と、監視する側へ渡す内容を決める者による違い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-オ",
+  "quote": "ルールとコンテクストの二つを渡す場合と、書き手の推論の過程や依頼の経緯も渡す場合を比べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/oversight",
+  "rule": "Ⅲ-3-ア",
+  "quote": "評価者が LLM のときの独立性を調べた研究で、既存の調査（docs/translation/survey/review.md の「評価者の独立性」）に載っている研究のほかのもの",
+  "action": "修正",
+  "decision": null
+ }
+]

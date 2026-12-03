@@ -1,0 +1,111 @@
+[
+ {
+  "en": "loudness normalisation",
+  "ja": "ラウドネス正規化",
+  "unit": "recommendation"
+ },
+ {
+  "en": "permitted maximum level",
+  "ja": "許容最大レベル",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Target Level",
+  "ja": "目標レベル",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Programme Loudness Level",
+  "ja": "番組ラウドネスレベル",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Maximum Momentary Loudness",
+  "ja": "最大瞬時ラウドネス",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Maximum Short-term Loudness",
+  "ja": "最大短時間ラウドネス",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Short-term-Loudness",
+  "ja": "短時間ラウドネス",
+  "unit": "definitions"
+ },
+ {
+  "en": "QPPM (Quasi-Peak Programme Meter)",
+  "ja": "QPPM（準ピーク番組メーター）",
+  "unit": "recommendation"
+ },
+ {
+  "en": "LU (Loudness Unit)",
+  "ja": "LU（ラウドネス単位）",
+  "unit": "recommendation"
+ },
+ {
+  "en": "LUFS (Loudness Units, referenced to Full Scale)",
+  "ja": "LUFS（フルスケールを基準にしたラウドネス単位）",
+  "unit": "recommendation"
+ },
+ {
+  "en": "level-gated",
+  "ja": "レベルゲーティングした",
+  "unit": "recommendation"
+ },
+ {
+  "en": "foreground loudness",
+  "ja": "前景のラウドネス",
+  "unit": "recommendation"
+ },
+ {
+  "en": "broadcaster",
+  "ja": "放送事業者",
+  "unit": "recommendation"
+ },
+ {
+  "en": "broadcast channel",
+  "ja": "放送チャンネル",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Loudness Metadata",
+  "ja": "ラウドネスのメタデータ",
+  "unit": "recommendation"
+ },
+ {
+  "en": "short-form content",
+  "ja": "短尺のコンテンツ",
+  "unit": "recommendation"
+ },
+ {
+  "en": "promo",
+  "ja": "プロモーション",
+  "unit": "recommendation"
+ },
+ {
+  "en": "Cinematic Content",
+  "ja": "映画のコンテンツ",
+  "unit": "recommendation"
+ },
+ {
+  "en": "supplement",
+  "ja": "補遺",
+  "unit": "references"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容差",
+  "unit": "recommendation",
+  "exception": true,
+  "reason": "番組ラウドネスレベルが目標レベルから外れてよい幅と、測定の誤差の幅を指す。寸法の公差（GPS）とは別の概念で、ラウドネスの分野の「許容差」で訳した。"
+ },
+ {
+  "en": "purpose",
+  "ja": "意図して",
+  "unit": "recommendation",
+  "exception": true,
+  "reason": "原文は on purpose（意図して）で、名詞の purpose（目的）の意味で使っていない。"
+ }
+]

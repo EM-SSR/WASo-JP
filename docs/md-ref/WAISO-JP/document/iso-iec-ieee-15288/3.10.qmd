@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.10 関心事"
+---
+
+<!-- id: 3.10 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 61 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 64–68 -->
+
+### 3.10
+
+**関心事**
+
+利害関係者（3.44）にとって関心のある事柄又は重要な事柄。
+
+注記 1：関心事は、環境（3.16）の中のシステム（3.46）が受けるあらゆる影響に関係する。この影響は、開発、技術、ビジネス、運用、組織、政治、経済、法律、規制、倫理、生態系及び社会に関するものを含む。
+
+（出典：ISO/IEC/IEEE 42020:2019 の 3.8 を変更した。例を削除し、注記 1 を追加した。）

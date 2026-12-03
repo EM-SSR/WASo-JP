@@ -1,0 +1,229 @@
+[
+ {
+  "en": "Basic conventions for views",
+  "ja": "投影図の基本の約束事",
+  "unit": "toc"
+ },
+ {
+  "en": "Partial views",
+  "ja": "部分投影図",
+  "unit": "toc"
+ },
+ {
+  "en": "Simplified view",
+  "ja": "簡略化した投影図",
+  "unit": "toc"
+ },
+ {
+  "en": "projection methods",
+  "ja": "投影法",
+  "unit": "toc"
+ },
+ {
+  "en": "Enlarged features",
+  "ja": "拡大した形体",
+  "unit": "toc"
+ },
+ {
+  "en": "Reference indication",
+  "ja": "参照の指示",
+  "unit": "toc"
+ },
+ {
+  "en": "Sections revolved in the relevant view",
+  "ja": "関係する投影図の中で回転させた断面",
+  "unit": "toc"
+ },
+ {
+  "en": "Local cuts/sections",
+  "ja": "局部の断面図／断面",
+  "unit": "toc"
+ },
+ {
+  "en": "Hatching",
+  "ja": "ハッチング",
+  "unit": "toc"
+ },
+ {
+  "en": "Shading or toning",
+  "ja": "陰影又は濃淡",
+  "unit": "toc"
+ },
+ {
+  "en": "Extra-wide continuous outlines",
+  "ja": "特に太い連続した外形線",
+  "unit": "toc"
+ },
+ {
+  "en": "Thin sections",
+  "ja": "薄い断面",
+  "unit": "toc"
+ },
+ {
+  "en": "Reference arrow symbol",
+  "ja": "参照矢印の記号",
+  "unit": "toc"
+ },
+ {
+  "en": "Symmetry symbol",
+  "ja": "対称の記号",
+  "unit": "toc"
+ },
+ {
+  "en": "Former practices",
+  "ja": "以前の慣行",
+  "unit": "toc"
+ },
+ {
+  "en": "Local views",
+  "ja": "局部投影図",
+  "unit": "toc"
+ },
+ {
+  "en": "Intersections",
+  "ja": "交わり",
+  "unit": "toc"
+ },
+ {
+  "en": "Interrupted views",
+  "ja": "中間を省略した投影図",
+  "unit": "toc"
+ },
+ {
+  "en": "Initial outlines",
+  "ja": "加工前の外形線",
+  "unit": "toc"
+ },
+ {
+  "en": "Bend lines",
+  "ja": "曲げ線",
+  "unit": "toc"
+ },
+ {
+  "en": "blanks",
+  "ja": "素材",
+  "unit": "toc"
+ },
+ {
+  "en": "Mirror-image parts",
+  "ja": "鏡像の部品",
+  "unit": "toc"
+ },
+ {
+  "en": "Removed sections",
+  "ja": "投影図の外に移した断面",
+  "unit": "toc"
+ },
+ {
+  "en": "successive sections",
+  "ja": "連続した断面",
+  "unit": "toc"
+ },
+ {
+  "en": "Direct orthographic projection",
+  "ja": "直接の正投影",
+  "unit": "toc"
+ },
+ {
+  "en": "Mirrored orthographic projection",
+  "ja": "鏡像の正投影",
+  "unit": "toc"
+ },
+ {
+  "en": "Symbolization",
+  "ja": "記号化",
+  "unit": "toc"
+ },
+ {
+  "en": "reproduction",
+  "ja": "複写",
+  "unit": "1"
+ },
+ {
+  "en": "microcopying",
+  "ja": "マイクロコピー",
+  "unit": "1"
+ },
+ {
+  "en": "outline",
+  "ja": "外形線",
+  "unit": "3.1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "切断面、中心面、アノテーション平面",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」で訳さない。原文の cutting plane、centre plane、annotation plane の一部に当たった。それぞれ用語集の行か、図形の平面の意味で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "plane",
+  "ja": "切断面、中心面、アノテーション平面",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」で訳さない。原文の cutting plane、centre plane、annotation plane の一部に当たった。それぞれ用語集の行か、図形の平面の意味で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "list",
+  "ja": "一覧",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「リスト」で訳さない。ISO のウェブサイトの部の一覧（A list of all parts）や GPS 規格の一覧を指し、ドキュメントの種類の list（リスト）とは別の意味である"
+ },
+ {
+  "en": "revision",
+  "ja": "改訂",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「改訂版」で訳さない。改訂する行為を指す。用語集の revision（改訂版）は、版そのものを指す"
+ },
+ {
+  "en": "consistent",
+  "ja": "そろえる",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「一貫した」で訳さない。ほかの表と見出しをそろえることを指し、用語集の consistent（内部に矛盾がない）とは別の意味である"
+ },
+ {
+  "en": "plane",
+  "ja": "切断面、中心面、アノテーション平面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」で訳さない。原文の cutting plane、centre plane、annotation plane の一部に当たった。それぞれ用語集の行か、図形の平面の意味で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ }
+]

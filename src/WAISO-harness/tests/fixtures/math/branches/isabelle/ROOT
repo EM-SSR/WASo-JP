@@ -1,0 +1,3 @@
+session W = HOL +
+  theories
+    A

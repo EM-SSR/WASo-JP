@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-1 3.16 警告標識"
+---
+
+<!-- id: 3.16 | standard: ISO 3864-1 | kind: terms | words: 13 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 165–169 -->
+
+**3.16**
+
+**警告標識**
+
+危害の特定の潜在的な源を示す安全標識。

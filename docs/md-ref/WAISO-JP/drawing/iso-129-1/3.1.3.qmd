@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 129-1 3.1.3 寸法補助線"
+---
+
+<!-- id: 3.1.3 | standard: ISO 129-1 | kind: terms | words: 18 | source: docs/sources/standards/mechanical/drawing/iso-2018-129-1-dimensions-tolerances-preview.md 行 186–190 -->
+
+### 3.1.3
+
+**寸法補助線**
+
+形体の外形線又は中心線（3.1.1）を延長した線。

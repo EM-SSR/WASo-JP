@@ -1,0 +1,61 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/organization/組織と役割/失敗の分類",
+      "quote": "タスクの目的を確かめる高い水準の検証を足すと、15.6 % 上がった。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/organization",
+      "quote": "検閲は、経路の上では regimentation であり、判定の精度の上では enforcement である。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization",
+      "quote": "検閲は、経路の上では regimentation であり",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/規範と制度/このスキルの検閲の位置付け",
+      "quote": "ほかの三つのルールは、ジャーゴン、まとまりのない散文、神ファイルを扱い、判定に解釈が要る。",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/これから確かめる問い",
+      "quote": "弱いルールの見逃しは、何回の差戻しで許せる水準になるか",
+      "rule": "Ⅱ-2-イ",
+      "basis": "そうした場合は、専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/組織と役割/失敗の分類",
+      "quote": "| 区分 | 割合 | 多い失敗 |",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」「しばしば」「しばらく」などの時期に関わる言葉は、意味が曖昧になりがちである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/仲介する仕組みを通すやり取り/宛先と、読めるメッセージの範囲",
+      "quote": "全ノードへの放送、一部への放送、1ノードへの送信から選ぶ ／ 発言は全員に放送し、コンテクストを共有する",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/organization/組織と役割/構成の形と誤りの広がり",
+      "quote": "平ら A↔B↔C（完全グラフ）：10.5 %",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    }
+  ]
+}

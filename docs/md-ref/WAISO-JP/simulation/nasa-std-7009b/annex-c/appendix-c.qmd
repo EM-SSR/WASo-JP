@@ -1,0 +1,7 @@
+---
+pagetitle: "NASA-STD-7009B 附属書 C：参考文献"
+---
+
+<!-- id: appendix-c | standard: NASA-STD-7009B | kind: body | words: 3 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 945–945 -->
+
+### 附属書 C：参考文献

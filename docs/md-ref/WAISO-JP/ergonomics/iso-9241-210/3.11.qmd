@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-210 3.11 利害関係者"
+---
+
+<!-- id: 3.11 | standard: ISO 9241-210 | kind: terms | words: 43 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 198–204 -->
+
+**3.11**
+
+**利害関係者**
+
+システムについて、権利、分け前、請求権又は関心を持つ個人又は組織。この権利などは、システムそのものについてのものか、ニーズと期待を満たす特性をシステムが持つことについてのものである。
+
+（出典：ISO/IEC/IEEE 15288:2015 の 4.1.44 を変更した。例と注記 1 を省いた。）

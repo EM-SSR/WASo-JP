@@ -1,0 +1,103 @@
+[
+ {
+  "en": "tolerance limits",
+  "ja": "公差限界",
+  "unit": "toc"
+ },
+ {
+  "en": "broken edges",
+  "ja": "かどの丸み及び面取り",
+  "unit": "toc"
+ },
+ {
+  "en": "rejection",
+  "ja": "不合格の扱い",
+  "unit": "toc"
+ },
+ {
+  "en": "Information about this document and its use",
+  "ja": "この規格とその使い方に関する情報",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "use of this document",
+  "ja": "この規格の使用",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "revision of the scope",
+  "ja": "適用範囲を見直し",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「改訂版」で訳さない。用語集の revision は、規格の版を指す。ここの revision は適用範囲を見直す行為を指すので、「見直し」と訳した"
+ },
+ {
+  "en": "external radii",
+  "ja": "外側の半径",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "chamfer heights",
+  "ja": "面取りの高さ",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "nominal angular size",
+  "ja": "図示角度サイズ",
+  "unit": "1"
+ },
+ {
+  "en": "general size specifications",
+  "ja": "普通サイズ仕様",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「一般」で訳さない。GPS の general specification は、gps.md の general size specification の行と同じく「普通」で訳した"
+ },
+ {
+  "en": "linear and angular distances",
+  "ja": "長さに関わる距離、角度距離",
+  "unit": "1"
+ },
+ {
+  "en": "responsibility principle",
+  "ja": "責任の原則",
+  "unit": "1"
+ },
+ {
+  "en": "general specification principle",
+  "ja": "普通仕様の原則",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「一般」で訳さない。GPS の general specification は、gps.md の general size specification の行と同じく「普通」で訳した"
+ },
+ {
+  "en": "does",
+  "ja": "適用しない",
+  "unit": "1",
+  "exception": true,
+  "reason": "検査の誤りである。原文の does が、用語集の DoE の行に、語末の es の当てはめで当たった。原文に DoE はない"
+ },
+ {
+  "en": "For the purposes of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of の決まった句に当たった。JIS の形の「この規格で用いる」「〜では」で訳した"
+ },
+ {
+  "en": "terminology databases",
+  "ja": "用語のデータベース",
+  "unit": "3"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ }
+]

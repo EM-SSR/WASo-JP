@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-6012 1.3.1.1 要件の逸脱"
+---
+
+<!-- id: 1.3.1.1 | standard: IPC-6012 | kind: scope | words: 18 | source: docs/sources/standards/electronics/pcb/ipc-2023-ipc-6012f-toc.txt 行 713–714 -->
+
+### 1.3.1.1 要件の逸脱
+
+これらの従来の分類から逸脱する要件は、ユーザーと供給者の間で合意したもの（AABUS）とする。

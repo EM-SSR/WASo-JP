@@ -1,0 +1,19 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code/PreToolUse が返せる三つの結果",
+      "quote": "### PreToolUse が返せる三つの結果",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/校正者の起動と受け取るもの",
+      "quote": "managed policy のファイル（IT 部門が組織全体に配る指示）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

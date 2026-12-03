@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (16) AI システムのリコール"
+---
+
+<!-- id: article-3-16 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 34 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 30–30 -->
+
+- (16) 「AI システムのリコール」とは、導入者に提供した AI システムについて、提供者への返却、使用の停止又は使用の無効化を達成することを目指す、あらゆる措置をいう。

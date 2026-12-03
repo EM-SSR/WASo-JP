@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 128-2 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 128-2 | kind: terms | words: 48 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-2-lines-preview.md 行 143–150 -->
+
+### 3 用語及び定義
+
+この規格で用いる用語及び定義は、ISO 10209 によるほか、次による。
+
+ISO 及び IEC は、標準化で使う用語のデータベースを、次のアドレスで管理している。
+
+- https://www.iso.org/obp にある ISO Online browsing platform
+
+- https://www.electropedia.org/ にある IEC Electropedia

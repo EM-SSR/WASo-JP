@@ -1,0 +1,113 @@
+---
+title: unitconv の検証の計画
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-VERP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、パッケージ unitconv の検証の方法を定める。検証は、要求仕様 UNITCONV-SYRS の要求ごとの検証と、ソースコードの検証から成る。この計画は、CDR に Updated の成熟度で出す検証の計画（成果物 VERP）の版 A である。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SYRS | unitconv の要求仕様 | 9.5.18 の検証の方法 |
+| UNITCONV-TSTP | unitconv の単体と結合の試験計画 | 単体試験と結合試験 |
+| UNITCONV-SVALP | unitconv の妥当性確認の計画 | 妥当性確認 |
+| UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | コンポーネントの分類としきい値 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.8.3（ソフトウェアの検証） |
+| .claude/skills/waiso-for-software/SKILL.md | waiso-for-software でソフトウェアを審査する手順 | 言語のアダプターと検査 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ と .claude/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| SRR、PDR、CDR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review） |
+| T、A、I | 検証の方法。試験（Test）、解析（Analysis）、検査（Inspection） |
+| JUnit XML、LCOV、SARIF | 試験の結果、網羅率の記録、診断の記録の共通の形式。SARIF は、静的解析の結果を交換するための形式（Static Analysis Results Interchange Format）である（docs/waiso-auth/software/languages.md） |
+| MC/DC | 改良条件判定網羅（Modified Condition/Decision Coverage） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| D | 設計の要素（Design element）の ID の接頭辞 |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| VERP | 成果物の記号。検証の計画を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 要求の検証
+
+| 要求 | 方法 | 合格の基準 | 証拠 |
+|---|---|---|---|
+| REQ-1 | I、T、A | 単位の表の 6 個の値が定義の値と一致する。VT-1〜VT-3、UT-7、UT-8 が合格する。ほかの単位の組の換算が、同じ式を使う | UNITCONV-TSTR、UNITCONV-SDD の D-3 |
+| REQ-2 | A、T | 誤差の解析の上限が 1 × 10^−12^ 以下で、VT-2 が合格する | UNITCONV-SYRS の 9.5.19.1、UNITCONV-TSTR |
+| REQ-3 | T | UT-2 と VT-4 が合格する | UNITCONV-TSTR |
+| REQ-4 | T | UT-4 と VT-4 が合格する | UNITCONV-TSTR |
+| REQ-5 | T | UT-3 と VT-4 が合格する | UNITCONV-TSTR |
+| REQ-6 | T | UT-6 と VT-4 が合格する | UNITCONV-TSTR |
+
+# ソースコードの検証
+
+WAISO-Auth が Python 用に持つ言語のアダプターは、ソースコードについて、次の量を測る。
+
+| 量 | ツール | 記録の形式 | 合格の基準 |
+|---|---|---|---|
+| 試験の結果 | pytest 9.2.0 | JUnit XML | 失敗した試験がない |
+| 命令網羅率と判定網羅率 | coverage 7.17.5 | LCOV | コンポーネントごとに 1 以上。判定網羅率は、分岐を持つコンポーネントだけに求める |
+| 静的解析の指摘 | ruff 0.17.6 | SARIF | コンポーネントごとに、error と warning が 0 件 |
+| 型の検査の指摘 | mypy 2.4.1 | SARIF | コンポーネントごとに、error と warning が 0 件 |
+| 循環的複雑度 | radon 6.0.1 | SARIF | 関数ごとに 10 以下 |
+
+次の量は、コンポーネントごとに、UNITCONV-CRIT のしきい値と比べる。
+
+- 網羅率
+- 静的解析の指摘の数
+- 型の検査の指摘の数
+
+MC/DC の網羅率と証明は、Python のアダプターでは測れない。そのため、MC/DC と証明を判定する規則は、判定の値が情報不足になる。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | 試験とアダプターを実行し、試験の報告、網羅率の検証の報告、静的解析の結果の記録を書く |
+| 2026-11-25 | 検証の報告 UNITCONV-VERR に、要求ごとの結果をまとめる |
+
+# 資源
+
+資源は、次の 2 個の表に挙げたツールである。
+
+- UNITCONV-TSTP の「資源」の表
+- この計画の「ソースコードの検証」の表
+
+# 責任
+
+| 役割 | 担当 |
+|---|---|
+| 検証し、報告を書く | ライターのエージェント 例-2 |
+| 重要度の分類としきい値を承認する | 人間 |
+| 検証の報告を承認する | 人間 |
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 人間が重要度の分類を承認するまで、網羅率と診断の規則の判定の値が情報不足になる | 承認の依頼を、メインエージェントがまとめて出す |
+| Python のアダプターが MC/DC を測れない | 分類 C のコンポーネントでは、MC/DC の結果を CDR の合否に使わない。分類を A に上げるときは、測る方法を決め直す |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、SRR と PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

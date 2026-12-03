@@ -1,0 +1,91 @@
+---
+title: unitconv のインターフェース管理ドキュメント
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-ICD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Technical specification
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、パッケージ unitconv のインターフェースを定める。インターフェースは、次の二つである。
+
+- 呼出し側と unitconv の間のインターフェース
+- コンポーネント CONVERSION と VALIDATION の間のインターフェース
+
+このドキュメントは、PDR で Baseline の成熟度を求めるインターフェース管理ドキュメント（成果物 ICD）の版 A である。CDR では、新しい成熟度を求めない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | コンポーネント CONVERSION と VALIDATION |
+| UNITCONV-SRS | unitconv のソフトウェア要求仕様 | REQ-101〜REQ-108 |
+| UNITCONV-SDD | unitconv のソフトウェア設計ドキュメント | コンポーネントの構成 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| PDR、CDR | 基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review） |
+| NaN | 数でない値を表す浮動小数点数（Not a Number） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| ICD | 成果物の記号。ソフトウェアのインターフェース管理ドキュメントを指す（docs/waiso-auth/software/process.md の成果物の表） |
+| CONVERSION、VALIDATION | コンポーネントの識別子。CONVERSION は長さの値を換算するコンポーネント、VALIDATION は換算の入力を検証するコンポーネントを指す（UNITCONV-CRIT） |
+
+# 実行の環境
+
+unitconv は、Python 3.12 以上で動く。Python の標準ライブラリーのほかに、使うパッケージはない。
+
+# 呼出し側とのインターフェース
+
+呼出し側は、関数 unitconv.convert だけを使う。この関数は、unitconv.convert.convert と同じ関数である。
+
+```python
+def convert(value: object, source: object, target: object) -> float
+```
+
+| 引数 | 型 | 意味 |
+|---|---|---|
+| value | int か float。bool を除く | 換算する長さの値。0 以上の有限の値 |
+| source | str | value の単位の記号。mm、cm、m、km、in、ft のどれか |
+| target | str | 換算の後の単位の記号。source と同じ 6 個のどれか |
+
+戻り値は、value を単位 target で表した値で、型は float である。
+
+| 入力 | 送出する例外 | 要求 |
+|---|---|---|
+| value が bool か、int でも float でもない | TypeError | REQ-104 |
+| value が無限大か NaN | ValueError | REQ-106 |
+| value が負 | ValueError | REQ-105 |
+| source か target が 6 個の記号のどれでもない | ValueError | REQ-107 |
+
+二つ以上の入力が誤っているとき、関数は、誤った入力のうち、上の表で最も上にある行の例外だけを送出する。関数は、表の行の順に入力を検証し、最初の誤りで例外を送出するからである。
+
+# CONVERSION と VALIDATION の間のインターフェース
+
+CONVERSION は、VALIDATION の次の 2 個の関数を呼ぶ。呼出し側は、この 2 個の関数を使わない。
+
+| 関数 | 引数 | 戻り値 | 送出する例外 |
+|---|---|---|---|
+| check_value(value: object) -> float | 長さの値 | float に直した値 | REQ-104〜REQ-106 の例外 |
+| check_unit(unit: object) -> str | 単位の記号 | 受け取った記号 | REQ-107 の例外 |
+
+VALIDATION は、CONVERSION の単位の表 METRES_PER_UNIT（unitconv/units.py）の記号を読む。VALIDATION は、表を変えない。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

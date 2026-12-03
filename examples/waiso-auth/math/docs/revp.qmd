@@ -1,0 +1,84 @@
+---
+title: 有限和の公式のレビューの計画
+type: 計画、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-REVP
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Plan
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、有限和の公式の成果物を、工程のレビューで審査する方法を規定する。この計画は、成果物 REVP（レビューの計画）の版 A である。成果物 REVP には、PDR が Updated の成熟度を求める。CDR は、REVP に新しい成熟度を求めない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| ECSS-E-ST-40C Rev.1 | Space engineering, Software | 5.3.4 の各レビュー |
+| formalization/review.md | 審査の式（docs/waiso-auth/formalization/review.md） | 「レビューを通る条件」 |
+| math/process.md | Math の工程と成果物の表（docs/waiso-auth/math/process.md） | レビューごとの成熟度 |
+| SUMS-SDP | 有限和の公式の開発の計画 | 活動と成果物 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| SRR、PDR、CDR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| GUI | グラフィカルユーザーインターフェース（Graphical User Interface） |
+| API | アプリケーションプログラミングインターフェース（Application Programming Interface） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| REVP | 成果物の記号。レビューの計画を指す（software/process.md の成果物の表） |
+
+# 目的
+
+この計画の目的は、各成果物の成熟度が、各レビューで求める成熟度以上であることを確認することである。確認は、SRR、PDR、CDR の 3 回のレビューで行う。
+
+# 活動
+
+1. ライターは、成果物を工程の表に登録し、成果物のパスと基になるファイルを記録する。
+2. ライターは、全ての成果物に waiso_check を実行し、差戻しの所見を修正する。
+3. ライターは、qmd の成果物に waso_review を実行し、指摘を修正する。
+4. 人間は、管理 GUI で、定理の文と成果物を承認し、除外の理由を承認する。
+5. 管理システムは、成果物の状態から、各レビューを通る条件を計算する。
+
+# 日程
+
+この例では、3 回のレビューを、CDR の版で同時に審査する。活動 1〜3 は 2026-11-30 に実施した。活動 4 と 5 は、人間の承認の時刻に実施する。
+
+# 方法
+
+レビューを通る条件は、formalization/review.md の $\mathrm{pass}_d(k)$ の式である。Math の成果物は解析の報告書を含まないので、$\nu(\delta, k) = 0$ である。条件は、管理システムの API の /api/waiso-auth/gates で確認する。
+
+# 責任
+
+| 役割 | 担当 | 責任 |
+|---|---|---|
+| 作成者 | ライターのエージェント「Math の例-1」と「Math の例-2」 | 活動 1〜3 |
+| 承認者 | 人間 | 活動 4 |
+
+# 資源
+
+- WASo-JP の管理システムと管理 GUI
+- 管理システムのツール waiso_check、waso_review、waso_organize_plan、waso_organize_deliverable
+
+# リスク
+
+| リスク | 対応 |
+|---|---|
+| 承認の後に成果物のファイルが変わる | 管理システムは、その成果物を「要更新」にする。人間は、新しい版を承認する |
+| 定理の文の承認で、記録 SUMS-THM が変わる | 人間は、定理の文を全て承認してから、成果物 THM を承認する |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

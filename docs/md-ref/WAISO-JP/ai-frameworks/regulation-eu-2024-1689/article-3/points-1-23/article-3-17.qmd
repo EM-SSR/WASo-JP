@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (17) AI システムの流通停止"
+---
+
+<!-- id: article-3-17 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 25 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 31–31 -->
+
+- (17) 「AI システムの流通停止」とは、サプライチェーンにある AI システムが市場で提供されるのを防ぐことを目指す、あらゆる措置をいう。

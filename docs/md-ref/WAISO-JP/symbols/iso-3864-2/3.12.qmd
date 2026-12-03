@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.12 安全色"
+---
+
+<!-- id: 3.12 | standard: ISO 3864-2 | kind: terms | words: 14 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 175–179 -->
+
+**3.12**
+
+**安全色**
+
+安全の意味を割り当てた、特別な性質を持つ色。

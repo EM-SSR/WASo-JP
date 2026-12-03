@@ -1,0 +1,54 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "glossary/glossary#Use Clear and Understandable Content",
+      "quote": "分かりやすく理解しやすいコンテンツを使う",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Autistic",
+      "quote": "COGA は disorder を含む名前を避けて Autistic を選んでいる。DSM-5 の日本語の病名のうち、「障害」を含まない形を当てた。",
+      "rule": "Ⅱ-7-イ",
+      "basis": "自分がそのような言葉で表されたら、どう感じるかということを想像し、文書作成に当たりたい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#help",
+      "quote": "動詞の help は、文脈に合わせて「助ける」「役立つ」などと訳す。",
+      "rule": "Ⅱ-5-イ-(ウ)",
+      "basis": "伝える必要がある事柄は、全て示すか、本当に必要なものだけを取り上げ、できるだけこれらの語を使わずに書くようにするとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#page",
+      "quote": "COGA は page だけで書くことが多いので、「ページ」を当てた。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#site",
+      "quote": "COGA は site だけで書くことが多いので、「サイト」を当てた。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#distraction",
+      "quote": "COGA の distraction は、通知や広告のように注意をそらす物事を指すことが多い。",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "「幾つか」「多少」「多め」「少なめ」などの程度を表す言葉や「早めに」「急いで」「しばしば」「しばらく」などの時期に関わる言葉は、意味が曖昧になりがちである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Neurodiversity",
+      "quote": "日本でもカタカナで定着している語を当てた。",
+      "rule": "Ⅱ-3-ウ",
+      "basis": "一般になじみのない外来語の中には、重要な意味を持つ専門用語として使われていて、分かりやすく言い換えることが困難なものもある。そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+[
+ {
+  "en": "safety marking",
+  "ja": "安全マーキング",
+  "unit": "toc"
+ },
+ {
+  "en": "geometric shape",
+  "ja": "幾何学的形状",
+  "unit": "toc"
+ },
+ {
+  "en": "distance of observation",
+  "ja": "観察距離",
+  "unit": "toc"
+ },
+ {
+  "en": "distance factor",
+  "ja": "距離係数",
+  "unit": "toc"
+ },
+ {
+  "en": "condition",
+  "ja": "安全状態標識",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の safe condition sign に当たった。用語集の safe condition sign の行のとおり「安全状態標識」と訳した"
+ },
+ {
+  "en": "equipment",
+  "ja": "防火標識",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の fire equipment sign に当たった。用語集の fire equipment sign の行のとおり「防火標識」と訳した"
+ },
+ {
+  "en": "accident prevention",
+  "ja": "事故の防止",
+  "unit": "1"
+ },
+ {
+  "en": "fire protection",
+  "ja": "防火",
+  "unit": "1"
+ },
+ {
+  "en": "emergency evacuation",
+  "ja": "緊急時の避難",
+  "unit": "1"
+ },
+ {
+  "en": "safety identification colours",
+  "ja": "安全を識別するための色",
+  "unit": "1"
+ },
+ {
+  "en": "statutory regulations",
+  "ja": "法令",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "ISO 17724",
+  "ja": "ISO 17724",
+  "unit": "3"
+ },
+ {
+  "en": "rectangular carrier",
+  "ja": "長方形の板",
+  "unit": "3.1"
+ },
+ {
+  "en": "observation distance",
+  "ja": "観察距離",
+  "unit": "3.2"
+ },
+ {
+  "en": "fire equipment",
+  "ja": "消防用の装置",
+  "unit": "3.3"
+ },
+ {
+  "en": "object",
+  "ja": "物体",
+  "unit": "3.4",
+  "exception": true,
+  "reason": "原文の object は、図記号が描く物、標識で目立たせる物を指す。ソフトウェアのオブジェクトではないので「物」「物体」と訳した"
+ },
+ {
+  "en": "evacuation route",
+  "ja": "避難経路",
+  "unit": "3.8"
+ },
+ {
+  "en": "safety equipment",
+  "ja": "安全装置",
+  "unit": "3.8"
+ },
+ {
+  "en": "safety facility",
+  "ja": "安全施設",
+  "unit": "3.8"
+ },
+ {
+  "en": "condition",
+  "ja": "安全状態標識",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "原文の safe condition sign に当たった。用語集の safe condition sign の行のとおり「安全状態標識」と訳した"
+ },
+ {
+  "en": "safety contrast colour",
+  "ja": "安全対比色",
+  "unit": "3.11"
+ },
+ {
+  "en": "conspicuous",
+  "ja": "目立つ",
+  "unit": "3.11"
+ },
+ {
+  "en": "object",
+  "ja": "物",
+  "unit": "3.11",
+  "exception": true,
+  "reason": "原文の object は、図記号が描く物、標識で目立たせる物を指す。ソフトウェアのオブジェクトではないので「物」「物体」と訳した"
+ },
+ {
+  "en": "angular separation",
+  "ja": "角度の隔たり",
+  "unit": "3.15"
+ },
+ {
+  "en": "source",
+  "ja": "源",
+  "unit": "3.16",
+  "exception": true,
+  "reason": "原文の source of potential harm（危害の潜在的な源）に当たった。用語の項目の SOURCE（出典）ではないので、用語集の hazard の行の注記のとおり「源」と訳した"
+ }
+]

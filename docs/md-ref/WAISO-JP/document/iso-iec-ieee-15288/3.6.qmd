@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.6 作成物"
+---
+
+<!-- id: 3.6 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 47 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 42–46 -->
+
+### 3.6
+
+**作成物**
+
+情報を記録して伝えるために、プロジェクトの間に作成し、使う作業成果物（3.32）。
+
+例：モデル、利害関係者要件、システム要件又はソフトウェア要件、アーキテクチャー記述、設計記述、ソースコード、実装したシステム要素、検証又は妥当性確認をしたシステム。
+
+（出典：ISO 19014-4:2020 の 3.9 を変更した。例を追加した。）

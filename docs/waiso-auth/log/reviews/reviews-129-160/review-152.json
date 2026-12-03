@@ -1,0 +1,521 @@
+{
+ "review": 152,
+ "owner": "アドオンの実装-4",
+ "kind": "document",
+ "paths": [
+  "src/FreeCAD-WAISO/README.md",
+  "docs/waiso-auth/cad/addon.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "アドオンは、STEP に書き出すとき、PMI の検証用のプロパティー",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（STEP の元の用語は、次の段落で初めて示す）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "試験のモデルでは、SFA 5.54 の構文の検査で、この実体についての誤りと警告は 0 件であった",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（SFA の元の用語は、後の「アドオンが直す OCCT 7.8.1 の誤り」の節で初めて示す）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "egin{aligned}",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（\\b、\\t、\\n が制御文字になり、\\begin、\\tau、\\neq、\\bigl などが壊れている）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "$n_r$ は、検査 pmi が $\\delta_{",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（本文と次の式の \\text が制御文字で壊れている）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "GVP（検証用のプロパティー。Geometric Validation Properties）",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（Geometric の訳がなく、別のものである「PMI の検証用のプロパティー」と同じ語になっている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "スキーマを AP242DIS にして書き出す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（DIS の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "egin{aligned}",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "$n_r$ は、検査 pmi が $\\delta_{",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "PMI の検証用のプロパティーを付けた部品と幾何公差の数",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "推奨手順は、この距離を、カメラから見る点までの距離にする。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この実体は、幾何公差の実体と、名前が FreeCAD の Name である DRAUGHTING_CALLOUT を結ぶ。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$P_s$ は、最初の参照が立体 $s$ を指す PMI の集合、$r_2(p)$ は寸法 $p$ の第 2 の参照、$\\ell(p)$ はデータム $p$ の文字、$d(p) = (d_1, \\dots, d_m)$ は幾何公差 $p$ のデータムの参照の並びである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$P_s$ は、最初の参照が立体 $s$ を指す PMI の集合、$r_2(p)$ は寸法 $p$ の第 2 の参照、$\\ell(p)$ はデータム $p$ の文字、$d(p) = (d_1, \\dots, d_m)$ は幾何公差 $p$ のデータムの参照の並びである。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JSON の形、族ごとの測度、MAPDL の本文から決まらない点の扱いは、",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "カメラから、ビューに出す立体のバウンディングボックスの中心までの、見る向きの距離である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「メッシュ」の節の 7 個の族の、Verdict と MAPDL の測度に、$J_{\\min}$ を足した集合である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "egin{aligned}",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼される文書を作成する。$Q(M)$ の式の \\b、\\t、\\n が制御文字に化けて「egin{aligned}」「au(p)」「eq」などになり、式が読めず表示もされない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "表 22 の 6 個の名前},\\ |S(M)| = 1)",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼される文書を作成する。検査 pmi との一致の式でも \\text と \\tau が化けており（「ext{MDL}」「au(p)」）、式が正しく表示されない。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "の実体から数え直した値である。$Q(M)$ の値は",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼される文書を作成する。直前のインライン式 $\\delta_{\\text{MDL}}$ の \\t が化けており、記号が正しく表示されない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/cad/addon.md",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。addon.md は docs/waiso-auth/cad の 3 階層目に置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "10.1.1.2 節の注記は、0 の数も書くことを求める",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。（同じ文書の「表示の PMI（注記の平面、引出線）」では、「注記」が PMI のアノテーションを指していて、ここでは推奨手順の注（note）を指す）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ビューごととアノテーションごとの値など",
+     "rule": "Ⅱ-3-イ",
+     "basis": "漢語や和語に置き換えた方が分かりやすいと判断される場合には、言い換えるとよい。（同じ文書では、同じものを「注記」と書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アノテーションの数は $|P_s|$ である。",
+     "rule": "Ⅱ-3-イ",
+     "basis": "漢語や和語に置き換えた方が分かりやすいと判断される場合には、言い換えるとよい。（同じ文書では、同じものを「注記を置く平面」のように「注記」と書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "文脈は、立体の形状の表現と同じである",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。（STEP の表現の文脈（representation context）の意味であるのに、説明がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "DRAUGHTING_CALLOUT の名前は、FreeCAD の PMI のオブジェクトの Name である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「の」が 4 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、PERPENDICULARITY_TOLERANCE の実体が持つ型は、GEOMETRIC_TOLERANCE、GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE、PERPENDICULARITY_TOLERANCE の 3 個である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$a(p)$ は、表示の PMI で、注記を置く平面と位置である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「表示の PMI で」が述語「平面と位置である」とどう関係するのかが読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "VTK 9.7.2 の vtkMeshQuality（Verdict の測度）と読み込み、NumPy 2.5.4",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「VTK 9.7.2 の」が「読み込み」にも係るのか、「読み込み」が何の読み込みなのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "部品の水準の検証用のプロパティーは、立体の PRODUCT_DEFINITION_SHAPE に付ける。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "アドオンは、次の 3 個の部分からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1 (3) ウに「成る→なる（「１万円になる」。ただし、「歩が金に成る」「本表と付表から成る」などは漢字で書く。）」とある。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Verdict と MAPDL の測度と $J_{\\min}$ からなる集合である",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1 (3) ウに「「本表と付表から成る」などは漢字で書く。」とある。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2 個以上の末端の型からなる実体",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1 (3) ウに「「本表と付表から成る」などは漢字で書く。」とある。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "スキーマの設定を AP242DIS にして書き出す。DIS は、国際規格案（Draft International Standard）である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は「略語は、元になった用語を示してから用い、必要に応じて説明を添える。」としている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "値は、DatumReferences の文字を順にコンマでつないだ文字列（例：`A,B,C`）である。データムを参照しない幾何公差では、値は 'none' である。",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "Ⅰ-5-(1)-キ は「そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。」としている。同じ種類の文字列の値を、バッククォートと一重引用符の2通りの書き方で示している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "vtkMeshQuality による Verdict の測度",
+     "rule": "Ⅱ-2-イ",
+     "basis": "解説 Ⅱ-2 に「広く一般に知られていない専門用語は、用語の性質や使う場面に応じて、分かりやすくする工夫をするのが望ましい。」とある。VTK、MAPDL、ccx は説明しているのに、Verdict には説明がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathcal{K}_{\\text{mesh}}$ は、Verdict と MAPDL の測度と $J_{\\min}$ からなる集合である",
+     "rule": "Ⅱ-2-イ",
+     "basis": "解説 Ⅱ-2-イ に「専門用語を使った上で、分かりやすい説明を添える工夫が望まれる。」とある。このファイルの略語の節とこの文には、Verdict の説明がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "xcaf_writer/part21_patch.py が、書いた後のファイルで直した実体の数と、足したビューの数。また、PMI の検証用のプロパティーを付けた部品の数と、付けた幾何公差の数",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "試験のモデルでは、SFA（NIST（米国国立標準技術研究所）の STEP File Analyzer and Viewer）5.54 の構文の検査で、この実体についての誤りと警告は 0 件であった",
+     "rule": "Ⅲ-3-サ",
+     "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "FreeCAD の中で、立体を BREP（境界表現。Boundary Representation。OCCT の形状のファイル）に、PMI とビューと GVP を JSON（JavaScript Object Notation）のファイルに書く。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "主語と述語、修飾語・修飾節と被修飾語、目的語と述語など、係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "j_min は、ccx（CalculiX CrunchiX）が使う積分点で求めたヤコビアンの最小である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAx-IF（CAx Implementor Forum）の PMI の推奨手順（版 4.1）の 9.4 節による",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "試験は、足したビューを OCCT 7.8.1 の STEPCAFControl_Reader で読み戻し、ビューの数と、各ビューの立体と PMI の数を比べる。",
+     "rule": "基-2-(1)-オ",
+     "basis": "伝えるべき内容は取捨選択し、文書の目的に照らして必要となる情報に絞って、その範囲を正確に書くよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## アドオンが直す OCCT 7.8.1 の誤り",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。アドオンの説明書が、xcaf_writer/README.md を持つ部分の実装の細目（RUNOUT_ZONE_DEFINITION と外部の写像の直し方）まで書いており、主題が説明書と書く部分の実装に分かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### RUNOUT_ZONE_DEFINITION",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、内容の中心となるところを端的に言い表すものとする。この見出しは実体の名前だけで、節の論点（属性 orientation のない実体の直し方）を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 外部の写像",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、内容の中心となるところを端的に言い表すものとする。この見出しは用語だけで、節の論点（複合の実体を内部の写像で書き直すこと）を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "下の 2 件を、書いた後のファイルで直す理由は",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。「下の 2 件」は前の表の下の 2 行を指すが、後に続く内容を指すとも読める。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 実装と版",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「定式化」で、範囲は「入力と出力の型を定める」とするが、この見出しは実装のライブラリーと版を扱い、標題と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "シェル（S8R）を 2 × 2 個並べた解析では、inp の $N^{\\mathrm{node}}$ は 21、frd の $N^{\\mathrm{node}}$ は 51 である。",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。入力と出力の型を定める定式化のファイルに、試験の結果が書いてある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "tests/run_test.py と mesh_reader/runner.py は、freecad_waiso/export/runner.py から uv の起動の設定を読む。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。FreeCAD の外で動くコードが使う uv の起動の設定が、FreeCAD の中で動く部分のディレクトリーに置かれており、示された分け方と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/waiso-auth/cad/addon.md",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。addon.md は docs/waiso-auth/cad の 3 階層目に置かれている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-20"
+   },
+   "reason": "addon.md の置き場所は、このレビューで変えた点でない。docs/waiso-auth/cad/ には formalization.md などの CAD の定式化の文書が並び、addon.md はその一つである。依頼は「addon.md の書き出せる範囲の記述を直す」ことであり、ファイルを動かすと、src/FreeCAD-WAISO/README.md、tests/README.md、xcaf_writer/README.md、ハーネスの checks/README.md などのリンクが切れる。置き場所の変更は、このレビューの範囲の外である。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とする規則で例外を許すうえ、対象のファイルを読むと、cad/ が formalization.md と組になる CAD の定式化の文書の置き場であり、src/FreeCAD-WAISO/README.md も ../../docs/waiso-auth/cad/addon.md へのリンクを 3 か所に持つので、置き場所を変えるのは記述の修正の範囲を超えるという反論は、対象から確かめられる。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "## アドオンが直す OCCT 7.8.1 の誤り",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。アドオンの説明書が、xcaf_writer/README.md を持つ部分の実装の細目（RUNOUT_ZONE_DEFINITION と外部の写像の直し方）まで書いており、主題が説明書と書く部分の実装に分かれている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-14"
+   },
+   "reason": "この README は、アドオンの説明書として、アドオンが出す STEP が何を含み、どの誤りを直してあるかを使う人に示す。「アドオンが直す OCCT 7.8.1 の誤り」の節は、受け手のファイルに現れる違い（どの実体が OCCT の出力と違うか）を示すもので、利用者が知るべき出力の性質である。実装の細目（どの関数で直すか）は xcaf_writer/README.md にあり、この節はそこへリンクしている。また、この節は今回の依頼（PMI の検証用のプロパティーの書き出し）で変えていない既存の節であり、ファイルの分割は今回の範囲の外である。",
+   "decision": "認める",
+   "judge_reason": "この 2 個の小節は、OCCT の出力と比べて STEP のどの実体が違うか（RUNOUT_ZONE_DEFINITION を消すこと、内部の写像で書くこと）を示しており、粒度は「保存したビューの実体」や「PMI の検証用のプロパティー」の節と同じであるため、アドオンの出力の説明という 1 つの主題に収まり、後段で直す理由は xcaf_writer/README.md へのリンクに任せているので、F-3 に反するとは言えない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "### 実装と版",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「定式化」で、範囲は「入力と出力の型を定める」とするが、この見出しは実装のライブラリーと版を扱い、標題と呼応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-18"
+   },
+   "reason": "addon.md の「実装と版」の節は、R_fmt と O(δ) の式が、どの実装と版で計算されるかを定める。型の式は、使う実装の版が決まらないと値が決まらない（Verdict の式は VTK の版で変わる）。そのため、この節は定式化の一部である。また、この節は今回の依頼で変えていない既存の節で、見出しと標題の対応を変えることは、今回の範囲（PMI の検証用のプロパティーの書き出せる範囲の記述）の外である。",
+   "decision": "認める",
+   "judge_reason": "標題の主題は「アドオン FreeCAD-WAISO」で、この見出しは「メッシュと結果の読み込みと、要素の品質の測度」の下で R_fmt と O(δ) を置く場所と使う実装の版を定めるので主題と呼応しており、さらに変更の履歴によればこの節は前の変更で足したもので、今回の変更（Q(M) の式の追加）の範囲の外であることも対象のファイルから確かめられる。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "シェル（S8R）を 2 × 2 個並べた解析では、inp の $N^{\\mathrm{node}}$ は 21、frd の $N^{\\mathrm{node}}$ は 51 である。",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。入力と出力の型を定める定式化のファイルに、試験の結果が書いてある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-19"
+   },
+   "reason": "指摘の文は、R_fmt の型の定め方（inp と frd で N^node が違う場合がある）を裏付けるもので、式の値の決まり方の一部である。frd でシェルが立体に展開されるため、型 R_fmt の出力が形式ごとに違うことを、定式化の読み手に示している。この文は今回の依頼で変えていない既存の文で、試験の結果の詳細は tests/README.md にあり、文はそこを参照している。ファイルの主題の変更は、今回の範囲の外である。",
+   "decision": "却下",
+   "judge_reason": "addon.md は入力と出力の型を定めるファイルであり、型の式に要るのは「frd ではシェルの要素が立体の要素に展開され、N^node が inp と違う」という性質だけで、21 と 51 という試験のモデルの数は tests/README.md の主題に当たるため、F-3 の指摘は正しい（同じファイルの PMI の節は「数は tests/README.md にある」と参照だけにしており、既存の文で今回の範囲外という点は判定の基準に含まれない）。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "tests/run_test.py と mesh_reader/runner.py は、freecad_waiso/export/runner.py から uv の起動の設定を読む。",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。FreeCAD の外で動くコードが使う uv の起動の設定が、FreeCAD の中で動く部分のディレクトリーに置かれており、示された分け方と合わない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-20"
+   },
+   "reason": "指摘の文は、ディレクトリーの分け方を述べたうえで、例外としてモジュールの依存を明示している。uv の起動の設定（freecad_waiso/export/runner.py）は、FreeCAD の中のコードが xcaf_writer を起動するための設定で、FreeCAD の中で使うのが主である。試験と mesh_reader は、同じ版の環境を使うために、この設定を読む。設定を 1 か所に置くのは、版の重複を避けるためである。この文とディレクトリーの構成は、今回の依頼で変えていない。コードの移動は、今回の範囲（PMI の検証用のプロパティー）の外である。",
+   "decision": "認める",
+   "judge_reason": "README の「必要なもの」の節によると、uv の起動は、FreeCAD の中のコードが 2 段目の xcaf_writer を起動するための設定なので、それを FreeCAD の中で動く部分 freecad_waiso/ に置くのは、示された分け方（どこで動くか）に合い、外のコードがこの設定を読むことも「分け方」の節に、FreeCAD を import しないモジュールへの依存として明示してあるため、D-6 に反するとは言えない。"
+  }
+ ]
+}

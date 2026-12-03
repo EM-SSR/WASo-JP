@@ -1,0 +1,32 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 3.1 例"
+---
+
+<!-- id: 3.1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 342 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 70–89 -->
+
+### 3.1 例
+
+PMI の Unicode 文字列は、STEP ファイルの中で、PMI の検証用のプロパティー「equivalent Unicode string」（等価な Unicode 文字列）に使う。この文字列については、CAx-IF の推奨手順「PMI の表現と表示（AP242）」が、図形による表示の PMI（10.2.3.3.1）と意味を持つ PMI（10.1.3.3）の箇所で述べている。例えば、次の直角度の公差を考える。
+
+この公差は、次の等価な Unicode 文字列で表す。FCF\w\X2\23CA\X0\w.010\wA
+ここで、各部の意味は次のとおりである。
+
+- FCF は、公差記入枠のキーワードである。23CA は、直角度の記号の Unicode 文字である。.010 は、公差域の大きさである。A は、データム系である。3 個の区切り文字 \w は、公差記入枠の区画を分ける。区切り文字 \X2\ と \X0\ は、23CA が Unicode 文字であることを示す。ISO 10303 Part 21 の 6.4.3.3 は、4 桁の 16 進数による文字の表現のために、X2 の符号化を定める。4 桁の 16 進数の組は、それぞれ Unicode の表で定めた文字か記号を表す。等価な Unicode 文字列に使う記号は、箇条 3.3 で定める。STEP ファイルでは、等価な Unicode 文字列は、descriptive_representation_item エンティティーの description（記述）属性に置く。例えば、次のとおりである。
+
+\#1=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string', 'FCF\\w\X2\23CA\X0\\w.010\\wA');
+
+\w の区切り文字のバックスラッシュは、前にもう一つのバックスラッシュを置いて「エスケープ」していることに注意する。この規則は ISO 10303 Part 21 の 6.4.3.1 が定め、全てのバックスラッシュ（逆斜線）に当てはまる。ただし、X2 と X0 に付くバックスラッシュには、前にバックスラッシュを置かない。また、「unicode」が小文字であることにも注意する。米国国立標準技術研究所（NIST）の STEP File Analyzer and Viewer（SFA）は、DESCRIPTIVE_REPRESENTATION_ITEM の等価な Unicode 文字列の解釈が可能である。
+
+#1=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string',
+
+'FCF\\w\X2\23CA\X0\\w.010\\wA'); #2=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string',
+
+'FCF\\w\X2\2313\X0\\\w.020\\wA\\wB\\wC'); #3=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string',
+
+'DIM\\w\X2\2300\X0\0.25 \X2\00B1\X0\0.008'); #4=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string',
+
+'DIM\\w4X \X2\2300\X0\.250\\u.+003\\n.-001\\u'); #5=DESCRIPTIVE_REPRESENTATION_ITEM('equivalent unicode string','DTM\\wA');
+
+SFA は、上の #1 から #5 のエンティティーを、DESCRIPTIVE_REPRESENTATION_ITEM のワークシートに次のように報告する。
+
+SFA は、列 C で Unicode 文字を正しい記号に置き換える。また、列 D で区切り文字 \w を | に置き換え、文字列の区画を区切る。セル D7 では、SFA は \n を改行と解釈する。\S の符号化は、今後は使わないことが望ましい。

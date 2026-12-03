@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.14 状態"
+---
+
+<!-- id: 3.14 | standard: ISO/IEC 11581-10 | kind: terms | words: 33 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 264–274 -->
+
+**3.14**
+
+**状態**
+
+アイコンとの、現在許されているインタラクションに関係する、アイコンの状況。
+
+**例**
+
+「アクティブ」、「利用可能」、「選択済み」、「利用不可」。
+
+注記 1：ISO/IEC TR 11580:2007 の定義 2.7 を基にした。

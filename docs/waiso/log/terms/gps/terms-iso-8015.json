@@ -1,0 +1,201 @@
+[
+ {
+  "en": "functional limits",
+  "ja": "機能限界",
+  "unit": "toc"
+ },
+ {
+  "en": "tolerance limits",
+  "ja": "公差限界",
+  "unit": "toc"
+ },
+ {
+  "en": "workpiece functional level",
+  "ja": "加工物の機能レベル",
+  "unit": "toc"
+ },
+ {
+  "en": "fundamental assumptions",
+  "ja": "基本的な仮定",
+  "unit": "toc"
+ },
+ {
+  "en": "fundamental principles",
+  "ja": "基本原則",
+  "unit": "toc"
+ },
+ {
+  "en": "invocation principle",
+  "ja": "呼出しの原則",
+  "unit": "toc"
+ },
+ {
+  "en": "principle of GPS standard hierarchy",
+  "ja": "GPS 規格の階層の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "definitive drawing principle",
+  "ja": "確定図面の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "feature principle",
+  "ja": "形体の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "independency principle",
+  "ja": "独立の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "decimal principle",
+  "ja": "小数の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "default principle",
+  "ja": "標準の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "reference condition principle",
+  "ja": "基準条件の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "rigid workpiece principle",
+  "ja": "剛体の加工物の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "duality principle",
+  "ja": "双対性の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "operator concept",
+  "ja": "演算子の概念",
+  "unit": "toc"
+ },
+ {
+  "en": "functional control principle",
+  "ja": "機能の管理の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "general specification principle",
+  "ja": "普通仕様の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "responsibility principle",
+  "ja": "責任の原則",
+  "unit": "toc"
+ },
+ {
+  "en": "default specification operators",
+  "ja": "標準指定演算子",
+  "unit": "toc"
+ },
+ {
+  "en": "ISO basic specification",
+  "ja": "ISO 基本仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "complementary information",
+  "ja": "補足の情報",
+  "unit": "toc"
+ },
+ {
+  "en": "statements in parentheses",
+  "ja": "括弧の中の記述",
+  "unit": "toc"
+ },
+ {
+  "en": "dimensional and geometrical product specifications (GPS) and verification",
+  "ja": "製品の寸法仕様及び幾何特性仕様（GPS）並びにそれらの検証",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の geometrical product specification の行の訳語「製品の幾何特性仕様」をそのまま使わない。原文の dimensional and geometrical product specifications は、dimensional と geometrical の二つを product specifications に掛ける。そのため、寸法の仕様と幾何特性の仕様を並べて「製品の寸法仕様及び幾何特性仕様」と訳した"
+ },
+ {
+  "en": "International Standard",
+  "ja": "国際規格",
+  "unit": "1"
+ },
+ {
+  "en": "Technical Specification",
+  "ja": "技術仕様書",
+  "unit": "1"
+ },
+ {
+  "en": "Technical Report",
+  "ja": "技術報告書",
+  "unit": "1"
+ },
+ {
+  "en": "GPS indications",
+  "ja": "GPS の指示",
+  "unit": "1"
+ },
+ {
+  "en": "For the purposes of this International Standard",
+  "ja": "この規格では",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の purpose の行の訳語「目的」で訳さない。原文の決まった句 For the purposes of this International Standard に当たった。この句は、JIS の形の「この規格では」で訳した"
+ },
+ {
+  "en": "For the purposes of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」と「ドキュメント」で訳さない。原文の決まった文 For the purpose(s) of this document に当たった。この文は、JIS の形の「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "regulations",
+  "ja": "規則",
+  "unit": "3.2"
+ },
+ {
+  "en": "introductory wording",
+  "ja": "導入の文言",
+  "unit": "3.2"
+ },
+ {
+  "en": "unless otherwise specified",
+  "ja": "特に指定がない限り",
+  "unit": "3.2"
+ },
+ {
+  "en": "ISO default GPS specification operator",
+  "ja": "ISO 標準 GPS 指定演算子",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "用語集の default GPS specification と ISO default GPS specification の行の訳語「標準 GPS 仕様」「ISO 標準 GPS 仕様」で訳さない。原文の ISO default GPS specification operator に当たった。gps.md の ISO default GPS specification operator の行の「ISO 標準 GPS 指定演算子」で訳した。この行の注記のとおり、和訳の例外として書く"
+ },
+ {
+  "en": "specification operator",
+  "ja": "指定演算子",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "用語集の specification の行の訳語「仕様」で訳さない。原文の specification operator に当たった。gps.md の specification operator の行の「指定演算子」で訳した。この行の注記のとおり、和訳の例外として書く"
+ },
+ {
+  "en": "default specification operations",
+  "ja": "標準指定操作",
+  "unit": "3.5",
+  "exception": true,
+  "reason": "用語集の operation の行の訳語「運用」で訳さない。原文の default specification operations は、GPS の標準の指定操作を指すので、「標準指定操作」と訳した。用語集の operation の行は、品質マネジメントシステムの箇条の見出しの「運用」である"
+ }
+]

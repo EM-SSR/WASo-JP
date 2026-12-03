@@ -1,0 +1,268 @@
+[
+ {
+  "unit": "personas/alison",
+  "rule": "基-2-(1)-ウ",
+  "quote": "アリソンは、安心でき、サポートも受けられる環境を求めている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "基-2-(1)-ウ",
+  "quote": "月と日を取り違えてしまう",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ホテルに泊まる日数を正しく予約できたことは確かめられる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "基-2-(1)-ウ",
+  "quote": "ゴパールはたいてい、選択肢を理解しようとしている間に、押す数字を忘れてしまう。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "基-2-(1)-ウ",
+  "quote": "そのため、オンラインでは、ほとんどの場合、安全なパスワード管理のアプリケーションを使っている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "基-2-(1)-ウ",
+  "quote": "スプレッドシートの特定の部分に集中できなくなる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅰ-1",
+  "quote": "子どもたちはアリソンと一緒に",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅰ-1",
+  "quote": "さらに、ナビゲーションにも以前より時間がかかる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅰ-1",
+  "quote": "おそらく、ほかにも直すべき箇所があるのだろう",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅰ-1",
+  "quote": "大きなテキストのかたまりを扱わなければならないからである",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅰ-1",
+  "quote": "シンボルを使ってコミュニケーションをとる（同じ語が「今では比較的楽にコミュニケーションをとれる」にもある）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅰ-1",
+  "quote": "子ども向けに作られた検索エンジンもあり（同じ語が「子どもっぽすぎることが多い」にもある）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅰ-1",
+  "quote": "ダブルクリックは、覚えるのに時間がかかる場合もある",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅰ-1",
+  "quote": "指示の動画は、たいてい進むのが速すぎる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅰ-6-ク",
+  "quote": "暖房とテレビのシステムにある ICT（情報通信技術）のインターフェース",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅰ-1",
+  "quote": "この場合、グループの一覧にアイコンが表示されると、さらに役立つかもしれない",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅰ-1",
+  "quote": "周りに余白を多く取ったテキストのかたまりも役立つ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅰ-1",
+  "quote": "そこで電話がかかってきて、気が散る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/gopal",
+  "rule": "Ⅰ-1",
+  "quote": "ゴパールはたいてい、選択肢を理解しようとしている間に",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅰ-1",
+  "quote": "オンラインや携帯電話で使える金額に制限をかけて（同じ語が「時間をかけすぎてしまう」にもある）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/amy",
+  "rule": "Ⅱ-3-イ",
+  "quote": "配色の変化、フラッシュ、点滅、自動で再生される動画や音楽",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "テキスト読み上げでコンテンツを読み上げさせると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "子ども向けに作られた検索エンジンもあり、そうした検索エンジンは画像を多く使っていることが多い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅲ-3-オ",
+  "quote": "新しいデザインパターンやアプリケーションのような新しい技術は、覚えにくく、以前ほど直感的に使えないと感じる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅲ-3-サ",
+  "quote": "残念ながら、新しいインターフェースの使い方を覚えるときも同じである。このことは、タブレット、スマートフォン、コンピューターを切り替えて使うときの作業の仕方にも影響している。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/alison",
+  "rule": "Ⅲ-3-オ",
+  "quote": "アリソンは10年前、夜間の講座で Windows と MS Word の使い方を学び、そのインターフェースはとても安心して使えていた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/amy",
+  "rule": "Ⅲ-3-イ",
+  "quote": "ソーシャルメディアのサイトには、ランダムなメッセージや広告でコンテンツが動的に変わるものがあり、エイミーはかなり混乱することが多い。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/amy",
+  "rule": "Ⅲ-3-ケ",
+  "quote": "動きにひどく注意をそらされたり、音に驚かされたりすることがある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-ア",
+  "quote": "ジョージは学校に通っていた頃、話し言葉を補うか代える手段である拡大・代替コミュニケーション（AAC）でシンボルを使い、身振りも使っていた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-オ",
+  "quote": "家族がソーシャルメディアとチャットのアカウントに様々なプライバシー設定をしてくれたので、とても恵まれている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-イ",
+  "quote": "マウスを使うのは誰にとっても簡単とは限らず、ダブルクリックは、覚えるのに時間がかかる場合もある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-ア",
+  "quote": "しかし今でも、動画の広告をスキップしたり、一部のポップアップウィンドウにある「閉じる」「終了」の手段を探し当てたりできるほど、正確にマウスを動かすのは難しい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-シ",
+  "quote": "読めるのは、とても短く理解しやすい言葉で書かれた指示だけである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/george",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "ジョージにとって最もよいのは、よく知られたシンボルを添えた段落の要約、短い箇条書、何をすればよいかを示す分かりやすい図や画像がそろっている場合である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅲ-3-カ",
+  "quote": "これまで、タイプミスをして、入力が間違っていることに気付かず、作業をやり直さなければならないことが何度もあった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "グループの会計が整っているか、仕入先への請求が正しく行われたか、料金を回収できたかを確かめるためである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅲ-3-オ",
+  "quote": "様々な要素を見分けるには、色分けをしたり、間隔を広げたり、フォントを大きくしたりすれば役立つことが分かった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "personas/jonathan",
+  "rule": "Ⅲ-3-サ",
+  "quote": "ドキュメントを PDF か、テキスト読み上げのアプリケーションで使える別の形式で保存しておく。このツールを使えば",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,773 @@
+{
+ "review": 111,
+ "owner": "アドオンの実装-3",
+ "kind": "document",
+ "paths": [
+  "src/FreeCAD-WAISO/README.md",
+  "src/FreeCAD-WAISO/mesh_reader/README.md",
+  "src/FreeCAD-WAISO/mesh_reader/__init__.py",
+  "src/FreeCAD-WAISO/mesh_reader/__main__.py",
+  "src/FreeCAD-WAISO/mesh_reader/runner.py",
+  "src/FreeCAD-WAISO/mesh_reader/freecad_read.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/README.md",
+  "src/FreeCAD-WAISO/mesh_reader/measure/__init__.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/__main__.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/kinds.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/mesh.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/verdict.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/jacobian.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/faces.py",
+  "src/FreeCAD-WAISO/mesh_reader/measure/mapdl.py",
+  "src/FreeCAD-WAISO/tests/README.md",
+  "src/FreeCAD-WAISO/tests/run_mesh_test.py",
+  "src/FreeCAD-WAISO/tests/mesh_cases.py",
+  "src/FreeCAD-WAISO/tests/mesh_analysis.py",
+  "docs/waiso-auth/cad/addon.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Verdict の測度、ccx の積分点、MAPDL の標本の点",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（measure/README.md では、ccx と MAPDL の元の用語を、この表の後で初めて示す）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "要素 1 個の inp と、ccx で解いた解析を読む",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（tests/README.md では、ccx の元の用語を、後の「メッシュの読み込みの試験」の節で初めて示す）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "MAPDL（Ansys Mechanical APDL）の測度",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（README.md は、APDL の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "mesh_reader の試験である。ccx は CalculiX CrunchiX、MAPDL は Ansys Mechanical APDL である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（tests/README.md は、APDL の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "標本の点の J の最大を最小で割った値（12.1.10 節）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（mesh_reader/README.md は、記号 J が何を表すかを示さずに使っている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "結果の欄ではない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文。何であるかを肯定の文で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "両方の frd で、結果の欄の数が frd の nodes と同じである",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（試験が比べるのは、欄ごとの値を持つ節点の数で、欄の数ではない）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "- ideal：正三角形、正方形、正四面体、立方体の要素で、Verdict と MAPDL の測度が理想の値になる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（試験の ideal は正三角柱も含むが、ここに書いていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "多角形の頂点は、角の節点か辺の中点である。中間節点は、断面の頂点にだけ使う。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（四面体の断面の頂点は、向かいの辺の直線の上で距離が最小の点で、角の節点でも辺の中点でもない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "理想の形の要素。期待する値は、Verdict のマニュアルが定める理想の値である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（期待する値には MAPDL の測度も入っており、Verdict のマニュアルが定める値だけではない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "runner.py は、freecad_waiso/export/runner.py から uv を探す関数を読む。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（runner.py は find_uv のほかに no_window_flag と writer_environment も読む）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アドオンは、次の 3 種類のオブジェクトを、FreeCAD のドキュメントに足す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（addon.md では、GVP はオブジェクトでなく立体のプロパティーとして持つ）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 次の要素では、Verdict の式を角の節点で計算する（同じファイルの「形式と要素の種類」）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（mesh_reader/README.md では、tria6 と tetra10 の scaled_jacobian は全ての節点で計算する）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 3 点は、試験の ideal と ccx で確かめた。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「この 3 点」が節のどの記述を指すのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この試験の残りの節は、STEP の書き出しの試験である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。（「試験の節」は「試験である」に呼応せず、残りの節にはメッシュの読み込みの試験の節も含まれる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "読み込み（mesh.py）と、要素の種類の表（kinds.py）は、どの出典の測度も使う。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（mesh.py と kinds.py が測度を使うとも、全ての測度が mesh.py と kinds.py を使うとも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "平均の平面に射影した四角形の、辺の中点を結ぶ 2 本の線を中心にした長方形の、辺の比の最大",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ccx（CalculiX CrunchiX）の積分点のヤコビアンの最小 j_min",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`__main__.py` と runner.py は標準のライブラリーだけで、freecad_read.py は FreeCADCmd で、measure/ は VTK を持つ uv の環境で動く。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この試験の残りの節は、STEP の書き出しの試験である。メッシュの読み込みの試験は、「メッシュの読み込みの試験」の節にある。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-24 の結果は、次のとおりである。5 点の全てが成り立った。",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "試験は [tests/README.md](tests/README.md) にある。メッシュの読み込みの試験と、その結果も、同じファイルにある。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書を書き始める前に、何を、どのような目的で、どのような根拠（法令、通知、調査・統計データ等）に基づいて、誰に向けて発信しようとしているのか、整理しておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "measure/ は VTK を持つ uv の環境で動く",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "PMI と保存したビューはオブジェクトとして、GVP は立体のプロパティーとして足す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（PMI と GVP の元の用語は、この文の後の箇条書で初めて示される）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "9.7.2（PyPI、2026-11-04）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（mesh_reader/README.md の中で PyPI の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "版は、2026-11-24 に PyPI で確かめた。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（addon.md の略語の一覧にも本文にも PyPI の元の用語がない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "jacobian_ratio_samples：MAPDL がヤコビアン比を標本にとる点。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。（「取る」は常用漢字表の訓で、ほかの箇所では「最大を取る」「PyPI から … を取る」と漢字で書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "x の最大の節点に Z の向きの力をかける。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。（「掛ける」は常用漢字表の訓である）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "x の最大の節点に力をかける静解析の段。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。（「掛ける」は常用漢字表の訓である）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "節点の順は、VTK の順と CalculiX（ccx）の inp の順が同じである。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "飛ばしたことは、型の後に別のキーワードが続くと出力に出ない。",
+     "rule": "Ⅲ-3-エ",
+     "basis": "文を理解する上での条件となるような内容や強調したい要素を文の最初に置く方が効果的な場合もある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "inp と frd の節点と要素の数と測度が一致する",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "8 個の型の実体では、3 個の型が 1 個の型にまとまる。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "src/FreeCAD-WAISO/mesh_reader/measure/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。measure は src から数えて 4 階層目にある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "試験の手順と結果は、[tests/README.md](tests/README.md) にある。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。STEP の書き出しの試験の結果はこの README にあり、メッシュの読み込みの試験の結果は tests/README.md にある。同じ種類の情報が二つのファイルに分かれていて、この案内文とも合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "python -m mesh_reader.measure <交換のファイル.json か、vtk か vtu のファイル>",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。measure/README.md では、使い方のコマンドが見出し「範囲」の下にあり、見出しからは見付からない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "VTK（Visualization Toolkit）の旧形式のファイル（vtk）と XML のファイル（vtu）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（src/FreeCAD-WAISO/mesh_reader/README.md の XML は、元の用語を示さずに使っている。同じファイルの JSON と VTK には元の用語を示している）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "値の成分のどれかが NaN の節点は、値を持たないとする。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（src/FreeCAD-WAISO/mesh_reader/README.md の NaN は、元の用語を示さずに使っている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "def step_lines(nodes, fixed_dofs):",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。（src/FreeCAD-WAISO/tests/mesh_analysis.py の dofs は degrees of freedom の省略形で、使う範囲が短いループの添え字でもない）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "結果は、STEP の書き出しの試験はこの節に、メッシュの読み込みの試験は tests/README.md の「メッシュの読み込みの試験の結果」の節にある。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値は、±1.0e30 で切る。Verdict が値をこの範囲で切るので、MAPDL の測度もそろえる。JSON は無限大を持てない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ccx：ccx で解いた立体の解析で、inp と frd で、節点の数、要素の数、測度が一致する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ccx は、シェルを frd の中で\n立体の要素に展開する。どちらも、x = 0 の節点を固定し、x の最大の節点に Z の向きの力を加える。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "measure の値は、Verdict の測度では vtkMeshQuality の名前（例：scaled_jacobian）、MAPDL の測度では接頭辞 mapdl_ を付けた名前（例：mapdl_jacobian_ratio）、$J_{\\min}$ では j_min である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## メッシュの読み込みの試験の結果",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "結果は、STEP の書き出しの試験はこの節に、メッシュの読み込みの試験は tests/README.md の「メッシュの読み込みの試験の結果」の節にある。",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| run_test.py | 最初に動かすスクリプト。アドオンを入れ、モデルを書き出す。そして、FreeCAD の数を、SFA の数と読み戻しの数と比べる |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "src/FreeCAD-WAISO/mesh_reader/measure/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "要素の品質の測度 $O(\\delta)$ を JSON で書く",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（measure/README.md は VTK、ccx、MAPDL の元の用語を示すが、JSON の元の用語をこのファイルのどこにも示さない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "立方体 1 個の VTK の旧形式のファイル",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（tests/README.md は冒頭で略語の元の用語を並べるが、VTK はその一覧になく、元の用語を示さずに使っている）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "対角線の外積 n = (-h, -h, 2)。2h = |(p1 - p0)·n| / |n|、射影した面積 = |n| / 2。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "元の配列 Quality では、2 次の要素の値は NaN になる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "版は、2026-11-24 に PyPI で確かめた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "points：節点の座標（節点の数 × 3）。connectivity：κ の名前から、要素ごとの節点の添え字の配列。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "vtk と vtu は、VTK 9.7.2 の vtkXMLUnstructuredGridReader と vtkDataSetReader で読む。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、全ての節点の欄を数えるには、VTK の読み込みを使う。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表にない VTK の型は vtk_cell_{型の番号} である",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "比べた結果と、inp と frd の読んだ結果を返す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "正三角形、正方形、正四面体、立方体、正三角柱。10 種の全てで、2 次の要素の中間節点は辺の中点に置く",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`--exclude-newer 2026-11-10` で、VTK が依存するパッケージの版も 2 週間より古い版にする",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要素のパラメーターの座標から全体の座標への写像の、ヤコビ行列の行列式",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要素の節点は、VTK の順の、節点の配列の添え字で持つ。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要素の品質の測度の最小と最大",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SFA の構文の検査の誤りが 0 件である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そして、節点、要素、結果の欄の数と、要素の品質の測度の最小と最大を、JSON で返す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "measure は、交換のファイルか VTK のファイルを読み、節点、要素、結果の欄の数と、要素の品質の測度 $O(\\delta)$ を JSON で書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "試験のモデルは、穴のある直方体に、寸法 2 個、幾何公差 1 個、データム 1 個、保存したビュー 1 個を付けたものである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$W_{242}$ は、$(S(M), P(M), V(M), G(M))$ から OCCT の XCAF（Extended Common Application Framework）のドキュメントを組み、STEPCAFControl_Writer でスキーマを AP242DIS にして書き出す。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 次の要素では、Verdict が 2 次の要素の式を持たない測度を、角の節点で計算する（同じファイルの「形式と要素の種類」）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "FreeCAD のビューは見る点を持たないので、立体の中心を見る点にする。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "式は [docs/waiso-auth/cad/addon.md](../../docs/waiso-auth/cad/addon.md) にある。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "係り受けの関係がある語は、近くに置くと関係が分かりやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "frd の要素は、read_frd_result が FreeCAD の順に並べ替える。そのため、frd も、同じ表で VTK の順に戻る。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "run_test.py は、次の手順を、データのディレクトリーごとに 1 回ずつ実行する。",
+     "rule": "基-2-(2)-ア",
+     "basis": "文書が平易に書かれていたとしても、読み手が欲しいと思っている情報が提供されていなければ、意味を成さない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "src/FreeCAD-WAISO/mesh_reader/measure/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。measure/ はリポジトリーのルートから 4 階層目で、アドオンの中でも mesh_reader の下にもう 1 階層を足している。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "検査の述語は、[formalization.md](../../../docs/waiso-auth/cad/formalization.md) の「メッシュ」の節にある。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。mesh_reader/README.md は本文で formalization.md を 2 回引くが、「参照するドキュメント」の節に載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "測度の式は、[survey/mesh-quality.md](../survey/mesh-quality.md)「測度の式」にある。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。addon.md は本文で survey/mesh-quality.md と src/FreeCAD-WAISO/tests/README.md を引くが、「参照するドキュメント」の節にどちらも載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- $J$：ヤコビアン（要素のパラメーターの座標から全体の座標への写像の、ヤコビ行列の行列式）",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、内容の中心となるところを端的に言い表すものとする。見出しは「略語」なのに、略語でない記号の $J$ と $\\kappa$ も載せている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 実装と版",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。addon.md の主題は入力と出力の型の定式化だが、この節は実装、版、uv の --exclude-newer の設定を書いている。同じ内容は mesh_reader/README.md の「使った実装と版」にもある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## メッシュの読み込みの試験の走らせ方と合否の条件",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。STEP の試験は「走らせ方」と「合否の条件」を別の見出しにしているが、メッシュの試験は二つを一つの見出しにまとめており、並ぶ見出しの形がそろわない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "アドオンのルートで、次のコマンドを実行する。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。トップの README では、mesh_reader を動かすコマンドが「使い方」の節になく、後ろの「メッシュと結果の読み込み」の節にあるので、見出しの「使い方」からたどれない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "アドオンの試験である。install.py は、このディレクトリーを Mod に写さない。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。tests/README.md は、試験が全て成り立ったという結論を最後の方の「結果」の節でだけ示し、最初の節に書いていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-24 の結果は、次のとおりである。5 点の全てが成り立った。",
+     "rule": "WD-16",
+     "basis": "ISO/IEC/IEEE 15289 9.2（水準：知識）。記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。試験の結果の節には、日付と結果はあるが、対象の改訂の記号と、使ったツール（ccx、FreeCAD）の版がない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "measure/ は VTK を持つ uv の環境で動く",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-23"
+   },
+   "reason": "D-1 の基準は「検査する範囲のルートから 2 段」である。アドオン src/FreeCAD-WAISO を範囲のルートとすると、mesh_reader/measure は 2 段目で、既にある freecad_waiso/export、freecad_waiso/pmi、freecad_waiso/gui と同じ深さである。measure/ を分けるのは、動く Python が違うからである（mesh_reader の直下は標準のライブラリーだけで動き、measure/ は VTK 9.7.2 を持つ uv の環境で動く）。この分け方は README.md の「分け方」に書いた。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルを読むと、measure/ はアドオンのルート src/FreeCAD-WAISO から mesh_reader/measure の 2 段目にあり、対象で参照された freecad_waiso/export や freecad_waiso/pmi と同じ深さで G-3 の基準の 2 階層を超えず、分ける理由（動く Python の違い）も mesh_reader/README.md の「分け方」に書いてあるので、指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "src/FreeCAD-WAISO/mesh_reader/measure/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。measure は src から数えて 4 階層目にある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-11"
+   },
+   "reason": "同じ指摘（1-23）への反論 939 を、ジャッジが 1 回目に認めた。measure/ は、アドオンのルート src/FreeCAD-WAISO から数えて mesh_reader/measure の 2 段目で、既にある freecad_waiso/export、freecad_waiso/pmi、freecad_waiso/gui と同じ深さである。src から数えると、アドオンの既にある全てのサブディレクトリーも同じく 4 段目になる。measure/ を分ける理由は、動く Python が違うことで、mesh_reader/README.md の「分け方」に書いた。",
+   "decision": "認める",
+   "judge_reason": "measure/ はアドオンのルート src/FreeCAD-WAISO から数えて mesh_reader/measure の 2 階層目で、README.md が挙げる freecad_waiso/export や mesh_reader/runner.py が読む freecad_waiso/export と同じ深さであり、分ける理由（動く Python が違うこと）も mesh_reader/README.md の「分け方」に書かれているので、G-3 の 2 階層の基準を超えるとは言えない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "src/FreeCAD-WAISO/mesh_reader/measure/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-12"
+   },
+   "reason": "同じ指摘（1-23、2-11）への反論 939 と 940 を、ジャッジが認めた。measure/ は、アドオンのルート src/FreeCAD-WAISO から数えて 2 段目で、既にある freecad_waiso/export、freecad_waiso/pmi、freecad_waiso/gui と同じ深さである。分ける理由（動く Python が違うこと）は、mesh_reader/README.md の「分け方」にある。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルによると、measure/ はアドオンのルート src/FreeCAD-WAISO から数えて 2 段目で、README が参照する freecad_waiso/export や freecad_waiso/pmi と同じ深さであり、分ける理由（動く Python が違うこと）も mesh_reader/README.md の「分け方」に書いてあるので、G-3 の 2 階層の基準に反しない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "src/FreeCAD-WAISO/mesh_reader/measure/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。measure/ はリポジトリーのルートから 4 階層目で、アドオンの中でも mesh_reader の下にもう 1 階層を足している。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-26"
+   },
+   "reason": "同じ指摘（1-23、2-11、3-12）への反論 939、940、944 を、ジャッジが 3 回とも認めた。measure/ は、アドオンのルート src/FreeCAD-WAISO から数えて 2 段目で、既にある freecad_waiso/export、freecad_waiso/pmi、freecad_waiso/gui と同じ深さである。リポジトリーのルートから数えると、アドオンの既にある全てのサブディレクトリーが 4 段目になる。分ける理由（動く Python が違うこと）は、mesh_reader/README.md の「分け方」にある。",
+   "decision": "認める",
+   "judge_reason": "measure/ はアドオンのルートから 2 階層目で、既にある freecad_waiso/export と同じ深さであり、分ける理由（VTK を持つ uv の環境で動くこと）も mesh_reader/README.md の「分け方」に書いてあるので、G-3 の基準から外れているとは言えない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "### 実装と版",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。addon.md の主題は入力と出力の型の定式化だが、この節は実装、版、uv の --exclude-newer の設定を書いている。同じ内容は mesh_reader/README.md の「使った実装と版」にもある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-30"
+   },
+   "reason": "メインエージェントの指示の 5 に、「docs/waiso-auth/cad/addon.md の『メッシュと結果の読み込みと、要素の品質の測度』の節に、使った実装と版、JSON の形を足す」とある。addon.md は、AP242 の書き出しの節でも、使うバインディングと版（cadquery-ocp 7.8.1.1.post1、OCCT 7.8.1）を書いている。addon.md の「実装と版」の節は、$R_{\\mathrm{fmt}}$ と $O(\\delta)$ の各段を、どの実装が受け持つかの表だけにした。uv の設定と族ごとの測度の一覧は、mesh_reader/README.md にだけ置き、addon.md からは消した。",
+   "decision": "認める",
+   "judge_reason": "今の addon.md の「実装と版」の節に、指摘が挙げた uv の --exclude-newer の設定はもうなく、残った表は R_fmt と O(δ) の各段を受け持つ実装と版だけで、同じファイルの「AP242 の書き出し」の節が W_242 のバインディングと版を書くのと同じ形なので、主題の外とは言えない。"
+  }
+ ]
+}

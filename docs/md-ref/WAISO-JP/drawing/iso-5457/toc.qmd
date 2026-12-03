@@ -1,0 +1,20 @@
+---
+pagetitle: "ISO 5457 目次"
+---
+
+<!-- id: toc | standard: ISO 5457 | kind: toc | words: 45 | source: docs/sources/standards/mechanical/drawing/iso-1999-5457-drawing-sheets-preview.md 行 10–23 -->
+
+- まえがき
+- 1 適用範囲
+- 2 引用規格
+- 3 サイズ
+  - 3.1 ISO-A 系列のサイズ
+  - 3.2 延長サイズ
+- 4 図形の要素
+  - 4.1 表題欄
+  - 4.2 縁と輪郭線
+  - 4.3 中心マーク
+  - 4.4 区域表示の方式
+  - 4.5 裁断マーク
+- 5 呼び方
+- 附属書 A 図面のシートの例

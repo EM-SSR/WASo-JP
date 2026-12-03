@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.7 グラフィック"
+---
+
+<!-- id: 3.7 | standard: ISO/IEC 11581-10 | kind: terms | words: 7 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 200–204 -->
+
+**3.7**
+
+**グラフィック**
+
+アイコンの視覚的な表現。

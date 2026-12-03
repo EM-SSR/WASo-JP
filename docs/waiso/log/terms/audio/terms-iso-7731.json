@@ -1,0 +1,215 @@
+[
+ {
+  "en": "Terms, definitions and symbols",
+  "ja": "用語、定義及び記号",
+  "unit": "toc"
+ },
+ {
+  "en": "Recognition",
+  "ja": "認識",
+  "unit": "toc"
+ },
+ {
+  "en": "Distinctiveness",
+  "ja": "区別しやすさ",
+  "unit": "toc"
+ },
+ {
+  "en": "Unambiguity",
+  "ja": "明確さ",
+  "unit": "toc"
+ },
+ {
+  "en": "Moving sources",
+  "ja": "移動する音源",
+  "unit": "toc"
+ },
+ {
+  "en": "Test methods",
+  "ja": "試験方法",
+  "unit": "toc"
+ },
+ {
+  "en": "Objective acoustic measurements",
+  "ja": "客観的な音響測定",
+  "unit": "toc"
+ },
+ {
+  "en": "Weighted measurements",
+  "ja": "重み付けをした測定",
+  "unit": "toc"
+ },
+ {
+  "en": "A-weighted",
+  "ja": "A 特性",
+  "unit": "toc"
+ },
+ {
+  "en": "frequency domain",
+  "ja": "周波数領域",
+  "unit": "toc"
+ },
+ {
+  "en": "Octave-band",
+  "ja": "オクターブバンド",
+  "unit": "toc"
+ },
+ {
+  "en": "Subjective test method",
+  "ja": "主観的な試験方法",
+  "unit": "toc"
+ },
+ {
+  "en": "Spectral characteristics",
+  "ja": "周波数の特性",
+  "unit": "toc"
+ },
+ {
+  "en": "Temporal characteristics",
+  "ja": "時間の特性",
+  "unit": "toc"
+ },
+ {
+  "en": "Annex",
+  "ja": "附属書",
+  "unit": "toc"
+ },
+ {
+  "en": "Listening test",
+  "ja": "聴取試験",
+  "unit": "toc"
+ },
+ {
+  "en": "shuttle conveyer",
+  "ja": "シャトルコンベヤー",
+  "unit": "toc"
+ },
+ {
+  "en": "rolling mill",
+  "ja": "圧延機",
+  "unit": "toc"
+ },
+ {
+  "en": "railway-track-ballast cleaning apparatus",
+  "ja": "軌道バラストの清掃装置",
+  "unit": "toc"
+ },
+ {
+  "en": "industrial plant",
+  "ja": "工場",
+  "unit": "toc"
+ },
+ {
+  "en": "hearing protector",
+  "ja": "聴覚保護具",
+  "unit": "toc"
+ },
+ {
+  "en": "source",
+  "ja": "音源",
+  "unit": "toc",
+  "exception": true,
+  "reason": "音源（source of sound、sources）に当たった。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ },
+ {
+  "en": "auditory signal",
+  "ja": "聴覚の信号",
+  "unit": "toc",
+  "exception": true,
+  "reason": "ISO 7731 の 5.2.4 の見出しの auditory signal（聴覚の危険信号）に当たった。用語集の auditory signal の行（ISO 24500 の報知音）の注記は、ISO 7731 の聴覚の危険信号を別の概念とする"
+ },
+ {
+  "en": "Ambient",
+  "ja": "暗騒音",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の ambient noise に当たった。用語集の ambient noise の行のとおり「暗騒音」と訳した"
+ },
+ {
+  "en": "ergonomic requirements",
+  "ja": "人間工学的な要件",
+  "unit": "1"
+ },
+ {
+  "en": "public and work areas",
+  "ja": "公共の区域と作業区域",
+  "unit": "1"
+ },
+ {
+  "en": "verbal danger warnings",
+  "ja": "言葉による危険の警告",
+  "unit": "1"
+ },
+ {
+  "en": "public disaster",
+  "ja": "公共の災害",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "Ambient",
+  "ja": "暗騒音",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "原文の ambient noise に当たった。用語集の ambient noise の行のとおり「暗騒音」と訳した"
+ },
+ {
+  "en": "danger-signal transmitter",
+  "ja": "危険信号の発信器",
+  "unit": "3.1"
+ },
+ {
+  "en": "danger zone",
+  "ja": "危険区域",
+  "unit": "3.2.2"
+ },
+ {
+  "en": "listening deficiencies",
+  "ja": "聞き取りの障害",
+  "unit": "3.3"
+ },
+ {
+  "en": "Ambient",
+  "ja": "暗騒音",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "原文の ambient noise に当たった。用語集の ambient noise の行のとおり「暗騒音」と訳した"
+ },
+ {
+  "en": "cut-off frequency",
+  "ja": "遮断周波数",
+  "unit": "3.4"
+ },
+ {
+  "en": "bandpass filter",
+  "ja": "バンドパスフィルター",
+  "unit": "3.5"
+ },
+ {
+  "en": "source",
+  "ja": "音源",
+  "unit": "3.6",
+  "exception": true,
+  "reason": "音源（source of sound、sources）に当たった。用語の項目の SOURCE を指す「出典」の行とは別の概念である"
+ },
+ {
+  "en": "Ambient",
+  "ja": "暗騒音",
+  "unit": "3.8",
+  "exception": true,
+  "reason": "原文の ambient noise に当たった。用語集の ambient noise の行のとおり「暗騒音」と訳した"
+ }
+]

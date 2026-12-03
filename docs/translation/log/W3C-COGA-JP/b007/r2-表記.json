@@ -1,0 +1,33 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "design-guide/introduction",
+      "quote": "ほかの方法でも対処されない可能性があるバリアに対処することを意図している。",
+      "rule": "Ⅰ-3",
+      "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "上部のナビゲーション領域に「お問い合わせ」へのリンク",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "「お問い合わせ」ボタンと「ヘルプ」ボタンの隣にも置く。",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "見分ける（そこにあると分かる）／理解する（何をするものか分かる）／使う（使い方が分かる）",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    }
+  ]
+}

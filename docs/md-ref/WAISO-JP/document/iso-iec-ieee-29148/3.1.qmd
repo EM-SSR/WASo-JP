@@ -1,0 +1,19 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1 用語及び定義"
+---
+
+<!-- id: 3.1 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 77 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 67–79 -->
+
+### 3.1 用語及び定義
+
+この規格で用いる用語及び定義は、ISO/IEC/IEEE 15288 及び ISO/IEC/IEEE 12207 によるほか、次による。
+
+ISO、IEC 及び IEEE は、標準化で使う用語のデータベースを、次のアドレスで管理している。
+
+http://www.iso.org/obp にある ISO Online browsing platform。
+
+http://www.electropedia.org/ にある IEC Electropedia。
+
+http://dictionary.ieee.org にある IEEE Standards Dictionary Online。
+
+注記 システムエンジニアリングとソフトウェアエンジニアリングで使うほかの用語の定義は、通常、ISO/IEC/IEEE 24765 で見付けることが可能である。ISO/IEC/IEEE 24765 は、www.computer.org/sevocab で入手可能である。

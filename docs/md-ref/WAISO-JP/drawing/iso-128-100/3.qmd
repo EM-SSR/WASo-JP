@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 128-100 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 128-100 | kind: terms | words: 50 | source: docs/sources/standards/mechanical/drawing/iso-2020-128-100-index-preview.md 行 45–52 -->
+
+### 3 用語及び定義
+
+この規格で用いる用語及び定義は、ISO 128 シリーズ及び ISO 10209 による。
+
+ISO 及び IEC は、標準化で使う用語のデータベースを、次のアドレスで管理している。
+
+- https://www.iso.org/obp にある ISO Online browsing platform
+
+- http://www.electropedia.org/ にある IEC Electropedia

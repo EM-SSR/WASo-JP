@@ -1,0 +1,847 @@
+{
+ "review": 301,
+ "owner": "統合-1-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/formalization/tree.md",
+  "docs/waiso-auth/formalization/review.md",
+  "docs/waiso-auth/formalization/README.md",
+  "docs/waiso-auth/README.md",
+  "docs/waiso-auth/documentation/formalization.md",
+  "docs/waiso-auth/documentation/checks.md",
+  "docs/waiso-auth/documentation/rule-candidates.md",
+  "docs/waiso-auth/documentation/README.md",
+  "docs/waiso-auth/management/formalization.md",
+  "docs/waiso-auth/management/checks.md",
+  "docs/waiso-auth/management/rules.md",
+  "docs/waiso-auth/management/README.md",
+  "docs/waiso-auth/math/formalization.md",
+  "docs/waiso-auth/math/checks.md",
+  "docs/waiso-auth/math/README.md",
+  "docs/waiso/rules/README.md",
+  "docs/waiso-auth/cad/formalization.md",
+  "docs/waiso-auth/log/reviews/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "記号と略語の区分は、条件付きである。",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名は「公用文における漢字使用等について」の「２ 送り仮名の付け方について」による。この訓令は「条件付」を、送り仮名を省く複合の語の名詞（186語）に挙げている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NAME($a$) は、API のパスと管理 GUI で使う部分の名前である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。tree.md も、tree.md が引く README.md の記号の表も、API の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SCH（日程。MSPDI、XER、PMXML）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。documentation/formalization.md の略語の表は、MSPDI、XER、PMXML の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SRC（ソースコード）、SAN（SARIF）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。documentation/formalization.md の略語の表は、SARIF の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "MODL（ONNX、NNEF、NIR）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。documentation/formalization.md の略語の表は、ONNX、NNEF、NIR の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "表の数は、これらの行を型を足す行に数えた。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表の数は、これらの行を型を足す行に数えた。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "例えば、ライターは、PCB の開発の計画（SDP）の qmd の type に「計画」を足す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$R(y)$ の表は、まえがきの中身を、YAML の欄と、変更の履歴の節に書く（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "調査と決定のどちらにもない主張は、文の後に「（仮説）」を付ける。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。（docs/waiso-auth/math/formalization.md と docs/waiso-auth/math/checks.md の範囲の節）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この規則の違反は懸念事項なので、提出を止めない（review.md「成熟度で変わる判定者」）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。（水準が知識の規則の所見を懸念事項にすると定めているのは generalization.md「所見の分類と扱い」で、引いた節にはその定めがない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "tree.md には management の部分と、MG から Docs への辺を、review.md には除外の印 $x(\\delta, k)$ と TPL の JSON を入れた。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Design、Software、Neuralware の型は、各分野の formalization.md（docs/waiso-auth/design/、software/、neuralware/）にある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。（分野と ID の列は Docs、MG、Math を許すのに、対象の列の説明にこの 3 分野の型の場所がない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# WAISO-Auth の部分の構成の定式化",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。tree.md には、この三つの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO-Auth の審査の定式化",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。review.md には、この三つの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# プロファイル CAD の定式化",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。cad/formalization.md には、この三つの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO の規則の表の一覧と書き方",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。docs/waiso/rules/README.md には、この三つの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# reviews：設計のファイルのレビューの記録の一覧",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。log/reviews/README.md には、参照するドキュメントと変更の履歴の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| パス | 中身 |\n|---|---|\n| [formalization.md](formalization.md) | プロファイル Docs の式。",
+     "rule": "WD-4",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。documentation/README.md の一覧には、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| パス | 中身 |\n|---|---|\n| [formalization.md](formalization.md) | プロファイル MG の式。",
+     "rule": "WD-4",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。management/README.md の一覧には、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| パス | 中身 |\n|---|---|\n| [formalization.md](formalization.md) | プロファイル Math の式。",
+     "rule": "WD-4",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。math/README.md の一覧には、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| log/reviews/review-{ID}.json | レビュー {ID} の記録 | 回の番号 | 記録 |",
+     "rule": "WD-4",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、WAISO の全てのドキュメントを載せる。docs/waiso-auth/README.md は「ディレクトリーは、その README.md の行で示す」としながら、log/reviews/README.md の行を載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "W3C の MathML 3.0 第 2 版は、ISO/IEC 40314 と同じ内容である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\Pi_{\\text{Docs}}$ の 7 個の要素の値は、次の場所で定める。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。後の表は組の要素 d を挙げず、組の要素でない「規則の候補」を挙げているので、7 個の要素の表になっていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "参考の値として、同じ研究の Blocksworld（積み木の並べ替えの計画の課題）では、GPT-4 が VAL の指摘で計画を修正した回数の平均は 3.68 回であった",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。「同じ研究」が指す Valmeekam ら 2023 は、2 文前にある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CMR と TPL は、EAC の式を、ACWP、BAC、BCWP、CPI、SPI の式で、評価の前に書く（決定 57）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「ACWP、BAC、BCWP、CPI、SPI の式で」は、これらを変数に持つ式とも、これらの式を使って書くとも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "標本を取る分布 $\\mathrm{Dist}$、標本の数 $N$、乱数の種 $s_{\\mathrm{JCL}}$ には、出典の値がない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "出典に $\\kappa$ の値はないので、$\\kappa$ は成果物が書く値 $\\Theta^{\\varnothing}_{\\text{MG}}$ に入れ、SEMP が評価の前に書く",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。「$\\kappa$ は」が「入れ」の主語のように読め、後半で主語が SEMP に変わる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての型：Directives の表 2 は、次の区分を必須（Mandatory）にする。記号と略語の区分は、条件付である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。「次の区分」と、それが指す列の間に、別の文が入っている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{body}(h)$ は、見出し $h$ の下にある次のブロックの集合である。子の見出しの下のブロックも含む。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。「次のブロック」と、それが指す列の間に、別の文が入っている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{row}(\\delta)$ の「15289 の型」の列の値を $g(\\mathrm{row}(\\delta))$ と書く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "識別番号は、このディレクトリーを起点にしたパスである。改訂の記号は、各ドキュメントの変更の履歴の行の数である。",
+     "rule": "WD-12",
+     "basis": "WD-12（ISO/IEC/IEEE 15289 3.1.10、無料）：WAISO の二つのドキュメントが、同じ identification_number を持たない。documentation/README.md、management/README.md、math/README.md がそれぞれのディレクトリーを起点にしたパスを識別番号にするので、3 個の formalization.md が同じ識別番号「formalization.md」を持ち、documentation、management、math の checks.md も同じ「checks.md」を持つ。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "| [formalization.md](formalization.md) | プロファイル Math の定式化 | 2 | 定式化 |",
+     "rule": "WD-12",
+     "basis": "WD-12（ISO/IEC/IEEE 15289 3.1.10、無料）：WAISO の二つのドキュメントが、同じ identification_number を持たない。この識別番号は、documentation/README.md と management/README.md の formalization.md の識別番号と同じで、formalization/README.md の識別番号「math/formalization.md」とも食い違う。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "| パス | 内容 |\n|---|---|\n| review-{ID}.json | レビュー {ID} の回ごとの指摘と判定。管理システムが書く |",
+     "rule": "WD-4",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、WAISO の全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。レビューの記録の一覧に、識別番号、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "硬い検証器は、$\\eta = P$ の規則と、水準が無料か本文の $\\eta = L$ の規則である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（直前の文は提出を止める規則を硬い検証器とするが、水準が知識の η = P の規則（WR-33〜35 など）の所見は懸念事項で提出を止めないので、η = P の規則の全てを硬い検証器とする記述は矛盾する）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "分野：全ての分野で共有する 5 本の規格（[WAISO-Auth の決定](../../waiso-auth/decisions.md) 15）の規則は 0 にする。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（同じ版で追加した Docs と MG の規則の候補には、15289 を引く WI-40 と 29148 を引く WR-32 があり、分野は Docs と MG とされていて、この決め方と矛盾する）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "検査の一覧は、次のファイルにある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（変更の履歴では Docs、MG、Math の 3 個の分野を追加したとしているが、検査の一覧の表には 3 個の分野の検査のファイルがない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間が描画した図や実物を見て確認するとき H にする。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「人間が」が「描画した」に係るのか「確認する」に係るのか判然としない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\lambda = 0$ の計画では、FRR と LRR は打ち上げがないので開かれず、成果物に該当しない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（主語の FRR と LRR はレビューで、「成果物に該当しない」の述語と合わない。前の文は「成果物がレビューに該当しない」の向きで書いている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "型を追加する行の数を、ファイルの形式で数え修正した。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 53、54 に合わせ、docs、management、math の部分と辺、祖先、型の条件、$d_{\\mathrm{type}}(\\delta)$、読み込みの順序を変えた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "重要な情報を全て含む。重要な情報は、システムの安全な使い方、システムで作った情報のセキュリティー、個人情報の保護の情報である（15289 の 3.1.7）",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "日程のファイルの $\\Theta^{\\varnothing}_{\\theta}$ のしきい値は、PRG に書く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "追加する範囲は、各分野の成果物の表の行のうち、qmd か markdown のファイルを持つ行である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "改訂の記号は、ドキュメントの変更の履歴の行の数である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| [documentation/formalization.md](formalization.md) | プロファイル Docs の定式化 | 2 | 定式化 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを、識別番号、題名、改訂の記号、種類と共に載せる。documentation/README.md の一覧は、このファイル（documentation/README.md）の行を持たない（docs/waiso-auth/README.md と formalization/README.md は自分の行を持つ）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [management/formalization.md](formalization.md) | プロファイル MG の定式化 | 2 | 定式化 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを載せる。management/README.md の一覧は、このファイル自身の行を持たない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [math/formalization.md](formalization.md) | プロファイル Math の定式化 | 2 | 定式化 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを載せる。math/README.md の一覧は、このファイル自身の行を持たない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| log/reviews/review-{ID}.json | レビュー {ID} の記録 | 回の番号 | 記録 | レビュー {ID} の回ごとの指摘と判定。管理システムが書く |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを、識別番号、題名、改訂の記号と共に載せる。log/reviews/ にある 68 個の記録が 1 行のひな形で示され、個々の識別番号と改訂の記号が載っておらず、README.md 自身の行もない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このディレクトリーの直下の要素の数は、規則 D-2 の最大値の 32 個を超えている。",
+     "rule": "D-2",
+     "basis": "ディレクトリーの直下の要素の数の最大値は 32 個である（対象が引く規則 D-2）。log/reviews/ の直下には 69 個の要素がある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## ほかのファイルへの変更",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "中見出しや小見出しを適切に活用する。management/formalization.md の「ほかのファイルへの変更」の下には、小見出し「society/formalization.md」が一つだけあり、見出しの階層が働いていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathrm{JCL} < 0.50$、または $0.50 \\le \\mathrm{JCL} < 0.70$ で REVD に理由がない",
+     "rule": "Ⅰ-1",
+     "basis": "〔漢字を使って書く接続詞〕 及び 又は 並びに 若しくは",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "型を追加する行の数を、ファイルの形式によってあらためて数えた。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ID の群の記号 WT を、規則の表の一覧に追加し、仮の記号でなくした",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではなく（基-2-(2)-ウ、否定で説明する文。何であるかを肯定の文で書く）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "値は、P（プログラム）、L（LLM のエディター）、H（人間）、LH のどれかである。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "許諾とコンテクストの組立ての節は、審査で LLM のエディターとジャッジに規則を見せる条件を定める。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\eta = H$ の所見は、管理 GUI で人間が決める。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "特に専門的な知識を持たない人に向けて書く文書においては、略語だけを用いることのないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "GVP がないファイルでは、gvp-mass、gvp-centroid、gvp-assembly の規則の $z$ は情報不足になる。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "メッシュと解析の結果は、AP209 の代わりに、inp、frd、VTK をアドオンで読んで検査する（決定 28）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "トークンの実績 $c_t$ は、API の要求ごとに記録した入力と出力のトークンを追加した値である（仮説）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "通る条件は、organize の P-3 に三つの項を追加した式である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "MG のレビュー $k \\in \\Phi_{13}$ を通る条件は、review.md の $\\mathrm{pass}_d(k)$ に、formalization.md の $x(\\delta, k)$ を追加した式である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "review.md には、除外の印 $x(\\delta, k)$ と TPL の JSON を入れた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "改訂の記号は、レビューの回の番号である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| ZSP | Z 仕様 | 仕様 | TS |",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\kappa$ と $\\lambda$ は、承認した SEMP の値を、同じ計画のほかの成果物の検査にも使う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB のプロファイルで審査する、type が「ドキュメント、計画」の開発の計画は、$\\mathrm{ok}(\\text{PCB}, \\delta)$ が成り立つので、$d(\\delta) = \\text{PCB}$ になる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "neuralware のプロファイルで審査する Python のソースは、型が SW の型でも、$d(\\delta) = \\text{NW}$ になる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値は、P（プログラム）、L（LLM のエディター）、H（人間）、LH のどれかである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「分野」の列の値 $d(q)$ は、0、Docs、PCB、CAD、Design、SW、NW、MG、Math のどれかである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "項目 $r$ は、YAML の欄、節の見出し、番号付きの列のどれかである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CMR と TPL は、ACWP、BAC、BCWP、CPI、SPI を変数に持つ EAC の式を、評価の前に書く（決定 57）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "document、pcb、gps、simulation の群は 2 個、product-data の群は 4 個のファイルである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "数式の書き方の規則は、ISO/IEC Directives Part 2:2021 の 4、5.6、9.3、27.5 と附属書の表を引く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "P、B、U、F は、Preliminary、Baseline、Updated、Final を表す。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "LCB の行の単位の判定を使う",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の最大値（14,000 字）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "和文の文の形態素は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "参考の値として、Valmeekam ら 2023 の Blocksworld（積み木の並べ替えの計画の課題）では、GPT-4 が VAL の指摘で計画を修正した回数の平均は 3.68 回であった（management-standards「LLM が立てた計画の誤りと検証器」）。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$y(\\delta)$ は $\\mathrm{type}(\\delta) \\cap Y_{\\text{Docs}}$ の要素で、空なら $R(y(\\delta)) = R_0$ とする。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{idx}(\\mathrm{auth}) = 3 < \\mathrm{idx}(\\mathrm{docs}) = 4$ で、docs は全てのほかのプロファイルより先に来る。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/waiso-auth/log/reviews/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs の下で waiso-auth/log/reviews の 3 階層になっている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| ファイル | 規格の群 | 主題 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。docs/waiso/rules/README.md のファイルの一覧には、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "log/reviews/review-{ID}.json | レビュー {ID} の記録 | 回の番号",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：一覧は全てのドキュメントを識別番号と改訂の記号と共に載せる。ここでは review-*.json の多数のファイルを、型の行 1 行で代表させている。また改訂の記号を、決めた定義（変更の履歴の行数）と違う「回の番号」にしている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "auth は、[generalization.md](../generalization.md) の $\\mathsf{A}$ を、次の関数と型で出す。",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、参照するドキュメントの節を持つ。tree.md の本文は generalization.md、review.md、profiles/generalization.md、cad/formalization.md を引くが、参照するドキュメントの節に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "[docs/organize/formalization.md](../../organize/formalization.md)「工程のモデル」",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、参照するドキュメントの節を持つ。review.md の本文は docs/organize/formalization.md、profiles/generalization.md、survey/conformity-assessment.md、cad/formalization.md を引くが、参照するドキュメントの節に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 成果物の型と、適用する規則",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。標題は「部分の構成の定式化」なのに、tree.md は成果物の型、分野、適用する規則の決め方まで持っていて、審査の主題が混ざっている。review.md もこの節を引いている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 略語\n\n| 略語 | 元の用語 |\n|---|---|\n| STE | ASD-STE100 Simplified Technical English |",
+     "rule": "Ⅲ-4-ア",
+     "basis": "同じ構成を用いた方が読み手に安心感を与えるものもある。documentation/checks.md と rule-candidates.md では「略語」が「参照するドキュメント」の前にあり、同じディレクトリーの formalization.md（参照が先）と構成の順が違う。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 判定者",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。この小見出しは親の見出し「成熟度で変わる判定者」と同じ内容しか示しておらず、別の節「判定者と担当の独立」とも区別できない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# プロファイル CAD の定式化",
+    "rule": "WD-13",
+    "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。cad/formalization.md には、この三つの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-16"
+   },
+   "reason": "cad/formalization.md は 13,928 字で、プロジェクトの構造の規則 F-1 の最大値 14,000 字に近い。範囲、参照するドキュメント、変更の履歴の 3 個の節を追加すると、14,000 字を超え、範囲が S の F-1 に違反する。このタスクでの cad/formalization.md の変更は、65 行目のリンクを decisions/freecad-addon.md に修正した 1 か所だけである。3 個の節を追加するには、ファイルを主題で分ける必要があり、このタスクの範囲の外である。WD-13 の水準は知識なので、所見は懸念事項で、提出を止めない。この点は、メインエージェントへの報告に、残る点として書く。",
+   "decision": "却下",
+   "judge_reason": "対象の cad/formalization.md には範囲、参照するドキュメント、変更の履歴の節が実際になく、WD-13 に照らして指摘は正しいうえ、反論は字数の制約、タスクの範囲、水準が知識であることを挙げるだけで指摘が誤りだとは示しておらず、扱いが懸念事項になることも指摘を落とす根拠にはならない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "| log/reviews/review-{ID}.json | レビュー {ID} の記録 | 回の番号 | 記録 | レビュー {ID} の回ごとの指摘と判定。管理システムが書く |",
+    "rule": "WD-4",
+    "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを、識別番号、題名、改訂の記号と共に載せる。log/reviews/ にある 68 個の記録が 1 行のひな形で示され、個々の識別番号と改訂の記号が載っておらず、README.md 自身の行もない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-15"
+   },
+   "reason": "README.md 自身の行は追加した。残る指摘は、68 個の記録を 1 行ずつ載せることである。この指摘は当たらない。理由は次のとおりである。(1) review-{ID}.json は、管理システムがレビューの回ごとに書き足す記録で、このレビュー 301 の間にも、ファイルの数と各ファイルの回の数が増えている。1 行ずつの表は、書いた直後に事実と合わなくなり、一覧が誤りを持つ。(2) 表の行は、識別番号を log/reviews/review-{ID}.json、改訂の記号を回の番号と定める。{ID} はレビューの番号で一意なので、各記録の識別番号と改訂の記号は、この行の規則で一つに決まる。(3) 親の一覧 docs/waiso-auth/README.md も、同じ 1 行の形でこの記録を載せている。",
+   "decision": "認める",
+   "judge_reason": "log/reviews/README.md には自身の行が既にあり、review-{ID}.json の行は識別番号を一意なレビューの番号によるパスで、改訂を回の番号で定めて各記録の値を一つに決めるので、レビューの間も管理システムが書き足し続ける記録を 1 件ずつ固定の行に載せないことは、WD-4 が求める識別番号、題名、改訂、種類を欠くことにならない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "このディレクトリーの直下の要素の数は、規則 D-2 の最大値の 32 個を超えている。",
+    "rule": "D-2",
+    "basis": "ディレクトリーの直下の要素の数の最大値は 32 個である（対象が引く規則 D-2）。log/reviews/ の直下には 69 個の要素がある。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-16"
+   },
+   "reason": "指摘の対象の文は、log/reviews の直下の要素の数が D-2 の最大値を超えている事実を、正しく書いている。文は誤っていない。D-2 の違反は、ディレクトリーの状態で、このドキュメントの文の誤りではない。直下の要素を減らすには、記録を下位のディレクトリーに分ける必要がある。しかし、管理システムは、進行中のレビュー（このレビュー 301 を含む）の記録を、log/reviews の直下の同じパスに書き続ける。記録を動かすと、進行中のレビューの記録が二か所に分かれる。書き出し先を変えるには src の管理システムを変える必要があり、このタスクは src を変えないと決めている。この状態は、メインエージェントへの報告に残る点として書く。",
+   "decision": "却下",
+   "judge_reason": "対象の log/reviews/README.md は、直下の要素の数が D-2 の最大値の 32 個を超えていると自ら書いており、反論もこの違反を認めているので、ルールに照らして指摘は正しく、src を変えられないというタスクの事情は指摘を誤りとする根拠にならない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| ZSP | Z 仕様 | 仕様 | TS |",
+    "rule": "基-2-(1)-ア",
+    "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "4-14"
+   },
+   "reason": "指摘は、ZSP の行のどの値が誤りかを示していない。行の値は、次のとおり本文と合う。(1) 15289 の型「仕様」は、Z 仕様が仕様の情報項目（15289 の 7.8）であることに合う。(2) file(δ) の TS は、同じ節の文「PDR は TS と DDF の予備の設計を…承認する。そこで、Z 仕様と文法は PDR で…Baseline にした」に合う。(3) PDR の Baseline、QR の Updated、AR の Final も、同じ節の説明と、文法（GRM）の行と同じ値である。誤りの箇所が示されない限り、直す内容が決まらない。",
+   "decision": "認める",
+   "judge_reason": "ZSP の行の 15289 の型「仕様」（7.8）、file(δ) の TS、PDR の Baseline、QR の Updated、AR の Final は、どれも同じ節の「PDR は TS と DDF の予備の設計を承認する。そこで、Z 仕様と文法は PDR で Baseline にした」と文法（GRM）の行に合っており、指摘はどの値が誤りかを示していないので、基-2-(1)-ア の違反は認められない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "docs/waiso-auth/log/reviews/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs の下で waiso-auth/log/reviews の 3 階層になっている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-31"
+   },
+   "reason": "指摘が引く規則は、docs/organize/rules.md の D-1「ディレクトリーの深さは、検査する範囲のルートから 2 段を基準にする」である。D-1 の範囲は S で、判定はプログラムの検査 waso_organize_scan が持つ。docs/waiso-auth を範囲のルートにした検査は、D-1 の指摘を出していない。log/reviews は docs/waiso-auth のルートから 2 段で、D-1 の基準に合う。docs から数えた 3 段は、検査する範囲のルートからの段数でない。",
+   "decision": "認める",
+   "judge_reason": "G-3 は段数をどこから数えるかを定めておらず、対象のファイルは docs/waiso-auth を識別番号の起点にしており、参照された docs/organize/rules.md の D-1 は検査する範囲のルートから数えるとしているため、docs/waiso-auth から 2 段の log/reviews は基準に合う。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "log/reviews/review-{ID}.json | レビュー {ID} の記録 | 回の番号",
+    "rule": "WD-4",
+    "basis": "ISO 29845 4.7.2（知識）：一覧は全てのドキュメントを識別番号と改訂の記号と共に載せる。ここでは review-*.json の多数のファイルを、型の行 1 行で代表させている。また改訂の記号を、決めた定義（変更の履歴の行数）と違う「回の番号」にしている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-33"
+   },
+   "reason": "この指摘の前半（多数の記録を 1 行で代表させる点）は、同じレビューの 3 回目の指摘 3-15 と同じで、反論 2414 で認められた。後半の改訂の記号について：review-{ID}.json は、管理システムが書く JSON の記録で、変更の履歴の表を持たない。そのため、「変更の履歴の行数」の定義は、この記録に当てはまらない。log/reviews/README.md は、この記録の改訂の記号を「記録が持つ最後の回の番号」と、同じ表の直前で定めている。親の一覧 docs/waiso-auth/README.md の同じ行も、改訂の列を「回の番号」にしている。記号の値は、各記録で一つに決まる。",
+   "decision": "却下",
+   "judge_reason": "docs/waiso-auth/README.md は改訂の記号を「変更の履歴の表の行の数、履歴がなければ 1」と定め、記録を例外にしていないので、「回の番号」の列はこの定義に反する。また、WD-4 は全てのドキュメントを識別番号と改訂の記号と共に載せることを求めるが、型の行 1 行では個々の記録の識別番号も改訂の値も示せないため、指摘は正しい。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "## 成果物の型と、適用する規則",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。標題は「部分の構成の定式化」なのに、tree.md は成果物の型、分野、適用する規則の決め方まで持っていて、審査の主題が混ざっている。review.md もこの節を引いている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-36"
+   },
+   "reason": "tree.md の主題は、部分の構成と、その構成から決まる部分の間の関係である。「成果物の型と、適用する規則」の節の式は、どれも部分の依存の木から作る。分野の型の和 $Y^{*}_d$、$d_{\\mathrm{type}}(\\delta)$、$Q(\\delta)$ は、祖先 $\\mathrm{anc}^{*}(d)$ で定まり、$\\mathrm{anc}$ は $E_\\Pi$、つまり依存の木の辺で定まる。この節は、どの部分の検査と規則が、どの成果物に適用されるかを、部分の構成から導く節で、主題は一つである。審査の判定の値、分類、扱いの式は review.md にあり、tree.md には置いていない。review.md がこの節を引くのは、審査が部分の構成の結果を使うためである。",
+   "decision": "認める",
+   "judge_reason": "tree.md の範囲は「成果物の型と、適用する規則」をはっきり挙げており、この節の d_type(δ)、ok(d, δ)、Q(δ) は同じファイルで定めた anc* と Y*_d（依存の木の辺 E_Π で決まる）から作られ、判定の値、分類、扱いの式は review.md にあるため、主題が混ざっているとは言えず G-1 の違反は成り立たない。"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+---
+pagetitle: "ISO 7010 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 7010 | kind: foreword-changes | words: 77 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 24–41 -->
+
+この第 3 版は、第 2 版（ISO 7010:2011）を取り消して置き換える。この版は、第 2 版の内容を技術的に改訂したものである。前の版からの主な変更点は、次のとおりである。
+
+次の追補と規格の安全標識を取り込んだ。
+
+- ISO 7010:2011/Amd 1:2012
+- ISO 7010:2011/Amd 2:2012
+- ISO 7010:2011/Amd 3:2012
+- ISO 7010:2011/Amd 4:2013
+- ISO 7010:2011/Amd 5:2014
+- ISO 7010:2011/Amd 6:2014
+- ISO 7010:2011/Amd 7:2016
+- ISO 7010:2011/Amd 8:2017
+- ISO 7010:2011/Amd 9:2018
+- ISO 20712-1:2008
+
+取り込むときに、幾つかの文を少し調整した。
+
+この版は、ISO 20712-1:2008 も取り消して置き換える。

@@ -1,0 +1,91 @@
+---
+title: unitconv の取扱説明書
+type: ユーザーマニュアル、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-USRD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Technical specification
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+この説明書は、パッケージ unitconv を自分のプログラムから使う技術者のために、使い方を書く。この説明書は、CDR に Preliminary の成熟度で出す取扱説明書（成果物 USRD）の版 A である。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-ICD | unitconv のインターフェース管理ドキュメント | 関数の引数、戻り値、例外 |
+| UNITCONV-SYRS | unitconv の要求仕様 | 換算の精度 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| NaN | 数でない値を表す浮動小数点数（Not a Number） |
+| USRD | 成果物の記号。取扱説明書を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 動かす環境
+
+Python 3.12 以上が必要である。標準ライブラリーのほかに、入れるパッケージはない。
+
+Python が import で探すパスに、examples/waiso-auth/software/ を入れる。例えば、そのディレクトリーで Python を起動する。
+
+# 使い方
+
+関数 unitconv.convert は、次の 3 個の引数で呼ぶ。
+
+1. 値
+2. 元の単位の記号
+3. 換算の後の単位の記号
+
+```python
+import unitconv
+
+unitconv.convert(1500, "mm", "m")   # 1.5
+unitconv.convert(1, "ft", "in")     # 12.0
+```
+
+使える単位の記号は、次の 6 個である。大文字と小文字は区別する。
+
+| 記号 | 単位 |
+|---|---|
+| mm | ミリメートル |
+| cm | センチメートル |
+| m | メートル |
+| km | キロメートル |
+| in | インチ（0.0254 m） |
+| ft | フィート（0.3048 m） |
+
+戻り値は float で、相対誤差は 1 × 10^−12^ 以下である。
+
+# 誤った入力
+
+関数は、誤った入力に値を返さず、例外を送出する。
+
+| 入力 | 例外 |
+|---|---|
+| 値が True か False | TypeError |
+| 値が int でも float でもない（文字列や None） | TypeError |
+| 値が負 | ValueError |
+| 値が無限大か NaN | ValueError |
+| 単位の記号が上の表にない | ValueError |
+
+呼出し側のプログラムは、これらの例外を捕まえて処理する必要がある。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

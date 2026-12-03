@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7200 3.2 データフィールド"
+---
+
+<!-- id: 3.2 | standard: ISO 7200 | kind: terms | words: 12 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 41–43 -->
+
+### 3.2
+
+**データフィールド**
+
+特定の区分のデータに使う、範囲を区切った領域。

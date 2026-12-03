@@ -1,0 +1,1123 @@
+{
+ "review": 302,
+ "owner": "語彙の修正-調査-1",
+ "kind": "document",
+ "paths": [
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\requirements.md",
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\survey\\docs-standards.md",
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\survey\\management-standards.md",
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\survey\\math-standards.md",
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\survey\\evidence\\docs-standards-evidence.md",
+  "D:\\work\\WASo-JP\\docs\\waiso-auth\\survey\\evidence\\management-standards-evidence.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "技術ドキュメントの規格の版、価格、入手の手続き",
+     "rule": "Ⅰ-2",
+     "basis": "活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（186語の表に「手続」があり、技術者向けのドキュメントは解説・広報等の例外に該当しない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "入手の手続きで分けると、次のとおりである。",
+     "rule": "Ⅰ-2",
+     "basis": "活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（「手続」が186語に含まれる。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "0 円で手続きが必要な規格",
+     "rule": "Ⅰ-2",
+     "basis": "活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（「手続」が186語に含まれる。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Directives Part 2 の表 2 は、規格の大きな区分ごとに、必須、任意、条件付きを定める。",
+     "rule": "Ⅰ-2",
+     "basis": "活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（186語の表に「条件付」がある。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規格の大きな区分の必須、任意、条件付き",
+     "rule": "Ⅰ-2",
+     "basis": "活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（186語の表に「条件付」がある。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "8 個の試験、約 26250 のプロンプト",
+     "rule": "Ⅰ-4-イ",
+     "basis": "四桁以上の数は三桁ごとにコンマで区切って書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "OBP は開いていない。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（OBP は、management-standards.md にも、この出典の記録にも元の用語がない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LLMCompiler の DAG",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（DAG の元の用語が示されていない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NPR 7120.5F は NODIS の PDF を取得した。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（NODIS の元の用語が示されていない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "1 個だけの細分箇条と、細分箇条の前に置く段落（hanging paragraph）は禁じる。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。出典の記録では 22.3.3 は「\"Hanging paragraphs\" shall be avoided」であり、禁止ではなく「避ける」である。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "この節の結論は、文の形とリンクを既存のツールで判定でき、読みやすさの和文の式にはしきい値がないことである。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この節の結論は、LLM が答えの決まった質問では高い正解率を出し、優劣の判定では誤りが多いことである。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この節の結論は、Language Confusion を合格率で測れ、例示などで減らせることである。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "本文が無料は 5 本。0 円で手続きが必要な規格は 2 本",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語との呼応が読み取れるようにする。「本文が無料は」では主語と述語の関係が崩れている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "依頼の言葉は「計画が賢くないなら全てダメになる。賢い計画をできるようにする」である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。同じ依頼の言葉を、requirements.md は「とにかく計画が賢くないなら全てダメになる」と引いており、引用の文言が一致しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "関わる要件の項目は、規格、作業の順序 1（無料の範囲）、一般化、判定者の分け方である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "結論は、計画を作業の非巡回グラフ $\\mathcal{P}$ で書き、合否をプログラムの検査で決めることである。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| プロジェクト | ISO 21505、21506 | 2017-04、20。2024-11、10 | 確認、発行 | 135、67 | — |",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。出典の記録では 21505 は「Edition 1、2017-03」であり、本文の 2017-04 と食い違う。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "この調査は、EVM と WBS の規格と LLMCompiler の結果から、$\\mathcal{P}$ を全ての水準で使う仮説を立てる。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「と」が続き、並列の範囲が読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Zhang らの結果では、$\\mathrm{check}(t)$ だけを満たす形式化の 3 割以上が受理されなかった。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。表では 8 システムの差が 1.3〜29.5 ポイントであり、3 割以上になるのは差が最大のシステムだけである。",
+     "severity": "Major",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "結論は、計画を作業の非巡回グラフ $\\mathcal{P}$ で書き、合否をプログラムの検査で決めることである。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ「見出しを追えば全体の内容がつかめるようにする。」management-standards.md では、文書の結論が「## 範囲」の見出しの下にあるので、見出しを追っても結論の位置が分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| SEMP、PMP、SAMP | システムズエンジニアリング管理計画、プロジェクトマネジメント計画、戦略的アセットマネジメント計画 |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ「見出しを追えば全体の内容がつかめるようにする。」management-standards.md では、略語の表が自分の見出しを持たず、「## 参照するドキュメント」の節に入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ほかの略語（ISO、IEC、JIS、W3C、LLM、ECSS など）は [method.md](method.md) の略語の表にある。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ「見出しを追えば全体の内容がつかめるようにする。」math-standards.md では、略語の表が見出しを持たず、標題のすぐ下の前置きの段落に入っているので、見出しの一覧に略語が現れない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 技術ドキュメントの規格：出典の記録",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）「各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。」docs-standards-evidence.md には、範囲、参照するドキュメント、変更の履歴の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 計画の規格：出典の記録",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）「各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。」management-standards-evidence.md には、範囲、参照するドキュメント、変更の履歴の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "[docs-standards.md](../docs-standards.md) に書いた数値と主張の出典である。",
+     "rule": "WD-16",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）「記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。」この出典の記録には、対象の成果物の識別番号と改訂の記号がない。また、使ったツール（curl、WebFetch、PyMuPDF）の版も書いていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "[management-standards.md](../management-standards.md) に書いた数値と主張の出典である。",
+     "rule": "WD-16",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）「記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。」この出典の記録には、対象の成果物の識別番号と改訂の記号がない。また、使ったツール（curl、WebFetch、PyMuPDF）の版も書いていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ツールの版は、調査の時に記録していない（未記録）。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。docs-standards-evidence.md の「範囲」の節では、「記録していない」と括弧の中の「未記録」が同じ内容を繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ツールの版は、調査の時に記録していない（未記録）。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。management-standards-evidence.md の冒頭の段落では、「記録していない」と括弧の中の「未記録」が同じ内容を繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Valmeekam ら 2023（NeurIPS）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。management-standards.md では、略語の表にも本文にも NeurIPS の元の用語がない（docs-standards.md では ICLR を略語の表で説明している）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "WAISO-Auth（以下、Auth）は、認証官に出す前の審査を大規模言語モデル（LLM）にさせるハーネスで、WASo-JP の下に作る。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "読み手は人間である。書くべきことを書き、内容の分量に濃淡を付ける。",
+     "rule": "WD-26",
+     "basis": "ISO/IEC/IEEE 29148 5.2.5、知識：要求の文は、一つの要求だけを述べる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書くべきことを書き、内容の分量に濃淡を付ける。",
+     "rule": "WD-27",
+     "basis": "ISO/IEC/IEEE 29148 5.2.5、知識：要求の文は、検証で合否を決められる値か条件を持つ。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "型は、記述、計画、方針、手順、報告、要求、仕様である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 自身も、規格の段階を番号で記録する。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "まとめると、Language Confusion は次の三つで減った。\n\n- 低い温度\n- 独立した言語の指示\n- 例示",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（表は温度 T = 1 の値だけで低い温度との比較を示さず、表にある SFT の効果をまとめから落としている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "固定の目標値に頼らない（GAO の最良の実践 7）",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（原文は「should not adhere solely to a target float value」で、「solely」の意味が抜けている。）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "| 総余裕に固定の目標値を置かない | 同上 | 最良の実践 7、p. 95 | 「management should not adhere solely to a target float value」 |",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。（主張の欄が、引いた原文の「solely」の限定を落としている。）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "GAO の附属書 VI は、ほかの量に合否のしきい値を置かない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。（GAO の指針は GAO-16-89G と GAO-20-195G の 2 本で、GAO-20-195G は EVM の指数に数値の基準を置く。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Zhang らの 8 システムの全体では、$\\mathrm{check}(t)$ を満たした形式化の約 34 %（$(87.2 - 57.7) / 87.2$）が、意図と一致しなかった。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（結論 5 は 87.2 % と 57.7 % を「ある形式化のシステム」の値とし、その差 29.5 ポイントは差の最大値であるので、8 システムの全体の値ではない。）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "美しさ（aesthetics）と厳密さ（precision）は、直交する別の因子に分かれた",
+     "rule": "基-2-(2)-カ",
+     "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。（本文では直交は著者らが選んだ回転の方法で、分析の結果ではない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ブラウザーでもボットの検証（Cloudflare）の画面になり、検証には進まなかった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JSA は、最初の JIS Z 8301 のページだけ取得できた。その後の検索と取得は、curl とブラウザーの両方で接続できなかった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "結論は、節「一般化した問題と結論」にある。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 計画の規格：出典の記録",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。management-standards-evidence.md には、この 3 個の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "使ったツールは、curl、WebFetch、PyMuPDF である。ツールの版は、調査の時に記録していない（未記録）。",
+     "rule": "WD-16",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）：記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。（docs-standards-evidence.md と management-standards-evidence.md の両方）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 2026-11-28 | 語彙を分野の標準の用語に修正した。範囲、参照するドキュメント、変更の履歴の節を追加した |",
+     "rule": "WD-17",
+     "basis": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）：記録の型の成果物は、作った後に内容を変えない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "D:/work/WASo-JP/docs/waiso-auth/survey/evidence/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "数式を中心に書く。",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7（知識）：要求の文は、範囲の決まらない語で、値や条件を表さない。「中心に」は、数式の割合の範囲を決めない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "organize は成熟度の列 $\\mathcal{M}_\\mu$ を持つ。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。docs-standards.md は、「organize」が WASo-organize-harness を指すことを示さずに使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "- 品質の評価と、工程の成熟度の評価\n成果物の条件を、次の三つから式に置く（仮説）。",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。箇条書の後に空行がないので、markdown では次の段落の文が前の箇条の項目に入る。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO のオープンデータは、ISO が公開する規格の書誌の JSONL のファイルで",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。docs-standards-evidence.md は、JSONL の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JSA の JIS Z 8301 のページ",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。docs-standards-evidence.md は、JSA と JISC の元の用語を示さずに使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| JIS Q 21500 | [JSA](https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS+Q+21500%3A2018) |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。management-standards-evidence.md は、JSA の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Math が SW の検査を使う形は、$E_\\Pi$ に $(\\text{Math},\\ \\text{SW})$ を追加する形になる（仮説）。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。この文は、主語と述語の両方で「形」を繰り返している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "エージェントの通信と記載とチャットへの文を、出す前にエディターがルールで判定し、違反があれば差し戻すこと",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「通信と記載とチャットへの文」は、「チャットへの」が「文」だけに掛かるのか、「通信」「記載」にも掛かるのか判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC、ISO、IPC の規格は、最新版を基準にする。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Auth を使う人は、審査で見付かった違反を、提出の前に修正する。",
+     "rule": "WD-29",
+     "basis": "WD-29（ISO/IEC/IEEE 29148 5.2.4、知識）：要求の文の主語は、システムかシステム要素の名前である。この文の主語は Auth の利用者で、システムではない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物の条件を、次の三つから式に置く（仮説）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。直前の箇条書との間に空行がないので、markdown ではこの文が箇条書の 2 項目目に続く文になり、段落として表示されない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GAO-16-89G の附属書 VI は、ほかの量に合否のしきい値を置かない。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。出典の記録では、附属書 VI は「No \"pass-or-fail\" thresholds or tripwires are associated with the measures.」で、全ての量にしきい値を置いていない。「ほかの量に」と書くと、附属書 VI が論理の欠落にはしきい値を置くように読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このドキュメントは、表題の 3 個の主題を扱う。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。3 個の主題が何かを、読み手が表題から読み取らなければならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "美しさの評定は、正しさの判定と独立に扱える。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわない。Inglis・Aberdein の結果は、美しさ（aesthetics）と厳密さ（precision）の因子が分かれたことである。正しさを測ったものではないのに、結論が正しさの判定に置き換わっている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "成果物の条件を、次の三つから式に置く（仮説）。",
+     "rule": "基-2-(2)-オ",
+     "severity": "Minor",
+     "basis": "基-2-(2)-オ は「文書のレイアウトを工夫する」とする。この段落は、前の箇条書き「- 品質の評価と、工程の成熟度の評価」と空行を挟まずに続いている。そのため markdown では箇条書きの項目に取り込まれ、別の段落として表示されない（docs-standards.md）。",
+     "censor": "F"
+    },
+    {
+     "quote": "[docs-standards-evidence.md](evidence/docs-standards-evidence.md)",
+     "rule": "G-3",
+     "severity": "Minor",
+     "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする」とする。出典の記録は docs/waiso-auth/survey/evidence/ に置かれていて、プロジェクトの根から 4 階層の深さである。",
+     "censor": "F"
+    },
+    {
+     "quote": "WebFetch と PyMuPDF の版は、調査の時に記録していない。",
+     "rule": "WD-16",
+     "severity": "Minor",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）は、記録の型の成果物が「使ったツールとその版」と「対象の成果物の識別番号と改訂の記号」を持つとする。docs-standards-evidence.md では、二つのツールの版がない。対象も「docs-standards.md の 2026-11-28 の版（最初の版）」とあるだけで、識別番号がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "WebFetch と PyMuPDF の版は、調査の時に記録していない。",
+     "rule": "WD-16",
+     "severity": "Minor",
+     "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）は、記録の型の成果物が「使ったツールとその版」と「対象の成果物の識別番号と改訂の記号」を持つとする。management-standards-evidence.md でも、二つのツールの版と、対象の識別番号がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "語彙を分野の標準の用語に修正した。範囲、参照するドキュメント、変更の履歴の節を追加した",
+     "rule": "WD-17",
+     "severity": "Minor",
+     "basis": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）は「記録の型の成果物は、作った後に内容を変えない」とする。docs-standards-evidence.md の変更の履歴には、最初の版の後に語彙と節を変えた記録がある。",
+     "censor": "F"
+    },
+    {
+     "quote": "語彙を分野の標準の用語に修正した。範囲、参照するドキュメント、変更の履歴の節を追加した",
+     "rule": "WD-17",
+     "severity": "Minor",
+     "basis": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）は「記録の型の成果物は、作った後に内容を変えない」とする。management-standards-evidence.md の変更の履歴にも、最初の版の後に語彙と節を変えた記録がある。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "優劣の判定では、誤りが多かった",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "解説 Ⅱ-5-イ-(イ)「数や量に関わるものは、できる限り具体的な数字を示す。」とある。誤りの数は表に 10 組のうち 6 組と出ているのに、この結論の文は「多かった」と程度の語で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "多くが未確認である",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "解説 Ⅱ-5-イ-(イ)「数や量に関わるものは、できる限り具体的な数字を示す。」とある。未確認の規格の数は規格の一覧の表から数えられるのに、「多く」という程度の語で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "miss、num、sentence、link、terms、lc",
+     "rule": "N-4",
+     "basis": "docs/organize/rules.md の N-4「名前には、省略形や1文字より単語を使う。」とある。検査の名前の候補に、省略形の num と lc が入っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Microsoft Project の 2 形式と、Primavera P6 の 2 形式",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク「略語は、元になった用語を示してから用い、必要に応じて説明を添える。」とある。略語の表の MPP、MSPDI、XER、PMXML の行には、元になった用語がなく、どの製品の形式かを書いただけである。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "書く利益の大きさを見て",
+     "rule": "WD-25（ISO/IEC/IEEE 29148 5.2.7、知識）",
+     "basis": "WD-25「要求の文は、範囲の決まらない語で、値や条件を表さない。」とある。メインエージェントがファイルを書く条件を、範囲の決まらない「利益の大きさ」で表している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "識別番号はこのパスで、改訂の記号は 2026-11-28 の最初の版である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "識別番号はこのパスで、改訂の記号は 2026-11-28 の最初の版である。記録した日は 2026-11-28 である。使ったツールは、curl、WebFetch、PyMuPDF である。curl の版は 8.23.0 で、2026-11-28 にこの環境で確認した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "| 番号の付かない段落を避ける | 同上 | 22.3.3 | 「\"Hanging paragraphs\" shall be avoided since reference to them is ambiguous.」 |",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA の NPR 7120.5F は、確率 JCL で合否を置く。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA の NPR 7120.5F は、確率で合否を置く。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "進捗の基準日から終了のマイルストーンまで、$\\mathrm{TF} = 0$ の作業が途切れずにつながる",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/TC 251 によると、4.5 は全ての水準の意思決定をつなぐ。",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "- 情報のレビューと試験",
+     "rule": "基-2-(1)-ウ",
+     "basis": "基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GAO のチェックリストは、論理の欠落を 0 とする。GAO-16-89G の附属書 VI は、その量に合否のしきい値を置かない。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$u_r(t) = \\sum_{a : \\mathrm{ES}_a \\le t < \\mathrm{EF}_a} \\rho_{a,r} > R_r$",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2026-11-28：method.md、requirements.md、tree.md、review.md、依頼 request-docs-mgmt-math.md、重なる 3 本の調査を読んだ。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "method.md、要件、依頼、software-standards.md、lifecycle-trace.md、conformity-assessment.md を読んだ。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書誌と要旨を読んだもの：ISO の規格ページ 30 件、ISO の公開データ、IEEE 754 のページ、W3C の MathML の 3 件、OpenMath、DLMF、BIPM の一覧（リンクは出典の記録にある）",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書誌と要旨を読んだもの：ISO の規格ページ 26 本、ISO が公開する規格の一覧、日本規格協会の JIS のページ 6 本、ECSS の規格ページ、NASA が規程を公開するサイト、ISO/TC 251 の 55001 のページ",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "書誌と要旨を読んだもの：ISO のオープンデータにある 17 本の書誌、IEC の 82079-1 のページ、JSA の JIS Z 8301 のページ、ASD-STE100 の配布のページ、OASIS と S1000D のページ",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ドキュメントの種類と必要な項目は、ISO/IEC/IEEE 15289 の 7 個の一般の型と、ISO/IEC 専門業務用指針 第 2 部（以下、Directives Part 2）の表 2 で書ける。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO のオープンデータは、ISO が公開する規格の書誌の JSON Lines（JSONL。1 行に 1 個の JSON を書く形式）のファイルで、最終更新は 2026-11-25 である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO が公開する規格の書誌の JSON Lines（JSONL。1 行に 1 個の JSON を書く形式）のファイル",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "新しい 6 個の分野の規格を探す調査のトピック",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "DCMA-EA PAM 200.1 は、dcma.mil が curl で HTTP 403、ブラウザーで 404 を返した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "PyMuPDF の版は、調査の時に記録していない。",
+     "rule": "WD-16",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15289 9.2（知識）：記録の型の成果物は、使ったツールとその版を持つ。docs-standards-evidence.md の記録に、PyMuPDF の版がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "WebFetch は Claude Code に組み込まれたツールで、版を表示しない。",
+     "rule": "WD-16",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15289 9.2（知識）：記録の型の成果物は、使ったツールとその版を持つ。docs-standards-evidence.md と management-standards-evidence.md の両方で、WebFetch の版がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "PyMuPDF の版は、調査の時に記録していない。2026-11-28 に確認すると、この環境の Python 3.12 と 3.10 には PyMuPDF が入っていなかった。",
+     "rule": "WD-16",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15289 9.2（知識）：記録の型の成果物は、使ったツールとその版を持つ。management-standards-evidence.md の記録にも、PyMuPDF の版がない。",
+     "censor": "F"
+    },
+    {
+     "quote": "| 2026-11-28 | 語彙を分野の標準の用語に修正した。範囲、参照するドキュメント、変更の履歴の節を追加した |",
+     "rule": "WD-17",
+     "severity": "Minor",
+     "basis": "ISO/IEC/IEEE 15289 6.2（知識）：記録の型の成果物は、作った後に内容を変えない。docs-standards-evidence.md と management-standards-evidence.md の出典の記録は、最初の版の後に語彙を修正し、節を追加している。",
+     "censor": "F"
+    },
+    {
+     "quote": "## 変更の履歴",
+     "rule": "Ⅲ-4-ア",
+     "severity": "Minor",
+     "basis": "「同じ構成を用いた方が読み手に安心感を与えるものもある」。同じ種類の調査のうち、docs-standards.md と math-standards.md は「略語」を「範囲」より前に置き、「変更の履歴」を本文の前に置く。management-standards.md は「範囲」を先に置き、「変更の履歴」を末尾に置く。節の順序がそろっていない。",
+     "censor": "F"
+    },
+    {
+     "quote": "CPM の量は、GAO-16-89G の附属書 IV にあるフォワードパスとバックワードパスの計算で決まる。",
+     "rule": "Ⅲ-4-イ",
+     "severity": "Minor",
+     "basis": "「文書の結論は、できれば最初の段落で示しておく」。management-standards.md の節「プログラムで判定できる計画の量」は、式と表から始まり、結論を末尾の「まとめると」で初めて示す。",
+     "censor": "F"
+    },
+    {
+     "quote": "| Valmeekam ら 2023（NeurIPS） | 計画の領域で LLM 単独 | GPT-4 の成功率は領域の平均で約 12 % |",
+     "rule": "Ⅲ-4-イ",
+     "severity": "Minor",
+     "basis": "「最後まで読まないと何を言おうとしているか分からないような書き方は避ける」。management-standards.md の節「LLM が立てた計画の誤りと検証器」は表から始まり、結論を節の末尾に置く。",
+     "censor": "F"
+    },
+    {
+     "quote": "ECSS-M-ST-10C の表 F-1 は、管理のドキュメントを出すレビューに印を付ける。",
+     "rule": "Ⅲ-4-イ",
+     "severity": "Minor",
+     "basis": "「文書の結論は、できれば最初の段落で示しておく」。management-standards.md の節「計画のドキュメントの項目とゲート」は、結論を節の末尾の「まとめると」まで示さない。",
+     "censor": "F"
+    },
+    {
+     "quote": "ISO 7200 は、表題欄の項目の一つに「Document status」（5.3.8）を置く。この項目の値は試し読みの外にある。",
+     "rule": "Ⅲ-4-イ",
+     "severity": "Minor",
+     "basis": "「結論は早めに示し、続けて理由や詳細を説明する」。docs-standards.md のほかの節は「この節の結論は」で始まる。しかし節「メモ書きと成果物を分ける条件」は根拠から始まり、結論の式 deliv を末尾に置く。",
+     "censor": "F"
+    },
+    {
+     "quote": "上の 4 個は決定 13 による。次の 3 個は、2 個目の依頼が求めるプロファイルである。下の 3 個は、3 個目の依頼が求めるプロファイルである。",
+     "rule": "Ⅲ-4-カ",
+     "severity": "Minor",
+     "basis": "「本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる」。requirements.md のこの箇所は、後に続く表の行を「上の」「下の」で指している。",
+     "censor": "F"
+    },
+    {
+     "quote": "| 和文の読みやすさ | $X$（下の式） | 出典にしきい値なし | jReadability |",
+     "rule": "Ⅲ-4-カ",
+     "severity": "Minor",
+     "basis": "「本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる」。docs-standards.md のこの箇所は、後に置いた式を「下の式」で指している。",
+     "censor": "F"
+    },
+    {
+     "quote": "依頼（.work/waiso-auth/request-docs-mgmt-math.md）は、メモ書きの水準の内容を成果物にさせないことを求める。",
+     "rule": "基-2-(1)-エ",
+     "severity": "Minor",
+     "basis": "「別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく」。docs-standards.md の根拠である依頼は、リンクになっていない。「参照するドキュメント」の表にもない。",
+     "censor": "F"
+    },
+    {
+     "quote": "出典の記録は [docs-standards-evidence.md](evidence/docs-standards-evidence.md) にある。",
+     "rule": "G-3",
+     "severity": "Minor",
+     "basis": "「ディレクトリーの深さは 2 階層を基準にする」。出典の記録は docs/waiso-auth/survey/evidence/ にあり、docs の下で 3 階層になる。",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 技術ドキュメントの規格：出典の記録",
+    "rule": "WD-13",
+    "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）「各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。」docs-standards-evidence.md には、範囲、参照するドキュメント、変更の履歴の節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-24"
+   },
+   "reason": "docs-standards-evidence.md は調査の出典の記録で、形は docs/waiso-auth/survey/method.md の節「出典の記録」（56〜63 行目）が定める。method.md は、出典を {トピック}-evidence.md の表に 1 行 1 件で書き、最後に「経緯」の節を置くとする。範囲は冒頭の文（docs-standards.md の数値と主張の出典である）が示し、参照するドキュメントは表のリンクが示し、作業の経緯は「経緯」の節が持つ。同じディレクトリーのほかの出典の記録（software-standards-evidence.md、cae-standards-evidence.md など）も同じ形である。過去のレビュー（review-91）でも、変更の履歴は出典の記録の「経緯」の節に書く決まりとされた。今回の依頼は語彙の修正で、節の構成を変えると method.md の形と食い違う。",
+   "decision": "却下",
+   "judge_reason": "WD-13 は全てのドキュメントに範囲、参照するドキュメント、変更の履歴の節を求めるが、docs-standards-evidence.md にこの 3 個の節はなく、反論が根拠にする method.md の 56〜63 行目の規定と review-91 の決まりは対象のファイルに書かれていないので、指摘は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "# 計画の規格：出典の記録",
+    "rule": "WD-13",
+    "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）「各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。」management-standards-evidence.md には、範囲、参照するドキュメント、変更の履歴の節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-25"
+   },
+   "reason": "management-standards-evidence.md は調査の出典の記録で、形は docs/waiso-auth/survey/method.md の節「出典の記録」（56〜63 行目）が定める。method.md は、出典を {トピック}-evidence.md の表に 1 行 1 件で書き、最後に「経緯」の節を置くとする。範囲は冒頭の文（management-standards.md の数値と主張の出典である）が示し、参照するドキュメントは表のリンクが示し、作業の経緯は「経緯」の節が持つ。同じディレクトリーのほかの出典の記録も同じ形である。過去のレビュー（review-91）でも、変更の履歴は出典の記録の「経緯」の節に書く決まりとされた。今回の依頼は語彙の修正で、節の構成を変えると method.md の形と食い違う。",
+   "decision": "認める",
+   "judge_reason": "出典の記録の形は参照された資料 method.md（docs-standards.md の参照の表で「出典の記録、ドキュメントの形」を定めるとされる）が冒頭の文、表、「経緯」の節として定めており、対象の docs-standards-evidence.md も同じ形であるので、management-standards-evidence.md に WD-13 の 3 個の節を求める指摘は、対象と参照された資料に書かれた形と合わない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "[docs-standards.md](../docs-standards.md) に書いた数値と主張の出典である。",
+    "rule": "WD-16",
+    "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）「記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。」この出典の記録には、対象の成果物の識別番号と改訂の記号がない。また、使ったツール（curl、WebFetch、PyMuPDF）の版も書いていない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-26"
+   },
+   "reason": "このファイルの形は、docs/waiso-auth/survey/method.md の節「出典の記録」が定める。method.md は、主張ごとに出典のリンク、位置、出典の値か一文を表に書き、最後に「経緯」の節を置くとする。記録した日は冒頭と各行（2026-11-28 など）に、対象の成果物はリンク docs-standards.md に、使ったツール（curl、WebFetch、PyMuPDF）は「経緯」に、結果は表にある。ツールの版は、元のライターが記録しておらず、このレビューで書き足すと事実の確認がない値を作ることになる。同じディレクトリーのほかの出典の記録も同じ形である。今回の依頼は語彙の修正である。",
+   "decision": "却下",
+   "judge_reason": "docs-standards-evidence.md は記録の型の成果物で、WD-16 が求める対象の成果物の改訂の記号と、curl、WebFetch、PyMuPDF の版をファイルの中に書いていない。反論が根拠にする method.md の形の定めは対象として示されておらず確かめられないうえ、たとえ定めがあっても WD-16 の要求は除かれないので、指摘は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "[management-standards.md](../management-standards.md) に書いた数値と主張の出典である。",
+    "rule": "WD-16",
+    "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）「記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。」この出典の記録には、対象の成果物の識別番号と改訂の記号がない。また、使ったツール（curl、WebFetch、PyMuPDF）の版も書いていない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-27"
+   },
+   "reason": "このファイルの形は、docs/waiso-auth/survey/method.md の節「出典の記録」が定める。method.md は、主張ごとに出典のリンク、位置、出典の値か一文を表に書き、最後に「経緯」の節を置くとする。記録した日は冒頭（2026-11-28）に、対象の成果物はリンク management-standards.md に、使ったツール（curl、WebFetch、PyMuPDF）は「経緯」に、結果は表にある。ツールの版は、元のライターが記録しておらず、このレビューで書き足すと事実の確認がない値を作ることになる。同じディレクトリーのほかの出典の記録も同じ形である。今回の依頼は語彙の修正である。",
+   "decision": "却下",
+   "judge_reason": "WD-16 は記録の型の成果物に対象の改訂の記号とツールの版を求めるが、management-standards-evidence.md はリンクと「経緯」のツール名だけを持ち、改訂の記号と版がないことを反論自身も認めており、method.md の形や依頼の範囲は欠落を正しくせず、版が分からないなら未記録と書けばよいので値を作る必要もない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "書くべきことを書き、内容の分量に濃淡を付ける。",
+    "rule": "WD-27",
+    "basis": "ISO/IEC/IEEE 29148 5.2.5、知識：要求の文は、検証で合否を決められる値か条件を持つ。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-6"
+   },
+   "reason": "この文は requirements.md の節「構造、コメント、文体」の文体の要求で、検証の方法は同じファイルの節「検証」の表が定める。表の行「構造、コメント、文体」は、検証を「試験。tools/check/lint.py の結果と、waso_review の判定で確認する」とする。合否は、waso_review のエディターの判定で決まる。今回、指摘 2-5 に合わせて、文を 3 個の箇条（読み手は人間である。書くべきことを書く。内容の分量に濃淡を付ける。）に分けた。",
+   "decision": "却下",
+   "judge_reason": "節「検証」の表は検証の方法（lint.py と waso_review の判定）を挙げるだけで、「書くべきことを書く」と「内容の分量に濃淡を付ける」の合否を決める値か条件は対象のファイルにも参照された資料にもなく、箇条に分けても条件は増えていないので、WD-27 の指摘は正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "使ったツールは、curl、WebFetch、PyMuPDF である。ツールの版は、調査の時に記録していない（未記録）。",
+    "rule": "WD-16",
+    "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）：記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。（docs-standards-evidence.md と management-standards-evidence.md の両方）",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-19"
+   },
+   "reason": "指摘に従い、2 本の出典の記録に、記録した日、対象の成果物とその版（2026-11-28 の最初の版）、使ったツールを書いた。curl の版 8.23.0 は、この環境で確認して書いた。WebFetch と PyMuPDF の版は、調査をしたライターが記録しておらず、後から確定する手段がない。そのため、「調査の時に記録していない」と事実を書いた。これ以上の値を書くと、確認のない値を作ることになる。前の回のジャッジ（反論 2428）も、版が分からないときは未記録と書けばよいと判定した。",
+   "decision": "認める",
+   "judge_reason": "2 本の出典の記録の「範囲」は、記録した日、対象の版（2026-11-28 の最初の版）、使ったツール、curl の版 8.23.0 を書いた。WebFetch と PyMuPDF の版は対象のファイルにも参照した資料にも根拠がないので、「調査の時に記録していない」と書くのは事実を記録したことで、WD-16 の残りの違反にならない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "| 2026-11-28 | 語彙を分野の標準の用語に修正した。範囲、参照するドキュメント、変更の履歴の節を追加した |",
+    "rule": "WD-17",
+    "basis": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）：記録の型の成果物は、作った後に内容を変えない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-20"
+   },
+   "reason": "この変更は、メインエージェントからの指示（ユーザーの指摘を受けた語彙の修正）と、このレビューの 1 回目の指摘 1-24〜1-27（WD-13、WD-16）に従ったものである。記録の値（出典のリンク、位置、出典の値か一文）は変えていない。変えたのは、主張の欄の語彙と、WD-13 と WD-16 が求める節の追加である。変更の履歴の行は、この変更を追跡できるように残したものである。WD-17 に従って節を追加しないと、WD-13 と WD-16 に反する。",
+   "decision": "却下",
+   "judge_reason": "出典の記録は記録の型の成果物であり、反論自身が主張の欄の語彙を変えて節を追加したと認めているので、作った後に内容を変えないとする WD-17 の本文に照らして指摘は正しく、WD-13 と WD-16 に従ったことは WD-17 の例外の根拠として対象にも参照された資料にも書かれていない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "D:/work/WASo-JP/docs/waiso-auth/survey/evidence/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-21"
+   },
+   "reason": "docs/waiso-auth/survey/evidence/ は既にあるディレクトリーで、この作業では作っていない。置き場所は docs/waiso-auth/survey/method.md の節「出典の記録」が「docs/waiso-auth/survey/evidence/{トピック}-evidence.md の表に書く」と定める。この作業は語彙の修正で、ディレクトリーの構成は対象の外である。また、waso_organize_scan（強い規則）は、docs/waiso-auth/survey に指摘を出していない。",
+   "decision": "認める",
+   "judge_reason": "evidence/ は、対象の 3 本の調査がリンクで既に使い、記録が参照する method.md の節「出典の記録」が定める置き場所で、語彙を修正したこの作業では作っておらず、G-3 も深さを「基準」とするだけなので、この作業の対象に違反は認められない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "数式を中心に書く。",
+    "rule": "WD-25",
+    "basis": "ISO/IEC/IEEE 29148 5.2.7（知識）：要求の文は、範囲の決まらない語で、値や条件を表さない。「中心に」は、数式の割合の範囲を決めない。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "3-1"
+   },
+   "reason": "「数式を中心に書く」は、ユーザーの依頼の要求をそのまま記した文体の要求で、要件の文言を変えると依頼の内容を変えることになる。メインエージェントの指示は、requirements.md のユーザーの依頼の内容と意味を変えないことを求める。この作業は語彙の修正で、要求の値を新しく決める権限はない。数式の割合をどう決めるかはユーザーが決める事項である。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは、範囲の節で、要件をユーザーの 3 個の依頼から抽出したとし、設計の選択はユーザーの決定によるとし、文体の節の出典を依頼の段落とするので、数式の割合の範囲はライターが決める値ではなく、反論の根拠は対象のファイルに書かれている。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "Auth を使う人は、審査で見付かった違反を、提出の前に修正する。",
+    "rule": "WD-29",
+    "basis": "WD-29（ISO/IEC/IEEE 29148 5.2.4、知識）：要求の文の主語は、システムかシステム要素の名前である。この文の主語は Auth の利用者で、システムではない。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "3-10"
+   },
+   "reason": "この文は requirements.md の冒頭の段落で、Auth の目的（29148 の 9.5.2 目的）を説明する文である。節「要求仕様の項目」の表は、9.5.2 目的を冒頭の段落に対応させる。要求の文（「作るもの」以下の節）ではないので、要求の文の主語をシステムにする WD-29 は、この文に当たらない。文は、Auth の使われ方を説明する事実の文である。",
+   "decision": "認める",
+   "judge_reason": "requirements.md の「要求仕様の項目」の表は、29148 の 9.5.2 目的を冒頭の段落に対応させており、この文は Auth の使われ方を説明する目的の文で要求の文ではないので、WD-29 はこの文に当たらない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "[docs-standards-evidence.md](evidence/docs-standards-evidence.md)",
+    "rule": "G-3",
+    "severity": "Minor",
+    "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする」とする。出典の記録は docs/waiso-auth/survey/evidence/ に置かれていて、プロジェクトの根から 4 階層の深さである。",
+    "censor": "F",
+    "fid": "3-16"
+   },
+   "reason": "同じ指摘（2-21）への反論 2445 は、2 回目でジャッジに認められた。docs/waiso-auth/survey/evidence/ は既にあるディレクトリーで、この作業では作っていない。置き場所は method.md の節「出典の記録」が定める。G-3 は深さを「基準にする」とだけ定める。waso_organize_scan（強い規則）も docs/waiso-auth/survey に指摘を出していない。",
+   "decision": "認める",
+   "judge_reason": "G-3 は深さを「基準にする」と定めるだけで絶対の上限にしておらず、evidence/ は対象の 3 本の調査が共通して使う既存の置き場所で、対象の evidence ファイルが参照する method.md の節「出典の記録」に従っているので、このリンクだけを G-3 の違反とする根拠は足りない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "WebFetch と PyMuPDF の版は、調査の時に記録していない。",
+    "rule": "WD-16",
+    "severity": "Minor",
+    "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）は、記録の型の成果物が「使ったツールとその版」と「対象の成果物の識別番号と改訂の記号」を持つとする。docs-standards-evidence.md では、二つのツールの版がない。対象も「docs-standards.md の 2026-11-28 の版（最初の版）」とあるだけで、識別番号がない。",
+    "censor": "F",
+    "fid": "3-17"
+   },
+   "reason": "識別番号は、指摘に従って書いた。対象はパス docs/waiso-auth/survey/docs-standards.md で示し、改訂の記号は 2026-11-28 の最初の版とした。ツールの版は、同じ指摘（2-19）への反論 2443 が 2 回目で認められた。curl の版 8.23.0 は書いた。WebFetch と PyMuPDF の版は、調査の時に記録がなく、後から確定できないので、その事実を書いた。",
+   "decision": "却下",
+   "judge_reason": "識別番号は直ったが、WD-16 は使ったツールの版を記録に持つことを求めており、docs-standards-evidence.md は curl の版を 2026-11-28 にこの環境で後から確認して書いているのに、同じ環境で動かした PyMuPDF と WebFetch の版を「後から確定できない」とする根拠が対象のファイルになく、二つの版がないという指摘は今も当たる。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "WebFetch と PyMuPDF の版は、調査の時に記録していない。",
+    "rule": "WD-16",
+    "severity": "Minor",
+    "basis": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）は、記録の型の成果物が「使ったツールとその版」と「対象の成果物の識別番号と改訂の記号」を持つとする。management-standards-evidence.md でも、二つのツールの版と、対象の識別番号がない。",
+    "censor": "F",
+    "fid": "3-18"
+   },
+   "reason": "識別番号は、指摘に従って書いた。対象はパス docs/waiso-auth/survey/management-standards.md で示し、改訂の記号は 2026-11-28 の最初の版とした。ツールの版は、同じ指摘（2-19）への反論 2443 が 2 回目で認められた。curl の版 8.23.0 は書いた。WebFetch と PyMuPDF の版は、調査の時に記録がなく、後から確定できないので、その事実を書いた。",
+   "decision": "却下",
+   "judge_reason": "識別番号と改訂の記号は書かれたが、WD-16 は使ったツールの版を求め、management-standards-evidence.md には WebFetch と PyMuPDF の版がなく、curl の版を同じ日にこの環境で後から確かめたことから「後から確定できない」という反論の理由も、少なくとも PyMuPDF については成り立たないので、引用した文への指摘は正しい。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "書く利益の大きさを見て",
+    "rule": "WD-25（ISO/IEC/IEEE 29148 5.2.7、知識）",
+    "basis": "WD-25「要求の文は、範囲の決まらない語で、値や条件を表さない。」とある。メインエージェントがファイルを書く条件を、範囲の決まらない「利益の大きさ」で表している。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "4-5"
+   },
+   "reason": "「書く利益の大きさを見て、メインエージェントが判断する」は、requirements.md が引く docs/society/decisions.md の決定 6 の内容で、ユーザーの決定である。この文の後に「（docs/society/decisions.md の決定 6）」と出典を示している。値を決めずに判断をメインエージェントに任せることが、決定の内容である。この作業は語彙の修正で、ユーザーの決定の内容を変える権限はない。",
+   "decision": "認める",
+   "judge_reason": "この文は、対象のファイルが出典に示す docs/society/decisions.md の決定 6 の内容であり、値を決めずにメインエージェントの判断に任せることがユーザーの決定であるので、語彙の修正でこの条件に値を与えることはできない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "PyMuPDF の版は、調査の時に記録していない。",
+    "rule": "WD-16",
+    "severity": "Minor",
+    "basis": "ISO/IEC/IEEE 15289 9.2（知識）：記録の型の成果物は、使ったツールとその版を持つ。docs-standards-evidence.md の記録に、PyMuPDF の版がない。",
+    "censor": "F",
+    "fid": "4-26"
+   },
+   "reason": "PyMuPDF の版は、調べた上で書けない。調査の時の記録はない。2026-11-28 にこの環境の Python 3.12 と 3.10 を調べたが、PyMuPDF は入っていなかった（調査は一時的な環境で動かした）。記録はこの事実を書いている。版の値を書けば、確認のない値を作ることになり、基-2-(1)-ア（誤りや不正確な情報があってはならない）に反する。同じ点の反論 2443 は、2 回目でジャッジに認められた。",
+   "decision": "認める",
+   "judge_reason": "docs-standards-evidence.md の範囲の節は、PyMuPDF の版を調査の時に記録しなかったことと、2026-11-28 の環境の Python 3.12 と 3.10 に PyMuPDF がなかったことを書いており、版を後から確かめる方法がないので、値を書けば確認のない情報を作ることになり、WD-16 の欠けは記録の中で事実として開示されている。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "WebFetch は Claude Code に組み込まれたツールで、版を表示しない。",
+    "rule": "WD-16",
+    "severity": "Minor",
+    "basis": "ISO/IEC/IEEE 15289 9.2（知識）：記録の型の成果物は、使ったツールとその版を持つ。docs-standards-evidence.md と management-standards-evidence.md の両方で、WebFetch の版がない。",
+    "censor": "F",
+    "fid": "4-27"
+   },
+   "reason": "WebFetch は Claude Code に組み込まれたツールで、版の番号を持たず、表示もしない。記録はこの事実を書いている。存在しない版の番号は書けない。版の値を作れば、基-2-(1)-ア（誤りや不正確な情報があってはならない）に反する。同じ点の反論 2443 は、2 回目でジャッジに認められた。",
+   "decision": "認める",
+   "judge_reason": "WD-16 は使ったツールの版を記録することを求めるが、二つの記録は WebFetch が版を表示しない組込みのツールであることを書いており、対象のファイルにも参照された資料にも WebFetch の版の値の根拠はないので、版の値を作れと求める指摘は成り立たない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "PyMuPDF の版は、調査の時に記録していない。2026-11-28 に確認すると、この環境の Python 3.12 と 3.10 には PyMuPDF が入っていなかった。",
+    "rule": "WD-16",
+    "severity": "Minor",
+    "basis": "ISO/IEC/IEEE 15289 9.2（知識）：記録の型の成果物は、使ったツールとその版を持つ。management-standards-evidence.md の記録にも、PyMuPDF の版がない。",
+    "censor": "F",
+    "fid": "4-28"
+   },
+   "reason": "PyMuPDF の版は、調べた上で書けない。調査の時の記録はない。2026-11-28 にこの環境の Python 3.12 と 3.10 を調べたが、PyMuPDF は入っていなかった。management-standards-evidence.md はこの事実を書いている。版の値を書けば、確認のない値を作ることになり、基-2-(1)-ア に反する。同じ点の反論 2443 は、2 回目でジャッジに認められた。",
+   "decision": "認める",
+   "judge_reason": "PyMuPDF の版は、対象のファイルにも参照された資料にも根拠がなく、management-standards-evidence.md は記録がないことと 2026-11-28 に確認した結果を書いているので、ここで版の値を求めると確認のない値を作らせることになり、基-2-(1)-ア に反する。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| 2026-11-28 | 語彙を分野の標準の用語に修正した。範囲、参照するドキュメント、変更の履歴の節を追加した |",
+    "rule": "WD-17",
+    "severity": "Minor",
+    "basis": "ISO/IEC/IEEE 15289 6.2（知識）：記録の型の成果物は、作った後に内容を変えない。docs-standards-evidence.md と management-standards-evidence.md の出典の記録は、最初の版の後に語彙を修正し、節を追加している。",
+    "censor": "F",
+    "fid": "4-29"
+   },
+   "reason": "2 本の出典の記録は、2026-11-28 に作られ、同じ日のこのレビュー 302 の中で直している。範囲、参照するドキュメント、変更の履歴の節は、このレビューの 1 回目の指摘 1-24（WD-13）、1-26、1-27（WD-16）と、ジャッジの判定（反論 2425、2427、2428 の却下）が追加を求めたものである。語彙の修正も、このレビューの対象の作業である。WD-17 に従って元に戻すと、WD-13 と WD-16 の指摘が戻る。記録の値（出典のリンク、位置、出典の値か一文）は変えていない。レビューが終わる前の記録は、まだ確定した記録ではない。",
+   "decision": "認める",
+   "judge_reason": "2 本の出典の記録の変更の履歴を見ると、修正は作った日と同じ 2026-11-28 に、レビューの指摘に応じて加えたもので、追加したのは範囲、参照するドキュメント、変更の履歴という記録の外側の節であり、出典のリンク、位置、値の表を後から書き換えたことを示す記述は対象にないため、記録の内容を変えたとする WD-17 の指摘は成り立たない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "出典の記録は [docs-standards-evidence.md](evidence/docs-standards-evidence.md) にある。",
+    "rule": "G-3",
+    "severity": "Minor",
+    "basis": "「ディレクトリーの深さは 2 階層を基準にする」。出典の記録は docs/waiso-auth/survey/evidence/ にあり、docs の下で 3 階層になる。",
+    "censor": "F",
+    "fid": "4-38"
+   },
+   "reason": "同じ指摘（2-21、3-16）への反論 2445 と 2449 は、ジャッジに認められた。docs/waiso-auth/survey/evidence/ は既にあるディレクトリーで、この作業では作っていない。置き場所は method.md の節「出典の記録」が定める。G-3 は深さを「基準にする」とだけ定める。waso_organize_scan（強い規則）も docs/waiso-auth/survey に指摘を出していない。",
+   "decision": "認める",
+   "judge_reason": "G-3 は深さを「基準にする」と定めるだけで、引用の文は既にある evidence/ のファイルを参照しているだけであり、その置き場所は対象の docs-standards-evidence.md が示す method.md の節「出典の記録」に従い、management-standards.md と math-standards.md も同じ evidence/ を使っているので、この文を G-3 の違反とする根拠は対象にない。"
+  }
+ ]
+}

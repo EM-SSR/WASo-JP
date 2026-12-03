@@ -1,0 +1,19 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "ある一つのセクションのためのコントロールなのに、ページ全体や別のセクションに影響しそうに見えるコントロール。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。強調したい言葉であってもむやみに繰り返さない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/introduction",
+      "quote": "ここに示す目標とパターンは、Web Content Accessibility Guidelines（以下「WCAG」という。）[WCAG22] の要件を超えて、補足の指針を示すものである。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "慎重になったり、念を入れたりしようとすると回りくどい言葉遣いになりがちである。必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

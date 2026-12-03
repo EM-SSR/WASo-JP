@@ -1,0 +1,26 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+      "quote": "指示を書いたファイルどうしの順序",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/強調と強弱",
+      "quote": "アテンションの重みを直接変える方法（PASTA）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+      "quote": "（GSM-IC）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

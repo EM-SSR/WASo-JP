@@ -1,0 +1,86 @@
+[
+ {
+  "unit": "topics/organization/調べる問い/通信プロトコル",
+  "rule": "基-2-(1)-ア",
+  "quote": "エージェント間の通信プロトコルは、一つのメッセージに何を持たせているか。次のプロトコルを比べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization",
+  "rule": "Ⅰ-3",
+  "quote": "「エージェント・ソサエティ」（agent society）",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/作業の分担",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "メインエージェントが自分で書くファイルは、少なめにする。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い",
+  "rule": "Ⅱ-3-ア",
+  "quote": "課題の成功率",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/仲介する仕組みを通すやり取り",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "エージェントのやり取りを仲介する仕組みを通す方式",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/組織と役割",
+  "rule": "Ⅱ-6-ア",
+  "quote": "中央でまとめる構成と分散した構成",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/手掛かり/仲介する仕組みを通すやり取り",
+  "rule": "Ⅱ-3-ア",
+  "quote": "役割ごとの購読",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件",
+  "rule": "Ⅲ-4-カ",
+  "quote": "下に挙げる四つの項目",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/仲介する仕組みを通すやり取り",
+  "rule": "Ⅲ-3-サ",
+  "quote": "仲介する仕組みには、次の形がある。上の比較は、形ごとに分けて調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/担当する要件/作業の分担",
+  "rule": "Ⅲ-3-シ",
+  "quote": "次の三つについて、結果とトークンの消費への効果を調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/メインエージェントが自分で行う作業",
+  "rule": "Ⅲ-3-キ",
+  "quote": "先行研究の親のエージェント（lead agent）が、メインエージェントに当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/organization/調べる問い/失敗の分類",
+  "rule": "Ⅲ-2-エ",
+  "quote": "### 失敗の分類",
+  "action": "修正",
+  "decision": null
+ }
+]

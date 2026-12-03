@@ -1,0 +1,738 @@
+{
+ "review": 357,
+ "owner": "Docs の例-1",
+ "kind": "document",
+ "paths": [
+  "examples/waiso-auth/documentation/docs/usrd.qmd",
+  "examples/waiso-auth/documentation/docs/syrs.qmd",
+  "examples/waiso-auth/documentation/docs/sdp.qmd",
+  "examples/waiso-auth/documentation/docs/revp.qmd",
+  "examples/waiso-auth/documentation/docs/verp.qmd",
+  "examples/waiso-auth/documentation/docs/imp.qmd",
+  "examples/waiso-auth/documentation/docs/styp.qmd",
+  "examples/waiso-auth/documentation/docs/impr.qmd",
+  "examples/waiso-auth/documentation/docs/verr.qmd",
+  "examples/waiso-auth/documentation/docs/devr.qmd",
+  "examples/waiso-auth/documentation/docs/docl.qmd",
+  "examples/waiso-auth/documentation/docs/hdr.qmd",
+  "examples/waiso-auth/documentation/docs/README.md",
+  "examples/waiso-auth/documentation/charcount/README.md",
+  "examples/waiso-auth/documentation/charcount/samples/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "読めないファイルがあると、`charcount` は誤りを出力し、終了の状態を 1 にする。",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Major",
+     "text": "usrd.qmd「要約」。動詞「読む」を使用している。",
+     "reason": "用法で判定する語「読む」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ファイルがないか、UTF-8 で読めないファイルがあった",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Major",
+     "text": "usrd.qmd「誤りと終了の状態」の表。",
+     "reason": "用法で判定する語「読む」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "読めたファイルの行と、読めないファイルごとの誤りの行",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Major",
+     "text": "usrd.qmd「誤りと終了の状態」の表。",
+     "reason": "用法で判定する語「読む」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "読めないファイルがあっても、`charcount` は残りのファイルを計数する。",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Major",
+     "text": "usrd.qmd「誤りと終了の状態」。",
+     "reason": "用法で判定する語「読む」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ファイルがないか UTF-8 で読めないとき",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Major",
+     "text": "syrs.qmd の要求 R-3。",
+     "reason": "用法で判定する語「読む」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "UTF-8 では読めないファイルの例である",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Major",
+     "text": "charcount/samples/README.md の表。",
+     "reason": "用法で判定する語「読む」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "| UTF-8 | Unicode の文字を 1〜4 バイトで表す符号化の方式 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "syrs.qmd の略語の表。説明だけで、元の用語（Unicode Transformation Format, 8-bit）を示していない。",
+     "reason": "usrd.qmd では元の用語を示しており、syrs.qmd では示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ライターは、各成果物を qmd の形式で記載する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "sdp.qmd「方法」。略語 qmd が略語の表になく、元の用語を示していない。",
+     "reason": "略語を、元の用語を示さずに使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "| YAML | qmd のヘッダーに使用するデータの形式 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "imp.qmd の略語の表。YAML の元の用語を示していない。qmd も定義していない。impr.qmd と hdr.qmd の略語の表も同じである。",
+     "reason": "docs/README.md では元の用語（YAML Ain't Markup Language）を示しているが、これらの文書では示していない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "未決の印 `TBD` と `TBR` を記載しない",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "styp.qmd の方針 P-6。TBD と TBR が略語の表になく、元の用語を示していない。",
+     "reason": "略語を、元の用語を示さずに使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "このディレクトリーは、Docs の例の成果物のうち、qmd で記載したドキュメントを有する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "docs/README.md。qmd、YAML、HTML、ISO を本文で使用した後で、ファイルの末尾の表で元の用語を示している。",
+     "reason": "元の用語を示す前に略語を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "| ファイル | 記号 | 成果物 | 15289 の型 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "docs/README.md の表の見出し。規格の名前 ISO/IEC/IEEE 15289 を示す前に、略した形の「15289」を使用している。",
+     "reason": "元の用語を示す前に略した形を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "`charcount` は、UTF-8 のテキストのファイルの行の数と文字の数を、ファイルごとに出力する。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "charcount/README.md。UTF-8 を使用した後の段落で、元の用語を示している。",
+     "reason": "元の用語を示す前に略語を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "改行は LF で、行の数は 2、文字の数は 9 である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "text": "charcount/samples/README.md の表。LF を使用した後の文で、元の用語（Line Feed）を示している。",
+     "reason": "元の用語を示す前に略語を使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "和文の読みやすさの規則 `WI-38` は、jReadability の記録を求める。",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "分かりやすく言い換えることが困難なものは、説明を付ける。",
+     "severity": "Minor",
+     "text": "devr.qmd「結果」。ツールの名前 jReadability に、何を測るツールかの説明がない。",
+     "reason": "読み手が知らないおそれのある固有の語を、説明を付けずに使用している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "人間が全ての成果物を承認した日に、3 回のレビューを通る。",
+     "rule": "WI-20",
+     "basis": "ASD-STE100 4.2（本文）：Each sentence must have all its parts.",
+     "severity": "Minor",
+     "text": "revp.qmd「日程」。「通る」の主語（成果物）が文にない。このため、主語を「人間」と読める。",
+     "reason": "文の成分が欠けている。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "オプションは、次の 2 個である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "reason": "usrd.qmd。直後の表は「指定しない」を含む 3 行で、「2 個」と表の行の数が合わない。",
+     "censor": "N"
+    },
+    {
+     "quote": "result: 14 個のドキュメントの全てが、10 個の欄の値を有する",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Major",
+     "reason": "hdr.qmd。記録の型でないドキュメントが持つ欄は、title から document_status までの 11 個と、domain、maturity である。「10 個」は実際の欄の数と合わない。「欄の意味」の表にも domain と maturity がない。",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーは、Docs の例が取扱説明書を作成する対象のコマンド `charcount` である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "charcount/README.md。主語の「ディレクトリー」と述語の「コマンドである」が対応しない。",
+     "censor": "N"
+    },
+    {
+     "quote": "人間が全ての成果物を承認した日に、3 回のレビューを通る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "revp.qmd。「通る」の主語がない。また、前半の「人間が」が後半の主語に読める。",
+     "censor": "N"
+    },
+    {
+     "quote": "各レビューでは、ライターが成果物を提出し、人間が成果物を承認するか除外する。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "reason": "revp.qmd。1 文の中に、ライターと人間の二つの主語述語の関係がある。",
+     "censor": "N"
+    },
+    {
+     "quote": "`charcount` は、残りのファイルを計数し、終了の状態を 1 にしなければならない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "reason": "syrs.qmd の R-3。1 文に、残りのファイルの計数と終了の状態という二つの要求がある。",
+     "censor": "N"
+    },
+    {
+     "quote": "試験の名前の末尾の番号が R-1〜R-4 の試験が、全て合格する",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "verp.qmd。「の」が 3 回続き、「が」も 2 回重なっている。",
+     "censor": "N"
+    },
+    {
+     "quote": "試験は、`examples/waiso-auth/documentation/charcount/` のディレクトリーで、次のコマンドで実行する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "verp.qmd。意味の違う「で」（場所と手段）を続けて使っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "試験は、このディレクトリーで次のコマンドで実行する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "charcount/README.md。「で」を続けて使っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "各 qmd の YAML のヘッダーの `type` に、この型を記載した。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "docs/README.md。「の」が 3 回続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "記録の型の成果物のうち、ドキュメントの一覧とヘッダーと、記録の型でない成果物",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "imp.qmd。「記録の型の成果物のうち」がどこまで掛かるかが分からない。「記録の型でない成果物」まで「うち」に含むと読める。",
+     "censor": "N"
+    },
+    {
+     "quote": "5. 差戻しの所見があるときは、所見に従って成果物を修正し、段 4 に戻る。",
+     "rule": "WI-24",
+     "basis": "ASD-STE100 5.2（知識）: Write only one instruction in each sentence unless two or more actions occur at the same time.",
+     "severity": "Minor",
+     "reason": "impr.qmd。1 個の段に、「修正する」と「戻る」の 2 個の指示がある。段 7 も同じである。方針 P-7 にも反する。",
+     "censor": "N"
+    },
+    {
+     "quote": "7. 指摘があるときは、成果物を修正し、段 6 に戻る。",
+     "rule": "WI-24",
+     "basis": "ASD-STE100 5.2（知識）: Write only one instruction in each sentence unless two or more actions occur at the same time.",
+     "severity": "Minor",
+     "reason": "impr.qmd。1 個の段に 2 個の指示がある。",
+     "censor": "N"
+    },
+    {
+     "quote": "| R-5 | 合格 | R-1 と R-2 は「使い方」と「オプション」の節に、R-3 と R-4 は「誤りと終了の状態」の節にある |",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "verr.qmd。R-5 は実行する環境の記載も求める。しかし、根拠に「実行する環境」の節がない。",
+     "censor": "N"
+    },
+    {
+     "quote": "`charcount` と取扱説明書は、要求 R-1〜R-7 を全て満たす。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "verr.qmd。R-6 の比較は、ファイルがないときの例を含まない。それなのに、R-6 も含めて全て満たすと結論しており、範囲が正確でない。",
+     "censor": "N"
+    },
+    {
+     "quote": "端末の改行の文字が LF でないと、文字の数が変わる",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "reason": "verp.qmd。charcount は改行を変換しない。文字の数が変わる原因は、端末ではなく入力のファイルの改行である。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "R-3 と R-4 は「誤りと終了の状態」の節にある",
+     "rule": "WI-15",
+     "basis": "WI-15（ISO/IEC/IEEE 24765 3.798、知識）：without internal conflicts",
+     "reason": "検証の報告は R-3 と R-4 の記載が「誤りと終了の状態」の節にあるとするが、usrd.qmd の「誤りと終了の状態」の節には本文がなく、記載は「資料」の「効果」の下にある。成果物の間で記載が食い違う。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "result: 14 個のドキュメントの全てが、10 個の欄の値を有する",
+     "rule": "WI-15",
+     "basis": "WI-15（ISO/IEC/IEEE 24765 3.798、知識）：without internal conflicts",
+     "reason": "「欄の意味」の表は記録の型以外のドキュメントに 11 個の欄を挙げ、各ヘッダーには domain と maturity を含めて 13 個の欄がある。「10 個の欄」はこれと食い違う。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 欄の意味",
+     "rule": "WI-14",
+     "basis": "WI-14（ISO/IEC/IEEE 24765 3.686、知識）：including all critical information and any necessary, relevant information for the intended audience",
+     "reason": "各ドキュメントのヘッダーにある domain と maturity の欄が「欄の意味」の表にない。ヘッダーの記録として必要な情報が欠けている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "なし（ライターが各ヘッダーの値を写した）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+     "reason": "docl.qmd と hdr.qmd のヘッダーの欄 tool の括弧の中は「ライターが各ヘッダーの値を写した」という文で、動詞で終わっているのに句点がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "誤りの行は、標準エラー出力に出力する。",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "reason": "「標準エラー出力に出力する」で「出力」が重なり、同じ意味の語を続けている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| 1 | ファイルがないか、UTF-8 で読み込めないファイルがあった | 読み込めたファイルの行と、読み込めないファイルごとの誤りの行 |",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Major",
+     "reason": "「ファイルがない」は、指定したファイルが存在しない場合とも、ファイルを指定しない場合とも読める。ファイルを指定しない場合は、検証の報告の test_no_file_r4 では終了の状態が 2 なので、読み手が取り違えるおそれがある。",
+     "censor": "N"
+    },
+    {
+     "quote": "R-3 | ファイルがないか、UTF-8 で読み込めないとき、`charcount` は、標準エラー出力に誤りの行を出力しなければならない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「ファイルがない」が、ファイルを指定しない場合（R-4、終了の状態 2）と区別できない。",
+     "censor": "N"
+    },
+    {
+     "quote": "| `docs/` | 記録の型でない成果物。ドキュメントの一覧と、各ドキュメントのヘッダー |",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Major",
+     "reason": "一覧とヘッダーが「記録の型でない成果物」の例として読める。しかし docl.qmd、hdr.qmd、impr.qmd では、どちらも記録の型である。",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかのパスは、`examples/waiso-auth/documentation/` からの相対パスである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "reason": "参照の表の `imp.qmd` と `hdr.qmd` は、examples/waiso-auth/documentation/ からの相対パスではない。この起点から見たパスは docs/imp.qmd と docs/hdr.qmd である。",
+     "censor": "N"
+    },
+    {
+     "quote": "出典は、「目的」の節の 2 個の目的である。目的 1 は値の出力で、目的 2 は情報の提供である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "reason": "「目的」の節は 3 文で書いてあり、目的 1 と目的 2 の番号を付けていないので、読み手は要求の出典を対応付けにくい。",
+     "censor": "N"
+    },
+    {
+     "quote": "要求仕様の `type` には、分野 0 の型「要求仕様」も記載した。",
+     "rule": "基-2-(2)-ア",
+     "basis": "文書が平易に書かれていたとしても、読み手が欲しいと思っている情報が提供されていなければ、意味を成さない。",
+     "severity": "Minor",
+     "reason": "「分野 0」の意味を、このファイルで説明していない。",
+     "censor": "N"
+    },
+    {
+     "quote": "`broken.txt` | 2 バイトの 0xFF と 0xFE。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "0xFF と 0xFE を合わせて 2 バイトなのか、それぞれが 2 バイトなのか、どちらにも取れる。",
+     "censor": "N"
+    },
+    {
+     "quote": "`charcount` は、Python の標準のライブラリーのほかのパッケージを使用しない。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "一つの名詞句の中で「の」が 4 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "試験の入力のファイルの改行を LF にする。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "この一覧は、`charcount` の成果物のドキュメントの識別番号、題名、版を記録する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「の」が 3 回続く。",
+     "censor": "N"
+    },
+    {
+     "quote": "人間が全ての成果物を承認か除外にした日、3 回のレビューは完了する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "「した日」が助詞を伴わずに主節に続くので、時を表す語と述語「完了する」の関係が読み取りにくい。",
+     "censor": "N"
+    },
+    {
+     "quote": "コマンド、ファイルのパス、コマンドが出力する文字列は、等幅の書体で記載する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "一文の中に 3 個の情報を並べている。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "入力のファイルの改行が CR と LF の 2 文字であると、文字の数が改行ごとに 1 個増える",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "verp.qmd の略語の表は R だけを挙げていて、「リスク」の表で使用する CR と LF の元の用語を、この文書のどこにも示していない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この説明書は、詳細設計レビューに Preliminary の成熟度で提出する取扱説明書の版 A である。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "reason": "取扱説明書の読み手は、端末でコマンドを実行する技術者である。レビューに提出するときの成熟度は、この読み手には副次的な情報である。",
+     "censor": "N"
+    },
+    {
+     "quote": "この計画は、コマンド `charcount` の取扱説明書と、その成果物を作成する活動を規定する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「その成果物」は、取扱説明書の成果物とも、`charcount` の成果物とも読める。",
+     "censor": "N"
+    },
+    {
+     "quote": "この計画の目的は、各レビューで、成果物が求める成熟度に達したかを判定することである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「成果物が求める成熟度」と続けて読むと、成熟度を求めるのが成果物であるように読める。実際に成熟度を求めるのは工程の表である。",
+     "censor": "N"
+    },
+    {
+     "quote": "説明書のレビューの結果は、レビューの議事録 `CHARCOUNT-REVM` にある",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "reason": "R-7 の合格の基準は、レビューが完了か確認待ちであることである。それなのに、根拠の欄にレビューの結果そのものが書いていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "`charcount` は、2 個の値を、端末で 1 回のコマンドで出力する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「端末で」「コマンドで」と、助詞「で」が続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "この記録は、`charcount` の各ドキュメントの YAML のヘッダーの欄と、その値を記録する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "助詞「の」が 4 回続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "`charcount` は 1 個のファイルの Python のスクリプトで、ハードウェアを有しない。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「1 個のファイルの Python のスクリプト」と、助詞「の」が続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "この報告は、詳細設計レビューに Preliminary の成熟度で提出するドキュメントの評価の報告の版 A である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "「ドキュメントの評価の報告の版 A」と、助詞「の」が 3 回続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "分野 0 の型は、全ての分野に共通の型である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "reason": "「分野 0」が何を指すのかを説明していない。何の分類の番号なのかも書いていないので、読み手には理解できない。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規則 `WI-38` は、和文の読みやすさを、jReadability の記録から計算した値で判定する。",
+     "rule": "WD-36",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4（知識）：References",
+     "reason": "評価の判定に規則 WI-38 を使っているが、「参照するドキュメント」の表に、この規則の出典がない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "続く漢字は 6 文字以下に、続く名詞は 3 個以下にする",
+     "rule": "WI-16",
+     "basis": "ISO/IEC/IEEE 24765 3.4409（知識）：described in terms that only allow a single interpretation, aided, if necessary, by a definition",
+     "reason": "「続く漢字」は、連続する漢字の意味にも、後に続く漢字の意味にも読める。方針の判定の基準としては、二通りに解釈できる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "`charcount` は、テキストのファイルの行の数と文字の数を出力する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "usrd.qmd の範囲の節で、「の」が「テキストの」「ファイルの」「行の」と続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "`charcount` は、UTF-8 のテキストのファイルの行の数と文字の数を、ファイルごとに出力する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "charcount/README.md で、「の」が 4 個続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "例の出力の試験の結果",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "devr.qmd の参照するドキュメントの表で、「の」が 3 個続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "「欄の意味」の表の最初の 13 個の欄の値を有する",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "hdr.qmd のヘッダーの result で、「の」が 4 個続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "誤りの行の先頭の文字列",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "verr.qmd で、「の」が 3 個続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "例の中の `$` は、端末の入力の行の先頭を表す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "usrd.qmd の表記の節で、「端末の入力の行の先頭」と「の」が 3 個続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "ドキュメントのプロファイルの分野の名前",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "reason": "sdp.qmd と revp.qmd の略語の表で、「の」が 3 個続いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "活動が作成する成果物は、取扱説明書と、その作成に必要な計画、報告、記録である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "sdp.qmd の範囲の節で、一文の中に 4 個の成果物を並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "この計画は、`charcount` の成果物の識別、版、保存の方法を規定する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "imp.qmd の範囲の節で、一文の中に 3 個の情報を並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "この計画は、`charcount` の成果物の識別、版、保存の方法を規定する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「方法」が「保存」だけに係るのか、「識別」と「版」と「保存」の全てに係るのかがはっきりしない。",
+     "censor": "N"
+    },
+    {
+     "quote": "ドキュメントの一覧は、各レビューの前に新しい版を作成する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "主題の「ドキュメントの一覧は」が述語の「作成する」の主語に読めるので、誰が作成するのかが分からない。",
+     "censor": "N"
+    },
+    {
+     "quote": "分野 0 は、全てのプロファイルに共通の規則の分野である。",
+     "rule": "WI-29",
+     "basis": "Make sure that each paragraph has only one topic.",
+     "severity": "Minor",
+     "reason": "ASD-STE100 6.5（知識）。docs/README.md の段落が 15289 の型の説明から始まり、途中で説明のない「分野 0」の話題に移っている。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "実行する環境は、「実行する環境」の節にある",
+     "rule": "WI-15",
+     "basis": "ISO/IEC/IEEE 24765 3.798（知識）：without internal conflicts",
+     "reason": "検証の報告は、実行する環境が「実行する環境」の節にあるとして R-5 を合格にしている。しかし usrd.qmd のその節は空で、ドキュメントの間で記載が食い違っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "結果は、検証の報告 `CHARCOUNT-VERR` に記載する。",
+     "rule": "WD-36",
+     "basis": "ISO/IEC/IEEE 29148 9.2.4（知識）：References",
+     "reason": "本文で参照している CHARCOUNT-VERR が、verp.qmd の「参照するドキュメント」の表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.7 ハザードの重大度パネル"
+---
+
+<!-- id: 3.7 | standard: ISO 3864-2 | kind: terms | words: 45 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 137–143 -->
+
+**3.7**
+
+**ハザードの重大度パネル**
+
+組合せ製品安全ラベル又は複合製品安全ラベルの領域のうち、ハザードに関連するリスクの区分を伝える領域。
+
+注記 1：このパネルは、一般警告標識、対応する色及び任意のシグナルワードを含む（表 2 参照）。

@@ -1,0 +1,12 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/organization",
+      "quote": "「エージェント・ソサエティ」（agent society）",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    }
+  ]
+}

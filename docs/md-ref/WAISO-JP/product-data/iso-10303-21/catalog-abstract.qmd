@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 10303-21 販売ページの概要"
+---
+
+<!-- id: catalog-abstract | standard: ISO 10303-21 | kind: catalog-abstract | words: 50 | source: docs/sources/standards/mechanical/product-data/iso-2016-10303-21-clear-text-encoding-catalog.md 行 10–10 -->
+
+ISO 10303-21:2016 は、交換形式を規定する。この交換形式によって、EXPRESS 言語で記述した製品データの、あるコンピューターシステムから別のコンピューターシステムへの転送が可能になる。ISO 10303-21:2016 は、外部の参照へ対応するため、アンカー、参照及び署名のセクションを追加した。また、アーカイブの中の圧縮した交換構造、デジタル署名及び UTF-8 の文字の符号化への対応を追加した。

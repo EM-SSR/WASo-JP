@@ -1,0 +1,110 @@
+---
+title: unitconv の開発の計画
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-SDP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、長さの単位を換算するパッケージ unitconv を、SRR から CDR まで開発する手順と体制を定める。この計画は、CDR に Updated の成熟度で出す開発の計画（成果物 SDP）の版 A である。
+
+この例が扱うのは、SRR から CDR までの工程である。CDR より後の 3 回のレビュー（QR から ORR まで）は、範囲の外である。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SYRS | unitconv の要求仕様 | 開発するソフトウェアの要求 |
+| UNITCONV-REVP | unitconv のレビューの計画 | 各レビューの入力と判定 |
+| UNITCONV-VERP | unitconv の検証の計画 | 検証の方法 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 工程、成果物、成熟度 |
+| .claude/skills/waiso-for-software/SKILL.md | waiso-for-software でソフトウェアを審査する手順 | 言語のアダプター、検査、工程 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.3.4（レビュー）、表 A-1（成果物のファイル） |
+
+次の文字列で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+- docs/waiso/
+- docs/waiso-auth/
+- .claude/
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| HTML | ウェブページを書く言語（HyperText Markup Language） |
+| SRR、PDR、CDR、QR、AR、ORR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review）、適格性確認レビュー（Qualification Review）、受入れレビュー（Acceptance Review）、運用準備レビュー（Operational Readiness Review） |
+| SDP | 成果物の記号。開発の計画を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 工程と成果物
+
+工程と成果物は、docs/waiso-auth/software/process.md の成果物の表による。各成果物のファイルと成熟度は、ドキュメントの一覧 UNITCONV-DOCL にある。
+
+| 工程 | 主な作業 | 主な成果物 |
+|---|---|---|
+| SRR まで | 要求を決め、重要度の分類の案を書く | UNITCONV-SYRS、UNITCONV-CRIT |
+| PDR まで | 要求をコンポーネントに割り当て、構造とインターフェースを決める | UNITCONV-SRS、UNITCONV-ICD、UNITCONV-SDD、UNITCONV-TSTP、UNITCONV-SVALP |
+| CDR まで | コードと試験を書き、検証する | ソースコード、UNITCONV-SVS、UNITCONV-TSTR、UNITCONV-COV、UNITCONV-SAN、UNITCONV-TRC |
+
+# 使う道具
+
+| 道具 | 用途 |
+|---|---|
+| Python 3.12 以上 | unitconv を書いて動かす |
+| uv | 言語のアダプターのツールを、一時的な環境で動かす |
+| WAISO-Auth が Python 用に持つ言語のアダプター | 試験の結果、網羅率、診断の記録を作る |
+| waiso_check | 成果物を、承認した規則で審査する |
+| Quarto | qmd のドキュメントを HTML に描画する |
+
+# 設計の規則
+
+- コンポーネントは、機能を持つ最小の単位にする。各ソースファイルは、ちょうど 1 個のコンポーネントに属する
+- 関数の循環的複雑度は、10 以下にする
+- 識別子は英語で書く。コメントとドキュメントは日本語で書く
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | 要求、設計、コード、試験、検証の成果物を書く |
+| 2026-11-25 | 成果物を waiso_check で審査し、メインエージェントに報告する |
+| 人間が決める日 | 人間が成果物を承認する |
+
+# 資源
+
+| 資源 | 内容 |
+|---|---|
+| 人員 | ライターのエージェントが 1 体、承認する人間が 1 名 |
+| 端末 | Windows 11 の端末 1 台 |
+
+# 責任
+
+| 役割 | 担当 |
+|---|---|
+| 成果物を書き、審査する | ライターのエージェント 例-2 |
+| 承認の依頼をまとめて出す | メインエージェント |
+| 成果物と重要度の分類を承認する | 人間 |
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 人間が Software の規則をまだ承認しておらず、waiso_check が Software の型を審査しない | 規則の表（docs/waiso/rules/ の software- で始まるファイル）と、docs/waiso-auth/software/formalization.md の「検査」の条件に合わせて成果物を作る。規則の承認の後に、メインエージェントが全ての成果物を審査し直す |
+| ツールの版が上がり、結果が変わる | アダプターがツールの版を固定する。報告に版を書く |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、SRR と PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

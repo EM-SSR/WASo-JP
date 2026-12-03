@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.13 移行"
+---
+
+<!-- id: 3.2.13 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 11 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 269–273 -->
+
+**3.2.13**
+
+**移行**
+
+ソフトウェア製品を、新しい環境に移植すること。

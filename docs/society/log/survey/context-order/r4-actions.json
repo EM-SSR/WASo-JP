@@ -1,0 +1,240 @@
+[
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "基-2-(1)-ウ",
+  "quote": "大文字はアテンションを集める。成績の変化は ±0.5〜+1.85 ポイントであった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Claude Opus 4.5 と 4.6 では、強い言い回しが当てはめ過ぎを招くことがある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "基-2-(1)-ウ",
+  "quote": "情報の詰まったトークンをできるだけ少なく選ぶことを原則にしている",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅰ-6-ク",
+  "quote": "指標 CDDI（Constraint Difficulty Distribution Index）で表した",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/並べ方の差の測り方",
+  "rule": "Ⅰ-6-ク",
+  "quote": "POSIX（PrOmpt Sensitivity IndeX、Chatterjee ら 2024）は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅰ-6-ク",
+  "quote": "PASTA（Post-hoc Attention STeering Approach、Zhang ら、ICLR 2024）は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅰ-6-ク",
+  "quote": "Zhang ら（2025、IHEval：Instruction Hierarchy Evaluation）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/指示が食い違うときの扱い/同じロールの指示",
+  "rule": "Ⅰ-6-ク",
+  "quote": "表の値は PAR（Priority Adherence Ratio、%）である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "成績の変化は ±0.5〜+1.85 ポイントであった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/並べ替えによる出力の変化/例、前提、制約の順序",
+  "rule": "Ⅰ-1",
+  "quote": "証明の順と他の順の差は",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅰ-1",
+  "quote": "モデルは入力の出どころを区別しやすくなる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/分量の配分",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "成績の変化は ±0.5〜+1.85 ポイントであった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/書式とファイルの境目",
+  "rule": "Ⅱ-5-イ-(ウ)",
+  "quote": "同じ内容を Markdown や JSON などの 4 種類の書式で書き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/強い言い回し",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "例の理由は、読み上げの音声エンジンが省略記号を読めないことである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "context-order/強調と強弱/印と大文字",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "推論（reasoning）なしのモデルでは、評価した全てのモデルでその語にアテンションが集まった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-カ",
+  "quote": "要件は、連結の順序で結果が変わること（非可換性）を前提とし、重要で抽象的なことを先に置き、重要なことを強調するよう求めている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-イ",
+  "quote": "並べ替えで正解率は約 9〜40 ポイント変わり、末尾の情報が強く効く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-4-エ",
+  "quote": "C(P_a, P_b) = \\frac{1}{N}\\sum_{i=1}^{N} \\mathbb{1}\\bigl(A_{P_a}(x_i) = A_{P_b}(x_i)\\bigr), \\qquad",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "$M$ はモデル、$X$ は意味の同じプロンプト $x_1, \\dots, x_N$ の集合、$L_{y_j}$ は応答 $y_j$ のトークン数である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "まとめると、例、前提、制約の並べ方を変えると、評価値は約 9〜40 ポイント変わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-キ",
+  "quote": "推論（reasoning）なしのモデルでは、評価した全てのモデルでその語にアテンションが集まった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-オ",
+  "quote": "Gemini 2.0 Flash-Lite の NameIndex（50 人の名前から 25 番目を答える課題）が 21.33 % から 97.33 % に上がった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "推論ありでは、有意に良い組が 5、悪い組が 1、差のない組が 22 であった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-4-イ",
+  "quote": "## 書式とファイルの境目",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-イ",
+  "quote": "まとめると、書式の違いで評価値は最大 76 ポイント（Sclar ら）変わり、良い書式はモデルごとに違う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-4-イ",
+  "quote": "## フックと Claude Code が足すコンテクストの位置",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-4-エ",
+  "quote": "まとめると、Claude Code は範囲の広い指示を先に、作業の場所に近い指示を後に連結する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-4-イ",
+  "quote": "## 指示が食い違うときの扱い",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-シ",
+  "quote": "Wallace ら（2024）は、システム、ユーザー、ツールの出力の優先順位に従うよう GPT-3.5 Turbo を学習させ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-イ",
+  "quote": "IHEval（Instruction Hierarchy Evaluation、Zhang ら 2025）は、優先度をシステム、ユーザー、会話の履歴、ツールの出力の順とし、9 課題 3,538 例で測った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-ア",
+  "quote": "システムメッセージの先頭に優先順位を説明する文を足すと、食い違う設定の平均スコアは、GPT-4o で 70.0 から 67.2、Llama-3.1 70B で 14.0 から 17.1 になった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-キ",
+  "quote": "最大は Claude の多数派の条件の 85.8 % と 38.2 % であった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-サ",
+  "quote": "著者らはこれを recency bias とした。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "survey/context-order",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "$\\tau$ は課題の分布 $\\mathcal{T}$ から取った課題、$Y^{*}_{\\tau}$ は理想の出力、$L_{\\max}$ はコンテクストの長さの上限である。",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO/CIE 11664-1 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO/CIE 11664-1 | kind: foreword-changes | words: 26 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 39–39 -->
+
+ISO/CIE 11664-1 のこの第 1 版は、ISO 11664-1:2007 | CIE S 014-1:2006 を取り消して置き換える。この版は、置き換えた規格の小規模な改訂版で、編集上の小さな更新を含む。

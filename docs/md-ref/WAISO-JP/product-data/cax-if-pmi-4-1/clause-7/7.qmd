@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF PMI 4.1 7 PMI のデータの表示"
+---
+
+<!-- id: 7 | standard: CAx-IF PMI 4.1 | kind: body | words: 77 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2015–2016 -->
+
+### 7 PMI のデータの表示
+
+この推奨手順のこれまでの箇条では、PMI のデータ（寸法、公差、データムなど）を定める方法を詳しく説明した。この方法では、データを知的で、関連付けを持ち、機械が読める形で、つまり再利用が可能な形で定める。この方法を「（意味を持つ）PMI の表現」と呼ぶ。この方法は PMI について必要な知識を全て与えるが、情報そのものは、3D モデルの中でユーザーに見えない。表示の機能は、この点を補う。

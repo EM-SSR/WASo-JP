@@ -1,0 +1,71 @@
+---
+title: 有限和の公式の証明のテスト結果（CDR）
+type: 記録、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-SAN
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Report
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: SUMS-SRC 版 A（lean/Sums.lean）
+tool: Lean の言語のアダプター（waiso_for_software.adapters.lean）、Lean
+tool_version: Lean 4.36.0、lake 5.0.0
+result: lint、type、proof の 3 個の SARIF に、result は 0 件である
+---
+
+# 範囲
+
+この記録は、Lean のプロジェクト lean/ に、言語のアダプターのテストを実行した結果を記載する。この記録は、成果物 SAN（静的解析、型の検査、複雑度、証明の結果）の版 A で、CDR に Baseline の成熟度で提出する。結果は、次の SARIF のファイルにある。
+
+- out/lint.sarif
+- out/type.sarif
+- out/proof.sarif
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| software/languages.md | Software の言語のアダプター（docs/waiso-auth/software/languages.md） | 「Lean の証明の検査」の手順 |
+| SUMS-SRC | 有限和の公式の形式の証明（lean/Sums.lean） | テストの対象 |
+| SUMS-THM | 有限和の公式の定理と証明の対応の記録 | 定理ごとの結果の使用先 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| SARIF | 静的解析の結果を交換する形式（Static Analysis Results Interchange Format） |
+| SAN | 成果物の記号。静的解析、型の検査、複雑度、証明の結果を指す（software/process.md の成果物の表） |
+
+# 記録した日と対象
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-30 |
+| 対象 | SUMS-SRC 版 A。ファイルは lean/Sums.lean である |
+| ツール | Lean の言語のアダプター、Lean 4.36.0、lake 5.0.0 |
+| コマンド | `py -3.12 -m waiso_for_software.adapters lean examples/waiso-auth/math/lean examples/waiso-auth/math/out` |
+
+# 結果
+
+| 量の種類 | ファイル | result の数 | 内容 |
+|---|---|---|---|
+| lint | out/lint.sarif | 0 | lake build は、警告とエラーを出力しなかった |
+| type | out/type.sarif | 0 | エラボレーターのエラーは 0 件である。エラボレーターは、Lean のソースを、カーネルが型を確認する項に変換する Lean の処理である |
+| proof | out/proof.sarif | 0 | comparator.json の 3 個の定理は、sorryAx と許可のない公理を使用しない。lake build の終了コードは 0 である |
+| test | なし | なし | lakefile にテストのドライバーがない。定理の正しさは、proof の結果で確認する |
+| coverage、complexity | なし | なし | Lean のアダプターに、網羅率と複雑度のツールがない |
+
+3 個の定理が依存する公理は、propext と Quot.sound である。この 2 個の公理は、Lean の標準の公理である。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

@@ -1,0 +1,19 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 2 適用範囲"
+---
+
+<!-- id: 2 | standard: CAx-IF Polyline 2.3 | kind: body | words: 64 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 86–92 -->
+
+### 2 適用範囲
+
+この推奨手順の適用範囲に入るものは、次のとおりである。
+
+- AP203e2 と AP214e3 に基づく、PMI のポリラインによる表示の定義。保存ビューを使った PMI のアノテーションの構成。
+
+- PMI のポリラインによる表示の検証用のプロパティーの定義
+
+この推奨手順の適用範囲の外にあるものは、次のとおりである。
+
+- AP242 に基づく、PMI の図形による表示の定義
+
+- 意味を持つ PMI の表現の定義

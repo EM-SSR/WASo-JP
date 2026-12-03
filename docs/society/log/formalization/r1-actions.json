@@ -1,0 +1,389 @@
+[
+ {
+  "unit": "強いルールの検査",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$s(q)$ は語 $q$ の珍しさで、KenLM の公開の重み（mrorii/kenlm の Wikipedia の 5-gram）で求める。",
+  "action": "反論",
+  "decision": "却下",
+  "note": "却下の後、r2 で、頻度と親密度の表の照合を lint(x) に入れる文を足して直した（式は変えていない）。"
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 2 | 資料 | 原文のユニット、前の訳文 |",
+  "action": "反論",
+  "decision": "却下",
+  "note": "却下。直すには段階の表と C_a の式を変える必要があり、ユーザーの指示（式と表は変えない）により未修正。"
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| PostToolUse | 全てのツール | 宛先がそのエージェントの新しいメッセージと、人間の指示を `additionalContext` で渡す |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| PreToolUse | Edit、Write、Bash | .claude と src/WASo-JP-harness への書込みを拒む |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| Stop | $o$ | 下の条件で `block` |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "基-2-(1)-ウ",
+  "quote": "対象の種類（judge.md に足す `kind`）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "基-2-(1)-ウ",
+  "quote": "強弱は、要点を先頭に、指示を末尾に置くことで付ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(2)-カ",
+  "quote": "| MessageDisplay | $o$ の文 | 承認された文を表示し、ほかの文は「（校正中）」に替える |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(2)-カ",
+  "quote": "| ConfigChange | 設定 | セッション中の変更を止める |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "基-2-(1)-ア",
+  "quote": "強いルールを調べる。$F_S(c) \\neq \\emptyset$ なら、LLM の校正者を起動せずに差し戻す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(1)-ア",
+  "quote": "\\forall t \\in T",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "終わること",
+  "rule": "基-2-(1)-ア",
+  "quote": "Stop の条件は、タスクが全て閉じるか人間が許可すると成り立つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ブートストラップ",
+  "rule": "基-2-(1)-ウ",
+  "quote": "これまでの手順（サブエージェントによる 4 回のレビュー）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "1. 強いルールを調べる。$F_S(c) \\neq \\emptyset$ なら、LLM の校正者を起動せずに差し戻す。\n2. $c \\in \\{W', N, F\\}$ ごとに、新しい校正者 $j_{k,c}$ を起動する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "M = M_{\\mathrm{agent}} \\times M_{\\mathrm{msg}} \\times M_{\\mathrm{task}}, \\qquad \\delta : S \\times E \\to S",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "$E$ はフックのイベントと MCP のツールの呼出しである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "\\bigl(\\forall t \\in T : \\mathrm{state}(t) \\in \\{\\text{完了}, \\text{取下げ}\\}\\bigr)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅰ-5-(2)-イ",
+  "quote": "強いルールの指摘の集合を $F_S(x)$ とする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "検閲中($k$)、差戻し($k$)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅰ-2",
+  "quote": ".claude と src/WASo-JP-harness への書込みを拒む",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "図",
+  "rule": "Ⅰ-1",
+  "quote": "状態が変わるたびに描き直す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "記録",
+  "rule": "Ⅰ-6-ク",
+  "quote": "$\\Sigma$ は、W3C の PROV-DM の形で来歴を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅰ-6-ク",
+  "quote": "COGA の残りのユニットは、docs/translation/standard/formalization.md の $X_3$ をこのスキルで計算する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "$s(q)$ は語 $q$ の珍しさで、KenLM の公開の重み（mrorii/kenlm の Wikipedia の 5-gram）で求める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "強いルールを調べる。$F_S(c) \\neq \\emptyset$ なら、LLM の校正者を起動せずに差し戻す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "\\delta : S \\times E \\to S",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "Stop で止まる条件は、次のとおりである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "m = (\\mathit{id},\\ \\mathit{conv},\\ \\mathit{reply},\\ \\mathit{snd},\\ \\mathit{rcv},\\ \\mathit{act},\\ c,\\ q,\\ \\hat V)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$E$ はフックのイベントと MCP のツールの呼出しである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "強いルールの指摘の集合を $F_S(x)$ とする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "\\bigl(\\forall t \\in T : \\mathrm{state}(t) \\in \\{\\text{完了}, \\text{取下げ}\\}\\bigr)",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "上の組立てで段階 0 に公用文の本体、段階 1 に用語集と訳し方、段階 2 にユニットの原文を置いたものである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "強弱は、要点を先頭に、指示を末尾に置くことで付ける。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅱ-6-ア",
+  "quote": "Agent の PreToolUse の呼び手（入力の `agent_id`）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "図",
+  "rule": "Ⅱ-6-ア",
+  "quote": "実線の辺は起動、点線の辺はメッセージで",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "文を SentencePiece で区切り、ピース $t_i$ の条件付き確率から次のように計算する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者に渡すコンテクスト",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "ツールは、結果を出す MCP のツール `verdict` を一つ持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "終わること",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "回が 4 回、種類が 3 個、起動し直しが 2 回までなので",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅲ-3-イ",
+  "quote": "強いルールはプログラムで判定できる検査の集合で、残りの 3 種類は $R^{*}$ を範囲で分けた 3 個の集合である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅲ-3-オ",
+  "quote": "ファイルの長さか見出しの数がしきい値を超えたら、全てを詰め込んだファイル（神ファイル）の候補として $F$ の校正者に渡す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅲ-3-ケ",
+  "quote": "強いルールの違反も指摘として加えられる（決定 2）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-キ",
+  "quote": "lint には、レビューの基準のそろえ方（ユーザーの決定の最後の行）の 2 行を足す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-イ",
+  "quote": "$s(q)$ は語 $q$ の珍しさで、KenLM の公開の重み（mrorii/kenlm の Wikipedia の 5-gram）で求める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-キ",
+  "quote": "Official-Docs-JP の全ての文での $s$ の分布の 99.5 パーセンタイル",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "コード、URL、ルール ID、用語集の語は対象から外す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "Ⅲ-3-イ",
+  "quote": "校正者のインスタンスは回ごとに別で、前の回の校正者を呼び戻す経路（SendMessage）は書き手に与えない。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "違反を埋め込んだ文章",
+  "rule": "Ⅲ-3-オ",
+  "quote": "起動し直すのは 2 回までで、それでも見逃したら確認の一覧に移す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者に渡すコンテクスト",
+  "rule": "Ⅲ-3-オ",
+  "quote": "ツールは、結果を出す MCP のツール `verdict` を一つ持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "$d$ が読むのは、指摘、反論の理由、該当箇所、ルールの本文と解説、対象の種類（judge.md に足す `kind`）である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "$o$ は、エージェント $a$ に渡すファイルの集合 $\\mathcal{F}_a$ と、作業の指示 $t_a$ と、要点 $z_a$（5 行まで）を管理システムに渡す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "Ⅲ-3-オ",
+  "quote": "$L_{\\max}$ は 120,000 字とし、超えたら組立てを拒む。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅲ-3-オ",
+  "quote": "チャットに出す文は、$o$ が先に `report` で検閲を通し、承認された文と同じ文を応答に書く（決定 4）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "終わること",
+  "rule": "Ⅲ-2-イ",
+  "quote": "## 終わること",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅲ-3-オ",
+  "quote": "COGA の残りのユニットは、docs/translation/standard/formalization.md の $X_3$ をこのスキルで計算する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "$C_{\\mathrm{tr}}(b)$ は、上の組立てで段階 0 に公用文の本体、段階 1 に用語集と訳し方、段階 2 にユニットの原文を置いたものである。",
+  "action": "修正",
+  "decision": null
+ }
+]

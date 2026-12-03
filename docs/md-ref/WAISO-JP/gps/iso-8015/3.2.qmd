@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 8015 3.2 標準 GPS 仕様"
+---
+
+<!-- id: 3.2 | standard: ISO 8015 | kind: terms | words: 35 | source: docs/sources/standards/mechanical/gps/iso-2011-8015-fundamentals-preview.md 行 94–100 -->
+
+### 3.2
+
+**標準 GPS 仕様**
+
+指定演算子を規格又は規則で定めた GPS 仕様。
+
+注記 1：標準仕様は、定めてある場合、通常、「特に指定がない限り…」という導入の文言で見分けることが可能である。

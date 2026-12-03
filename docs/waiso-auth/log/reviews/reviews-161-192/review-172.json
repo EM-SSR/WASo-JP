@@ -1,0 +1,573 @@
+{
+ "review": 172,
+ "owner": "原文の取得-2",
+ "kind": "document",
+ "paths": [
+  "docs/sources/standards/README.md",
+  "docs/sources/standards/software/README.md",
+  "docs/sources/standards/software/process/README.md",
+  "docs/sources/standards/software/design-description/README.md",
+  "docs/sources/standards/software/testing/README.md",
+  "docs/sources/standards/software/quality/README.md",
+  "docs/sources/standards/software/review/README.md",
+  "docs/sources/standards/software/documentation/README.md",
+  "docs/sources/standards/software/vocabulary/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO/IEC/IEEE のライフサイクルの規格と、それに一致する JIS X は process/iso-iec-ieee/ にある",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（ISO と IEC は後の段落で初めて元の名前を示し、IEEE と JIS は元の名前を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "electronics/ — 電気と電子の機器の開発で作るドキュメントを定めた IEC、IPC、JIS の規格",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（IEC と IPC の説明は後の「購入が必要な規格の一覧」で初めて示される）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "全文が無料の ECSS の 2 本は、これらに加えて",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（process/README.md では ECSS の元の名前を後の節で初めて示す）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "同じ特性の中で二回出る CWE",
+     "rule": "Ⅰ-4-ア",
+     "basis": "横書きでは、算用数字を使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "26514 の版は、ISO/IEC/IEEE 26514 として第 1 版である。この版は、ISO/IEC 26514:2008 を置き換えた。",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "強調したい言葉であってもむやみに繰り返さない。（表の「第 1 版、2022-01、64 ページ。ISO/IEC 26514:2008 を置き換えた」と同じ内容を繰り返している）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "第 1 版、2016-06、45 ページ。段階は 90.92（改訂する）で、ISO/IEC DIS 25000-23.2 が作成中である | CHF 181 | 目次、Foreword（前の版から変わった点）",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この表は成果物の型を決める表で、附属書 B〜T を根拠にする検査と規則はまだない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3.339 の 6、3.3791 の 2. と 3.、3.4425 の 4.",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の利用許諾は、ESA（欧州宇宙機関）の明示の同意なしに ECSS のドキュメントを複製することを認めていない",
+     "rule": "Ⅲ-3-コ",
+     "basis": "二重否定やそれに類する表現を用いると、否定しているのか肯定しているのか分かりにくくなることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "12207 は、[mechanical/drawing/README.md](../../mechanical/drawing/README.md) の「入手先」と同じく、iso.org の規格のページで「Read sample」を押して開く、OBP の読み取り専用の表示から写した。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "用語は、[software/formalization.md](../../../../waiso-auth/software/formalization.md)、[software/process.md](../../../../waiso-auth/software/process.md)、[software-standards.md](../../../../waiso-auth/survey/software-standards.md)、[software-languages.md](../../../../waiso-auth/survey/software-languages.md) に出る用語から選んだ。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "12207 のプレビューには、上の表の範囲のほかに Foreword の残り、Introduction、Bibliography、IEEE notices and abstract も表示される。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "iso.org の規格のページの「Read sample」で開く表示から写した",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "software/ — ソフトウェアのプロファイルが使う規格と資料。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。README.md は「何を対象に定めているかで」分けたとするが、software/ は使うプロファイルで分けている。そのため process/ と software/process/ の両方に工程の規格（ECSS-E-ST-40C）が置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IPC：米国の電子回路の業界団体",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS は、欧州で宇宙分野の規格を定める団体である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS（European Cooperation for Space Standardization。欧州で宇宙分野の規格を定める団体）",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "OBP の読み取り専用の表示が開く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "qmd のドキュメントが持つ内容として",
+     "rule": "Ⅱ-2-イ",
+     "basis": "説明を付けて使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ECSS は、欧州で宇宙分野の規格を定める団体である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "範囲は、目次、適用範囲、用語と定義と、検査と規則が根拠にする節である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各ディレクトリーの README.md に、規格ごとの版、価格、入手した範囲、入手できなかった範囲と理由を書いた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "29119-1 と 5055 は、有料の規格と同じく、購入が必要な章を表示しない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C で写していないのは、2 章と、4 章から後の本文のうち 6.2.2 を除いた節と、附属書のうち D.1 を除いた節である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、ECSS-Q-ST-80C の PDF は、このリポジトリーに置いていない。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "入手先とファイルの書き方は、[process/README.md](../process/README.md) の「入手先」と「ファイルの書き方」に書いた、12207 と同じである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 48 の範囲は、5055 が 4 特性（信頼性、セキュリティー、性能効率、保守性）ごとに数える弱点の CWE の一覧を含む。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "24765 は、iso.org の規格のページで「Read sample」を押して開く表示に、3 章の全ての用語が表示される。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "[決定 48](../../../../waiso-auth/decisions.md) に従い、目次、適用範囲、用語の章の前書きと、software/ の定式化と調査に出る用語の項だけを写した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（表は Foreword と 2 章も写したとするので、「だけ」が表と合わない）",
+     "severity": "Major",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "design/、software/、neuralware/ は、WAISO-Auth のプロファイルごとに、そのプロファイルが使う規格と資料をまとめた。",
+     "rule": "D-6",
+     "severity": "Minor",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。主題で分けたディレクトリーと並んで、プロファイルで分けたディレクトリーがある。そのため、同じ規格が process/ と software/process/ の二つに入っている。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "決定 48 の範囲は、特性ごとの弱点を並べた CWE の一覧を含む。CWE は、ソフトウェアの弱点の一覧（Common Weakness Enumeration）である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO/IEC TR 9126-2:2003 と TR 9126-3:2003 を置き換えた。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "design/color/ — 測色の ISO/CIE 11664 の規格。CIE は国際照明委員会（Commission Internationale de l'Éclairage）である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この型のドキュメントは、qmd（Quarto の Markdown の形式）で書く。",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "一方、formalization.md の「検査」の表の検査と、software/process.md の成熟度の根拠の列は、附属書 B〜T の箇条を引かない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "[決定 48](../../../../waiso-auth/decisions.md) に従い、次の部分を写した。用語の項は、software/ の定式化と調査に出る用語の項だけを写した。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "二つの分け方で、同じ規格が二つのディレクトリーに入ることがある。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO/IEC/IEEE のライフサイクルの規格と、それに一致する JIS X は process/iso-iec-ieee/ にある",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "発行元の略語の元の名前は、design/audio/README.md にある",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO と CIE（Commission Internationale de l'Éclairage。国際照明委員会）の ISO/CIE 11664 である",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "資料の一覧は、neuralware/README.md にある",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS は European Cooperation for Space Standardization（欧州で宇宙分野の規格を定める団体）の略である\n- design-description/",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "附属書 B〜P と T は、ドキュメントの中身を定める DRD（Document Requirements Definition）である",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 28 項。software/ の定式化と調査に出る用語の項だけを写した",
+     "rule": "Ⅰ-5-(1)-ア",
+     "basis": "句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ストアで注文の手続きをすると無料で入手できる",
+     "rule": "Ⅰ-2",
+     "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（186語に「手続」がある）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ストアの手続きをしていない",
+     "rule": "Ⅰ-2",
+     "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。（186語に「手続」がある）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "写した範囲は、次のとおりである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "29119-1 と 5055 の表示は、有料の規格の表示と同じく、購入が必要な章を含まない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-Auth は、成果物を規格に沿って審査する仕組みで、デザイン、ソフトウェア、ニューラルウェアのプロファイルを持つ",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人の感覚と認知に合うデザインを定める。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 3 個は写した。そのため、ほかの附属書の DRD は写していない。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、ECSS-Q-ST-80C の PDF そのものは、このリポジトリーに置かず、和訳に使う範囲だけを Markdown に写した。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、（中略）表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "段階は 90.92（改訂する）で、次の版の原案 ISO/IEC DIS 25000-23.2 が作成中である",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そこで、この一覧は、目次をそのまま写した次の 2 ファイルで読める。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "用語 3.16〜3.26 の用語と定義。プレビューには番号だけが表示される。4〜8 章、附属書 A〜T。購入が必要である",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規則とガイドは、次の 2 個の分け方で、ディレクトリーに分けている。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "二つの分け方で、同じ規格が二つのディレクトリーに入ることがある。例えば、ECSS-E-ST-40C Rev.1 の全文の PDF とテキストは process/ にある。そのうち和訳に使う範囲は、software/process/ の Markdown のファイルに写した。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "入手先とファイルの書き方は、12207 と同じである。12207 の入手先とファイルの書き方は、[process/README.md](../process/README.md) の「入手先」と「ファイルの書き方」の節にある。",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "12207 のファイルの書き方は、mechanical/drawing/README.md の「ファイルの書き方」と同じである。",
+     "rule": "Ⅲ-4-エ",
+     "basis": "自分が伝えたいことを優先するのではなく、読み手の立場になって、求められる情報を見極め、整理した上で文書作成に入りたい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# standards — 規則とガイドの分け方と、購入が必要な規格の一覧",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "用語の各定義は、太字で表示された定義の番号（1.、2.）の前で段落を分けた。次の定義は、番号の前で段落が分かれなかったので、前の定義と同じ段落にある。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "software/ — ソフトウェアのプロファイルが使う規格と資料。",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。README.md は「何を対象に定めているかで」分けたとするが、software/ は使うプロファイルで分けている。そのため process/ と software/process/ の両方に工程の規格（ECSS-E-ST-40C）が置かれている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-14"
+   },
+   "reason": "software/ とその下の群のディレクトリーの構成は、メインエージェントの指示（docs/sources/standards/software/ を作り、その下に規格の群ごとのディレクトリーを作る）による。既にある design/ と neuralware/ も、プロファイルが使う規格と資料で分けていて、同じ README.md に並んでいる。process/ の ECSS-E-ST-40C は全文の PDF とテキストで、software/process/ は決定 48 の範囲を写した Markdown であり、置き換えでも重複でもない。software/process/README.md に、全文が process/ にあることを書いた。分け方を変えるかは、design/ と neuralware/ も含めて決めることで、この作業の範囲の外である。",
+   "decision": "却下",
+   "judge_reason": "standards/README.md は「何を対象に定めているかで」分けたと書くが、software/ はプロファイルで分けているため、工程の規格が process/ と software/process/ に分かれており（software/process/README.md も ECSS-E-ST-40C の全文が process/ にあると書く）、D-6 の指摘は対象のファイルに根拠がある一方、反論が挙げるメインエージェントの指示と、design/ と neuralware/ の前例は、対象のファイルにも参照された資料にも根拠として書かれていない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "design/、software/、neuralware/ は、WAISO-Auth のプロファイルごとに、そのプロファイルが使う規格と資料をまとめた。",
+    "rule": "D-6",
+    "severity": "Minor",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。主題で分けたディレクトリーと並んで、プロファイルで分けたディレクトリーがある。そのため、同じ規格が process/ と software/process/ の二つに入っている。",
+    "censor": "F",
+    "fid": "2-16"
+   },
+   "reason": "D-6 は、ディレクトリーを中身の主題で分けることを求める。software/ の主題は「ソフトウェアの開発を定める規格」で、その下の 7 個のディレクトリーも、工程、設計の記述、試験、品質、レビュー、ドキュメント、語彙という主題で分けている。process/ の主題は「開発の工程と成果物の標準」で、宇宙、防衛、行政の標準を置く。二つの主題は重なるが、process/ に置いたのは ECSS-E-ST-40C の全文の PDF とテキストで、software/process/ に置いたのは決定 48 の範囲を和訳のために Markdown に写したファイルである。同じファイルを二重に置いてはいない。standards/README.md は、1 回目の指摘を受けて、この二つの分け方と、二つのディレクトリーの中身の違いを明記した。既にある PDF を移すと、process/README.md と調査のドキュメントのリンクが変わり、この作業の範囲を超える。",
+   "decision": "却下",
+   "judge_reason": "standards/README.md 自身が、主題で分けたディレクトリーとプロファイルで分けたディレクトリーを並べた「二つの分け方」を明記し、反論も process/ と software/process/ の主題が重なると認めているので、ファイルの形式が違うことや、移す作業が範囲を超えることは、D-6 が求める主題による分類を満たす根拠にならない。"
+  }
+ ]
+}

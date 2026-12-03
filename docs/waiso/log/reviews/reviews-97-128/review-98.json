@@ -1,0 +1,448 @@
+{
+ "review": 98,
+ "owner": "用語集-2",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/glossary/simulation.md",
+  "docs/md-ref/WAISO-JP/glossary/simulation-nasa.md",
+  "docs/md-ref/WAISO-JP/glossary/product-data.md",
+  "docs/md-ref/WAISO-JP/glossary/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "FDA の 2 本をドケット番号で書いた",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "FDA-2021-D-0980 は、キャリブレーションを妥当性確認とみなさない。",
+     "rule": "Ⅲ-1-エ",
+     "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "M&SCO の M&S は、Modeling and Simulation の略である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "米国の OMB Circular A-119 が扱う、合意で作る規格を指す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "製品データ（STEP、PMI、検証用のプロパティー）の用語は",
+     "rule": "Ⅰ-6-ク",
+     "basis": "特に専門的な知識を持たない人に向けて書く文書においては、略語だけを用いることのないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "妥当性確認の metric は「指標」と訳す（この表の ASME の節）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "simulation.md の validation（妥当性確認）とは別の概念なので、「検証用」と訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "公差指示枠の区画に使った語に合わせた。",
+     "rule": "基-1-(1)-エ",
+     "basis": "一つの文書の中で、同じ用語に幾つもの表記が混在することのないようにする",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "妥当性確認の metric は「指標」と訳す（この表の ASME の節）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーには、WAISO-JP の用語集の表を、主題ごとに分けて置く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "日本計算工学会の学会標準の紹介のページの写しである",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "HQC001 の本文の第 Ⅱ 部の目次は",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "オブジェクトの理想の形の 3 次元の記述で",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| solution verification | 解の検証 | 優先 | FDA-2021-D-0980 IV、ASME V&V 20 目次 2-4 |",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "妥当性確認の metric は「指標」と訳す（この表の ASME の節）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "代わりに、別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [gps-size.md](gps-size.md) | サイズとサイズ公差を定める GPS の規格の用語（ISO 14405-1、286-1） |",
+     "rule": "基-2-(1)-エ",
+     "basis": "代わりに、別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "訳語は、WAISO の[決定](../../../waiso/decisions.md) 10 で選んだ。STEP の JIS（JIS B 3700 の各部）は、この作業ではプレビューを読んでいない。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GPS の基本原則、幾何公差、データム、普通仕様を定める規格の用語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "現実のシステムの一部を、M&S で表すために簡単にし",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PMI 4.1 は、GD&T の形体と誘導要素を全てこのエンティティーで表し",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO 10303-59 の販売ページの概要、ISO 10303-242 の販売ページの概要",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAD モデルの問い合わせなしに得られる寸法",
+     "rule": "Ⅰ-2",
+     "basis": "その具体的な運用については、「公用文における漢字使用等について」（平成22年内閣訓令第１号）の「２ 送り仮名の付け方について」及び「３ その他」に基づくものとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "解析の品質マネジメントの資料の用語である",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ESQMS:01 と HQC001 は、どちらも ISO 9001:2015 の構成に従う。以下の 6 行も同じである。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA は M&S の過程の全体を、FDA はシミュレーションの結果の後処理と解釈を指す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "V&V の領域の外でも、この限界の中なら外挿に使える。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA は、真の値との違いの推定量、知識の不完全さ、測定量の値のばらつきを表すパラメーターの三つの意味を挙げる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PMI の主な種類で、CAD が計算するか、ユーザーが入力する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 解析の検証と妥当性確認の用語",
+     "rule": "Ⅲ-2-ア",
+     "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "NASA-STD-7009B は全文が無料で、定義を読んだので、水準はどれも「無料」である。ただし、criticality の行は定義がないので「知識」にした。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2016 年は実験の方法、2023 年は試験のデータと定義する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Unicode 1.0 は、ISO の tolerance frame と同じキーワードの FCF で表す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "configuration management、criteria、environment、entity、training（lifecycle.md）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "annotation、annotated model、saved view、supplemental geometry、coordinate system（drawing.md）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "NASA は、三つの意味を挙げる。(a) は、真の値との違いの推定量である。(b) は、知識の不完全さやばらつきを広く指す。(c) は、測定量の値のばらつきを表す、負でないパラメーターである。",
+     "rule": "Ⅰ-4-エ",
+     "basis": "全角･半角は、文書内で使い分けを統一する。（文書のほかの括弧は全角の（）で、ここだけ半角の () を使う）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "# 解析の検証と妥当性確認の用語（FDA のガイダンス、ASME、NAFEMS）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（FDA を文書の中で一度も元の用語で示していない。同じ文書群の OMB には元の用語を示している）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "# 製品データの交換と PMI の用語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（このファイルでは、見出しと資料の一覧で PMI を使ってから、後の表の行で初めて Product and Manufacturing Information を示す）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ESQMS:01 と HQC001 は、どちらも ISO 9001:2015 の構成に従う。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "系に固有のばらつきで、系を変えなければ減らせない不確かさを指す。",
+     "rule": "Ⅲ-3-コ",
+     "basis": "二重否定やそれに類する表現を用いると、否定しているのか肯定しているのか分かりにくくなることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "面ごとに面の上の点を交換のファイルに入れ、受け手が面のずれを確かめる方法を指す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "計算モデルの予測の能力への信頼を指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "drawing.md の section の行の注記で、ISO 1101 の symbol section などに当てた語「区画」に合わせた。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "NASA-STD-7009B（モデルとシミュレーションの標準）の 3.1（略語）と 3.2（定義）。この資料の用語は、行が多いので、[simulation-nasa.md](simulation-nasa.md) に分けた。",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "WASo-JP の調査（docs/waiso-auth/survey/cad-model-checking.md）",
+     "rule": "基-2-(1)-エ",
+     "basis": "代わりに、別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（docs/sources/standards/mechanical/simulation/ の jsces-*.md）",
+     "rule": "基-2-(1)-エ",
+     "basis": "代わりに、別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| quality assessment specification | 品質の評価の仕様 |",
+     "rule": "Ⅲ-4-エ",
+     "basis": "書き方の決まっていない文書では、読み手が情報を円滑に受け取れるように提示していく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "| [gps-size.md](gps-size.md) | サイズとサイズ公差を定める GPS の規格の用語（ISO 14405-1、286-1） |",
+    "rule": "基-2-(1)-エ",
+    "basis": "代わりに、別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "1-16"
+   },
+   "reason": "指摘の行は、gps-size.md へのリンクを既に持つ。表は各ファイルへ案内する索引で、行の中身の詳しい説明はリンク先にある。また、この行は別のライターが gps-size.md の作業で書いた行で、このレビューで足したのは simulation.md、simulation-nasa.md、product-data.md の 3 行だけである。",
+   "decision": "認める",
+   "judge_reason": "基-2-(1)-エの解説は資料を別のページやリンク先へ案内することを求めるが、指摘の行は README.md の索引の表で既に gps-size.md へのリンクを持ち、その先に ISO 14405-1、286-1 の用語が置かれているので、指摘の行はこのルールに違反していない。"
+  }
+ ]
+}

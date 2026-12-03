@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (42) リアルタイム遠隔生体識別システム"
+---
+
+<!-- id: article-3-42 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 44 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 20–20 -->
+
+- (42) 「リアルタイム遠隔生体識別システム」とは、生体データの取得、比較及び識別の全てが大きな遅延なしに行われる遠隔生体識別システムをいう。大きな遅延なしの識別には、即時の識別だけでなく、回避を防ぐための限られた短い遅延がある識別も含む。

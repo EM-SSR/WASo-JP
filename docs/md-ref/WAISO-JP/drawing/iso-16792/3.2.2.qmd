@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 16792 3.2.2 分類コード 1"
+---
+
+<!-- id: 3.2.2 | standard: ISO 16792 | kind: terms | words: 32 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-2.md 行 62–68 -->
+
+### 3.2.2
+
+**分類コード 1**
+
+データセットを任意で伴う図面。
+
+注記 1：分類コード 1 は、データ要素が図面の上にあり、図面が原本であることを示す。

@@ -1,0 +1,112 @@
+[
+ {
+  "en": "basic principles",
+  "ja": "基本原則",
+  "unit": "toc"
+ },
+ {
+  "en": "basic rule",
+  "ja": "基本規則",
+  "unit": "toc"
+ },
+ {
+  "en": "datum system",
+  "ja": "データム系",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の system の行の訳語「システム」で訳さない。原文の datum system(s) に当たった。datum system は、gps.md の datum system の行の「データム系」で訳した"
+ },
+ {
+  "en": "Information about this document and its use",
+  "ja": "この規格とその使い方に関する情報",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の見出し Information about this document and its use の this document に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "general geometrical specification",
+  "ja": "普通幾何仕様",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の general の行の訳語「一般」で訳さない。原文の general geometrical specification に当たった。gps.md の general geometrical specification の行の「普通幾何仕様」で訳した"
+ },
+ {
+  "en": "general size specification",
+  "ja": "普通サイズ仕様",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の general の行の訳語「一般」で訳さない。原文の general size specification に当たった。gps.md の general size specification の行の「普通サイズ仕様」で訳した"
+ },
+ {
+  "en": "tools",
+  "ja": "手段",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "general specifications",
+  "ja": "普通仕様",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の general の行の訳語「一般」で訳さない。原文の general specifications は、ISO 22081 の普通幾何仕様と普通サイズ仕様をまとめて指す。そのため、gps.md の general geometrical specification と general size specification の行の「普通」に合わせて「普通仕様」と訳した"
+ },
+ {
+  "en": "integral lines",
+  "ja": "外殻の線",
+  "unit": "1"
+ },
+ {
+  "en": "this document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の document の行の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document（規格）の行の「この規格」で訳した"
+ },
+ {
+  "en": "For the purposes of this document",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」と「ドキュメント」で訳さない。原文の決まった文 For the purpose(s) of this document に当たった。この文は、JIS の形の「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "terminological databases",
+  "ja": "用語のデータベース",
+  "unit": "3"
+ },
+ {
+  "en": "general geometrical specification",
+  "ja": "普通幾何仕様",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "用語集の general の行の訳語「一般」で訳さない。原文の general geometrical specification に当たった。gps.md の general geometrical specification の行の「普通幾何仕様」で訳した"
+ },
+ {
+  "en": "general size specification",
+  "ja": "普通サイズ仕様",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "用語集の general の行の訳語「一般」で訳さない。原文の general size specification に当たった。gps.md の general size specification の行の「普通サイズ仕様」で訳した"
+ },
+ {
+  "en": "surface model",
+  "ja": "表面モデル",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "用語集の surface model の行の訳語「サーフェスモデル」で訳さない。ここの surface model は、加工物の表面を表す GPS のモデルを指すので、「表面モデル」と訳した。product-data.md の surface model は、CAx-IF GVP 4.6 の、CAD の形状を面で表すモデルを指す"
+ },
+ {
+  "en": "real surface",
+  "ja": "実表面",
+  "unit": "3.3"
+ },
+ {
+  "en": "skin of the workpiece",
+  "ja": "加工物の外皮",
+  "unit": "3.3"
+ },
+ {
+  "en": "partition",
+  "ja": "分割",
+  "unit": "3.3"
+ }
+]

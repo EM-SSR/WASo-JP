@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 129-1 3.2.3 展開長さ"
+---
+
+<!-- id: 3.2.3 | standard: ISO 129-1 | kind: terms | words: 13 | source: docs/sources/standards/mechanical/drawing/iso-2018-129-1-dimensions-tolerances-preview.md 行 216–220 -->
+
+### 3.2.3
+
+**展開長さ**
+
+成形（例えば、曲げ）をする前の、材料の初めの長さ。

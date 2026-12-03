@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 129-1 3.2.4 長さ寸法"
+---
+
+<!-- id: 3.2.4 | standard: ISO 129-1 | kind: terms | words: 38 | source: docs/sources/standards/mechanical/drawing/iso-2018-129-1-dimensions-tolerances-preview.md 行 222–228 -->
+
+### 3.2.4
+
+**長さ寸法**
+
+サイズ形体の長さに関わるサイズ、又は二つの形体の間の長さに関わる距離。
+
+注記 1：機械工学の図面での長さ寸法の分類は、長さに関わるサイズと長さに関わる距離である。ISO 14405-2 を参照。

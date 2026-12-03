@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.13 安全視認距離"
+---
+
+<!-- id: 3.13 | standard: ISO 3864-2 | kind: terms | words: 33 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 181–185 -->
+
+**3.13**
+
+**安全視認距離**
+
+人が製品安全ラベルを正確に読むことが可能で、かつ、製品安全ラベルのメッセージに従う機会を持てる、製品安全ラベルからの距離。

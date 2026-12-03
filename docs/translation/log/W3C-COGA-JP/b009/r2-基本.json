@@ -1,0 +1,26 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "design-guide/objective-3/use-literal-language",
+      "quote": "しかし、冗談や直喩はユーザーを混乱させる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+      "quote": "文字、数字、語を頭の中で組み替えられないことがある",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words",
+      "quote": "ユーザーが、語を読み解いて、正しい意味のとおりに発音できる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

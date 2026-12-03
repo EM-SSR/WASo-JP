@@ -1,0 +1,221 @@
+---
+pagetitle: "CAx-IF PMI 4.1 10.4 PMI の検証用のプロパティーが持つ属性の要約"
+---
+
+<!-- id: 10.4 | standard: CAx-IF PMI 4.1 | kind: body | words: 757 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 3929–4178 -->
+
+### 10.4 PMI の検証用のプロパティーが持つ属性の要約
+
+次の表は、上で定めた全ての PMI の検証用のプロパティーの属性の値をまとめる。
+
+注記：integer_representation_item の値は、常に REAL の数として、つまり末尾に小数点を付けて書かなければならないとされている。
+
+- 一般に、INTEGER 型の値は、Part 21 のファイルでは整数として、つまり小数点なしで表す。しかし、integer_representation_item の場合は特別である。integer_representation_item は int_literal の下位の型で、int_literal は literal_number の下位の型である。literal_number は、the_value の属性を NUMBER 型として定める。int_literal は、それを INTEGER に限るように宣言し直す。Part 21 は、宣言し直した属性の場合には、実装に元の（より一般的な）型を使わなければならないと定める。ここでは、その型は NUMBER である。そして、NUMBER は Part 21 で REAL に当たるので、小数点を付ける。
+
+- 既にあるデータとの互換性のために、インポートでは、小数点のない integer_representation_item の値にも対応しなければならない。
+
+**検証用のプロパティー／property_definition.name／property_definition.definition／representation_item.name と型**
+
+**意味を持つ PMI の要素の総数／'pmi validation property'／product_definition_shape**
+
+**'number of semantic pmi elements'／integer_rep_item**
+
+**位置の寸法の総数**
+
+**'pmi validation property'／product_definition_shape**
+
+**'number of dimensional locations'／integer_rep_item**
+
+**サイズの寸法の総数**
+
+**幾何公差の総数**
+
+**'pmi validation property'**
+
+**'pmi validation property'／product_definition_shape／product_definition_shape**
+
+**'number of dimensional sizes'／integer_rep_item**
+
+**'number of geometric tolerances'／integer_rep_item**
+
+**複合公差の総数**
+
+**データムの総数**
+
+**データムターゲットの総数**
+
+**リンクした PMI の表示の要素の数**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'／product_definition_shape／product_definition_shape／product_definition_shape／dimensional_location dimensional_size datum placed_datum_target_feature geometric_tolerance**
+
+**'number of composite tolerances'／integer_rep_item**
+
+**'number of datums'／integer_rep_item**
+
+**'number of datum targets'／integer_rep_item**
+
+**'number of PMI presentation elements'／integer_rep_item**
+
+**等価な Unicode 文字列**
+
+**'pmi validation property'／dimensional_location dimensional_size／datum placed_datum_target_feature／geometric_tolerance**
+
+**'equivalent unicode string'／descriptive_rep_item**
+
+**検証用のプロパティー／property_definition.name／property_definition.definition／representation_item.name と型**
+
+**影響を受ける形状**
+
+**'pmi validation property'／dimensional_location dimensional_size datum／placed_datum_target_feature／geometric_tolerance**
+
+**'affected area'／area measure／又は 'affected curve length'／positive_length_measure**
+
+**データムの参照のリスト**
+
+**'pmi validation property'／geometric_tolerance**
+
+**'datum reference'／descriptive_rep_item**
+
+**表 37：意味を持つ PMI の表現に使う検証用のプロパティーが持つ属性の要約**
+
+**検証用のプロパティー**
+
+**部品ごとのアノテーションの総数**
+
+**部品ごとのビューの総数**
+
+**保存ビューごとのアノテーションの数**
+
+**保存ビューごとの公差のアノテーションの数**
+
+**保存ビューごとの寸法のアノテーションの数**
+
+**保存ビューごとのデータムのアノテーションの数**
+
+**保存ビューごとのほかのアノテーションの数**
+
+**保存ビューで見えるモデルの形状の表面積**
+
+**保存ビューで見えるモデルの形状の曲線の長さ**
+
+**保存ビューのカメラの位置**
+
+**保存ビューのカメラの位置／property_definition.name**
+
+**'pmi validation property'／'pmi validation property'／'pmi validation property'／'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'**
+
+**'pmi validation property'／'pmi validation property'**
+
+**保存ビューのカメラの尺度**
+
+**'pmi validation property'／property_definition.definition／representation_item.name と型／product_definition_shape／product_definition_shape／draughting_model && characterized_repres.／draughting_model && characterized_repres.**
+
+**draughting_model && characterized_repres.**
+
+**draughting_model && characterized_repres.**
+
+**'number of annotations'／integer_rep_item**
+
+**'number of views'／integer_rep_item**
+
+**'number of annotations'／integer_rep_item**
+
+**'number of tolerance annotations'／integer_rep_item**
+
+**'number of dimension annotations'／integer_rep_item**
+
+**'number of datum annotations'／integer_rep_item／draughting_model && characterized_repres.／'number of other annotations'／integer_rep_item／draughting_model && characterized_repres.／'visible geometry surface area'／surface_area_measure／draughting_model && characterized_repres.／'visible geometry curve length'／length_measure／model_geometric_view → camera_model_d3／model_geometric_view → camera_model_d3／model_geometric_view → camera_model_d3**
+
+**'saved view world coordinates'／coordinates_list**
+
+**'saved view camera coordinates'／coordinates_list**
+
+**'saved view scale'／real_rep_item**
+
+**検証用のプロパティー**
+
+**ポリラインの曲線の長さ／property_definition.name**
+
+**'pmi validation property'**
+
+**ポリラインの重心**
+
+**'pmi validation property'**
+
+**テセレーションのセグメントの数**
+
+**'pmi validation property'**
+
+**テセレーションした曲線の長さ**
+
+**'pmi validation property'**
+
+**テセレーションした曲線の重心**
+
+**'pmi validation property'**
+
+**テセレーションした曲面の重心**
+
+**'pmi validation property'**
+
+**テセレーションのファセットの数**
+
+**'pmi validation property'**
+
+**テセレーションした曲面の表面積**
+
+**'pmi validation property'**
+
+**等価な Unicode 文字列**
+
+**'pmi validation property'**
+
+**等価な Unicode 文字列 – 光学文字認識（OCR）のフォント**
+
+**'pmi validation property'**
+
+**影響を受ける形状**
+
+**'pmi validation property'**
+
+**リンクしたアノテーションの数**
+
+**'pmi validation property'／property_definition.definition／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／characterized_item_within_rep → draughting_callout／representation_item.name と型**
+
+**'polyline curve length'／positive_length_measure**
+
+**'polyline centre point'／cartesian_point**
+
+**'number of segments'／integer_rep_item**
+
+**'tessellated curve length'／positive_length_measure**
+
+**'tessellated curve centre point'／cartesian_point**
+
+**'tessellated surface centre point'／cartesian_point／'number of facets'／integer_rep_item**
+
+**'tessellated surface area'／area_measure**
+
+**'equivalent unicode string'／descriptive_rep_item**
+
+**'font name'／descriptive_rep_item**
+
+**'affected area'／area measure／又は 'affected curve length'／positive_length_measure／'number of linked annotations'／integer_rep_item**
+
+**表 38：図形による PMI の表示に使う検証用のプロパティーが持つ属性の要約**

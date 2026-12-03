@@ -1,0 +1,399 @@
+[
+  {
+    "en": "Scope",
+    "ja": "適用範囲",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Purpose",
+    "ja": "目的",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Presentation",
+    "ja": "表記",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Interpretation",
+    "ja": "解釈",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Definition of Terms",
+    "ja": "用語の定義",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Heat Sink Plane",
+    "ja": "ヒートシンクプレーン",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Thermal Conductivity",
+    "ja": "熱伝導率",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Thermal Resistance",
+    "ja": "熱抵抗",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Applicable Documents",
+    "ja": "適用するドキュメント",
+    "unit": "toc#01"
+  },
+  {
+    "en": "conductor sizing",
+    "ja": "導体サイズの決め方",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Design Guidelines",
+    "ja": "設計ガイドライン",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Still Air",
+    "ja": "静止空気",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Vacuum/Space",
+    "ja": "真空／宇宙",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Imperial (Inch) Units",
+    "ja": "ヤード・ポンド法（インチ）単位",
+    "unit": "toc#01"
+  },
+  {
+    "en": "SI (Metric) Units",
+    "ja": "SI（メートル法）単位",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Appendix",
+    "ja": "附属書",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Introduction",
+    "ja": "はじめに",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Derating",
+    "ja": "ディレーティング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Temperature Rise",
+    "ja": "温度上昇",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Parallel Conductors",
+    "ja": "並列導体",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Via",
+    "ja": "ビア",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Microvia",
+    "ja": "マイクロビア",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Plane",
+    "ja": "プレーン",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Supplemental Material",
+    "ja": "補足資料",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Flex Circuits",
+    "ja": "フレキシブル回路",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Board Material",
+    "ja": "基板材料",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Copper Plane",
+    "ja": "銅プレーン",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Additional Topics",
+    "ja": "そのほかの事項",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Heat Transfer",
+    "ja": "熱伝達",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Power Dissipation",
+    "ja": "電力損失",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Electrical Resistance",
+    "ja": "電気抵抗",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Odd Shaped Geometries",
+    "ja": "不規則な形状",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Swiss-Cheese Effect",
+    "ja": "スイスチーズ効果",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Voltage Drop Analysis",
+    "ja": "電圧降下の解析",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Voltage Source",
+    "ja": "電圧源",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Current Source (or Sink)",
+    "ja": "電流源（又は電流シンク）",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Electrical Conductivity",
+    "ja": "導電率",
+    "unit": "toc#01"
+  },
+  {
+    "en": "High-Speed",
+    "ja": "高速",
+    "unit": "toc#01"
+  },
+  {
+    "en": "References",
+    "ja": "参考文献",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Figure",
+    "ja": "図",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Internal Conductor",
+    "ja": "内層導体",
+    "unit": "toc#01"
+  },
+  {
+    "en": "External Conductor",
+    "ja": "外層導体",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Temperature Gradient",
+    "ja": "温度勾配",
+    "unit": "toc#01"
+  },
+  {
+    "en": "amperage adjusted",
+    "ja": "電流値を補正",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Cross-sectional Area",
+    "ja": "断面積",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Log",
+    "ja": "対数目盛",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Data Curves",
+    "ja": "データ曲線",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Table",
+    "ja": "表",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Copper Foil",
+    "ja": "銅はく",
+    "unit": "toc#02"
+  },
+  {
+    "en": "For Reference Only",
+    "ja": "参考",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Skin Depth",
+    "ja": "表皮深さ",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Parameter",
+    "ja": "パラメーター",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Reference Table",
+    "ja": "参照表",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Cont'd",
+    "ja": "続き",
+    "unit": "toc#02"
+  },
+  {
+    "en": "conductor size",
+    "ja": "導体サイズ",
+    "unit": "1"
+  },
+  {
+    "en": "guide",
+    "ja": "指針",
+    "unit": "1"
+  },
+  {
+    "en": "hard (SI units)",
+    "ja": "ハード値",
+    "unit": "1.2"
+  },
+  {
+    "en": "soft (imperial units)",
+    "ja": "ソフト値",
+    "unit": "1.2"
+  },
+  {
+    "en": "dimension",
+    "ja": "寸法",
+    "unit": "1.2"
+  },
+  {
+    "en": "tolerance",
+    "ja": "公差",
+    "unit": "1.2"
+  },
+  {
+    "en": "provision",
+    "ja": "規定",
+    "unit": "1.3"
+  },
+  {
+    "en": "mandatory",
+    "ja": "義務である",
+    "unit": "1.3"
+  },
+  {
+    "en": "deviation",
+    "ja": "逸脱",
+    "unit": "1.3"
+  },
+  {
+    "en": "declaration of purpose",
+    "ja": "目的の宣言",
+    "unit": "1.3"
+  },
+  {
+    "en": "component",
+    "ja": "部品",
+    "unit": "1.4.1"
+  },
+  {
+    "en": "insulating material",
+    "ja": "絶縁材料",
+    "unit": "1.4.2"
+  },
+  {
+    "en": "rigid",
+    "ja": "リジッド",
+    "unit": "1.4.2"
+  },
+  {
+    "en": "flexible",
+    "ja": "フレキシブル",
+    "unit": "1.4.2"
+  },
+  {
+    "en": "dielectric",
+    "ja": "誘電体",
+    "unit": "1.4.2"
+  },
+  {
+    "en": "ground plane",
+    "ja": "グランドプレーン",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "voltage plane",
+    "ja": "電源プレーン",
+    "unit": "1.4.3"
+  },
+  {
+    "en": "conductive material",
+    "ja": "導電材料",
+    "unit": "1.4.4"
+  },
+  {
+    "en": "land",
+    "ja": "ランド",
+    "unit": "1.4.4"
+  },
+  {
+    "en": "passive component",
+    "ja": "受動部品",
+    "unit": "1.4.4"
+  },
+  {
+    "en": "center-to-center spacing",
+    "ja": "中心と中心の間隔",
+    "unit": "1.4.5"
+  },
+  {
+    "en": "metallic coating",
+    "ja": "金属の被膜",
+    "unit": "1.4.6"
+  },
+  {
+    "en": "interface",
+    "ja": "界面",
+    "unit": "1.4.8"
+  },
+  {
+    "en": "foil",
+    "ja": "銅はく",
+    "unit": "1.4.9"
+  },
+  {
+    "en": "interface",
+    "ja": "界面",
+    "unit": "1.4.8",
+    "exception": true,
+    "reason": "固体と流体の境目を指すので、用語集の interface（物の境目）の行の訳語「界面」で訳した。用語集の interface の行の訳語「インターフェース」は使わない"
+  }
+]

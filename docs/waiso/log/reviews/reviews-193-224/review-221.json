@@ -1,0 +1,115 @@
+{
+ "review": 221,
+ "owner": "和訳-6",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/toc.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/foreword-changes.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/3.1.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/3.2.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/3.3.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/3.4.qmd"
+ ],
+ "state": "完了",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この規格は、インタラクティブシステムからの出力（印刷したドキュメント、一般的なコンピューターのファイル形式（例えば、pdf、テキスト形式、表形式）で書き出したドキュメントなど）にも適用する。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 9241-112 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は ISO 9241-112 の目次なのに、見出しは「エディターの分け方」「経緯」「結論」で、標題と呼応しない。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 9241-112 目次\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「目次」だが、最上位の見出しは「翻訳の手順」で、標題と呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "pagetitle: \"ISO 9241-112 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は ISO 9241-112 の目次なのに、見出しは「エディターの分け方」「経緯」「結論」で、標題と呼応しない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "1-2"
+   },
+   "reason": "訳文 docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/toc.qmd には、「エディターの分け方」「経緯」「結論」という見出しはない。本文は ISO 9241-112 の目次の箇条（まえがきから参考文献まで）だけで、標題「ISO 9241-112 目次」と呼応している。指摘の箇所は訳文に存在しない。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には「エディターの分け方」「経緯」「結論」という見出しはなく、本文は ISO 9241-112 の目次の箇条だけで標題「ISO 9241-112 目次」と呼応しているので、Ⅲ-2-オ の指摘は訳文に照らして正しくない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO 9241-112 目次\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。標題は「目次」だが、最上位の見出しは「翻訳の手順」で、標題と呼応しない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-1"
+   },
+   "reason": "訳文 docs/md-ref/WAISO-JP/ergonomics/iso-9241-112/toc.qmd には、「翻訳の手順」という見出しはなく、見出しの行（#）自体がない。本文は ISO 9241-112 の目次の箇条（まえがきから参考文献まで）だけで、標題「ISO 9241-112 目次」と呼応している。1 回目の同じ指摘（1-2）への反論も認められた。",
+   "decision": "認める",
+   "judge_reason": "toc.qmd には「翻訳の手順」という見出しも見出しの行もなく、本文は ISO 9241-112 の目次の箇条だけで標題「ISO 9241-112 目次」と呼応しているため、Ⅲ-2-オ の違反とする指摘は事実に合わない。"
+  }
+ ]
+}

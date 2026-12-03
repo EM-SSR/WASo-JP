@@ -1,0 +1,7 @@
+---
+pagetitle: "IPC J-STD-001 1.0 一般"
+---
+
+<!-- id: 1 | standard: IPC J-STD-001 | kind: scope | words: 2 | source: docs/sources/standards/electronics/pcb/ipc-2024-j-std-001j-toc.txt 行 970–970 -->
+
+### 1.0 一般

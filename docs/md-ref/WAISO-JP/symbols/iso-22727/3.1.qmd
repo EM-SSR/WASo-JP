@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.1 図記号"
+---
+
+<!-- id: 3.1 | standard: ISO 22727 | kind: terms | words: 17 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 75–79 -->
+
+**3.1**
+
+**図記号**
+
+特定の意味を持ち、言語と関係なく情報を伝えるために使う、視覚で知覚できる図形。

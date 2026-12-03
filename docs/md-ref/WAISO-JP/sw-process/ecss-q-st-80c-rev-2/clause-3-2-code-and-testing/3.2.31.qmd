@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.31 テスト手順"
+---
+
+<!-- id: 3.2.31 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 19 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 23–27 -->
+
+**3.2.31**
+
+**テスト手順**
+
+あるテストについての、準備、操作、結果の評価のための詳しい指示。

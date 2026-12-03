@@ -1,0 +1,1065 @@
+{
+ "review": 344,
+ "owner": "ライター-14",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/decisions/bootstrap-docs-management-math.md",
+  "docs/waiso-auth/decisions.md",
+  "docs/waiso-auth/generalization.md",
+  "docs/waiso-auth/profiles/generalization-docs-management-math.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "試験の結果を XML で書く形式と、網羅率をテキストで書く lcov の tracefile の形式",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の略語の表。形式についての「書く」で、コードを書く用法ではない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "和訳は、既定では作らない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "作る（基-2-(2)-エ、「作成する」と書く）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 64。",
+     "censor": "W'"
+    },
+    {
+     "quote": "NID 7120.148 の要求を使う",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 66。",
+     "censor": "W'"
+    },
+    {
+     "quote": "静的解析（lint）と型の検査（type）の指摘の数：0",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 67 と 71。型の検査はプログラムの自動の判定で、規格の inspection の用語ではない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Z の型検査器 fuzz",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 68。プログラムの自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS の用語テーラリング（tailoring）を使った",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 69。",
+     "censor": "W'"
+    },
+    {
+     "quote": "要求ごとにプロジェクトで適用するかどうかを表に書く手続である",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 69。",
+     "censor": "W'"
+    },
+    {
+     "quote": "成果物 $\\delta$ をレビュー $k$ に出す要求",
+     "rule": "基-2-(2)-エ",
+     "basis": "出す（基-2-(2)-エ、「出力する」「提出する」と書く。「呼び出す」は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 69。",
+     "censor": "W'"
+    },
+    {
+     "quote": "メインエージェントが、理由を書いて 11 行を登録する",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 70。",
+     "censor": "W'"
+    },
+    {
+     "quote": "この部分集合を $\\Xi_{\\mathrm{src}}$ と書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 72。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 61、62 を入れる前の管理 GUI の版",
+     "rule": "基-2-(2)-エ",
+     "basis": "入れる（基-2-(2)-エ、「格納する」「追加する」と書く。「受け入れる」は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 74。",
+     "censor": "W'"
+    },
+    {
+     "quote": "この管理 GUI は可視化の 5 個の表示を持つので",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 74。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ダッシュの記号を使わない",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の決定 78。",
+     "censor": "W'"
+    },
+    {
+     "quote": "範囲の節に決定の番号の付け方を書き",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "bootstrap-docs-management-math.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ほかのドキュメントが「決定 N」と書くとき",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の範囲の節。",
+     "censor": "W'"
+    },
+    {
+     "quote": "OCCT が持つ、形状と属性のデータの構造",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "decisions.md の略語の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAD の成果物の作り方",
+     "rule": "基-2-(2)-エ",
+     "basis": "作る（基-2-(2)-エ、「作成する」と書く）",
+     "severity": "Minor",
+     "reason": "decisions.md の決定の番号とファイルの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 1〜26 を書いた",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 27〜32 を書いた",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 33〜47 を書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 30：規則を持つものの主語を書いた",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。「持つ」と「書く」の両方が、用法で判定する語に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 48 を書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 49〜63 を、decisions/ の 2 個のファイルに書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "3 個のプロファイルの名前を書いた",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "「参照するドキュメント」の節に書いた",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 64〜66 を、decisions/bootstrap-docs-management-math.md に書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "decisions.md の変更の履歴。",
+     "censor": "W'"
+    },
+    {
+     "quote": "審査のプロファイル $\\Pi_d$ を作る。",
+     "rule": "基-2-(2)-エ",
+     "basis": "作る（基-2-(2)-エ、「作成する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の一般化した問題。",
+     "censor": "W'"
+    },
+    {
+     "quote": "同じ式に入れる二つの入力である",
+     "rule": "基-2-(2)-エ",
+     "basis": "入れる（基-2-(2)-エ、「格納する」「追加する」と書く。「受け入れる」は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の冒頭。",
+     "censor": "W'"
+    },
+    {
+     "quote": "同じ文字が別の意味を持つので",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の記号と略語。",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査の述語",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の記号の表。$\\psi_q$ はプログラムの自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "規格 $s$ の内容を LLM に使う許諾の状態",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の記号の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "新しく追加した",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "severity": "Minor",
+     "reason": "generalization.md の記号の表。「追加」が新しいことを含むので、意味が重複する。",
+     "censor": "W'"
+    },
+    {
+     "quote": "属性を持つ建物の 3D モデル",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の略語の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "電気的な規則の検査、設計規則の検査",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の略語の表。ERC と DRC はツールの自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$K_d$ は検査の実装で",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の一般化した問題。プログラムかツールの呼出しによる判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "プログラムが測定した値を持つ",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の一般化した問題。",
+     "censor": "W'"
+    },
+    {
+     "quote": "その規則 $Q_0$ と検査 $K_0$ を全ての分野で共有する",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の分野によらない部分。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Auth が持つもの",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の表の見出し。「$\\Pi_d$ が持つもの」も同じである。",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査の呼出しの形",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の表の規則、検査の行。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Auth はこの六つを成果物の型として持ち",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の分野によらない部分。",
+     "censor": "W'"
+    },
+    {
+     "quote": "校正者は修正案を出さず",
+     "rule": "基-2-(2)-エ",
+     "basis": "出す（基-2-(2)-エ、「出力する」「提出する」と書く。「呼び出す」は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の評価、レビュー、決定の担当。",
+     "censor": "W'"
+    },
+    {
+     "quote": "が合格を出す、か、人間が",
+     "rule": "基-2-(2)-エ",
+     "basis": "出す（基-2-(2)-エ、「出力する」「提出する」と書く。「呼び出す」は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の誤った指摘を落とす仕組みの式の文。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 12 は多数決を使わず",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の誤った指摘を落とす仕組み。",
+     "censor": "W'"
+    },
+    {
+     "quote": "今の WAISO と同じに使う",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md のコンテクストの組立て。",
+     "censor": "W'"
+    },
+    {
+     "quote": "LLM を使わないので",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md のコンテクストの組立て。",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査ツールの値は、毎回 3,019 W であった。",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md のコンテクストの組立て。プログラムの自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "本文から読んだ規則で判定した違反である",
+     "rule": "基-2-(2)-エ",
+     "basis": "読む（基-2-(2)-エ、「参照する」「読み込む」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の変数、目的、制約。",
+     "censor": "W'"
+    },
+    {
+     "quote": "上限 $\\varepsilon_{\\mathrm{rebut}}$ に収める",
+     "rule": "基-2-(2)-エ",
+     "basis": "上限（基-2-(2)-エ、仕様の値は「最大値」「許容値」と書く。数学の上限（supremum）は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md の変数、目的、制約。制約の許容値で、supremum ではない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての $q$ と $t$ が $(s, c, \\ell)$ を持つ",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の制約の箇条書。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO の内容と訳文を使う",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md の要件ごとの帰結。",
+     "censor": "W'"
+    },
+    {
+     "quote": "LLM の適合検査 ARCHER は 5 値である",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md のトレードオフの表。LLM による自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査のコードの質",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md のトレードオフの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "公開の資料から式を作り",
+     "rule": "基-2-(2)-エ",
+     "basis": "作る（基-2-(2)-エ、「作成する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md のトレードオフの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "人間が承認してから $Q_P$ に入れる",
+     "rule": "基-2-(2)-エ",
+     "basis": "入れる（基-2-(2)-エ、「格納する」「追加する」と書く。「受け入れる」は使える）",
+     "severity": "Minor",
+     "reason": "generalization.md のトレードオフの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "意味を持つ PMI は、数と文字列で照合できる",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization.md のトレードオフの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "同じ組 $\\Pi_d$ で書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の範囲。",
+     "censor": "W'"
+    },
+    {
+     "quote": "このドキュメントは、次の事項を書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の範囲。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ユーザーの決定。「決定 N」と書く",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の参照するドキュメントの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Docs の規格、検査、Language Confusion",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の参照するドキュメントの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Math の規格、検査、正しさと美しさ",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の参照するドキュメントの表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "このドキュメントでは $W_{\\mathrm{LC}}$ と書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の記号の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "計画の辺の集合を $E_{\\mathcal{P}}$ と書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の記号と略語。",
+     "censor": "W'"
+    },
+    {
+     "quote": "プロファイルの部分の集合 $\\mathcal{P}_\\Pi$ だけで書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の記号と略語。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 60 で使わなくなった",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の一般化した問題。",
+     "censor": "W'"
+    },
+    {
+     "quote": "表の検査の式は、次の節にある。",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の一般化した問題。",
+     "censor": "W'"
+    },
+    {
+     "quote": "この重なりを、関数 $g$ で書く（仮説）。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の型の分離。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$Q^{\\mathrm{all}}_{\\text{Docs}}$ の検査は、auth の $K_0$ に置く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の形 A。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$K_0$ の表題欄の検査",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の形 B の箇条書。続く 2 項目（ドキュメントの種類の検査、要求の文の検査）も同じである。",
+     "censor": "W'"
+    },
+    {
+     "quote": "分野の型と $g$ の型の両方を書く。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の形 C。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ドキュメントの type に 15289 の型を書くので",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の型の分離。",
+     "censor": "W'"
+    },
+    {
+     "quote": "C では、tree.md の $\\mathrm{anc}$ と $Q(\\delta)$ の式をそのまま使う。",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の型の分離。",
+     "censor": "W'"
+    },
+    {
+     "quote": "type に $g$ の型を書く条件が必要である",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の型の分離。",
+     "censor": "W'"
+    },
+    {
+     "quote": "表題欄、ドキュメントの種類、要求の文の検査が docs に移る",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の形の表。",
+     "censor": "W'"
+    },
+    {
+     "quote": "親をちょうど一つ持つ（仮説）",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md のプロファイルの間の依存。",
+     "censor": "W'"
+    },
+    {
+     "quote": "親の祖先の検査と規則も使える",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md のプロファイルの間の依存。「使える」も用法で判定する語「使う」に当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "SW は Lean の証明の検査 $\\nu_{\\text{proof}}$ を持つ",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の辺の表。「検査」も、プログラムの自動の判定でテストに当たる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Math は親を二つ持つ。",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md のプロファイルの間の依存。",
+     "censor": "W'"
+    },
+    {
+     "quote": "Math は SW を通して Docs を使う。",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md のプロファイルの間の依存。",
+     "censor": "W'"
+    },
+    {
+     "quote": "ソースコードの型を対象に持つ規則が適用される",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md のプロファイルの間の依存。",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\Phi_6$ を連続した部分列に持つ。",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の工程の列。",
+     "censor": "W'"
+    },
+    {
+     "quote": "列の長さによらず使える",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の工程の列。",
+     "censor": "W'"
+    },
+    {
+     "quote": "2 個の式で書ける",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の工程の列。",
+     "censor": "W'"
+    },
+    {
+     "quote": "全ての硬い検証器が合格を返す",
+     "rule": "基-2-(2)-エ",
+     "basis": "専門用語や外来語をむやみに用いないようにし、読み手に通じる言葉を選ぶ。",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の制約。「硬い検証器」は英語の hard を直訳した語で、説明がないので読み手に通じない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "GUM と ITU の資料は、許可を求めずに使う。",
+     "rule": "基-2-(2)-エ",
+     "basis": "使う（基-2-(2)-エ、「使用する」と書く）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の ISO 以外の発行元の資料の許諾。",
+     "censor": "W'"
+    },
+    {
+     "quote": "決定 53〜55、60 で決定した点を書いた。",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "generalization-docs-management-math.md の変更の履歴。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "範囲が W'、N、F の規則の列には、エディターが読み込む候補の行を集めるテストの名前も記載できる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "直前の文では列の見出しを「テスト」にしているのに、ここでは「規則の列」と書いている。どの列にテストの名前を書くのかが、二通りに読める。",
+     "censor": "N"
+    },
+    {
+     "quote": "この式は全ての分野に適用し、[profiles/generalization.md](profiles/generalization.md) の $L$ の条件 $a(L, H) \\ge a(H, H)$ に代わる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "reason": "「適用し」の主体は書き手で、「代わる」の主語は式である。一つの文の途中で、主語と述語の関係が変わっている。",
+     "censor": "N"
+    },
+    {
+     "quote": "次の表の $H$ の行の規則も、理由を記録しなければ、判定者は $L$ である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "reason": "「規則も」と「判定者は」の二つの主題が並び、どちらが述語「L である」の主語なのかが分かりにくい。",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の文 $\\mathrm{text}(q)$ をコンテクストに置く条件は、許諾の状態で決定される。",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "reason": "同じドキュメントのほかの文は「決定する」と書いているのに、この文だけが受身形である。",
+     "censor": "N"
+    },
+    {
+     "quote": "docs-standards の $E(\\delta)$ で、依存の辺 $E$ と区別するため、このドキュメントでは $W_{\\mathrm{LC}}$ と書く。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "reason": "元の記号、改めた理由、このドキュメントでの記号の三つを一文にまとめており、「E(δ) で、」で終わる中止の部分は主語と述語の関係がはっきりしない。",
+     "censor": "N"
+    },
+    {
+     "quote": "プログラムで判定しない規則の判定者は、原則としてエディター（$L$）で、エディターでは判定できない十分な理由 $\\mathrm{why}_H(q)$ を記録した規則では人間（$H$）である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "reason": "判定者が L の場合と H の場合の二つの論点を、中止法でつないだ一つの長い文で書いている。",
+     "censor": "N"
+    },
+    {
+     "quote": "変数 $\\pi(s)$ は、[generalization.md](generalization.md) の変数で、ISO 以外の発行元の資料の許諾である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "reason": "このファイルの参照の表では、generalization.md を Design、SW、NW の一般化としている。一方で、$\\pi(s)$ を追加したのは ../generalization.md の記号の表であり、参照先が合っていない可能性がある。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# Docs、MG、Math の計画、フェーズ 3、4 の設計、規則の表への決定（決定 64〜81）",
+     "rule": "F-3",
+     "basis": "F-3：1つのファイルには、1つの主題を書く。",
+     "reason": "ファイル bootstrap-docs-management-math.md は計画とその設計への決定のファイルであるが、計画と関係しない規則の表と語彙の決定 75〜81 も入っており、標題が三つの主題を並べている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "src/WASo-JP-harness/ の下のファイルを書く呼出し",
+     "rule": "基-2-(2)-エ",
+     "basis": "書く（基-2-(2)-エ、「記載する」「記述する」と書く。コードを書く用法は使える）",
+     "severity": "Minor",
+     "reason": "コードを書く用法ではなく、ファイルへの書き込みに「書く」を使っている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "試験の結果を XML で記述する形式",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "略語の表と本文で、XML の元の用語が示されていない。",
+     "censor": "W'"
+    },
+    {
+     "quote": "要求事項は、出典を持つ規則 $q$ に置き換える。",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "「持つ」を使っている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "q \\text{ の判定に必要なデータを } \\delta \\text{ が持つ}",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "式の中の文で「持つ」を使っている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "17065 は分類を持たない。",
+     "rule": "基-2-(2)-エ",
+     "basis": "持つ（基-2-(2)-エ、「保持する」「有する」と書く）",
+     "severity": "Minor",
+     "reason": "「持つ」を使っている。",
+     "censor": "W'"
+    },
+    {
+     "quote": "規則、検査",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。規格が規定する検査（inspection）の用語は使える）",
+     "severity": "Minor",
+     "reason": "表の行の名前の「検査」は、テストの呼出しの形と K_0 を指していて、プログラムの自動の判定である。",
+     "censor": "W'"
+    },
+    {
+     "quote": "3 個の分野は、この組に次の値を入れる。",
+     "rule": "基-2-(2)-エ",
+     "basis": "入れる（基-2-(2)-エ、「格納する」「追加する」と書く。「受け入れる」は使える）",
+     "severity": "Minor",
+     "reason": "「入れる」を使っている。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "表の列の名前と変更の履歴の禁止の語と、使用を避ける語を、規定の語にした",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「の」が 4 回続く。どの語が何に係るのかも読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の表の $H$ の行の規則の判定者も、理由を記録しなければ $L$ である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "「の」が 4 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルで使う略語は、次のとおりである。",
+     "rule": "基-2-(2)-エ",
+     "basis": "用法で判定する語「使う」は、「使用する」と書く。",
+     "reason": "略語を用いることを表す動詞に「使う」を用いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "この索引の表と変更の履歴で使う略語の元の用語は、次のとおりである。",
+     "rule": "基-2-(2)-エ",
+     "basis": "用法で判定する語「使う」は、「使用する」と書く。",
+     "reason": "略語を用いることを表す動詞に「使う」を用いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "SW の工程の表の 25 行のうち、除外の 11 行は、REVP、VERP、IRD、ICD、SVALP、SVS、TSTP、OPS、ACCP、MNTP、HDR である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "11 個の記号を一文の中に並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "フェーズ 4 のコードには、state、server、guard、society、trials、relay、gui の 7 個のコンポーネントがある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "reason": "7 個のコンポーネントを一文の中に並べている。",
+     "censor": "N"
+    },
+    {
+     "quote": "state-machine.md) の状態の表に、状態の値の改訂済み、強いルール、rejected を追加する",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「状態の値の」が係る範囲が「改訂済み」だけなのか、三つ全部なのかが分からない。また、三つの値を一文の中に並べている。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "決定 67 のしきい値の名前を静的解析と型の検査にし",
+     "rule": "基-2-(2)-エ",
+     "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。）",
+     "severity": "Minor",
+     "reason": "型のテストはプログラムの自動の判定で、禁止の語「検査」が変更の履歴に残っている。前の名前を記録した文だが、lint の検査に当たる。",
+     "text": "docs/waiso-auth/decisions/bootstrap-docs-management-math.md、変更の履歴の 2 行目（2026-11-28）",
+     "censor": "W'"
+    },
+    {
+     "quote": "ユーザーは選択肢を選択し、選択の理由は示さなかった",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "severity": "Minor",
+     "reason": "「選択肢を選択し」は同じ語「選択」を重ねていて、同じ文の中で「選択」がさらにもう一度使われている。同じ形は「ユーザーは選択肢を選択しなかった」にもある。",
+     "text": "docs/waiso-auth/decisions/bootstrap-docs-management-math.md、決定の節の最初の段落など",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathrm{why}_H(q)$ の理由の候補は、解の証明が必要なクラス 4 の規則と、モデルのリスクか証拠の十分さを判断する規則である（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。",
+     "reason": "主語は「理由の候補は」で、述語は「規則である」である。理由が規則であることになり、主語と述語が呼応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個の分野は、この組に次の値を与える。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "reason": "「次の値」が指すのは後の表である。しかし、この文と表の間には、別の文と「決定の後の扱い」の箇条書がある。そのため、指示語と指示される内容が離れている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "形 A の関数は guard.py に、形 B の関数は human_api.py に、cancelled の対象への提出の扱いは censor.py に置く",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "reason": "関数とファイルの対応という並立する情報が、一文に三つ並んでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| 2026-11-29 | 禁止の語と、使用を避ける語を、規定の語にした。決定 67、71 のしきい値の名前を、静的解析と型のテストにした。決定 70 では、選択肢の文が禁止の語を含むので、選択肢の内容を記載した |",
+     "rule": "WD-10",
+     "basis": "ISO 7200 5.1.4（無料）Revision index",
+     "reason": "「表記をそろえる値」の節を加えたことが、変更の履歴のどの行にもない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "Ⅰ-1",
+    "quote": "罫",
+    "line": 82,
+    "check": "joyo-kanji",
+    "message": "「罫」は常用漢字ではありません。固有名詞なら、keep に入れるかジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/waiso-auth/decisions/bootstrap-docs-management-math.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「罫」は、決定 78 の行の、ユーザーの言葉の引用「というかアンダーバーとか罫線とかもやめてほしいんですが。」の中にある。決定のファイルは、ユーザーの言葉をそのまま写す規則なので、引用の中の字は変えられない。引用の外では、「罫線」を「ダッシュの記号」に修正し、常用漢字の外の字を使っていない。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは決定の表の前の段落で「決定 75、77、78 には、ユーザーの言葉をそのまま写す」と定めており、「罫」は決定 78 のユーザーの言葉の引用の中にだけある字で、引用の外では「ダッシュの記号」と常用漢字で書いているので、引用を書き換えないという根拠が対象のファイルにある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "決定 67 のしきい値の名前を静的解析と型の検査にし",
+    "rule": "基-2-(2)-エ",
+    "basis": "検査（基-2-(2)-エ、プログラムの自動の判定は「テスト」と書く。）",
+    "severity": "Minor",
+    "reason": "型のテストはプログラムの自動の判定で、禁止の語「検査」が変更の履歴に残っている。前の名前を記録した文だが、lint の検査に当たる。",
+    "text": "docs/waiso-auth/decisions/bootstrap-docs-management-math.md、変更の履歴の 2 行目（2026-11-28）",
+    "censor": "W'",
+    "fid": "4-1"
+   },
+   "reason": "この文は、2026-11-28 の変更の履歴の行で、その日にしきい値に付けた名前「静的解析と型の検査」を記録している。変更の履歴は、その版で行った変更を記録する表なので、当時の名前を今の語に書き換えると、記録が事実と違う。今の名前「型のテスト」への変更は、2026-11-29 の行に「決定 67、71 のしきい値の名前を、静的解析と型のテストにした」と記載した。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルでは、この行は 2026-11-28 に付けた当時の名前を記録した変更の履歴であり、今の名前「型のテスト」への変更は 2026-11-29 の行に記載され、決定 67、71 の本文も「型のテスト（type）」になっているので、履歴の当時の語を書き換えないとする反論は対象のファイルに根拠がある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| 2026-11-29 | 禁止の語と、使用を避ける語を、規定の語にした。決定 67、71 のしきい値の名前を、静的解析と型のテストにした。決定 70 では、選択肢の文が禁止の語を含むので、選択肢の内容を記載した |",
+    "rule": "WD-10",
+    "basis": "ISO 7200 5.1.4（無料）Revision index",
+    "reason": "「表記をそろえる値」の節を加えたことが、変更の履歴のどの行にもない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-6"
+   },
+   "reason": "このファイルの改訂の記号は、変更の履歴の行の数である（decisions/README.md「ファイル」）。この版で変更の履歴の行は 3 行から 4 行になり、一覧 decisions/README.md の行の改訂も 3 から 4 に変えた。内容を変えた版に、前の版と違う改訂の記号を付けているので、同じ改訂の記号で内容が違う状態はない。指摘の行は、この版の変更を記録する 4 行目である。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルには「表記をそろえる値」の節がないので指摘の前提に根拠がなく、変更の履歴は 4 行になって最後の行がこの版の変更を記録しているので、改訂の記号が同じで内容が違う状態はない。"
+  }
+ ]
+}

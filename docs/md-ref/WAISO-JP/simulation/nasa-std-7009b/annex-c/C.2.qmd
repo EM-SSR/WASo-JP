@@ -1,0 +1,7 @@
+---
+pagetitle: "NASA-STD-7009B C.2 参考ドキュメント"
+---
+
+<!-- id: C.2 | standard: NASA-STD-7009B | kind: body | words: 3 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 951–951 -->
+
+### C.2 参考ドキュメント

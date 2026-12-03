@@ -1,0 +1,26 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "docs/society/prompts/topics/lexical-check.md#手掛かり",
+      "quote": "国立国語研究所の「外来語」言い換え提案と「病院の言葉」を分かりやすくする提案",
+      "rule": "Ⅰ-5-(1)-ウ",
+      "basis": "（）や「」の中に、更に（）や「」を用いる場合にも、そのまま重ねて用いる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "docs/society/prompts/topics/lexical-check.md#手掛かり",
+      "quote": "（2024 年、日本語を含む10言語）",
+      "rule": "Ⅰ-4-エ",
+      "basis": "その際、全角と半角が混在すると、印刷文字（フォント）の選択によっては、不ぞろいや不自然な空白などが生じ、読み取りにくくなる場合があることに留意する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "docs/society/prompts/topics/lexical-check.md#調べる問い",
+      "quote": "条件付きエントロピー",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    }
+  ]
+}

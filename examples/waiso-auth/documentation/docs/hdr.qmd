@@ -1,0 +1,96 @@
+---
+title: charcount の各ドキュメントのヘッダー
+type: 記録
+domain: Docs
+legal_owner: WASo-JP
+identification_number: CHARCOUNT-HDR
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Docs の例-1
+document_type: 記録
+document_status: Baseline
+maturity: Baseline
+recorded: 2026-11-30
+target: examples/waiso-auth/documentation/docs の qmd の YAML のヘッダー
+tool: なし（ライターが各ヘッダーの値を写した。）
+tool_version: なし
+result: 14 個のドキュメントの全てが、表「欄の意味」の 1〜13 行目の欄に値を有する。記録の型の 4 個のドキュメントは、14〜17 行目の 5 個の欄にも値を有する
+---
+
+# 範囲
+
+この記録は、`charcount` の各ドキュメントについて、YAML のヘッダーの欄と値を記録する。この記録は、詳細設計レビューに Baseline の成熟度で提出するヘッダーの記録の版 A である。
+
+# 参照するドキュメント
+
+| 識別番号 | 題名 | 使用した箇所 |
+|---|---|---|
+| `CHARCOUNT-DOCL`（`docl.qmd`） | charcount のドキュメントの一覧 | 各ドキュメントの識別番号と版 |
+| `ISO 7200` | 技術ドキュメントの表題欄の規格 | 識別と管理のデータフィールド |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| qmd | Quarto で描画する Markdown のファイルの形式（Quarto Markdown） |
+| YAML | qmd のヘッダーに使用するデータの形式（YAML Ain't Markup Language） |
+
+# 欄の意味
+
+| 欄 | 意味 |
+|---|---|
+| `title` | 題名 |
+| `type` | 成果物の型 |
+| `domain` | 成果物の分野 |
+| `legal_owner` | 法的な所有者 |
+| `identification_number` | 識別番号 |
+| `revision_index` | 改訂の記号 |
+| `date_of_issue` | 発行の日 |
+| `language_code` | 言語のコード |
+| `responsible_department` | 責任を負う部署 |
+| `creator` | 作成者 |
+| `document_type` | ドキュメントの種類 |
+| `document_status` | ドキュメントの状態。成熟度の 5 個の値のどれかである |
+| `maturity` | 提出するレビューで求める成熟度 |
+| `recorded` | 記録した日。記録の型のドキュメントの欄である |
+| `target` | 記録の対象。記録の型のドキュメントの欄である |
+| `tool`、`tool_version` | 記録に使用したツールと、その版。記録の型のドキュメントの欄である |
+| `result` | 記録の結果。記録の型のドキュメントの欄である |
+
+# 全てのドキュメントに共通の値
+
+| 欄 | 値 |
+|---|---|
+| `legal_owner` | WASo-JP |
+| `revision_index` | A |
+| `date_of_issue` | 2026-11-30 |
+| `language_code` | ja |
+| `responsible_department` | WAISO-Auth の例 |
+| `creator` | Docs の例-1 |
+
+# ドキュメントごとの値
+
+| 識別番号 | `type` | `document_status` |
+|---|---|---|
+| `CHARCOUNT-SYRS` | 要求仕様、仕様 | Updated |
+| `CHARCOUNT-SDP` | 計画 | Updated |
+| `CHARCOUNT-REVP` | 計画 | Updated |
+| `CHARCOUNT-VERP` | 計画 | Updated |
+| `CHARCOUNT-IMP` | 計画 | Updated |
+| `CHARCOUNT-STYP` | 方針 | Updated |
+| `CHARCOUNT-IMPR` | 手順 | Updated |
+| `CHARCOUNT-USRD` | 記述 | Preliminary |
+| `CHARCOUNT-VERR` | 報告 | Preliminary |
+| `CHARCOUNT-DEVR` | 報告 | Preliminary |
+| `CHARCOUNT-DOCL` | 記録 | Baseline |
+| `CHARCOUNT-HDR` | 記録 | Baseline |
+| `CHARCOUNT-REVM` | 記録 | Baseline |
+| `CHARCOUNT-CHK` | 記録 | Baseline |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Docs の例-1 |

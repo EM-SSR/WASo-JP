@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.10 派生要件"
+---
+
+<!-- id: 3.1.10 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 74 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 131–135 -->
+
+### 3.1.10
+
+**派生要件**
+
+要件を集めて特定のシステム構成と解決策に整理した結果から、導き出した要件又は推定した要件（3.1.19）。
+
+注記 1：一つ上のレベルの要件を「親」の要件と呼び、この親から導いた派生要件を「子」の要件と呼ぶ。
+
+注記 2：派生要件は、通常、利害関係者（3.1.28）の要件の抽出、要件分析、トレードスタディー又は妥当性確認（3.1.36）の間に識別する。

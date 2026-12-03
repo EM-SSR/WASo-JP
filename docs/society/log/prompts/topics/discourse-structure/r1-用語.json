@@ -1,0 +1,61 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/discourse-structure/担当する要件/近いルール",
+      "quote": "まとまりのない散文を検出する方法と、その精度も対象にする。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/文章のまとまり",
+      "quote": "局所的な一貫性（local coherence）：隣り合う文の間のつながり。",
+      "rule": "Ⅱ-4-ア",
+      "basis": "さらに、必要に応じて「含まれていることがあらかじめ分かっている物質については、「許容１日摂取量」という」のように、関連語との違いについても説明すると、読み手の理解は深まっていく。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/全体の構造",
+      "quote": "トピックベースのオーサリング：ドキュメントを、単独で読めるトピックの単位で書く方式。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/モジュール分割",
+      "quote": "多くの責務を一つに抱えたクラス（God Class）を検出する規則と、その精度",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/モジュール分割",
+      "quote": "ユーザーは、近いルールを万有引力に例えている。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "強調したい言葉であってもむやみに繰り返さない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/手掛かり/結束性と一貫性",
+      "quote": "京都大学ウェブ文書リードコーパス（KWDLC）の談話関係と、岸本ら 2020 の日本語の談話関係解析",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/手掛かり/LLM による判定",
+      "quote": "Fabbri ら 2021 の SummEval（要約の一貫性を含む人手評価）",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの/WASo-JP の調査",
+      "quote": "背景の文章で文の順を入れ替えたほうが、成績が良かった実験もある。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

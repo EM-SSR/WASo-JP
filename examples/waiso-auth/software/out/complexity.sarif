@@ -1,0 +1,367 @@
+{
+ "version": "2.1.0",
+ "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "radon"
+    }
+   },
+   "results": [
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut7_converts_between_metric_units の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut8_converts_imperial_units_exactly の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 16
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_vt1_package_exports_convert の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 28
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_vt2_round_trip_keeps_value の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 33
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_vt3_zero_stays_zero の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 38
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_vt4_package_rejects_invalid_input の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 42
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut9_rejects_invalid_input_before_converting の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_convert.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut1_accepts_non_negative_numbers の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_validate.py"
+        },
+        "region": {
+         "startLine": 9
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut5_accepts_known_units の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_validate.py"
+        },
+        "region": {
+         "startLine": 31
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut2_rejects_non_numbers の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_validate.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut3_rejects_non_finite_values の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_validate.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut6_rejects_unknown_units の循環的複雑度 2"
+     },
+     "properties": {
+      "complexity": 2
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_validate.py"
+        },
+        "region": {
+         "startLine": 36
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "test_ut4_rejects_negative_values の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "tests/test_validate.py"
+        },
+        "region": {
+         "startLine": 26
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "convert の循環的複雑度 1"
+     },
+     "properties": {
+      "complexity": 1
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "unitconv/convert.py"
+        },
+        "region": {
+         "startLine": 6
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "check_value の循環的複雑度 5"
+     },
+     "properties": {
+      "complexity": 5
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "unitconv/validate.py"
+        },
+        "region": {
+         "startLine": 7
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruleId": "cyclomatic",
+     "level": "note",
+     "message": {
+      "text": "check_unit の循環的複雑度 3"
+     },
+     "properties": {
+      "complexity": 3
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "unitconv/validate.py"
+        },
+        "region": {
+         "startLine": 18
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

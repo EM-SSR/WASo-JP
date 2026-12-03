@@ -1,0 +1,519 @@
+{
+ "review": 53,
+ "owner": "語彙-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso/glossary-v2.md",
+  "docs/waiso/glossary-v2/add-docs.md",
+  "docs/waiso/glossary-v2/add-pcb.md",
+  "docs/waiso/glossary-v2/align.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "訳文は、原文の誤りに関わらず、機関の名前で訳す。",
+     "rule": "Ⅰ-1",
+     "basis": "その具体的な運用については「公用文における漢字使用等について」（平成22年内閣訓令第１号）の「１ 漢字使用について」及び「３ その他」に基づくものとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| entity | エンティティ | 優先 |",
+     "rule": "Ⅰ-3",
+     "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "記録の語は用語と定義の項目ではなく、許容と非推奨の別がないためである。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではなく（基-2-(2)-ウ、否定で説明する文。何であるかを肯定の文で書く）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "プロセスとドキュメントの語は ISO、ISO/IEC/IEEE と IEC の規格に出た語、電子回路とプリント配線板の語は IPC の規格だけに出た語である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| そのうち、訳語が一つで、glossary.md にない語 | 148 |",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15288 と 29148 の訳文では、システムの能力や運用環境と並べて、システムとほかのものとの接点の意味で使う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### Delamination と Vertical Fill の字",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。「変える語」の節は glossary.md の行を変える 3 語を扱うとするが、その下に、足す語（delamination）と訳語をそろえる語（vertical fill）の訳語の選び方の節が置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 用語集の版 2 の案：規格の構成とプロセスの語",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は「プロセスの語」とするが、見出しと本文は「プロセスとドキュメントの語」で、標題と見出しが呼応していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| entity | エンティティ | 優先 |",
+     "rule": "Ⅰ-3",
+     "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。（この作業の値：外来語の語末の長音は付ける）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "リードレスチップキャリア",
+     "rule": "Ⅰ-3",
+     "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170:2025 の序文の「組織」",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。（ほかの行では JIS の語を『』で引いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "訳文は、原文の誤りに関わらず、機関の名前で訳す。",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異字同訓の漢字を使い分ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "記録の語は用語と定義の項目ではなく、許容と非推奨の別がないためである。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "否定で説明する文。何であるかを肯定の文で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "プロセスとドキュメントの語は ISO、ISO/IEC/IEEE と IEC の規格に出た語、電子回路とプリント配線板の語は IPC の規格だけに出た語である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロセスとドキュメントの語は ISO、ISO/IEC/IEEE と IEC の規格に出た語、電子回路とプリント配線板の語は IPC の規格だけに出た語である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS Z 8301、JIS X 0170、JIS X 0171、JIS X 0166、JIS C 0452-1、JIS C 0617-1 のプレビューの写しを使った。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのうち、訳語が一つで、glossary.md にない語",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "side termination(s) | 面の端子",
+     "rule": "基-2-(1)-ウ",
+     "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の語は、根拠の JIS を読み切れていないか、既訳を変える量が多い。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "和訳のライターが、用語集の外の語に当てた訳語を、規格ごとに書いた記録で、項目は 1,589 個ある。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IPC-2152 の 1.4 が引く IPC-T-50 の語で、1.4.3、1.4.4、1.4.7 の定義に PB の形で出る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15288 と 29148 の訳文では、システムの能力や運用環境と並べて、システムとほかのものとの接点の意味で使う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IPC-7351 の 1.2 の graphical user interface",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC/IEEE 29148 の 3.1.8 の「機器」を「装置」に直すか",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### Delamination と Vertical Fill の字",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになる。delamination は足す語、vertical fill は訳語をそろえる語であり、glossary.md の行を変える語ではないのに、「変える語」の節の下に置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "プロセスとドキュメントの語は ISO、ISO/IEC/IEEE と IEC の規格に出た語",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され（る）べきである。分類の説明と違い、add-docs.md のプロセスとドキュメントの語には parts list、title block、configuration management のように IPC の規格に出た語も入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IEC 60617 DB の英語の題名は Graphical symbols for diagrams である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "carrier は 2 本以上の規格に出た語ではないので、この案の表には入れていない。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "ではない（否定で説明する文。何であるかを肯定の文で書く）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JIS X 0170 の序文の「エンティティ」に長音を付けた",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。（JIS の訳語の引用は、ほかの箇所では『』で示している。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "assembly と component の 2 語は、規格によって概念が違うので、概念ごとに行を分け、訳文は直さない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "assembly と component は、規格によって概念が違うので、概念ごとに行を分けた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「はく」は常用漢字表にない字なので",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JIS C 5603 は、プリント板を「プリント配線板の略称」と定義する。",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この箇所では「組織」がないので、検査は外れとして出す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC/IEEE 15288 の 3.5 の行は、出典の注記で、原文の「entity」を引用符で引いた箇所である。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS C 0452-1:2004 の目次 4.1 と 5.1 は『一般事項』と書く。見出しの General は、既訳の 4 本に合わせて「一般」と訳す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "目次に出た語は「目次」の後に見出しの番号を、本文に出た語はユニットの番号を書いた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "平成 22 年の常用漢字表の通用字体の「塡」と「剝」",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "glossary.md の validation の行の注記にある訳語を、行にした。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-JP の用語集の版 2 の案",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この中には、IPC の規格にも出た語（configuration management、parts list、title block）がある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロセスとドキュメントの語は、ISO、ISO/IEC/IEEE、IEC のどれかの規格に出た語である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そこで、この字を使う訳語に戻すかを、2 語について決めた。",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 用語集の版 2 の案：規格の構成とプロセスの語",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。（標題は「プロセスの語」だが、見出しと本文は「プロセスとドキュメントの語」で、標題と見出しが呼応していない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### Delamination と Vertical Fill の字（glossary.md にない語）",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。（glossary.md にない語の節を「変える語」の下に置いており、見出しを追っても中身の範囲がつかめない）",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 人間が決める語",
+     "rule": "Ⅲ-4-イ",
+     "basis": "重要な点を優先して伝えるようにし、具体例、細目等は、後に示す（承認する人が決めることを文書の最後に置き、冒頭で示していない）",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "塡",
+    "line": 116,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.60、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/waiso/glossary-v2.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「塡」は、この案が決める訳語「垂直充塡」の字そのものである。メインエージェントの指示は、lint.py がもう指摘しない平成 22 年の常用漢字表の通用字体「塡」を使って「充塡」に戻すかを決めることで、字を別の語に替えると決める対象が消える。「塡」は常用漢字表にある字で（充塡）、プリント配線板とはんだ付けの技術者は「充塡」「充填」を普通に使う。",
+   "decision": "認める",
+   "judge_reason": "「塡」は glossary-v2.md が決める訳語「垂直充塡」の字そのもので、対象の文書自体に根拠が書かれている（平成 22 年の常用漢字表の通用字体で lint.py の JOYO_2010_FORMS が指摘しないこと、既訳の IPC J-STD-001 が「垂直充塡」と訳したこと）ため、別の語に替えると決める対象が消える。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "塡",
+    "line": 37,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.60、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/waiso/glossary-v2/align.md",
+    "censor": "S",
+    "fid": "S1-5"
+   },
+   "reason": "「塡」は、この案が決める訳語「垂直充塡」の字そのものである（align.md の vertical fill の行と、glossary-v2.md の「Delamination と Vertical Fill の字」の節）。指示は、平成 22 年の常用漢字表の通用字体「塡」を使って「充塡」に戻すかを決めることで、別の語に替えると決める対象が消える。「充塡」は常用漢字表の語で、はんだ付けの技術者に通じる。",
+   "decision": "認める",
+   "judge_reason": "「塡」はこの案が決める訳語「垂直充塡」の字そのもので、平成 22 年の常用漢字表の通用字体であることと選んだ理由が glossary-v2.md の「Delamination と Vertical Fill の字」の節と align.md の vertical fill の行に書かれており、別の語に替えると決める対象そのものが消えるため。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 126,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/waiso/glossary-v2.md",
+    "censor": "S",
+    "fid": "S1-2"
+   },
+   "reason": "「層間剝離」は、Delamination の訳語の候補として比べている語で、この節は「剝離」に戻すかを決める節である（メインエージェントの指示）。候補の語を別の語に替えると、比べる対象が書けない。「層間剝離」はプリント配線板の不具合の名前として、基板の技術者に通じる語で、「剝」は平成 22 年の常用漢字表の字である。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは「層間剝離」を delamination の訳語の候補として名前で挙げ、「積層板の層の間が離れる意味を表す訳語」と説明したうえで「人間が決める語」の表で「デラミネーション」と比べており、比べる対象の語そのものなので別の語に替えられない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 126,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/waiso/glossary-v2.md",
+    "censor": "S",
+    "fid": "S1-3"
+   },
+   "reason": "「層間剝離」は、Delamination の訳語の候補として比べている語で、JIS C 5603 の本文で確かめる対象として書いた。候補の語を別の語に替えると、確かめる対象が書けない。プリント配線板の技術者に通じる語で、「剝」は平成 22 年の常用漢字表の字である。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは「層間剝離」を、Delamination の訳語の候補として「積層板の層の間が離れる意味」と説明を添えて挙げ、JIS C 5603 の本文で確かめる対象にしているので、ほかの語に替えると候補を書けなくなり、反論はファイルの記述で裏付けられる。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 134,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/waiso/glossary-v2.md",
+    "censor": "S",
+    "fid": "S1-4"
+   },
+   "reason": "「層間剝離」は、人間が決める語の表で、Delamination の訳語の選択肢として示した語である。選択肢の語を別の語に替えると、人間が選べない。プリント配線板の技術者に通じる語で、「剝」は平成 22 年の常用漢字表の字である。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルの「Delamination と Vertical Fill の字」の節に、「層間剝離」は積層板の層の間が離れる意味を表す訳語で、JIS C 5603 の訳語であれば決定 10 の 1 に従って採る候補だと書かれており、「人間が決める語」の表でも delamination の選択肢として挙げているので、この語を別の語に替えると人間が選ぶ対象が失われ、珍しい語として替えさせる指摘は当たらない。"
+  }
+ ]
+}

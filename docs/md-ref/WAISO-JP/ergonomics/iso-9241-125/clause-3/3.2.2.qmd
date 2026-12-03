@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-125 3.2.2 入出力領域"
+---
+
+<!-- id: 3.2.2 | standard: ISO 9241-125 | kind: terms | words: 43 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 73–79 -->
+
+**3.2.2**
+
+**入出力領域**
+
+ユーザーから情報を受け取るか、ユーザーに情報を提示するか、その両方を行う領域（3.2）。
+
+注記 1：この用語は、一つの領域を入力と出力の両方に使う場合があることを認めている。ただし、領域は、必ずしも両方に使う必要はない。

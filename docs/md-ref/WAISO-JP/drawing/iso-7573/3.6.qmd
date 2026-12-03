@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7573 3.6 部品番号"
+---
+
+<!-- id: 3.6 | standard: ISO 7573 | kind: terms | words: 12 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 105–109 -->
+
+### 3.6
+
+**部品番号**
+
+特定の組織の中で、部品を一意に識別するもの。

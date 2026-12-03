@@ -1,0 +1,105 @@
+---
+title: 部品の良否判定モデルの取扱説明書
+legal_owner: WASo-JP
+identification_number: PCHK-USRD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Technical specification
+document_status: レビュー中
+maturity: Preliminary
+type: ユーザーマニュアル、ドキュメント
+domain: NW
+---
+
+# 範囲
+
+この説明書は、部品の良否判定モデル（以下、PCHK）の使い方（成果物 USRD）である。この説明書は、次の 4 個の作業のコマンドを示す。
+
+- データの作成
+- 学習
+- モデルの書き出し
+- 評価
+
+この版 A は、CDR に Preliminary の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-ICD | ソフトウェアのインターフェース管理ドキュメント | コマンドとファイルの形 |
+| PCHK-MCRD | 部品の良否判定モデルのモデルカード | 用途と注意 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ONNX | ニューラルネットワークのモデルの交換の形式 |
+| FP32、FP16 | 32 ビットと 16 ビットの浮動小数点数 |
+| CSV、JSON | 値をコンマで区切ったテキストの形式、データを書く形式の名前 |
+| CDR | 詳細設計レビュー |
+| OS | オペレーティングシステム（Operating System） |
+| PCHK と、ICD ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 動かす環境
+
+| もの | 版 |
+|---|---|
+| OS | Windows 11 |
+| Python | 3.12（Python ランチャー `py -3.12` で呼ぶ） |
+| uv | 0.11.25 |
+
+学習と評価の量の計算は、標準ライブラリーだけを使う。ONNX のモデルの書き出しと評価は、uv の一時の環境に onnx 1.23.2 と NumPy 2.5.5 を入れて動かす。プロジェクトのディレクトリーには、仮想環境を作らない。
+
+# 使い方
+
+全てのコマンドは、examples/waiso-auth/neuralware/src/ で実行する。
+
+## データの作成
+
+```
+py -3.12 -m partcheck.data ../data
+```
+
+../data/train.csv（2,000 件）と ../data/test.csv（1,000 件）を作る。
+
+## 学習
+
+```
+py -3.12 -m partcheck.train ../data/train.csv ../model/weights.json
+```
+
+学習は約 3 秒で終わる。
+
+## モデルの書き出し
+
+```
+uv run --no-project --with onnx==1.23.2 --with numpy==2.5.5 python -m partcheck.export ../model/weights.json ../model
+```
+
+../model/part-check-fp32.onnx と ../model/part-check-fp16.onnx を書く。配備するモデルは、FP16 の part-check-fp16.onnx である。
+
+## 評価
+
+```
+uv run --no-project --with onnx==1.23.2 --with numpy==2.5.5 python -m partcheck.evaluate ../data/test.csv ../model ../eval
+```
+
+../eval/ に 7 個の評価の記録と、../eval/arrays/ に 4 個の配列を書き、量を標準出力に書く。既に記録があるときは、上書きせずに止まる。評価をやり直すときは、新しい記録のディレクトリーを指定する。
+
+# 判定の読み方
+
+モデルの出力 p_defect は、不良の確率である。0.5 以上の部品を、不良と判定する。不良と判定した部品は、人が測り直す。PCHK が良と判定した部品は、出荷に回る。不良と判定した部品を捨てるかは、人が測り直した結果で決める。
+
+# 使うときの注意
+
+- この版のモデルは、合成データで学習した。実際の部品の判定には使わない。
+- 確信度が 7/15 より大きく 8/15 以下（約 0.47〜0.53）の部品の確率は、正解の割合と合わないことがある（PCHK-MCRD）。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。CDR に出す | 例-3 |

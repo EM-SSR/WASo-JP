@@ -1,0 +1,15 @@
+---
+pagetitle: "WCAG 2.2 用語集 文字画像"
+---
+
+<!-- id: glossary-image-of-text | standard: WCAG 2.2 | kind: terms | words: 52 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-2.md 行 53–61 -->
+
+**文字画像**
+
+特定の視覚的な効果を得るために、非テキストの形（例えば、画像）で描画したテキスト。
+
+> **注記**：ほかの重要な視覚的コンテンツを含む画像の一部であるテキストは、文字画像に当たらない。
+
+**例**
+
+写真の中の名札に書かれた、人の名前。

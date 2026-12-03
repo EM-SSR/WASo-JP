@@ -1,0 +1,93 @@
+[
+ {
+  "unit": "prompts/topics/context-order",
+  "rule": "基-2-(1)-ウ",
+  "quote": "順序の効果の大きさ：同じ内容を並べ替えると、LLM の出力はどれだけ変わるか。次の四つに分けて、数値を集める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order",
+  "rule": "基-2-(1)-ウ",
+  "quote": "システムプロンプトの指示とユーザーの指示が食い違うとき、モデルはどちらに従うか。この優先順位を扱った研究を集める。その結果を、連結した複数のファイルの指示が食い違う場合に当てはめられるかも調べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+  "rule": "Ⅰ-1",
+  "quote": "プロンプトの前のほうに置き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/担当する要件",
+  "rule": "Ⅰ-6-ク",
+  "quote": "LLM の出力をどう変えるか",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+  "rule": "Ⅱ-3-ア",
+  "quote": "課題の評価値を $s$ とする／複数の資料を扱う課題で応答の質が最大30%上がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/順序の効果",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "2万トークンを超える資料をプロンプトの前のほうに置き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/強調と強弱",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "強調で、モデルのアテンションを特定の箇所に向けられるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order",
+  "rule": "Ⅲ-2-ア",
+  "quote": "コンテクストを連結する順序と強調の調査",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order",
+  "rule": "Ⅲ-2-オ",
+  "quote": "コンテクストを連結する順序と強調の調査",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/強調と強弱",
+  "rule": "Ⅲ-3-シ",
+  "quote": "モデルが当てはまらない場面にも当てはめた例も集める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/強調と強弱",
+  "rule": "Ⅲ-3-キ",
+  "quote": "当てはまらない場面にも当てはめた例も集める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/調べる問い/連結の手順",
+  "rule": "Ⅲ-3-オ",
+  "quote": "依頼には、必要ならフックを利用させるとある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+  "rule": "Ⅲ-4-カ",
+  "quote": "split-translation.md の二つの節は、どちらも「マルチエージェントでの入力の分け方と指示」の下にある。",
+  "action": "修正",
+  "decision": null
+ }
+]

@@ -1,0 +1,26 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/context-order/調べる問い/指示の階層",
+      "quote": "システムプロンプトの指示とユーザーの指示が食い違う場合",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/既存の調査で扱ったもの",
+      "quote": "（位置の偏り）",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/context-order/調べる問い/連結の定式化",
+      "quote": "連結の定式化：コンテクストの連結を式で扱った研究を探す。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    }
+  ]
+}

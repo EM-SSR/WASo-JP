@@ -1,0 +1,8 @@
+{
+  "theta": 6.4582,
+  "percentile": 99.9,
+  "words": 13200,
+  "files": 30,
+  "source": "docs/md-ref/Official-Docs-JP",
+  "model": "mrorii/kenlm wikipedia/ja.arpa.bin, ja.sp.model"
+}

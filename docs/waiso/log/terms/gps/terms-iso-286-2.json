@@ -1,0 +1,58 @@
+[
+ {
+  "en": "standard tolerances",
+  "ja": "基本サイズ公差",
+  "unit": "toc"
+ },
+ {
+  "en": "graphical review",
+  "ja": "図による概観",
+  "unit": "toc"
+ },
+ {
+  "en": "representation",
+  "ja": "表現",
+  "unit": "toc"
+ },
+ {
+  "en": "technical corrigendum",
+  "ja": "技術正誤表",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "standard tolerance classes",
+  "ja": "基本サイズ公差クラス",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "general title",
+  "ja": "総称",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「一般」で訳さない。原文の general title は、規格群の題名の総称を指すので「総称」と訳した"
+ },
+ {
+  "en": "ISO code system",
+  "ja": "ISO コード方式",
+  "unit": "foreword-changes",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "zero line",
+  "ja": "基準線",
+  "unit": "1"
+ },
+ {
+  "en": "ISO system for tolerances on linear size",
+  "ja": "長さに関わるサイズ公差の ISO 方式",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。ISO 286 の code system、fit system は、JIS B 0401-1 と用語集の行（ISO コード方式、ISO はめあい方式、穴基準はめあい方式）のとおり「方式」で訳した"
+ },
+ {
+  "en": "Key",
+  "ja": "記号の説明",
+  "unit": "1"
+ }
+]

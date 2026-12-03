@@ -1,0 +1,138 @@
+---
+title: ERC と DRC の結果の記録（LED の表示灯、PDR）
+legal_owner: WASo-JP
+identification_number: LED-IND-ERC
+revision_index: A
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-2
+document_type: Test report
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の回路図、ネットリスト、基板の案に ERC と DRC をかけた結果の記録である。対象は、PDR に出す版である。このドキュメントは、PDR に Preliminary の成熟度で出す ERC と DRC の結果の記録（成果物 ERC）の最初の版である。
+
+結論として、検査に使った 12 個の規則のどれにも、違反はない。kicad-cli の ERC が出した 5 件の警告（lib_symbol_mismatch）は、規則 WE-1 のパラメーターで除外した種類である。
+
+この記録は、作った後に内容を変えない（規則 WD-17）。CDR では、検査し直した結果を、新しい版の記録（docs/erc-cdr.qmd）に書く。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SCH | LED の表示灯の回路図 | 検査した回路図とネットリスト |
+| LED-IND-PCB | 基板の設計データ（LED の表示灯） | 検査した基板の案 |
+| LED-IND-VERP | LED の表示灯の検証の計画 | 成果物にかける検査 |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | 規則 WE-1、WE-18、WE-22 |
+| docs/waiso/rules/pcb.md | pcb の規則 | 規則 WP-1〜WP-6、WP-14、WP-17、WP-18 |
+| src/WAISO-harness/waiso/checks/README.md | WAISO の検査の一覧 | 検査 erc、drc、conductor、refdes |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/led-indicator/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| SKiDL | 回路を Python で書くためのライブラリーの名前 |
+| WAISO | 電子回路を規格に沿って設計するハーネスの名前（docs/waiso/README.md） |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 記録した日と対象
+
+検査した日は、2026-11-21 である。
+
+| 対象 | ファイル | 識別番号 | 改訂の記号 |
+|---|---|---|---|
+| 回路図 | kicad/led-indicator.kicad_sch | LED-IND-SCH | A |
+| ネットリスト | kicad/led-indicator.net | LED-IND-SCH | A |
+| 基板の案 | kicad/led-indicator.kicad_pcb（ネットクラスは kicad/led-indicator.kicad_pro） | LED-IND-PCB | A |
+
+回路図とネットリストは、circuit/led_indicator.py から作った。基板の案は、circuit/led_indicator_pcb.py から作った。
+
+# 使った道具
+
+| 道具 | 版 | 使い方 |
+|---|---|---|
+| kicad-cli | 9.0.1 | ERC（sch erc）と DRC（pcb drc、回路図との照合を含む） |
+| SKiDL | 3.0.0 | 回路図とネットリストを作る |
+| KiCad の pcbnew（KiCad 9.0.1 の Python） | 9.0.1 | 基板の案を作る |
+| WAISO の検査（src/WAISO-harness/waiso/verify.py） | 下の表の SHA-256 の版 | 承認した強いルールで、kicad-cli の結果を規則ごとに分ける |
+
+WAISO の検査の版は、使ったファイルの SHA-256 の先頭 12 字で示す。
+
+| ファイル（src/WAISO-harness/waiso/） | SHA-256 の先頭 12 字 |
+|---|---|
+| verify.py | 0d63e09067d6 |
+| rules.py | 83c0c97a36ce |
+| checks/__init__.py | e032d4a25264 |
+| checks/kicad.py | 71cafdb1cc0b |
+| checks/refdes.py | f2e29cec2952 |
+| checks/conductor.py | 7e95e46679bf |
+
+ライターのセッションには、waiso_check のツールが出ていなかった。そこで、管理システムの状態（.work/society/state.db）を読み取りだけで開き、waiso_check と同じ関数（verify.py の text）を呼んだ。管理システムでは、109 個の規則が承認されている。
+
+# 結果
+
+## 規則ごとの違反の数
+
+| 対象 | 規則 | 検査 | 受け持つ違反の種類 | 違反の数 |
+|---|---|---|---|---:|
+| 回路図 | WE-1 | erc | 除外した lib_symbol_mismatch のほかの全て | 0 |
+| ネットリスト | WE-18 | refdes | format、duplicate | 0 |
+| ネットリスト | WE-22 | refdes | class | 0 |
+| 基板 | WP-1 | drc | unconnected_items、shorting_items、tracks_crossing | 0 |
+| 基板 | WP-2 | drc | invalid_outline | 0 |
+| 基板 | WP-3 | drc | track_width | 0 |
+| 基板 | WP-4 | drc | clearance | 0 |
+| 基板 | WP-5 | drc | annular_width | 0 |
+| 基板 | WP-6 | drc | silk_over_copper | 0 |
+| 基板 | WP-14 | conductor | parameter | 0 |
+| 基板 | WP-17 | drc | courtyards_overlap | 0 |
+| 基板 | WP-18 | drc | missing_courtyard、malformed_courtyard | 0 |
+
+12 個の規則のどれにも、違反はない。部品表（target「部品表」）には、承認した強いルールがない。
+
+## kicad-cli の結果
+
+規則で分ける前の kicad-cli の結果は、次のとおりである。
+
+| 検査 | 違反の種類 | 数 | 扱い |
+|---|---|---:|---|
+| ERC | lib_symbol_mismatch（警告） | 5 | 規則 WE-1 のパラメーターで除外した。理由は次の段落にある |
+| ERC | power_pin_not_driven | 0 | 電源の印（#FLG01、#FLG02）を置いたので出ない |
+| DRC | 全ての種類 | 0 | — |
+| DRC | 未接続のパッド | 0 | 基板の案は、配線まで済ませた |
+| DRC | 回路図との照合（schematic_parity） | 0 | — |
+
+lib_symbol_mismatch は、XD1、RA1、PF1、#FLG01、#FLG02 の 5 個の記号に 1 件ずつ出た。SKiDL は、回路図を作るときに、ライブラリーの記号の写しを回路図に埋め込む。この写しはライブラリーの記号と字面が違うので、ERC はこの違反を出す。この違反は、回路の誤りを示さない（docs/waiso/rules/electrotechnical.md の「WE-1 の exclude」）。
+
+出た違反の種類は、全て、受け持つ規則があるか、WE-1 で除外した種類である。
+
+## 基板の案の値
+
+DRC は、次の値の基板の案にかけた。
+
+| 項目 | 値 |
+|---|---|
+| 外形 | 縦 13.0 mm、横 19.0 mm の長方形（Edge.Cuts） |
+| 板厚 | 1.6 mm（基板の設定） |
+| 銅の層 | F.Cu だけに配線した |
+| ネットクラス | Default（GND、LED_A）、PWR15（+5V）。PWR30 と PWR50 は定義だけで、使うネットはない |
+| 配線の幅 | +5V が 0.8 mm、GND が 0.5 mm、LED_A が 0.3 mm |
+
+DRC の規則は、設計者の規則に、WP-3〜WP-5 の rules の値を足したものである。+5V の配線の幅 0.8 mm は、WP-3 の PWR15 の下限 0.781 mm 以上である。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。PDR に出す | 事例-2 |

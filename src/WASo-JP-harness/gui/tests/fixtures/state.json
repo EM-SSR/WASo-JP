@@ -1,0 +1,1385 @@
+{
+ "/api/state": {
+  "session": "s-phase4",
+  "goal": "試験",
+  "agents": [
+   {
+    "id": "o:s-phase4",
+    "session": "s-phase4",
+    "parent": null,
+    "role": "オーケストレーター",
+    "name": "メインエージェント",
+    "state": "作業中",
+    "context_id": null,
+    "job_id": null,
+    "started": 1795932910.8687768,
+    "ended": null
+   },
+   {
+    "id": "W",
+    "session": "s-phase4",
+    "parent": "o:s-phase4",
+    "role": "ライター",
+    "name": "ライター-1",
+    "state": "作業中",
+    "context_id": 1,
+    "job_id": null,
+    "started": 1795932910.8687768,
+    "ended": null
+   },
+   {
+    "id": "E",
+    "session": "s-phase4",
+    "parent": "W",
+    "role": "エディター",
+    "name": "エディター W'-1",
+    "state": "作業中",
+    "context_id": null,
+    "job_id": 1,
+    "started": 1795932910.8687768,
+    "ended": null
+   },
+   {
+    "id": "We",
+    "session": "s-phase4",
+    "parent": "o:s-phase4",
+    "role": "ライター",
+    "name": "ライター-0",
+    "state": "終了",
+    "context_id": null,
+    "job_id": null,
+    "started": 1795932910.8687768,
+    "ended": null
+   },
+   {
+    "id": "J",
+    "session": "s-phase4",
+    "parent": "W",
+    "role": "ジャッジ",
+    "name": "ジャッジ-1",
+    "state": "終了",
+    "context_id": null,
+    "job_id": 1,
+    "started": 1795932910.9361312,
+    "ended": null
+   },
+   {
+    "id": "S",
+    "session": "s-phase4",
+    "parent": "o:s-phase4",
+    "role": "ライター",
+    "name": "ライター-3",
+    "state": "停止",
+    "context_id": null,
+    "job_id": null,
+    "started": 1795932910.9361312,
+    "ended": null
+   },
+   {
+    "id": "trial-writer:s-phase4",
+    "session": "s-phase4",
+    "parent": "o:s-phase4",
+    "role": "ライター",
+    "name": "試験のライター",
+    "state": "作業中",
+    "context_id": null,
+    "job_id": null,
+    "started": 1795932911.0292313,
+    "ended": null
+   }
+  ],
+  "contexts": [
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "role": "ライター",
+    "name": "ライター-2",
+    "points": [
+     "直した要点"
+    ],
+    "files": [
+     {
+      "path": "docs/society/README.md",
+      "stage": 2
+     },
+     {
+      "path": "docs/society/decisions.md",
+      "stage": 2
+     }
+    ],
+    "instruction": "指示",
+    "status": "draft",
+    "created": 1795932910.925371,
+    "length": 6626
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "role": "ライター",
+    "name": "試験のコンテクスト",
+    "points": [],
+    "files": [
+     {
+      "path": "docs/society/README.md",
+      "stage": 2
+     },
+     {
+      "path": "docs/society/decisions.md",
+      "stage": 2
+     }
+    ],
+    "instruction": "試験の指示。",
+    "status": "draft",
+    "created": 1795932911.0359938,
+    "length": 6617
+   }
+  ],
+  "messages": [
+   {
+    "id": 8,
+    "session": "s-phase4",
+    "conv": "試験のライター-メインエージェント",
+    "reply": null,
+    "snd": "試験のライター",
+    "rcv": "メインエージェント",
+    "act": "send",
+    "content": "試験のメッセージ。",
+    "state": "確認待ち",
+    "round": 4,
+    "prev": null,
+    "findings": [
+     {
+      "fid": "4-1",
+      "censor": "N",
+      "rule": "Ⅲ-3-キ",
+      "quote": "試験",
+      "message": "試験の指摘"
+     }
+    ],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932911.0322309
+   },
+   {
+    "id": 7,
+    "session": "s-phase4",
+    "conv": "h-o",
+    "reply": null,
+    "snd": "h",
+    "rcv": "メインエージェント",
+    "act": "ask",
+    "content": "根拠を聞く",
+    "state": "送信済み",
+    "round": 1,
+    "prev": null,
+    "findings": [],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.9665108
+   },
+   {
+    "id": 6,
+    "session": "s-phase4",
+    "conv": "c",
+    "reply": null,
+    "snd": "ライター-1",
+    "rcv": "メインエージェント",
+    "act": "post",
+    "content": "改訂済みの本文。",
+    "state": "改訂済み",
+    "round": 2,
+    "prev": null,
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "N",
+      "rule": "Ⅰ-1",
+      "quote": "本文",
+      "basis": "根拠"
+     }
+    ],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.9623384
+   },
+   {
+    "id": 5,
+    "session": "s-phase4",
+    "conv": "c",
+    "reply": null,
+    "snd": "ライター-1",
+    "rcv": "メインエージェント",
+    "act": "report",
+    "content": "送信済みの本文。",
+    "state": "送信済み",
+    "round": 2,
+    "prev": null,
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "N",
+      "rule": "Ⅰ-1",
+      "quote": "本文",
+      "basis": "根拠"
+     }
+    ],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.9581947
+   },
+   {
+    "id": 4,
+    "session": "s-phase4",
+    "conv": "c",
+    "reply": null,
+    "snd": "ライター-1",
+    "rcv": "メインエージェント",
+    "act": "send",
+    "content": "差戻しの本文。",
+    "state": "差戻し",
+    "round": 2,
+    "prev": null,
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "N",
+      "rule": "Ⅰ-1",
+      "quote": "本文",
+      "basis": "根拠"
+     }
+    ],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.9542446
+   },
+   {
+    "id": 3,
+    "session": "s-phase4",
+    "conv": "c",
+    "reply": null,
+    "snd": "ライター-1",
+    "rcv": "メインエージェント",
+    "act": "send",
+    "content": "送信済みの本文。",
+    "state": "送信済み",
+    "round": 2,
+    "prev": null,
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "N",
+      "rule": "Ⅰ-1",
+      "quote": "本文",
+      "basis": "根拠"
+     }
+    ],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.9449868
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "conv": "c",
+    "reply": null,
+    "snd": "ライター-1",
+    "rcv": "メインエージェント",
+    "act": "send",
+    "content": "確認待ちの本文。",
+    "state": "確認待ち",
+    "round": 4,
+    "prev": null,
+    "findings": [],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.8980277
+   },
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "conv": "c",
+    "reply": null,
+    "snd": "ライター-1",
+    "rcv": "メインエージェント",
+    "act": "send",
+    "content": "本文。",
+    "state": "検閲中",
+    "round": 1,
+    "prev": null,
+    "findings": [],
+    "delivered": 0,
+    "keep": null,
+    "created": 1795932910.882345
+   }
+  ],
+  "reviews": [
+   {
+    "id": 5,
+    "session": "s-phase4",
+    "owner": "ライター-1",
+    "kind": "translation",
+    "paths": [
+     "docs/society/README.md"
+    ],
+    "units": [],
+    "round": 2,
+    "state": "取下げ",
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "F",
+      "rule": "G-1",
+      "quote": "q"
+     }
+    ],
+    "log": null,
+    "created": 1795932910.9845772,
+    "seen_round": null
+   },
+   {
+    "id": 4,
+    "session": "s-phase4",
+    "owner": "ライター-1",
+    "kind": "translation",
+    "paths": [
+     "docs/society/README.md"
+    ],
+    "units": [],
+    "round": 2,
+    "state": "強いルールで差戻し",
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "F",
+      "rule": "G-1",
+      "quote": "q"
+     }
+    ],
+    "log": null,
+    "created": 1795932910.975883,
+    "seen_round": null
+   },
+   {
+    "id": 3,
+    "session": "s-phase4",
+    "owner": "ライター-1",
+    "kind": "translation",
+    "paths": [
+     "docs/society/README.md"
+    ],
+    "units": [],
+    "round": 2,
+    "state": "確認待ち",
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "F",
+      "rule": "G-1",
+      "quote": "q"
+     }
+    ],
+    "log": null,
+    "created": 1795932910.975883,
+    "seen_round": null
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "owner": "ライター-1",
+    "kind": "translation",
+    "paths": [
+     "docs/society/README.md"
+    ],
+    "units": [],
+    "round": 2,
+    "state": "完了",
+    "findings": [
+     {
+      "fid": "2-1",
+      "censor": "F",
+      "rule": "G-1",
+      "quote": "q"
+     }
+    ],
+    "log": null,
+    "created": 1795932910.9665108,
+    "seen_round": null
+   },
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "owner": "ライター-1",
+    "kind": "document",
+    "paths": [
+     "docs/society/README.md"
+    ],
+    "units": [],
+    "round": 1,
+    "state": "対応中",
+    "findings": [
+     {
+      "fid": "1-1",
+      "quote": "q",
+      "rule": "Ⅰ-1"
+     }
+    ],
+    "log": null,
+    "created": 1795932910.9136844,
+    "seen_round": null
+   }
+  ],
+  "censor_jobs": [
+   {
+    "id": 1,
+    "target": "msg",
+    "target_id": 1,
+    "round": 1,
+    "censor": "W'",
+    "state": "launched",
+    "valid": null,
+    "has_planted": 0,
+    "msg_id": 1
+   },
+   {
+    "id": 2,
+    "target": "msg",
+    "target_id": 1,
+    "round": 1,
+    "censor": "N",
+    "state": "done",
+    "valid": 1,
+    "has_planted": 0,
+    "msg_id": 1
+   },
+   {
+    "id": 3,
+    "target": "msg",
+    "target_id": 1,
+    "round": 1,
+    "censor": "F",
+    "state": "missed",
+    "valid": 0,
+    "has_planted": 0,
+    "msg_id": 1
+   }
+  ],
+  "tasks": [
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "title": "作業",
+    "state": "作業中",
+    "owner": "ライター-1",
+    "created": 1795932910.9136844
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "title": "終えた作業",
+    "state": "完了",
+    "owner": "ライター-1",
+    "created": 1795932910.9945102
+   },
+   {
+    "id": 3,
+    "session": "s-phase4",
+    "title": "次の作業",
+    "state": "未着手",
+    "owner": "h",
+    "created": 1795932911.0102654
+   }
+  ],
+  "instructions": [
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "text": "読んだ指示",
+    "state": "delivered",
+    "created": 1795932911.017225
+   },
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "text": "人間の指示",
+    "state": "queued",
+    "created": 1795932911.0142474
+   }
+  ],
+  "miss_rate": {
+   "W'": null,
+   "N": null,
+   "F": null
+  },
+  "grant": false,
+  "pending": [
+   {
+    "view": "waiso-approvals",
+    "title": "承認リクエスト",
+    "count": 393
+   }
+  ],
+  "mermaid": "flowchart TD\n  subgraph g_a_o_s_phase4[\"メインエージェント が起動した\"]\n    a_o_s_phase4[\"メインエージェント<br/>作業中\"]:::working\n    subgraph g_a_W[\"ライター-1 が起動した\"]\n      a_W[\"ライター-1<br/>作業中<br/>ctx 1\"]:::working\n      a_E[\"エディター W'-1<br/>作業中\"]:::working\n      a_J[\"ジャッジ-1<br/>終了\"]:::ended\n    end\n    a_We[\"ライター-0<br/>終了\"]:::ended\n    a_S[\"ライター-3<br/>停止\"]:::working\n    a_trial_writer_s_phase4[\"試験のライター<br/>作業中\"]:::working\n  end\n  a_o_s_phase4 --> a_W\n  a_W --> a_E\n  a_o_s_phase4 --> a_We\n  a_W --> a_J\n  a_o_s_phase4 --> a_S\n  a_o_s_phase4 --> a_trial_writer_s_phase4\n  a_W -. \"1：検閲中（1）\" .-> a_o_s_phase4\n  a_W -. \"2：確認待ち（4）\" .-> a_o_s_phase4\n  a_W -. \"3：送信済み（2）\" .-> a_o_s_phase4\n  a_W -. \"4：差戻し（2）\" .-> a_o_s_phase4\n  a_trial_writer_s_phase4 -. \"8：確認待ち（4）\" .-> a_o_s_phase4\n  classDef working fill:#dbeafe,stroke:#1d4ed8\n  classDef waiting fill:#fef3c7,stroke:#b45309\n  classDef ended fill:#e5e7eb,stroke:#6b7280",
+  "write_count": 59,
+  "written_at": 1795932911.0673482,
+  "boot": null,
+  "server_starts": 0,
+  "launches": [],
+  "rebuttals": [
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "review_id": 1,
+    "round": 1,
+    "finding": {
+     "fid": "1-1"
+    },
+    "reason": "理由",
+    "state": "done",
+    "decision": "認める",
+    "judge_reason": "理由",
+    "agent_id": null,
+    "created": 1795932910.9136844,
+    "canary_of": null,
+    "canary": null,
+    "retry": 0,
+    "valid": 1
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "review_id": 1,
+    "round": 1,
+    "finding": {
+     "fid": "1-1"
+    },
+    "reason": "カナリア",
+    "state": "done",
+    "decision": "却下",
+    "judge_reason": null,
+    "agent_id": null,
+    "created": 1795932910.9919388,
+    "canary_of": 1,
+    "canary": {
+     "text": "段落",
+     "origin": "rule",
+     "role": "main",
+     "cid": null,
+     "attempt": 0
+    },
+    "retry": 0,
+    "valid": null
+   }
+  ],
+  "context_versions": [
+   {
+    "id": 1,
+    "context_id": 1,
+    "version": 0,
+    "author": "メインエージェント",
+    "reverts": null,
+    "created": 1795932910.9293475
+   },
+   {
+    "id": 2,
+    "context_id": 1,
+    "version": 1,
+    "author": "h",
+    "reverts": null,
+    "created": 1795932911.0212224
+   },
+   {
+    "id": 3,
+    "context_id": 2,
+    "version": 0,
+    "author": "メインエージェント",
+    "reverts": null,
+    "created": 1795932911.0389957
+   }
+  ],
+  "transition_counts": [
+   {
+    "machine": "agent",
+    "from_state": null,
+    "to_state": "作業中",
+    "n": 4
+   },
+   {
+    "machine": "agent",
+    "from_state": null,
+    "to_state": "停止",
+    "n": 1
+   },
+   {
+    "machine": "agent",
+    "from_state": null,
+    "to_state": "終了",
+    "n": 2
+   },
+   {
+    "machine": "ctx",
+    "from_state": null,
+    "to_state": "draft",
+    "n": 2
+   },
+   {
+    "machine": "ctx",
+    "from_state": "版 0",
+    "to_state": "版 1",
+    "n": 1
+   },
+   {
+    "machine": "job",
+    "from_state": null,
+    "to_state": "launched",
+    "n": 1
+   },
+   {
+    "machine": "job",
+    "from_state": null,
+    "to_state": "ready",
+    "n": 2
+   },
+   {
+    "machine": "job",
+    "from_state": "ready",
+    "to_state": "done",
+    "n": 1
+   },
+   {
+    "machine": "job",
+    "from_state": "ready",
+    "to_state": "missed",
+    "n": 1
+   },
+   {
+    "machine": "msg",
+    "from_state": null,
+    "to_state": "差戻し",
+    "n": 1
+   },
+   {
+    "machine": "msg",
+    "from_state": null,
+    "to_state": "改訂済み",
+    "n": 1
+   },
+   {
+    "machine": "msg",
+    "from_state": null,
+    "to_state": "検閲中",
+    "n": 1
+   },
+   {
+    "machine": "msg",
+    "from_state": null,
+    "to_state": "確認待ち",
+    "n": 2
+   },
+   {
+    "machine": "msg",
+    "from_state": null,
+    "to_state": "送信済み",
+    "n": 3
+   },
+   {
+    "machine": "rebut",
+    "from_state": null,
+    "to_state": "done",
+    "n": 1
+   },
+   {
+    "machine": "rebut",
+    "from_state": null,
+    "to_state": "ready",
+    "n": 1
+   },
+   {
+    "machine": "rebut",
+    "from_state": "ready",
+    "to_state": "done",
+    "n": 1
+   },
+   {
+    "machine": "review",
+    "from_state": null,
+    "to_state": "取下げ",
+    "n": 1
+   },
+   {
+    "machine": "review",
+    "from_state": null,
+    "to_state": "完了",
+    "n": 1
+   },
+   {
+    "machine": "review",
+    "from_state": null,
+    "to_state": "対応中",
+    "n": 1
+   },
+   {
+    "machine": "review",
+    "from_state": null,
+    "to_state": "強いルールで差戻し",
+    "n": 1
+   },
+   {
+    "machine": "review",
+    "from_state": null,
+    "to_state": "確認待ち",
+    "n": 1
+   },
+   {
+    "machine": "task",
+    "from_state": null,
+    "to_state": "作業中",
+    "n": 1
+   },
+   {
+    "machine": "task",
+    "from_state": null,
+    "to_state": "完了",
+    "n": 1
+   },
+   {
+    "machine": "task",
+    "from_state": null,
+    "to_state": "未着手",
+    "n": 1
+   }
+  ],
+  "trial": {
+   "id": 1,
+   "task": null
+  }
+ },
+ "/api/stats": {
+  "stats_editors": [],
+  "stats_judges": [
+   {
+    "session": "s-phase4",
+    "origin": "rule",
+    "canaries": 1,
+    "rejected": 1,
+    "accepted": 0,
+    "reject_rate": 1.0
+   }
+  ],
+  "stats_rebuttals": [
+   {
+    "session": "s-phase4",
+    "decision": "認める",
+    "n": 1
+   }
+  ],
+  "stats_canaries": [
+   {
+    "kind": "editor",
+    "censor": "N",
+    "state": "trial",
+    "n": 1,
+    "hits": 1,
+    "misses": 0
+   }
+  ],
+  "stats_messages": [
+   {
+    "session": "s-phase4",
+    "state": "差戻し",
+    "n": 1,
+    "mean_round": 2.0,
+    "max_round": 2
+   },
+   {
+    "session": "s-phase4",
+    "state": "改訂済み",
+    "n": 1,
+    "mean_round": 2.0,
+    "max_round": 2
+   },
+   {
+    "session": "s-phase4",
+    "state": "検閲中",
+    "n": 1,
+    "mean_round": 1.0,
+    "max_round": 1
+   },
+   {
+    "session": "s-phase4",
+    "state": "確認待ち",
+    "n": 2,
+    "mean_round": 4.0,
+    "max_round": 4
+   },
+   {
+    "session": "s-phase4",
+    "state": "送信済み",
+    "n": 3,
+    "mean_round": 1.67,
+    "max_round": 2
+   }
+  ],
+  "stats_reviews": [
+   {
+    "session": "s-phase4",
+    "state": "取下げ",
+    "n": 1,
+    "mean_round": 2.0,
+    "max_round": 2
+   },
+   {
+    "session": "s-phase4",
+    "state": "完了",
+    "n": 1,
+    "mean_round": 2.0,
+    "max_round": 2
+   },
+   {
+    "session": "s-phase4",
+    "state": "対応中",
+    "n": 1,
+    "mean_round": 1.0,
+    "max_round": 1
+   },
+   {
+    "session": "s-phase4",
+    "state": "強いルールで差戻し",
+    "n": 1,
+    "mean_round": 2.0,
+    "max_round": 2
+   },
+   {
+    "session": "s-phase4",
+    "state": "確認待ち",
+    "n": 1,
+    "mean_round": 2.0,
+    "max_round": 2
+   }
+  ],
+  "stats_agents": [
+   {
+    "session": "s-phase4",
+    "role": "エディター",
+    "n": 1,
+    "mean_seconds": null
+   },
+   {
+    "session": "s-phase4",
+    "role": "オーケストレーター",
+    "n": 1,
+    "mean_seconds": null
+   },
+   {
+    "session": "s-phase4",
+    "role": "ジャッジ",
+    "n": 1,
+    "mean_seconds": null
+   },
+   {
+    "session": "s-phase4",
+    "role": "ライター",
+    "n": 4,
+    "mean_seconds": null
+   }
+  ]
+ },
+ "/api/history": {
+  "transitions": [
+   {
+    "id": 34,
+    "session": "s-phase4",
+    "at": 1795932911.036016,
+    "machine": "ctx",
+    "object_id": "2",
+    "from_state": null,
+    "to_state": "draft",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 33,
+    "session": "s-phase4",
+    "at": 1795932911.0319927,
+    "machine": "msg",
+    "object_id": "8",
+    "from_state": null,
+    "to_state": "確認待ち",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 32,
+    "session": "s-phase4",
+    "at": 1795932911.0290155,
+    "machine": "agent",
+    "object_id": "trial-writer:s-phase4",
+    "from_state": null,
+    "to_state": "作業中",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 31,
+    "session": "s-phase4",
+    "at": 1795932911.0220149,
+    "machine": "ctx",
+    "object_id": "1",
+    "from_state": "版 0",
+    "to_state": "版 1",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 30,
+    "session": "s-phase4",
+    "at": 1795932911.0099852,
+    "machine": "task",
+    "object_id": "3",
+    "from_state": null,
+    "to_state": "未着手",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 29,
+    "session": "s-phase4",
+    "at": 1795932911.007008,
+    "machine": "task",
+    "object_id": "2",
+    "from_state": null,
+    "to_state": "完了",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 28,
+    "session": "s-phase4",
+    "at": 1795932910.9940126,
+    "machine": "job",
+    "object_id": "3",
+    "from_state": "ready",
+    "to_state": "missed",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 27,
+    "session": "s-phase4",
+    "at": 1795932910.9940126,
+    "machine": "job",
+    "object_id": "2",
+    "from_state": "ready",
+    "to_state": "done",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 26,
+    "session": "s-phase4",
+    "at": 1795932910.9909952,
+    "machine": "rebut",
+    "object_id": "2",
+    "from_state": null,
+    "to_state": "done",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 25,
+    "session": "s-phase4",
+    "at": 1795932910.9889836,
+    "machine": "rebut",
+    "object_id": "1",
+    "from_state": "ready",
+    "to_state": "done",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 24,
+    "session": "s-phase4",
+    "at": 1795932910.9839945,
+    "machine": "review",
+    "object_id": "5",
+    "from_state": null,
+    "to_state": "取下げ",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 23,
+    "session": "s-phase4",
+    "at": 1795932910.9749823,
+    "machine": "review",
+    "object_id": "4",
+    "from_state": null,
+    "to_state": "強いルールで差戻し",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 22,
+    "session": "s-phase4",
+    "at": 1795932910.9749823,
+    "machine": "review",
+    "object_id": "3",
+    "from_state": null,
+    "to_state": "確認待ち",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 21,
+    "session": "s-phase4",
+    "at": 1795932910.9660103,
+    "machine": "review",
+    "object_id": "2",
+    "from_state": null,
+    "to_state": "完了",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 20,
+    "session": "s-phase4",
+    "at": 1795932910.9660103,
+    "machine": "msg",
+    "object_id": "7",
+    "from_state": null,
+    "to_state": "送信済み",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 19,
+    "session": "s-phase4",
+    "at": 1795932910.9639988,
+    "machine": "msg",
+    "object_id": "6",
+    "from_state": null,
+    "to_state": "改訂済み",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 18,
+    "session": "s-phase4",
+    "at": 1795932910.9600158,
+    "machine": "msg",
+    "object_id": "5",
+    "from_state": null,
+    "to_state": "送信済み",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 17,
+    "session": "s-phase4",
+    "at": 1795932910.9539807,
+    "machine": "msg",
+    "object_id": "4",
+    "from_state": null,
+    "to_state": "差戻し",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 16,
+    "session": "s-phase4",
+    "at": 1795932910.9440029,
+    "machine": "msg",
+    "object_id": "3",
+    "from_state": null,
+    "to_state": "送信済み",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 15,
+    "session": "s-phase4",
+    "at": 1795932910.9440029,
+    "machine": "agent",
+    "object_id": "S",
+    "from_state": null,
+    "to_state": "停止",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 14,
+    "session": "s-phase4",
+    "at": 1795932910.9440029,
+    "machine": "agent",
+    "object_id": "J",
+    "from_state": null,
+    "to_state": "終了",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 13,
+    "session": "s-phase4",
+    "at": 1795932910.9250128,
+    "machine": "ctx",
+    "object_id": "1",
+    "from_state": null,
+    "to_state": "draft",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 12,
+    "session": "s-phase4",
+    "at": 1795932910.9129832,
+    "machine": "task",
+    "object_id": "1",
+    "from_state": null,
+    "to_state": "作業中",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 11,
+    "session": "s-phase4",
+    "at": 1795932910.9129832,
+    "machine": "rebut",
+    "object_id": "1",
+    "from_state": null,
+    "to_state": "ready",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 10,
+    "session": "s-phase4",
+    "at": 1795932910.9129832,
+    "machine": "review",
+    "object_id": "1",
+    "from_state": null,
+    "to_state": "対応中",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 9,
+    "session": "s-phase4",
+    "at": 1795932910.8980165,
+    "machine": "msg",
+    "object_id": "2",
+    "from_state": null,
+    "to_state": "確認待ち",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 8,
+    "session": "s-phase4",
+    "at": 1795932910.8980165,
+    "machine": "job",
+    "object_id": "3",
+    "from_state": null,
+    "to_state": "ready",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 7,
+    "session": "s-phase4",
+    "at": 1795932910.8980165,
+    "machine": "job",
+    "object_id": "2",
+    "from_state": null,
+    "to_state": "ready",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 6,
+    "session": "s-phase4",
+    "at": 1795932910.8939931,
+    "machine": "job",
+    "object_id": "1",
+    "from_state": null,
+    "to_state": "launched",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 5,
+    "session": "s-phase4",
+    "at": 1795932910.8820035,
+    "machine": "msg",
+    "object_id": "1",
+    "from_state": null,
+    "to_state": "検閲中",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 4,
+    "session": "s-phase4",
+    "at": 1795932910.8820035,
+    "machine": "agent",
+    "object_id": "We",
+    "from_state": null,
+    "to_state": "終了",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 3,
+    "session": "s-phase4",
+    "at": 1795932910.8820035,
+    "machine": "agent",
+    "object_id": "E",
+    "from_state": null,
+    "to_state": "作業中",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "at": 1795932910.8820035,
+    "machine": "agent",
+    "object_id": "W",
+    "from_state": null,
+    "to_state": "作業中",
+    "event": "system",
+    "actor": "管理システム"
+   },
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "at": 1795932910.8680024,
+    "machine": "agent",
+    "object_id": "o:s-phase4",
+    "from_state": null,
+    "to_state": "作業中",
+    "event": "system",
+    "actor": "管理システム"
+   }
+  ],
+  "events": [
+   {
+    "id": 3,
+    "session": "s-phase4",
+    "t": 1795932911.025221,
+    "kind": "guard_deny",
+    "data": {
+     "agent": "W",
+     "tool": "Bash"
+    }
+   },
+   {
+    "id": 2,
+    "session": "s-phase4",
+    "t": 1795932911.0212224,
+    "kind": "context_edit",
+    "data": {
+     "by": "h",
+     "context": 1,
+     "version": 1
+    }
+   },
+   {
+    "id": 1,
+    "session": "s-phase4",
+    "t": 1795932910.9361312,
+    "kind": "compose",
+    "data": {
+     "context": 1,
+     "files": [
+      "docs/society/README.md",
+      "docs/society/decisions.md"
+     ]
+    }
+   }
+  ],
+  "total": 34
+ },
+ "/api/harnesses": [],
+ "/api/context/1/versions": [
+  {
+   "id": 1,
+   "context_id": 1,
+   "version": 0,
+   "points": [
+    "要点"
+   ],
+   "files": [
+    {
+     "path": "docs/society/README.md",
+     "stage": 2
+    },
+    {
+     "path": "docs/society/decisions.md",
+     "stage": 2
+    }
+   ],
+   "instruction": "指示",
+   "author": "メインエージェント",
+   "reverts": null,
+   "created": 1795932910.9293475
+  },
+  {
+   "id": 2,
+   "context_id": 1,
+   "version": 1,
+   "points": [
+    "直した要点"
+   ],
+   "files": [
+    {
+     "path": "docs/society/README.md",
+     "stage": 2
+    },
+    {
+     "path": "docs/society/decisions.md",
+     "stage": 2
+    }
+   ],
+   "instruction": "指示",
+   "author": "h",
+   "reverts": null,
+   "created": 1795932911.0212224
+  }
+ ],
+ "/api/context/1/text": {
+  "text": "あなたの名前は「ライター-2」、役割は「ライター」である。\n\nメインエージェントの名前は「o」である。メッセージは waso_send で送る。\n\n## 要点\n\n- 直した要点\n\n<file path=\"docs/society/README.md\" stage=\"資料\">\n# society：エージェントソサエティーの設計の一覧\n\n## 範囲\n\nこのディレクトリーには、スキル WASo-JP harness（エージェントソサエティー）の設計を置く。このファイルは、このディレクトリーのファイルとディレクトリーの一覧である。実装は src/WASo-JP-harness にある。\n\n## 参照するドキュメント\n\n| ドキュメント | 内容 |\n|---|---|\n| [../waiso-auth/README.md](../waiso-auth/README.md) | WAISO-Auth の設計の一覧。WAISO-Auth は、このディレクトリーの管理システムにプラグインとしてつながる |\n| [../../src/WASo-JP-harness/gui/README.md](../../src/WASo-JP-harness/gui/README.md) | 管理 GUI のファイルの一覧 |\n\n## ファイルとディレクトリー\n\n識別番号は、docs/society を起点にしたパスである。ディレクトリーの行では、識別番号の列にディレクトリーのパスを書き、内容の列に中のファイルの説明を書く。ドキュメントは、ディレクトリーの中にあるものも、1 本ずつ行に載せる。改訂の記号は、ドキュメントの変更の履歴の表にある行の数である。変更の履歴がないドキュメントの改訂の記号は、1 である。\n\n読む順に並べる。\n\n| 識別番号 | 題名 | 改訂 | 種類 | 内容 |\n|---|---|---|---|---|\n| README.md | society：エージェントソサエティーの設計の一覧 | 4 | 一覧 | このディレクトリーのファイルとディレクトリーの一覧 |\n| [generalization.md](generalization.md) | エージェントソサエティーのスキル：要件の一般化と、ユーザーに決めてもらう点 | 1 | 一般化 | 要件をコンテクストエンジニアリングの一つの問題にまとめた一般化と、ユーザーへの質問。材料は survey/ の 7 本の調査である |\n| [decisions.md](decisions.md) | ユーザーの決定 | 1 | 決定 | generalization.md の質問への、2026-11-16 の決定 |\n| [formalization.md](formalization.md) | エージェントソサエティーのスキルの定式化 | 3 | 定式化 | 次の式を定める。<br>・記号<br>・ルールの分け方<br>・メッセージと検閲<br>・コンテクストの組立て<br>・状態機械の積と状態の図<br>・フックと強制<br>・記録の概要<br>・エディターの数の最大値と終了<br>・和訳への適用<br>・ブートストラップ |\n| [state-machine.md](state-machine.md) | エージェントソサエティーの状態機械、記録、API の定式化 | 7 | 定式化 | 次の式と表を定める。<br>・状態機械ごとの状態と遷移<br>・サーバープッシュによる状態の表示と、それに使う記録の値<br>・記録 $\\Sigma$ の表<br>・管理システムの API |\n| [canary.md](canary.md) | エディターとジャッジのカナリアの定式化 | 1 | 定式化 | 次の式と表を定める。<br>・エディターのカナリアと、job の有効性<br>・提出の前のカナリアの除去<br>・ジャッジのカナリアと、判定を採る条件<br>・生成的カナリアの作り方と採否 |\n| [stats.md](stats.md) | 状態のデータベースの統計の定式化 | 1 | 定式化 | 統計の 7 個のビューの式、GET /api/stats、管理 GUI の統計のビュー |\n| [instance.md](instance.md) | 管理システムの起動ごとの状態とポートの定式化 | 1 | 定式化 | 状態のディレクトリーとポートの読み方、サーバーのポートの選び方、自分のサーバーの判定 |\n| [chat.md](chat.md) | 人間との対話の定式化 | 1 | 定式化 | 次の式と表を定める。<br>・人間に向けた文の対象、検査（ラテン文字の語、敬語の水準、敬語の誤用）、監視の状態<br>・終了の制限と、差戻しの理由<br>・待機の返る条件<br>・終わりの通知でサブエージェントを終了にする条件 |\n| [guard.md](guard.md) | エージェントソサエティーのアクセス制御と、ツールの呼出しを拒否する条件の定式化 | 6 | 定式化 | 停止したエージェントが呼ぶツールの拒否と、人間だけが実行できる操作へのアクセス制御（形 A と形 B）。形 A で拒否しないツールの呼出しの集合 |\n| [guard-exempt.md](guard-exempt.md) | 形 A で拒否しないツールの呼出しの定式化 | 1 | 定式化 | 形 A で拒否しない呼出しの集合 $\\Xi$ の式と、$\\Xi$ の呼出しが人間の操作のイベントを起こさない理由 |\n| [design.md](design.md) | 管理システムと管理 GUI の設計（フェーズ 4） | 2 | 設計 | フェーズ 4 で書くソフトウェア設計ドキュメント（SDD）のうち、最初に読むファイル。モジュールの構成、ソフトウェア（SW）の工程の表の成果物、重要度の分類の記録、承認する点 |\n| [design-records.md](design-records.md) | 記録とサーバープッシュの設計（フェーズ 4） | 1 | 設計 | 変える表と追加する表、遷移の記録を書くトリガー、書き込みの回数、GET /api/events |\n| [design-operations.md](design-operations.md) | 3 個の操作の設計（フェーズ 4） | 1 | 設計 | エージェントの停止、根拠の説明の要求、変更の取消しを起こす関数と API |\n| [design-guard.md](design-guard.md) | アクセス制御の設計（フェーズ 4） | 1 | 設計 | 形 A と形 B の関数のモジュール、入出力、呼び出す順序 |\n| [design-gui.md](design-gui.md) | 管理 GUI の設計（フェーズ 4） | 1 | 設計 | サーバープッシュ（SSE、Server-Sent Events）の受信、ペアリング、可視化の 5 個の表示、3 個の操作の画面 |\n| [design-trial.md](design-trial.md) | 管理 GUI の試験の設計（フェーズ 4） | 1 | 設計 | 試験の記録、API、試験の画面、人間の手順 |\n| [design-tests.md](design-tests.md) | 合格基準を確認する試験の設計（フェーズ 4） | 1 | 設計 | 合格基準の 6 個の条件ごとの試験の入力と期待する結果 |\n| [prompts/surveyor.md](prompts/surveyor.md) | 先行研究の調査エージェントの指示書 | 1 | 指示 | 先行研究を調べるサブエージェントへの指示。調査のドキュメントの節の構成を定める |\n| [prompts/topics/claude-code.md](prompts/topics/claude-code.md) | Claude Code の機能でスキルを実装できる範囲（調査の指示） | 1 | 指示 | survey/claude-code.md の調査の指示 |\n| [prompts/topics/context-order.md](prompts/topics/context-order.md) | コンテクストの連結を調べるための指示 | 1 | 指示 | survey/context-order.md の調査の指示 |\n| [prompts/topics/discourse-structure.md](prompts/topics/discourse-structure.md) | 文章のまとまりと、ファイルとディレクトリーへの分け方（調査の指示） | 1 | 指示 | survey/discourse-structure.md の調査の指示 |\n| [prompts/topics/lexical-check.md](prompts/topics/lexical-check.md) | ジャーゴンと禁止語句を検出する方法（調査の指示） | 1 | 指示 | survey/lexical-check.md の調査の指示 |\n| [prompts/topics/organization.md](prompts/topics/organization.md) | エージェントの組織と通信（調査の指示） | 1 | 指示 | survey/organization.md の調査の指示 |\n| [prompts/topics/oversight.md](prompts/topics/oversight.md) | 人間による監視とエージェントの相互監視（調査の指示） | 1 | 指示 | survey/oversight.md の調査の指示 |\n| [prompts/topics/visualization.md](prompts/topics/visualization.md) | エージェントの状態を可視化し、コンテクストを監視して編集する画面（調査の指示） | 1 | 指示 | survey/visualization.md の調査の指示 |\n| [survey/claude-code.md](survey/claude-code.md) | Claude Code の機能でスキルを実装できる範囲の調査 | 1 | 調査 | prompts/topics/claude-code.md の指示による調査の結果 |\n| [survey/context-order.md](survey/context-order.md) | コンテクストの連結の順序と強調：先行研究の調査 | 1 | 調査 | prompts/topics/context-order.md の指示による調査の結果 |\n| [survey/discourse-structure.md](survey/discourse-structure.md) | 文章のまとまりとファイルの分け方の先行研究 | 1 | 調査 | prompts/topics/discourse-structure.md の指示による調査の結果 |\n| [survey/lexical-check.md](survey/lexical-check.md) | ジャーゴンと禁止語句の検出の先行研究 | 1 | 調査 | prompts/topics/lexical-check.md の指示による調査の結果 |\n| [survey/organization.md](survey/organization.md) | エージェントの組織と通信：先行研究の調査 | 1 | 調査 | prompts/topics/organization.md の指示による調査の結果 |\n| [survey/oversight.md](survey/oversight.md) | 人間による監視と、エージェントの相互監視の先行研究 | 1 | 調査 | prompts/topics/oversight.md の指示による調査の結果 |\n| [survey/visualization.md](survey/visualization.md) | エージェントの状態の可視化と、コンテクストを監視して編集する画面：先行研究の調査 | 1 | 調査 | prompts/topics/visualization.md の指示による調査の結果 |\n| log/ | レビューの記録 | — | 記録 | このディレクトリーのドキュメントをレビューした記録。formalization/、generalization/、prompts/、survey/ の下に、回ごとの指摘と判定の JSON を置く |\n\n## 変更の履歴\n\n| 日付 | 変更 |\n|---|---|\n| 2026-11-28 | 最初の版 |\n| 2026-11-28 | chat.md を追加した。formalization.md の改訂の記号を 2 にした。prompts/topics/ と survey/ のファイルを、1 本ずつ行に載せた |\n| 2026-11-28 | フェーズ 4 の設計の 7 本のファイル（design.md、design-records.md、design-operations.md、design-guard.md、design-gui.md、design-trial.md、design-tests.md）を追加した |\n| 2026-11-29 | canary.md、stats.md、instance.md、guard-exempt.md を追加した。formalization.md、state-machine.md、guard.md の改訂の記号を、変更の履歴の行の数に合わせた |\n</file>\n\n<file path=\"docs/society/decisions.md\" stage=\"資料\">\n# ユーザーの決定\n\ndocs/society/generalization.md の「ユーザーに決めてもらう点」と最後の節について、2026-11-16 に決まった内容である。定式化は、この決定を前提にする。\n\n| 問い | 決定 |\n|---|---|\n| 1. オーケストレーター | メインエージェントである。人間は相互監視の外から監督する。人間とメインエージェントの指示は、どちらも管理システムが仲介する |\n| 2. 強いルールの違反の追加 | 違反の指摘を加える操作である |\n| 3. グラフベースのコンパートメント | 動的な mermaid のフローチャートである。静的なフローチャートとの違いは、作業に合わせて生成される点である |\n| 4. チャットの検閲 | ユーザーへの文は、先に管理システムにまとめて検閲する。承認された文をチャットに表示する |\n| 5. 管理 GUI からの送信 | ツールのフックとセッション間のメッセージを使う |\n| 6. メインエージェントの編集 | allow にする。メインエージェントは編集を原則として控え、編集するかはメインエージェントが判断する |\n| 7. 語の珍しさ | 言語モデルの値も加える。推論エンジンは、スキルのスクリプトに埋め込めるものにする。n-gram のモデルでは、n は 5 より大きくてよい。モデルは定式化で決める |\n| 8. 違反を埋め込んだ文章 | 最後の回を除く全ての回で、運用の間、混ぜ続ける。エディターには、その回が最後であることを伝えない |\n| 最後の節のそろえ方 | 4 項目を全て採る |\n</file>\n\n## 指示\n\n指示"
+ },
+ "/api/context/1/parts": {
+  "parts": [
+   {
+    "kind": "header",
+    "start": 0,
+    "length": 88
+   },
+   {
+    "kind": "file",
+    "path": "docs/society/README.md",
+    "stage": 2,
+    "start": 90,
+    "length": 5764
+   },
+   {
+    "kind": "file",
+    "path": "docs/society/decisions.md",
+    "stage": 2,
+    "start": 5856,
+    "length": 759
+   },
+   {
+    "kind": "instruction",
+    "stage": 3,
+    "start": 6617,
+    "length": 9
+   }
+  ],
+  "length": 6626,
+  "limit": 120000
+ },
+ "/api/trial/1": {
+  "answered": false
+ }
+}

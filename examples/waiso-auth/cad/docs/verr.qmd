@@ -1,0 +1,77 @@
+---
+title: 穴付きの板の検証の報告
+legal_owner: WASo-JP
+identification_number: PLATE-VERR
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Report
+document_status: レビュー中
+maturity: Preliminary
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）の検証の報告（成果物 VERR）である。要求仕様（PLATE-SYRS）の全ての要求について、CDR までの検証の結果を書く。試験 T-1 は CDR の後に行うので、この版 A は Preliminary の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PLATE-SYRS | 穴付きの板の要求仕様 | 要求と前提 |
+| PLATE-VERP | 穴付きの板の検証の計画 | 検証の方法 |
+| PLATE-ANA | 穴付きの板の変位の解析の報告書 | REQ-1 の解析 |
+| PLATE-CHK | 検査の結果の記録（穴付きの板、CDR） | 成果物の検査の結果 |
+| PLATE-MDL | 穴付きの板の 3D モデル（../model/plate.step） | 意味の PMI と GVP |
+| PLATE-DRW | 穴付きの板の 2D 図面（../drawing/plate.pdf、../drawing/plate.dxf） | 寸法と材料 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| PMI | 製品と製造の情報（Product and Manufacturing Information） |
+| GVP | 形状の検証用のプロパティー（Geometric Validation Properties） |
+| GCI | 格子収束指数（Grid Convergence Index） |
+| CDR、QR | 詳細設計レビュー、適格性確認レビュー |
+| REQ、AS | 要求、前提の記号に付ける接頭辞 |
+| VERR、SYRS、VERP、ANA、CHK、MDL、DRW | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 要求の検証の結果
+
+| 要求 | 方法 | 結果 | 判定 |
+|---|---|---|---|
+| REQ-1 | A | GCI で幅を付けた最大の変位は 0.2121 mm 以下（PLATE-ANA） | 合格 |
+| REQ-1 | T | 試験 T-1 は CDR の後に行う | 未実施 |
+| REQ-2 | T | 試験 T-1 は CDR の後に行う | 未実施 |
+| REQ-3 | I | 3D モデルの意味の PMI は直径 10 mm、公差クラス H7。DXF と PDF の図面の寸法は ⌀10 H7 | 合格 |
+| REQ-4 | I | 3D モデルの意味の PMI は直角度 0.05、円筒の公差域、データム A | 合格 |
+| REQ-5 | I | 3D モデルの意味の PMI と図面の寸法は 80、30、6 mm | 合格 |
+| REQ-6 | A | 質量は 37.6 g（PLATE-SYRS の 9.5.19.2） | 合格 |
+| REQ-7 | I | 図面の材料の欄は EN AW-5754。材料の証明書は、材料を買うときに確かめる | 図面は合格。材料は未実施 |
+
+DXF の図面の寸法の値と公差クラスが 3D モデルの意味の PMI と合うことは、waiso_check の drawing-dxf（規則 WM-24、WG-22）で確かめた（PLATE-CHK）。
+
+## 前提の確かめ
+
+| 記号 | 状態 |
+|---|---|
+| AS-1 | 試験 T-1 で確かめる |
+| AS-2 | 材料の証明書で確かめる |
+
+# 成果物の検査の結果
+
+成果物の検査の結果は、検査の結果の記録（PLATE-CHK）にある。CDR に出す全ての成果物のファイルに、差戻しの所見はない。
+
+# 結論
+
+CDR までに行う検証のうち、I と A の検証は、全て合格である。試験 T-1（REQ-1 の T、REQ-2）と、材料の証明書の確かめ（REQ-7、AS-2）は、CDR の後に行う。試作に進めるかは、人間が CDR で決める。QR の版で、試験の結果を足す。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。SRR、PDR、CDR に出す | 例の作成-2 |

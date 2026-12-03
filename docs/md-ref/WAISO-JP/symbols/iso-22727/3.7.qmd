@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.7 意味"
+---
+
+<!-- id: 3.7 | standard: ISO 22727 | kind: terms | words: 12 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 113–117 -->
+
+**3.7**
+
+**意味**
+
+案内用図記号が伝えようとするメッセージ。

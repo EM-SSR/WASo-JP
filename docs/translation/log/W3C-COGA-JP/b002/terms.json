@@ -1,0 +1,294 @@
+[
+  {
+    "en": "Summary",
+    "ja": "概要",
+    "unit": "summary"
+  },
+  {
+    "en": "this document",
+    "ja": "このドキュメント",
+    "unit": "summary"
+  },
+  {
+    "en": "design patterns",
+    "ja": "デザインパターン",
+    "unit": "summary"
+  },
+  {
+    "en": "mappings to scenarios",
+    "ja": "シナリオとの対応",
+    "unit": "summary"
+  },
+  {
+    "en": "user testing",
+    "ja": "ユーザーテスト",
+    "unit": "summary"
+  },
+  {
+    "en": "hyperlinks",
+    "ja": "ハイパーリンク",
+    "unit": "summary"
+  },
+  {
+    "en": "visual cues",
+    "ja": "視覚的な手がかり",
+    "unit": "summary"
+  },
+  {
+    "en": "breadcrumbs",
+    "ja": "パンくずリスト",
+    "unit": "summary"
+  },
+  {
+    "en": "add-ons",
+    "ja": "アドオン",
+    "unit": "summary"
+  },
+  {
+    "en": "assistive technology",
+    "ja": "支援技術",
+    "unit": "summary"
+  },
+  {
+    "en": "focus groups",
+    "ja": "フォーカスグループ",
+    "unit": "summary"
+  },
+  {
+    "en": "usability tests, usability testing",
+    "ja": "ユーザビリティテスト",
+    "unit": "summary"
+  },
+  {
+    "en": "usability",
+    "ja": "ユーザビリティ",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "accessibility",
+    "ja": "アクセシビリティ",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "sensory and physical impairments",
+    "ja": "感覚障害や身体障害",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "guidance",
+    "ja": "ガイダンス",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "conformance",
+    "ja": "適合",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "normative",
+    "ja": "規定",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "autonomy",
+    "ja": "自立",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "caregiving",
+    "ja": "介護",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "social integration",
+    "ja": "社会参加",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "motor disabilities",
+    "ja": "運動障害",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "visual impairments",
+    "ja": "視覚障害",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "high level objectives",
+    "ja": "上位の目標",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "goal",
+    "ja": "狙い",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "Mappings",
+    "ja": "対応表",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "product development life cycle",
+    "ja": "製品開発のライフサイクル",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "user research",
+    "ja": "ユーザー調査",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "requirement specifications",
+    "ja": "要件定義書",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "design libraries",
+    "ja": "デザインライブラリー",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "peer researchers, peer-researchers",
+    "ja": "ピアリサーチャー",
+    "unit": "introduction#01",
+    "note": "用語集の注記の案：認知障害及び学習障害の当事者として、調査や開発に研究者として加わる人を指す。"
+  },
+  {
+    "en": "vulnerable users",
+    "ja": "弱い立場にあるユーザー",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "testable statements",
+    "ja": "テスト可能な記述",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "failure examples",
+    "ja": "不適合の例",
+    "unit": "introduction#01"
+  },
+  {
+    "en": "access codes",
+    "ja": "アクセスコード",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "interface paradigms",
+    "ja": "インターフェースの方式",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "processing speed",
+    "ja": "処理速度",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "signposts",
+    "ja": "道しるべ",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "cognitive fatigue",
+    "ja": "認知の疲労",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "cognitive load",
+    "ja": "認知負荷",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "mobile device",
+    "ja": "モバイル端末",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "mental health issues",
+    "ja": "メンタルヘルスの不調",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "user-centered design",
+    "ja": "ユーザー中心設計",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "developer resource page",
+    "ja": "開発者向けリソースのページ",
+    "unit": "introduction#02"
+  },
+  {
+    "en": "wireframes",
+    "ja": "ワイヤーフレーム",
+    "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities"
+  },
+  {
+    "en": "automated testing",
+    "ja": "自動テスト",
+    "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities"
+  },
+  {
+    "en": "dyscalculia",
+    "ja": "ディスカリキュリア",
+    "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities",
+    "note": "用語集の注記の案：数の理解や計算に困難がある限局性学習障害を指す。読み手に知られていない語なので、用語集の注記で説明する（r1 用語の指摘、Ⅱ-3-ウ）。"
+  },
+  {
+    "en": "learning difficulty, learning difficulties",
+    "ja": "学習の困難",
+    "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities"
+  },
+  {
+    "en": "attention impairment",
+    "ja": "注意の障害",
+    "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities"
+  },
+  {
+    "en": "numeric impairment",
+    "ja": "数の理解の障害",
+    "unit": "usability-testing/working-with-users-with-cognitive-and-learning-disabilities"
+  },
+  {
+    "en": "self-help group",
+    "ja": "自助グループ",
+    "unit": "usability-testing/finding-people-to-include"
+  },
+  {
+    "en": "acquired cognitive issues",
+    "ja": "後天的な認知の問題",
+    "unit": "usability-testing/finding-people-to-include"
+  },
+  {
+    "en": "accommodations",
+    "ja": "配慮",
+    "unit": "usability-testing/finding-people-to-include"
+  },
+  {
+    "en": "co-researchers",
+    "ja": "共同研究者",
+    "unit": "usability-testing/finding-people-to-include"
+  },
+  {
+    "en": "informed consent",
+    "ja": "インフォームドコンセント",
+    "unit": "usability-testing/informed-consent"
+  },
+  {
+    "en": "consent form",
+    "ja": "同意書",
+    "unit": "usability-testing/informed-consent"
+  },
+  {
+    "en": "guardian",
+    "ja": "保護者",
+    "unit": "usability-testing/informed-consent"
+  },
+  {
+    "en": "anonymized",
+    "ja": "匿名化",
+    "unit": "usability-testing/informed-consent"
+  }
+]

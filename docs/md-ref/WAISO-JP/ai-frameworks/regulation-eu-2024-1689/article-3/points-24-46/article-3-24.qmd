@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (24) CE マーキング"
+---
+
+<!-- id: article-3-24 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 38 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 38–38 -->
+
+- (24) 「CE マーキング」とは、提供者が付ける表示で、AI システムが次の二つに適合していることを示すものをいう。一つは、第 III 章第 2 節に定める要件である。もう一つは、その表示の貼付を定めた、ほかの適用される EU 整合法令である。

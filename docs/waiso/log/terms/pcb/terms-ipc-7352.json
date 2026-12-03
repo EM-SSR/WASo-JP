@@ -1,0 +1,382 @@
+[
+ {
+  "en": "land pattern",
+  "ja": "ランドパターン",
+  "unit": "1"
+ },
+ {
+  "en": "guideline",
+  "ja": "ガイドライン",
+  "unit": "1"
+ },
+ {
+  "en": "solder joint",
+  "ja": "はんだ接合部",
+  "unit": "1"
+ },
+ {
+  "en": "corporate command media documentation",
+  "ja": "社内規程のドキュメンテーション",
+  "unit": "1"
+ },
+ {
+  "en": "ECAD Library tools",
+  "ja": "ECAD のライブラリーのツール",
+  "unit": "1"
+ },
+ {
+  "en": "features",
+  "ja": "要素",
+  "unit": "1"
+ },
+ {
+  "en": "geometries",
+  "ja": "形状",
+  "unit": "1"
+ },
+ {
+  "en": "Producibility Levels",
+  "ja": "製造性のレベル",
+  "unit": "toc"
+ },
+ {
+  "en": "Density Levels",
+  "ja": "密度のレベル",
+  "unit": "toc"
+ },
+ {
+  "en": "Terms and Definitions",
+  "ja": "用語と定義",
+  "unit": "toc"
+ },
+ {
+  "en": "Applicable Documents",
+  "ja": "適用するドキュメント",
+  "unit": "toc"
+ },
+ {
+  "en": "Joint Industry Guidelines",
+  "ja": "業界共同ガイドライン",
+  "unit": "toc"
+ },
+ {
+  "en": "Joint Electron Device Engineering Council",
+  "ja": "電子デバイス技術合同協議会",
+  "unit": "toc"
+ },
+ {
+  "en": "Surface-Mount Technology (SMT)",
+  "ja": "表面実装技術（SMT）",
+  "unit": "toc"
+ },
+ {
+  "en": "Tolerancing",
+  "ja": "公差設定",
+  "unit": "toc"
+ },
+ {
+  "en": "Dimensioning",
+  "ja": "寸法記入",
+  "unit": "toc"
+ },
+ {
+  "en": "Courtyard",
+  "ja": "コートヤード",
+  "unit": "toc"
+ },
+ {
+  "en": "Naming Convention",
+  "ja": "命名規則",
+  "unit": "toc"
+ },
+ {
+  "en": "Suffix",
+  "ja": "接尾辞",
+  "unit": "toc"
+ },
+ {
+  "en": "Thermal Pad",
+  "ja": "サーマルパッド",
+  "unit": "toc"
+ },
+ {
+  "en": "Gull Wing",
+  "ja": "ガルウィング",
+  "unit": "toc"
+ },
+ {
+  "en": "Through-Hole",
+  "ja": "スルーホール",
+  "unit": "toc"
+ },
+ {
+  "en": "Axial",
+  "ja": "アキシャル",
+  "unit": "toc"
+ },
+ {
+  "en": "Radial",
+  "ja": "ラジアル",
+  "unit": "toc"
+ },
+ {
+  "en": "Solder Side",
+  "ja": "はんだ面",
+  "unit": "toc"
+ },
+ {
+  "en": "Padstack",
+  "ja": "パッドスタック",
+  "unit": "toc"
+ },
+ {
+  "en": "Nominal Hole Diameter",
+  "ja": "穴の公称径",
+  "unit": "toc"
+ },
+ {
+  "en": "Finite Solder Flow",
+  "ja": "有限のはんだフロー",
+  "unit": "toc"
+ },
+ {
+  "en": "Infinite Solder Flow",
+  "ja": "無限のはんだフロー",
+  "unit": "toc"
+ },
+ {
+  "en": "Thermal Relief",
+  "ja": "サーマルリリーフ",
+  "unit": "toc"
+ },
+ {
+  "en": "Anti-Pad",
+  "ja": "アンチパッド",
+  "unit": "toc"
+ },
+ {
+  "en": "Press-fit (Compliant) Pin",
+  "ja": "プレスフィット（コンプライアント）ピン",
+  "unit": "toc"
+ },
+ {
+  "en": "Non-Plated",
+  "ja": "めっきなし",
+  "unit": "toc"
+ },
+ {
+  "en": "Modifiers",
+  "ja": "修飾子",
+  "unit": "toc"
+ },
+ {
+  "en": "Thermal Tabs",
+  "ja": "サーマルタブ",
+  "unit": "toc"
+ },
+ {
+  "en": "Paste Mask",
+  "ja": "ペーストマスク",
+  "unit": "toc"
+ },
+ {
+  "en": "Zero Component Orientations",
+  "ja": "部品のゼロ方向",
+  "unit": "toc"
+ },
+ {
+  "en": "Test Vehicle",
+  "ja": "テストビークル",
+  "unit": "toc"
+ },
+ {
+  "en": "In-Process Validator",
+  "ja": "工程内バリデーター",
+  "unit": "toc"
+ },
+ {
+  "en": "Stress Testing",
+  "ja": "ストレス試験",
+  "unit": "toc"
+ },
+ {
+  "en": "Polarity Marking",
+  "ja": "極性マーキング",
+  "unit": "toc"
+ },
+ {
+  "en": "Legend",
+  "ja": "レジェンド",
+  "unit": "toc"
+ },
+ {
+  "en": "Bottom Only Terminal Packages",
+  "ja": "底面だけに端子があるパッケージ",
+  "unit": "toc"
+ },
+ {
+  "en": "Component Package Naming Reference",
+  "ja": "部品パッケージの命名の参照",
+  "unit": "toc"
+ },
+ {
+  "en": "Area Array",
+  "ja": "エリアアレイ",
+  "unit": "toc"
+ },
+ {
+  "en": "Concave",
+  "ja": "凹形",
+  "unit": "toc"
+ },
+ {
+  "en": "Convex",
+  "ja": "凸形",
+  "unit": "toc"
+ },
+ {
+  "en": "No-Lead",
+  "ja": "ノーリード",
+  "unit": "toc"
+ },
+ {
+  "en": "Leadless Chip Carrier",
+  "ja": "リードレスチップキャリア",
+  "unit": "toc"
+ },
+ {
+  "en": "Pullback Leads",
+  "ja": "プルバックリード",
+  "unit": "toc"
+ },
+ {
+  "en": "Profile Tolerancing",
+  "ja": "プロファイル公差",
+  "unit": "toc"
+ },
+ {
+  "en": "Castellated",
+  "ja": "キャスタレーション",
+  "unit": "toc"
+ },
+ {
+  "en": "Butt Lead",
+  "ja": "バットリード",
+  "unit": "toc"
+ },
+ {
+  "en": "Flat Lug Leads",
+  "ja": "フラットラグリード",
+  "unit": "toc"
+ },
+ {
+  "en": "Under Body Leads",
+  "ja": "本体下リード",
+  "unit": "toc"
+ },
+ {
+  "en": "2-pin Crystal",
+  "ja": "2 ピンの水晶振動子",
+  "unit": "toc"
+ },
+ {
+  "en": "Pin-in-Paste",
+  "ja": "ピンインペースト",
+  "unit": "toc"
+ },
+ {
+  "en": "Captive Solder Charge",
+  "ja": "キャプティブソルダーチャージ",
+  "unit": "toc"
+ },
+ {
+  "en": "Solder Pot",
+  "ja": "はんだ槽",
+  "unit": "toc"
+ },
+ {
+  "en": "Finished Hole Size",
+  "ja": "仕上がり穴径",
+  "unit": "toc"
+ },
+ {
+  "en": "Land Pattern Convention",
+  "ja": "ランドパターンの規則",
+  "unit": "toc"
+ },
+ {
+  "en": "solder fillet",
+  "ja": "はんだフィレット",
+  "unit": "1.1"
+ },
+ {
+  "en": "rework",
+  "ja": "リワーク",
+  "unit": "1.1"
+ },
+ {
+  "en": "solder mask",
+  "ja": "ソルダーマスク",
+  "unit": "1.1"
+ },
+ {
+  "en": "registration",
+  "ja": "位置合わせ",
+  "unit": "1.1"
+ },
+ {
+  "en": "stencil aperture",
+  "ja": "ステンシルの開口",
+  "unit": "1.1"
+ },
+ {
+  "en": "keep-out area",
+  "ja": "キープアウト領域",
+  "unit": "1.1"
+ },
+ {
+  "en": "Caution",
+  "ja": "注意",
+  "unit": "1.1"
+ },
+ {
+  "en": "Note",
+  "ja": "注記",
+  "unit": "1.1"
+ },
+ {
+  "en": "eutectic",
+  "ja": "共晶",
+  "unit": "1.1"
+ },
+ {
+  "en": "end-item",
+  "ja": "最終製品",
+  "unit": "1.1"
+ },
+ {
+  "en": "Performance Classification",
+  "ja": "性能の分類",
+  "unit": "1.3"
+ },
+ {
+  "en": "CLASS 1 General Electronic Products",
+  "ja": "クラス 1 一般電子製品",
+  "unit": "1.3"
+ },
+ {
+  "en": "CLASS 2 Dedicated Service Electronic Products",
+  "ja": "クラス 2 専用サービス電子製品",
+  "unit": "1.3"
+ },
+ {
+  "en": "end-use environment",
+  "ja": "最終使用環境",
+  "unit": "1.3"
+ },
+ {
+  "en": "assembly",
+  "ja": "アセンブリー",
+  "unit": "1.3"
+ }
+]

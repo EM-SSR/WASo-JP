@@ -1,0 +1,173 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/oversight",
+      "quote": "人間による監視とエージェントの相互監視",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/担当する要件",
+      "quote": "依頼の文「管理UI越しに「部下からも監視される」状態をオーケストレーターに強要する」については、指示を受ける側が指示を出す側を監視する仕組みの先例を調べる。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/担当する要件",
+      "quote": "この方針の下での、見逃しと誤った指摘の兼ね合いを調べる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/担当する要件",
+      "quote": "この二つの決まりが指摘の質にどう効くかを調べる。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/担当する要件",
+      "quote": "違反の一覧の形と、直し方を書き手に任せる分担は、既存の調査で扱った。",
+      "rule": "Ⅲ-4-エ",
+      "basis": "書き方の決まっていない文書では、読み手が情報を円滑に受け取れるように提示していく。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/人間と機械の判断の分け方",
+      "quote": "監督制御（supervisory control。人間が機械に目標を与え、機械の動きを監視し、必要なときに介入する制御）の研究は、人間の仕事をどう分けているか。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/監視する人間の負担と見逃し",
+      "quote": "自動化への過信（complacency）と、長い時間の監視で注意が落ちる現象（vigilance decrement）の大きさ",
+      "rule": "Ⅲ-3-ス",
+      "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/監視する人間の負担と見逃し",
+      "quote": "監視を受け持つ人間は、手で操作する技能が落ち、異常のときの介入が難しくなる。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/監視する人間の負担と見逃し",
+      "quote": "この問題の扱われ方",
+      "rule": "Ⅲ-3-ケ",
+      "basis": "「言われる」「述べられる」のように、動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+      "quote": "AI control（モデルが意図して安全策をすり抜けようとしても、安全を保つための方法の研究）での trusted monitoring と untrusted monitoring の結果。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+      "quote": "untrusted monitoring では、監視される側と同じモデルを別に起動して監視させる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+      "quote": "見逃しと誤った指摘の兼ね合い。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/LLM による LLM の監視",
+      "quote": "監視する側が判定に使うしきい値と、人間が確かめられる件数の上限（auditing budget）の決め方",
+      "rule": "Ⅲ-3-ス",
+      "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/弱い側による監督",
+      "quote": "弱い側による監督：監視する側が監視される側より弱いとき、どこまで監督できたか。",
+      "rule": "Ⅲ-4-エ",
+      "basis": "自分が伝えたいことを優先するのではなく、読み手の立場になって、求められる情報を見極め、整理した上で文書作成に入りたい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/弱い側による監督",
+      "quote": "scalable oversight（人間より能力の高いモデルを、人間が監督する方法の研究）の実験で、人間か弱いモデルが正誤を判定できた範囲",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/弱い側による監督",
+      "quote": "debate（二つのモデルが反対の答えを主張し合い、それを読んだ人間かモデルが正しい答えを選ぶ方式）で、正しい答えを選ぶ割合が上がった条件",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/指示を受ける側からの監視",
+      "quote": "職務の分離（一つの仕事で、承認する者と実行する者を分ける決まり）、two-person rule（重要な操作に二人の承認を求める決まり）、相互監査",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "起動の手順と、監視する側へ渡す内容を、監視される側が決める場合と、ほかの者が決める場合の比較",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "書き手と別の者に訳文や原稿を確かめさせる決まりの先例",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/校正者の独立性",
+      "quote": "LLM の評価者の独立性についての結果",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/調べる問い/監視のコスト",
+      "quote": "監視する側の数と回数、トークンの消費、見つかった誤りの割合を、同じ実験の中で比べた結果",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/手掛かり",
+      "quote": "問いごとに分けて並べる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+      "quote": "次の節で扱った研究は、ファイル名と節を示して参照する。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/oversight/既存の調査で扱ったもの",
+      "quote": "自己選好と選好の漏れ、書き手の申告や前回の点数に評価が引き寄せられる現象（アンカリング）、二人目の評価者が一人目の結果を見るときの影響（ESA^AI）",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    }
+  ]
+}

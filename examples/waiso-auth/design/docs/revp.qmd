@@ -1,0 +1,117 @@
+---
+title: 通知を設定する画面のレビューの計画
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-REVP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、スマートフォンのアプリで通知を設定する画面（以下、画面）のデザインについて、次の 3 回のレビューの計画を定める。
+
+- システム要求レビュー（SRR）
+- 基本設計レビュー（PDR）
+- 詳細設計レビュー（CDR）
+
+レビューごとに、入力の成果物と、レビューを通る条件を書く。このドキュメントは、レビューの計画（成果物 REVP）の版 A である。ヘッダーの maturity には、成果物の表が PDR で求める Updated を書いた。
+
+このドキュメントに書いたパスのうち、docs/waiso と docs/waiso-auth で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/design/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-SDP | 通知を設定する画面の開発の計画 | 工程と成果物 |
+| docs/waiso-auth/design/process.md | Design の工程と成果物の表 | 各レビューで求める成熟度 |
+| docs/waiso-auth/formalization/review.md | 審査の式 | レビューを通る条件 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 表 A-1 のレビューの列 |
+| docs/waiso-auth/design/formalization.md | プロファイル Design の定式化 | やり直すレビューの式 $\mathrm{redo}(p)$ |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| API | プログラムから管理システムを呼ぶ口（Application Programming Interface） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface） |
+| CTX、URQ、SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、TOK、STY、SCR、VEC、IMG、SND、CHK、EVR、USRD | 成果物の記号。docs/waiso-auth/design/process.md の成果物の表で定めた |
+
+# レビューの入力
+
+各レビューの入力は、成果物の表でそのレビューに成熟度を求める成果物である。管理システムは、前のレビューで求めた成熟度を、後のレビューにも引き継ぐ。
+
+| レビュー | 入力の成果物 | 決めること |
+|---|---|---|
+| SRR | CTX、URQ、SYRS、SDP、REVP、VERP、VERR、DOCL、HDR | 利用の状況の記述と要求を固定する |
+| PDR | SRR の入力、TOK、STY、SCR、CHK、EVR | トークンと画面の構想を決める |
+| CDR | PDR の入力、VEC、IMG、SND、USRD | 全てのデザインの成果物を固定する |
+
+# レビューを通る条件
+
+レビュー $k$ を通る条件は、docs/waiso-auth/formalization/review.md の「レビューを通る条件」の式である。review.md の式は、記録の手順の段階を求める項 $\nu(\delta, k)$ を持つ。Design の成果物では、この項が全て 0 なので、次の式では項を除いた。
+
+```math
+\mathrm{pass}_{\mathrm{Design}}(k) \iff \forall \delta \in \Delta_{\mathrm{Design}} :\ \mu^{*}(\delta, k) \text{ がある} \Rightarrow
+\bigl(\sigma(\delta) = \text{承認} \land \hat\mu(\delta) \ge \mu^{*}(\delta, k) \land \mathrm{submit}(\delta) \land \mathrm{hum}(\delta)\bigr) \lor \sigma(\delta) = \text{除外}
+```
+
+- $\mu^{*}(\delta, k)$：成果物の表で、レビュー $k$ が成果物 $\delta$ に求める成熟度
+- $\sigma(\delta)$：成果物の状態
+- $\hat\mu(\delta)$：人間が承認したときの成熟度
+- $\mathrm{submit}(\delta)$：最後の審査で、差戻しの所見がないこと
+- $\mathrm{hum}(\delta)$：最終成果物で、人間が判定する全ての規則に、人間の評定があること。最終成果物でない成果物では、常に真である（review.md の「成熟度で変わる判定者」）
+
+# レビューの手順
+
+1. ライターは、各成果物を `waiso_check` で審査し、差戻しの所見を直す。
+2. ライターは、`waso_review` で、成果物の文、画像、音声をエディターに評定してもらう。
+3. 人間は、管理 GUI で、成果物を承認し、成熟度を決める。
+4. 人間かメインエージェントは、管理システムの API の /api/waiso-auth/gates で、レビューを通ったかを確認する。
+
+# 日程
+
+| レビュー | 予定 |
+|---|---|
+| SRR | 2026-11-25 に成果物を出し、人間の承認の後に判定する |
+| PDR | 2026-11-25 に成果物を出し、人間の承認の後に判定する |
+| CDR | 2026-11-25 に成果物を出し、人間の承認の後に判定する |
+
+# 資源
+
+レビューに使う資源は、次のとおりである。
+
+- 管理システム
+- 管理 GUI
+- エディター
+
+# 責任
+
+| 役割 | 責任 |
+|---|---|
+| ライター（例-1） | 入力の成果物をそろえ、審査とレビューを受ける |
+| エディター | 成果物の文、画像、音声を評定する |
+| メインエージェント | 規則の承認の後に、成果物を審査し直す。レビューを通ったかを API で確認する |
+| 人間 | 成果物を承認し、成熟度を決める |
+
+# リスク
+
+| 記号 | リスク | 対策 |
+|---|---|---|
+| R-1 | 3 回のレビューの入力を同じ日に出すので、前のレビューの結果を後の成果物に反映できない | 評価の結果で前の活動に戻るときは、docs/waiso-auth/design/formalization.md の $\mathrm{redo}(p)$ でやり直す |
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

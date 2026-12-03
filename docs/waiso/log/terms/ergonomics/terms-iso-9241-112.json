@@ -1,0 +1,175 @@
+[
+ {
+  "en": "Introduction to",
+  "ja": "概説",
+  "unit": "toc"
+ },
+ {
+  "en": "Modalities and media",
+  "ja": "モダリティーとメディア",
+  "unit": "toc"
+ },
+ {
+  "en": "Action guidance",
+  "ja": "アクションの指針",
+  "unit": "toc"
+ },
+ {
+  "en": "Detectability",
+  "ja": "検出性",
+  "unit": "toc"
+ },
+ {
+  "en": "prominence",
+  "ja": "目立たせ方",
+  "unit": "toc"
+ },
+ {
+  "en": "continuity",
+  "ja": "連続性",
+  "unit": "toc"
+ },
+ {
+  "en": "proximity",
+  "ja": "近接",
+  "unit": "toc"
+ },
+ {
+  "en": "similarity",
+  "ja": "類似性",
+  "unit": "toc"
+ },
+ {
+  "en": "Conciseness",
+  "ja": "簡潔さ",
+  "unit": "toc"
+ },
+ {
+  "en": "Unambiguous interpretability",
+  "ja": "曖昧さのない解釈可能性",
+  "unit": "toc"
+ },
+ {
+  "en": "comprehensibility",
+  "ja": "理解しやすさ",
+  "unit": "toc"
+ },
+ {
+  "en": "closure",
+  "ja": "閉合",
+  "unit": "toc"
+ },
+ {
+  "en": "textual coherence",
+  "ja": "テキストのまとまり",
+  "unit": "toc"
+ },
+ {
+  "en": "textual",
+  "ja": "テキストの",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の textual coherence は、テキストの内容のまとまりを指す。用語集の textual の行の「テキスト形式」は、テキストの形をとることを指し、意味が違うので、「テキストのまとまり」と訳した"
+ },
+ {
+  "en": "temporal appropriateness",
+  "ja": "時間的な適切さ",
+  "unit": "toc"
+ },
+ {
+  "en": "Freedom from distraction",
+  "ja": "注意をそらすものがないこと",
+  "unit": "toc"
+ },
+ {
+  "en": "items of information",
+  "ja": "情報の項目",
+  "unit": "toc"
+ },
+ {
+  "en": "guidance",
+  "ja": "指針",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "ergonomic design principles",
+  "ja": "人間工学的な設計の原則",
+  "unit": "1"
+ },
+ {
+  "en": "software-controlled",
+  "ja": "ソフトウェアで制御した",
+  "unit": "1"
+ },
+ {
+  "en": "tactile or haptic",
+  "ja": "触覚又は力覚",
+  "unit": "1"
+ },
+ {
+  "en": "information and communication technology",
+  "ja": "情報通信技術",
+  "unit": "1"
+ },
+ {
+  "en": "format",
+  "ja": "ファイル形式",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の common computer formats は、pdf などのコンピューターのファイルの形式を指す。用語集の format の行の「様式」は、IPC のドキュメントの書式の見出しで、概念が違うので、「ファイル形式」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格には",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の定型の文 For the purposes of this document の purpose に当たった。この文は、JIS の形「この規格には、次の用語及び定義を適用する。」で訳した。用語集の purpose（目的）の意味で使っていない"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "task objects",
+  "ja": "タスクオブジェクト",
+  "unit": "3.3"
+ },
+ {
+  "en": "push button",
+  "ja": "押しボタン",
+  "unit": "3.3"
+ },
+ {
+  "en": "hyperlink",
+  "ja": "ハイパーリンク",
+  "unit": "3.3"
+ },
+ {
+  "en": "behaviour",
+  "ja": "振る舞い",
+  "unit": "3.5"
+ },
+ {
+  "en": "aspect",
+  "ja": "側面",
+  "unit": "3.4"
+ },
+ {
+  "en": "mode of interaction",
+  "ja": "インタラクションの様式",
+  "unit": "3.7"
+ },
+ {
+  "en": "medium, sing.",
+  "ja": "メディア（単数形）",
+  "unit": "3.8"
+ },
+ {
+  "en": "media, pl.",
+  "ja": "メディア（複数形）",
+  "unit": "3.8"
+ }
+]

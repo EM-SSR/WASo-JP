@@ -1,0 +1,33 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "prompts/topics/discourse-structure",
+      "quote": "精度と再現率",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/文章のまとまり",
+      "quote": "英語の文章の結束性を、多数の指標で測るツール",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/モジュール分割",
+      "quote": "近いルールは、関係する内容を集める。遠いルールは文章を構造化し、その望ましい形はファイルやディレクトリーに分けることである。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "回りくどい言い方や不要な繰り返しはしない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/discourse-structure/調べる問い/ディレクトリーの階層",
+      "quote": "同じディレクトリーにファイルを平らに並べる形",
+      "rule": "Ⅱ-3-ア",
+      "basis": "こうしたものは、ほかの言葉に言い換えるよりもそのまま用いる方が良い。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/作業の分担",
+      "quote": "サブエージェントは、さらにサブエージェントを起動できるか。",
+      "rule": "Ⅰ-1",
+      "basis": "さらに（副詞の「更に」「更なる」は漢字で書く。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "エージェントどうしがメッセージを送り合う仕組み（`SendMessage` のツールと、…）（調べる問い/通信） ／ エージェントどうしがメッセージを送り合う仕組みと、チームのフック（手掛かり）",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+      "quote": "二つの方法の限界は何か。次の二点を確かめる。",
+      "rule": "Ⅰ-4-ア",
+      "basis": "横書きでは、算用数字を使う。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "入力の書き換え（`updatedInput`）（調べる問い/Claude Code の仕組み） ／ PreToolUse のフックでの Agent ツールの入力の書き換え（調べる問い/コンテクストの連結） ／ フックの設定の書き換えを防ぐ方法（手掛かり）",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "差し戻しのたびに新しい校正者を起動し、ルールとコンテクストの二つを渡す方法（担当する要件） ／ Stop のフックが差し戻しを繰り返すとき（調べる問い/検閲の対象） ／ 差し戻しのたびに新しい校正者を起動したとき（調べる問い/校正者）",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い",
+      "quote": "PreToolUse のフックでその呼び出しを止め（検閲の対象） ／ Agent ツールの呼び出しを検知する方法（状態の可視化）",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/担当する要件",
+      "quote": "**管理 GUI** | 管理システムと大規模言語モデル（LLM）が tool calling でやり取りする方法。…管理 GUI から LLM のセッションへ指示を送る方法",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+      "quote": "Stop のフックで、トランスクリプトから最後の文を読み… ／ `MessageDisplay` のフックで、画面に出す文を置き換える方法",
+      "rule": "Ⅰ-5-(1)-キ",
+      "basis": "むやみに使用しないようにし、必要な場合には文書内で用法を統一して使う。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/通信",
+      "quote": "`SendMessage` のツールと、複数のセッションをチームとして動かす agent teams ／ Agent ツールの呼び出しを検知する方法（状態の可視化）",
+      "rule": "Ⅰ-5-(1)-キ",
+      "basis": "むやみに使用しないようにし、必要な場合には文書内で用法を統一して使う。",
+      "severity": "Minor"
+    }
+  ]
+}

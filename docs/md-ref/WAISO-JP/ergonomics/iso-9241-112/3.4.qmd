@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-112 3.4 属性"
+---
+
+<!-- id: 3.4 | standard: ISO 9241-112 | kind: terms | words: 29 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 125–131 -->
+
+**3.4**
+
+**属性**
+
+アクション（3.5）又はオブジェクトのある側面を変えるか、記述するデータ項目。
+
+（出典：ISO/IEC TR 11580:2007 の 2.2 を変更した。注記 1 を削除した。）

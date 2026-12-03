@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.5 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.5 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 37 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 218–224 -->
+
+**6.2.2.5**
+
+ECSS-Q-ST-80_0720087
+
+a. 供給者は、ソフトウェアのディペンダビリティーと安全性の解析が出した推奨事項について、実装と検証の状況を報告しなければならない。
+
+期待される出力：ソフトウェアのディペンダビリティーと安全性の解析の報告 [PAF、-；CDR、QR、AR]。

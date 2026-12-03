@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.2 苦情"
+---
+
+<!-- id: 3.1.2 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 17 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 26–28 -->
+
+### 3.1.2
+
+**苦情**
+
+サービスレベル合意への不適合と受け止められたこと、又はサービスに対する顧客の不満についての記録（3.1.21）。

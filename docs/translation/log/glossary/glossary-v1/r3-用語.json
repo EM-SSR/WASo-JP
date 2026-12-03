@@ -1,0 +1,26 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "glossary/support-adaptation-and-personalization",
+      "quote": "適応とパーソナライズをサポートする",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/learning-disability",
+      "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/cognitive-and-learning-disabilities",
+      "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Major"
+    }
+  ]
+}

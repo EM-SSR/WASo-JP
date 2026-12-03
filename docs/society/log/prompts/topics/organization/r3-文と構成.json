@@ -1,0 +1,54 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "調べる対象は、docs/society/prompts/surveyor.md の「スキルの要件」にある四つの項目と、スウォームと「エージェント・ソサエティ」の違いである。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件",
+      "quote": "## 担当する要件",
+      "rule": "Ⅲ-2-イ",
+      "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件/管理 GUI",
+      "quote": "**管理 GUI** … 管理システムは、tool calling で大規模言語モデル（LLM）とやり取りするシステムである。このトピックは、このやり取りの部分を扱う。",
+      "rule": "Ⅲ-2-イ",
+      "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件/管理 GUI",
+      "quote": "エージェントの間の通信プロトコルと、ツールとのやり取りのプロトコルから、このやり取りのメッセージに持たせる項目を調べる。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/担当する要件/スウォームと「エージェント・ソサエティ」の違い",
+      "quote": "surveyor.md の「調査の目的と方針」は、二つの語の違いを確かめるよう求めている。確かめ方は、先行研究での使われ方を調べることである。この確認は、このトピックで行う。",
+      "rule": "Ⅲ-4-イ",
+      "basis": "重要な点を優先して伝えるようにし、具体例、細目等は、後に示すか、分量が多くなるようであれば別途添えるなどの工夫をする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い/通信プロトコル",
+      "quote": "### 通信プロトコル",
+      "rule": "Ⅲ-2-エ",
+      "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い/通信プロトコル",
+      "quote": "上の四つのプロトコルを比べると、管理システムと LLM のやり取りのメッセージには、どの項目が要るか。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    }
+  ]
+}

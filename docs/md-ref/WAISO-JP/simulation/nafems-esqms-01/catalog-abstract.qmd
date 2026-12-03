@@ -1,0 +1,19 @@
+---
+pagetitle: "NAFEMS ESQMS:01 販売ページの概要"
+---
+
+<!-- id: catalog-abstract | standard: NAFEMS ESQMS:01 | kind: catalog-abstract | words: 147 | source: docs/sources/standards/mechanical/simulation/nafems-2020-esqms-01-sales.md 行 15–22 -->
+
+この NAFEMS の工学シミュレーション品質マネジメント規格（ESQMS）は、ISO 9001 に関係する規格で、工学的なシステムの評価を支援するために使う工学シミュレーションの品質マネジメントを扱う。
+
+この規格は、簡単な手計算から高度な計算機による計算まで、工学シミュレーションの計算の全ての方法に適用する。
+
+この規格は、品質規格 ISO 9001:2015 を、工学シミュレーションのプロセスという特定の文脈で解釈することを意図する。そのため、この規格の構成は、ISO 9001:2015 の構成に合わせている。この規格は ISO 9001 を補うが、変えない。
+
+NAFEMS ESQMS には、
+対になる指針（Guidelines）の本
+がある。この二つのドキュメントは、合わせて十分な情報を含むことが望ましい。十分な情報とは、シミュレーションする組織が、工学シミュレーションの品質マネジメントシステムの計画、作成、維持と改善をすることを可能にする情報である。
+
+Engineering Simulation Quality Management Guidelines（工学シミュレーション品質マネジメントの指針）を入手する。
+
+NAFEMS ESQMS のこの版は、2020 年 3 月 30 日に発効し、前の版の NAFEMS QSS:2015 を取り消して置き換えた。QSS:2015 は、同時に廃止となった。

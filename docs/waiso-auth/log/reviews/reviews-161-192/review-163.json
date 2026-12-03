@@ -1,0 +1,631 @@
+{
+ "review": 163,
+ "owner": "定式化-3",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/software/formalization.md",
+  "docs/waiso-auth/software/languages.md",
+  "docs/waiso-auth/software/process.md",
+  "docs/waiso-auth/software/README.md",
+  "docs/waiso-auth/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "行（DA）を命令とみなす（仮説）。",
+     "rule": "Ⅲ-1-エ",
+     "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS-E-ST-40C は、PDR で要求と基本設計の行列を、CDR でコードと単体試験の行列を求める（5.8.3.2〜5.8.3.6）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（formalization.md では、PDR、CDR、SRR などのレビューの略語の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PDR の前に SWRR を、CDR の前に DDR を置ける。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（formalization.md では、SWRR と DDR の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| SRR | RB | 5.3.4.1 |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（RB、TS、DDF などの説明が、表の後にしかない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$W_\\chi$ は、特性 $\\chi$ の弱点の CWE の番号の集合で、5055 の本文から取る。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（CWE の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\theta_{\\mathrm{cx}} = 10$ である（NIST SP 500-235 の 2.5）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（NIST の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "DO-178C の水準 A〜E と IEC 61508 の SIL を、ECSS の A〜D に対応させるか（ユーザーが決める。）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（SIL の元の用語を示していない。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "そのうえで、承認したときの版の段階を、次の表の理由で選んだ。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "2026-11-23 と 24 に、ユーザーが 5 回に分けて決めた 32 の内容",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（software/ の設計は決定 34〜46 を引いており、決定の数が 32 では合わない）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "Software の行の成果物を ECSS-E-ST-40C の表 A-1 が入れるファイルは、「レビューと成熟度を選んだ理由」の表に書く。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "網羅率では、アダプターが測れる網羅の種類 $\\mathrm{cap}_\\ell \\subseteq \\{\\text{stmt},\\ \\text{dec},\\ \\text{mcdc}\\}$ も持つ。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "拡張子で決まらないものは、qmd の YAML のヘッダーの type で決める。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "5 個の言語のアダプターの中身、ツールがないときの判定の値、Lean の証明の検査、言語を足すときに書くものは、[languages.md](languages.md) にある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Kani は、証明のハーネスごとに、未定義動作、パニック、算術のオーバーフロー、表明と関数の契約を検査する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "6.2.2.10 の注記は、分離の手段として、別のハードウェア、プロセスの隔離、共有メモリーの禁止を挙げる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# Software の言語のアダプター",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。languages.md に範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Software の工程と成果物の表",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。process.md に範囲と参照するドキュメントの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# software：waiso-for-software の設計の一覧",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。software/README.md には三つの節のどれもない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルは、その設計のファイルとディレクトリーの一覧である。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。ディレクトリーツリーにある design/ が一覧の表に載っておらず、一覧として信頼できない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "2026-11-23 と 24 に、ユーザーが 5 回に分けて決めた 32 の内容",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。software/ のファイルは決定 34〜46 を引いており、32 の決定という記述が decisions.md の今の中身と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "有料の ISO の規格の規則は、OBP の試し読み（決定 36）で読んだ箇条だけが、水準「無料」になる。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS のユーザーマニュアル（SUM）は DDF に入り",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C のプロダクトアシュアランスのファイル（Product Assurance File）",
+     "rule": "Ⅱ-3-イ",
+     "basis": "多くの人にとってなじみがなく読み手にとっても分かりにくい外来語には対応が必要である。漢語や和語に置き換えた方が分かりやすいと判断される場合には、言い換えるとよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Lean のエラボレーターは、`sorry` と未完の証明を、公理 `sorryAx` にエラボレートする",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "分かりやすく言い換えることが困難なものは、説明を付ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "型 ソースコード と $\\ell(\\delta)$ を決める",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "- 表明と関数の契約\nLiquidHaskell は、検査に失敗した関数を、SARIF の result にする（仮説）。",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LiquidHaskell は、検査に失敗した関数を、SARIF の result にする（仮説）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（直前の箇条書との間に空行がなく、markdown ではこの文が箇条書の最後の項目「表明と関数の契約」に含まれ、Kani が検査する性質の一つとして読まれる）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "Software の 14 行は、ファイルを承認するレビューのうち、成果物ができているレビューに値を持つ",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（CRIT は「ECSS-Q-ST-80C の PAF に入る」とされ、PAF はどのレビューの appr(k) にもないのに、SRR から AR までに値を持つので、この規則と表が合わない。formalization.md の同じ規則も同様）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、表 A-1 からは、ドキュメントとファイルの対応だけを取った。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（TSTP と SVS の理由は「PDR で、単体の試験計画は CDR でそろう（表 A-1）」「QR でそろう（表 A-1）」と、表 A-1 から時期も取っており、この文と合わない）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "値と根拠も、CAD の表と同じにした。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（共通の行 SDP、REVP、VERP、VERR、ACCP、USRD、MNTP の根拠には「ECSS-E-ST-40C 表 A-1（本文）」があり、CAD の表と同じ根拠とは言えない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\Theta^{0}_{\\text{SW}}$ は、出典に値があるしきい値である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（下の表の「sw-test の失敗の数、$n_{\\mathrm{gap}}$」の行は出典が「仮説」で、出典に値があるしきい値という定義と合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "\\mathrm{app}\\bigl(\\mathrm{req}(q),\\ c(x)\\bigr) \\ne \\text{N}",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。（関数 app を定義しておらず、記号の表にもないので、読み手は式の意味を本文から決められない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要求 $R$、設計の要素 $A$、コードの部分 $C$、試験 $T$、リンク $L_{\\mathrm{tr}}$、理由を付けたコードの部分の集合 $J$ は、トレース行列の欄の値である。",
+     "rule": "基-2-(1)-イ",
+     "basis": "誤読されたり複数の意味に解釈されたりするおそれのない書き方をするよう努める。（$R$ は SARIF の result の集合 $R(x)$、$A$ はアダプター $A_\\ell$ と分類 A、$J$ は $J_m(x)$ にも使われており、同じ記号が別の意味を持つ）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "要求 $R$、設計の要素 $A$、コードの部分 $C$、試験 $T$、リンク $L_{\\mathrm{tr}}$、理由を付けたコードの部分の集合 $J$ は、トレース行列の欄の値である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（6 個を一文に並べている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "\\text{対象外} & \\omega = \\text{proof},\\ \\mathrm{Thm}(\\delta) = \\emptyset",
+     "rule": "基-2-(1)-オ",
+     "basis": "文書の目的に照らして必要となる情報に絞って、その範囲を正確に書くよう努める。（ツールがない場合の式なのに、proof が ⊥ で Thm(δ) が空でない場合（Python や C、C++ で定理を宣言した場合）の値がなく、範囲が欠けている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC/IEEE 15289 の箇条 8.4 は、12207 の工程を情報項目に対応付ける表である。この表の中身はまだ読んでいないので",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（このファイルでは「この表」が工程と成果物の表を指しており、ここの「この表」は 15289 の 8.4 と成果物の表のどちらとも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "11 行は、CAD の表で PCB の表と共通の行と同じ成果物である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「CAD の表で」がどこに係るかと、何が何と共通なのかが一通りに決まらない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "有料の ISO の規格の規則は、OBP の試し読み（決定 36）で読んだ箇条だけが、水準「無料」になる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（「規則は」と「箇条だけが」の二つの主語があり、水準「無料」になるのが規則か箇条かが分かりにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$(x, y) \\in I$ は、$x$ が $y$ の故障を起こせて、それを防ぐ分離を示していないことを表す",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。（「示していない」の主語が $x$ ではなく記録か成果物であり、中止法で続けたため主語が変わったことが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "明示して対応する言語は、Python、C と C++、Rust、Haskell、Lean の 5 個である（決定 46）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "result の ruleId は、sorryAx、許可にない公理、カーネルの検査の失敗のどれかである（仮説）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SRR から ORR までのレビュー、ISO、IEC、IEEE、ECSS、NASA の元の用語は、PCB の表の「略語」にある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-E-ST-40C の 5.8.3.5d は、試験で網羅できない箇所に、分析、検査、設計のレビューを当てる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "型 ソースコード と $\\ell(\\delta)$ を決める",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（「例」の列に例ではなく目的を書いており、「$\\mathrm{cap}_\\ell$」の行の「測れる網羅の種類」も同様で、列の見出しと中身が合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LiquidHaskell は、検査に失敗した関数を、SARIF の result にする（仮説）。",
+     "rule": "基-2-(2)-オ",
+     "basis": "文書のレイアウトを工夫する。箇条書の直後に空行なしで続くため、markdown では Kani の箇条書の最後の項目「表明と関数の契約」の続きとして表示され、Kani の性質の一覧と LiquidHaskell の説明の区切りが見えない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$J_m(x)$ は、試験で網羅できず、分析、検査、設計のレビューで振る舞いを確認した箇所の集合である（ECSS-E-ST-40C の 5.8.3.5d）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロファイルの規格、言語、重要度の分類の単位は、[decisions.md](../decisions.md) の決定 34、45、46 による。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| SRR、PDR、CDR、QR、AR、ORR | ECSS の 6 回のレビュー。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。formalization.md では略語の表が見出し「記号」の下にあり、languages.md と process.md のような「略語」の見出しがないため、見出しから略語の表の場所が分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Software の言語のアダプター",
+     "rule": "Ⅲ-2-ア",
+     "basis": "報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。標題が主題だけを示し、アダプターの中身を定める文書であるという性格を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "(h, t) = \\begin{cases} (\\mathrm{LH},\\ \\mathrm{LF}) & m = \\text{stmt} \\\\ (\\mathrm{BRH},\\ \\mathrm{BRF}) & m = \\text{dec} \\\\ (\\mathrm{MCH},\\ \\mathrm{MCF}) & m = \\text{mcdc} \\end{cases}",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C の PAF（品質保証のファイル）は、全てのレビューで $\\mathrm{appr}(k)$ に入る（仮説）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ツールの呼出し $\\mathrm{run}_\\ell$ が出力を作り、変換 $\\mathrm{conv}_\\ell$ が出力を共通の形式 $F_\\omega$ に変え、判定 $\\mathrm{judge}_\\omega$ が所見の行を返す",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "網羅率について、アダプターは、測れる網羅の種類の集合 $\\mathrm{cap}_\\ell \\subseteq \\{\\text{stmt},\\ \\text{dec},\\ \\text{mcdc}\\}$ も持つ。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（記号の表と式では、アダプターを $(\\mathrm{run}_\\ell,\\ \\mathrm{conv}_\\ell,\\ \\mathrm{map}_\\ell)$ の組と定めており、cap を持つとする記述と食い違う）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "$n_\\omega(x) = \\lvert R_\\omega(x) \\rvert$ である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（直前で定義したのは $R(x)$ で、$R_\\omega(x)$ は定義されていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$c_0(x)$、$c(x)$ | 解析で決めた重要度の分類と、引継ぎの後の分類。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝える。（「引継ぎ」が何を指すかの説明がない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値を選んだ理由は、process.md「レビューと成熟度を選んだ理由」にある。$\\nu(\\delta, k) = 0$ である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、表現を工夫して伝える。（$\\nu$ の意味を説明しないまま値だけを示している）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表は、CAD の表と共通の行に、Software の行を足したものである。Software の行は、成果物のファイルを承認するレビューにだけ、成熟度の値を持つ。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（直後の式は、$\\mu^{*}$ を持つ全ての行に $\\mathrm{file}(\\delta) \\in \\mathrm{appr}(k)$ を求めており、ファイルを持たない共通の行と合わない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-E-ST-40C の附属書 R の表 R-1 は、要求ごと、分類ごとに、Y、N、Ytba のどれかを示す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-Q-ST-80C の PAF（品質保証のファイル）は、全てのレビューで $\\mathrm{appr}(k)$ に入る（仮説）。分類の記録を SRR と PDR で出し、各マイルストーンで分類を確認するからである",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "argon（0.4.2.0）と homplexity（0.4.8.1）は、GHC 9.14.1 で動くことを確認できなかった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Kani は、証明のハーネスごとに、次の性質を検査する。失敗したハーネスを、SARIF の result にする。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（2 文目の主語が Kani と読め、変換をする主体が分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "waiso-for-software は、ソフトウェアの成果物を規格に沿って審査するプロファイルである（[README.md](README.md)）。この表は、Software の成果物と、各レビューで成果物に求める成熟度を定める",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「この表」が指す表は、ずっと後の「成果物の表」の節にある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "11 行は、CAD の表のうち PCB の表と共通の 11 行と、同じ成果物である。値と根拠も、CAD の表と同じにした。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（共通の行の SDP、REVP、VERP、VERR、ACCP、USRD、MNTP の根拠には、CAD の表にはない ECSS-E-ST-40C 表 A-1 が入っている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表 Q-3 は、PDR の内容に、外部のインターフェースの予備の設計を挙げる。そのため、インターフェースの要求を PDR で Baseline にした",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（予備の設計を挙げることが Baseline にする理由になっておらず、この行の ICD がインターフェースの要求と書かれている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値は、この 3 回に Baseline、Updated、Final を当てた",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "言語のアダプターの中身。Python、C と C++、Rust、Haskell、Lean のツール、版、ライセンス、出力、共通の形式への変換。ツールがないときの判定の値、Lean の証明の検査、言語を足すときに書くもの",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "DO-178C の 2.3 と 2.4、IEC 61508-3 の 7.4.2.8 と 7.4.2.9 の原文",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。languages.md の主題は言語のアダプターの中身だが、この項目は重要度の分類の単位の確認で、formalization.md「重要度の分類」の主題に当たる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "干渉の関係 $I$ を、ソースコードの依存の解析から作れる範囲",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。干渉の関係 I は formalization.md「分類の式」で定める重要度の分類の主題で、言語のアダプターを定める languages.md の主題から外れる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "DO-178C の水準 A〜E と IEC 61508 の SIL を、ECSS の A〜D に対応させるか（ユーザーが決める。）",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。分類の水準の対応は重要度の分類の主題で、言語のアダプターの定義のファイルに置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| SIL | 安全度水準（Safety Integrity Level）。IEC 61508 が安全機能に求める水準で、1〜4 の 4 段である |",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。この略語は重要度の分類についての確認する点のためだけに languages.md に置かれており、言語のアダプターの主題に属さない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "値と根拠も、CAD の表と同じにした。",
+    "rule": "基-2-(1)-ア",
+    "basis": "誤りのない正確な文書を作成する。（共通の行 SDP、REVP、VERP、VERR、ACCP、USRD、MNTP の根拠には「ECSS-E-ST-40C 表 A-1（本文）」があり、CAD の表と同じ根拠とは言えない）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-10"
+   },
+   "reason": "共通の行の根拠は、cad/process.md の同じ記号の行をそのまま写した。cad/process.md の成果物の表でも、SDP、REVP、VERP、VERR、ACCP、USRD、MNTP の根拠は「ECSS-E-ST-40C 表 A-1（本文）」を含む（cad/process.md の 97〜99、108〜111 行）。したがって、「値と根拠も、CAD の表と同じにした」は事実のとおりである。",
+   "decision": "認める",
+   "judge_reason": "指摘は、CAD の表の根拠を示さずに「同じ根拠とは言えない」としているのに対し、反論は、参照された資料 cad/process.md の 97〜99、108〜111 行で、同じ 7 行の根拠にも「ECSS-E-ST-40C 表 A-1（本文）」があると示しており、この箇所によれば「値と根拠も、CAD の表と同じにした」は誤りとは言えないため、反論を認める。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "11 行は、CAD の表のうち PCB の表と共通の 11 行と、同じ成果物である。値と根拠も、CAD の表と同じにした。",
+    "rule": "基-2-(1)-ア",
+    "basis": "公用文の内容に誤りや不正確な情報があってはならない。（共通の行の SDP、REVP、VERP、VERR、ACCP、USRD、MNTP の根拠には、CAD の表にはない ECSS-E-ST-40C 表 A-1 が入っている）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "4-14"
+   },
+   "reason": "2 回目の指摘 2-10 と同じ内容で、反論 2049 はジャッジが認めた。cad/process.md の成果物の表でも、SDP、REVP、VERP、VERR、ACCP、USRD、MNTP の根拠は「ECSS-E-ST-40C 表 A-1（本文）」を含む（cad/process.md の 97〜99、108〜111 行）。共通の行は、この表から根拠ごと写したので、「値と根拠も、CAD の表と同じにした」は事実のとおりである。",
+   "decision": "認める",
+   "judge_reason": "指摘は、CAD の表に ECSS-E-ST-40C 表 A-1 がないとするが、その根拠を参照先の cad/process.md から示していない。一方で反論は、同じ根拠が cad/process.md の 97〜99 行と 108〜111 行にあると行を挙げて示し、同じ内容の反論 2049 も認められているので、基-2-(1)-ア の誤りとは言えない。"
+  }
+ ]
+}

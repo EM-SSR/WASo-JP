@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 128-3 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 128-3 | kind: foreword-changes | words: 73 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-3-views-sections-preview.md 行 117–123 -->
+
+この第 2 版は、第 1 版（ISO 128-3:2020）と ISO 128-43:2015 を取り消して置き換えるもので、第 1 版を小さく改訂したものである。変更点は、次のとおりである。
+
+- 箇条 2：ISO 10209 の引用を更新した。
+
+- 図 A.3、A.4、A.5、B.4、D.10、E.1 及び E.2 を、本文とそろえるために描き直した。
+
+- 編集上の小さな変更をした。
+
+ISO 128 シリーズの全ての部の一覧は、ISO のウェブサイトで見ることが可能である。

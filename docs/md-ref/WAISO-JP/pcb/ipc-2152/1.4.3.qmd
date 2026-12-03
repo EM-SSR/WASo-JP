@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.3 導体層"
+---
+
+<!-- id: 1.4.3 | standard: IPC-2152 | kind: terms | words: 14 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 528–529 -->
+
+### 1.4.3 導体層
+
+導体を持つ、プリント配線板の層。グランドプレーンと電源プレーンの層も含む。

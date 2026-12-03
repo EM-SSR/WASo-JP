@@ -1,0 +1,105 @@
+---
+title: unitconv のドキュメントの一覧
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-DOCL
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+この一覧は、パッケージ unitconv の成果物のドキュメントを載せる。各ドキュメントについて、次の項目を載せる。
+
+- 識別番号
+- 題名
+- 改訂の記号
+- ドキュメントの種類
+
+この一覧は、CDR に Baseline の成熟度で出すドキュメントの一覧（成果物 DOCL）の版 A である。各ドキュメントのヘッダーの欄は、別のドキュメント UNITCONV-HDR（docs/hdr.qmd）に書く。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号と成熟度 |
+| docs/waiso/rules/document-items.md | document の規則（ドキュメントの項目） | 規則 WD-4（ドキュメントの一覧に載せる項目） |
+| ISO 29845 | Technical product documentation — Document types | document_type の値 |
+| UNITCONV-HDR | 各ドキュメントのヘッダーの仕様（unitconv） | ヘッダーの欄の意味 |
+
+docs/waiso/ と docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/software/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| ISO、IEC | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| DOCL | 成果物の記号。ドキュメントの一覧を指す（docs/waiso-auth/software/process.md の成果物の表） |
+| ACCP | 成果物の記号。受入れの計画を指す |
+| MNTP | 成果物の記号。保守の計画を指す |
+| OPS | 成果物の記号。運用の支援の計画と、運用の試験の結果を指す |
+| ほかの成果物の記号 | 「ドキュメント」と「除外した成果物」の表の記号。docs/waiso-auth/software/process.md の成果物の表で定めた |
+
+# 一覧を作った日と対象
+
+| 項目 | 値 |
+|---|---|
+| 作った日 | 2026-11-25 |
+| 対象の成果物 | 「ドキュメント」の節に並べた 19 個のドキュメント（全て版 A） |
+| 使ったツール | なし。各ドキュメントのヘッダーを読んで書いた |
+
+# ドキュメント
+
+| 記号 | ファイル | identification_number | 題名 | revision_index | document_type | maturity |
+|---|---|---|---|---|---|---|
+| SYRS | docs/syrs.qmd | UNITCONV-SYRS | unitconv の要求仕様 | A | Requirement specification | Updated |
+| SDP | docs/sdp.qmd | UNITCONV-SDP | unitconv の開発の計画 | A | Plan | Updated |
+| REVP | docs/revp.qmd | UNITCONV-REVP | unitconv のレビューの計画 | A | Plan | Updated |
+| VERP | docs/verp.qmd | UNITCONV-VERP | unitconv の検証の計画 | A | Plan | Updated |
+| CRIT | crit.qmd | UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | A | Report | Baseline |
+| VERR | docs/verr.qmd | UNITCONV-VERR | unitconv の検証の報告 | A | Report | Preliminary |
+| DOCL | docs/docl.qmd | UNITCONV-DOCL | unitconv のドキュメントの一覧 | A | Document list | Baseline |
+| HDR | docs/hdr.qmd | UNITCONV-HDR | 各ドキュメントのヘッダーの仕様（unitconv） | A | Document list | Baseline |
+| SRS | docs/srs.qmd | UNITCONV-SRS | unitconv のソフトウェア要求仕様 | A | Requirement specification | Baseline |
+| ICD | docs/icd.qmd | UNITCONV-ICD | unitconv のインターフェース管理ドキュメント | A | Technical specification | Baseline |
+| SDD | docs/sdd.qmd | UNITCONV-SDD | unitconv のソフトウェア設計ドキュメント | A | Technical specification | Baseline |
+| SVALP | docs/svalp.qmd | UNITCONV-SVALP | unitconv の妥当性確認の計画 | A | Plan | Updated |
+| TSTP | docs/tstp.qmd | UNITCONV-TSTP | unitconv の単体と結合の試験計画 | A | Test plan | Baseline |
+| TRC | docs/records/trc-cdr.qmd | UNITCONV-TRC | トレース行列（unitconv、CDR） | A | Report | Baseline |
+| SVS | docs/svs.qmd | UNITCONV-SVS | unitconv の妥当性確認の仕様 | A | Test specification | Baseline |
+| TSTR | docs/tstr.qmd | UNITCONV-TSTR | unitconv の試験の報告 | A | Test report | Baseline |
+| COV | docs/cov.qmd | UNITCONV-COV | unitconv の網羅率の検証の報告 | A | Report | Baseline |
+| SAN | docs/records/san-cdr.qmd | UNITCONV-SAN | 静的解析、型の検査、複雑度の結果の記録（unitconv、CDR） | A | Report | Baseline |
+| USRD | docs/usrd.qmd | UNITCONV-USRD | unitconv の取扱説明書 | A | Technical specification | Preliminary |
+
+ソースコード（成果物 SRC）は、ドキュメントでないので、この表に入れない。ソースコードの識別は UNITCONV-SRC、改訂の記号は A で、ファイルは unitconv/ の 4 個である。
+
+# 除外した成果物
+
+docs/waiso-auth/software/process.md の成果物のうち、次の 2 個は作らず、工程の表で除外にした。
+
+| 記号 | 成果物 | 除外した理由 |
+|---|---|---|
+| IRD | インターフェース要求ドキュメント | unitconv は、外部のシステムとのインターフェースを持たない。呼出し側は、同じプロセスの中で unitconv の関数を呼ぶ。このインターフェースは、UNITCONV-ICD に書いた |
+| ARCH | システムの構造と参照指定の表 | unitconv は、ハードウェアを持たず、参照指定（IEC 81346 が定める、システムの構成要素を識別する記号）を付ける物理的な構成要素がない。ソフトウェアの構造は、UNITCONV-SDD の「構造」に書いた |
+
+次の 3 個の成果物は、QR 以降で成熟度を求める。この例の範囲の外なので、未着手のままである。
+
+- ACCP
+- MNTP
+- OPS
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

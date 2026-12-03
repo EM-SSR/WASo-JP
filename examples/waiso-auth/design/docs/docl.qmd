@@ -1,0 +1,109 @@
+---
+title: 通知を設定する画面のドキュメントの一覧
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-DOCL
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントには、ドキュメントの一覧を書く。一覧に載せるのは、スマートフォンのアプリで通知を設定する画面（以下、画面）をデザインするときに作るドキュメントである。このドキュメントは、成果物 DOCL である。このドキュメントは、詳細設計レビュー（CDR）に Baseline の成熟度で出す。各ドキュメントのヘッダー（成果物 HDR）は、docs/hdr.qmd に書いた。
+
+このドキュメントは、一覧の版 A である。DOCL は記録の型の成果物なので、作った後に内容を変えない（規則 WD-17）。記録を直すときは、版 A を変えずに、改訂の記号を進めた新しい版を、別のファイルとして作る。
+
+このドキュメントに書いたパスは、examples/waiso-auth/design/ からの相対パスである。ただし、次の文字列で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+- docs/waiso
+- docs/waiso-auth
+- src/
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-SDP | 通知を設定する画面の開発の計画 | 作る成果物とファイル |
+| NTF-SET-HDR | 通知を設定する画面の各ドキュメントのヘッダーの記録 | ヘッダーの値 |
+| docs/waiso-auth/design/process.md | Design の工程と成果物の表 | 成果物の記号と成熟度 |
+| docs/waiso/rules/document-items.md | document の規則（項目） | 規則 WD-1、WD-4、WD-17 |
+| ISO 29845:2011 | Technical product documentation — Document types | ドキュメントの種類 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構（International Organization for Standardization） |
+| IEC | 国際電気標準会議（International Electrotechnical Commission） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| SHA-256 | ファイルの内容から 256 ビットの値を求める関数の名前（Secure Hash Algorithm 2 の 256 ビット版） |
+| YAML | qmd のヘッダーに使うデータの形式（YAML Ain't Markup Language） |
+| qmd | Quarto が読む Markdown のファイルの形式（Quarto Markdown） |
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| HTML | ウェブページの記述言語（HyperText Markup Language） |
+| SVG | ベクター画像の形式（Scalable Vector Graphics） |
+| PNG | ラスター画像の形式（Portable Network Graphics） |
+| WAV | 音声のファイルの形式（Waveform Audio File Format） |
+| CTX、URQ、SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、TOK、STY、SCR、VEC、IMG、SND、CHK、EVR、USRD | 成果物の記号。docs/waiso-auth/design/process.md の成果物の表で定めた |
+| ARCH | 成果物の記号。システムの構造と参照指定の表（architecture） |
+| ACCP | 成果物の記号。受入れの計画（acceptance plan） |
+| MNTP | 成果物の記号。保守の計画（maintenance plan） |
+
+# 記録した日と使った道具
+
+この版を記録した日は、2026-11-25 である。一覧の値は、各ファイルの YAML のヘッダーと、管理システムの waso_organize_state の結果を読んで書いた。使った道具は、次のとおりである。
+
+| 道具 | 版 | 確認した値 |
+|---|---|---|
+| waso_organize_state（WASo-JP の管理システム） | 実装のファイル src/WASo-organize-harness/organize/plugin.py の、SHA-256 の値の先頭 12 字が 30e14991acfd である版 | 成果物の状態とファイル |
+
+# ドキュメントの一覧
+
+状態は、管理システムの成果物の状態である。成熟度は、そのドキュメントを CDR に出すときの成熟度である。
+
+| 記号 | 識別番号 | 題名 | ファイル | 改訂の記号 | ドキュメントの種類 | 状態 | 成熟度 |
+|---|---|---|---|---|---|---|---|
+| CTX | NTF-SET-CTX | 通知を設定する画面の利用の状況の記述 | docs/ctx.qmd | A | Technical specification | レビュー中 | Updated |
+| URQ、SYRS | NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | docs/urq.qmd | A | Requirement specification | レビュー中 | Updated |
+| SDP | NTF-SET-SDP | 通知を設定する画面の開発の計画 | docs/sdp.qmd | A | Plan | レビュー中 | Updated |
+| REVP | NTF-SET-REVP | 通知を設定する画面のレビューの計画 | docs/revp.qmd | A | Plan | レビュー中 | Updated |
+| VERP | NTF-SET-VERP | 通知を設定する画面の検証の計画 | docs/verp.qmd | A | Plan | レビュー中 | Updated |
+| VERR | NTF-SET-VERR | 通知を設定する画面の検証の報告 | docs/verr.qmd | A | Report | レビュー中 | Preliminary |
+| DOCL | NTF-SET-DOCL | 通知を設定する画面のドキュメントの一覧 | docs/docl.qmd | A | Document list | レビュー中 | Baseline |
+| HDR | NTF-SET-HDR | 通知を設定する画面の各ドキュメントのヘッダーの記録 | docs/hdr.qmd | A | Document list | レビュー中 | Baseline |
+| USRD | NTF-SET-USRD | 通知を設定する画面のデザインの取扱説明書 | docs/usrd.qmd | A | Technical specification | レビュー中 | Preliminary |
+| CHK | NTF-SET-CHK | 通知を設定する画面の検査の結果の記録（CDR） | chk-cdr.qmd | A | Test report | レビュー中 | Baseline |
+| EVR | NTF-SET-EVR | 通知を設定する画面の評価の報告書 | evr.qmd | A | Report | レビュー中 | Preliminary |
+
+qmd でない成果物は、YAML のヘッダーを持たない。識別番号を書いた場所は、次の表の「識別番号を書いた場所」の列にある。
+
+| 記号 | 識別番号 | 題名 | ファイル | 改訂の記号 | ドキュメントの種類 | 識別番号を書いた場所 | 状態 | 成熟度 |
+|---|---|---|---|---|---|---|---|---|
+| TOK | NTF-SET-TOK | スマートフォンのアプリで通知を設定する画面のデザイントークン | tokens/base.tokens.json | A | Technical specification | 最上位の $description | レビュー中 | Baseline |
+| STY | NTF-SET-STY | 通知を設定する画面のスタイルシート | styles/settings.css | A | Technical specification | styles/README.md の表 | レビュー中 | Baseline |
+| SCR | NTF-SET-SCR | 通知を設定する画面 | screens/notification-settings.html | A | Layout drawing | head のコメント | レビュー中 | Baseline |
+| VEC | NTF-SET-VEC | 通知のアイコン | images/bell.svg | A | Illustration drawing | 最初のコメント | レビュー中 | Baseline |
+| IMG | NTF-SET-IMG | 通知を設定する画面の画像 | images/notification-settings.png | A | Illustration drawing | images/README.md の表 | レビュー中 | Baseline |
+| SND | NTF-SET-SND | 通知の音 | sounds/notify.wav | A | Technical specification | sounds/README.md の表 | レビュー中 | Baseline |
+
+題名は、各ファイルが表す中身の名前である。ドキュメントの種類は、ISO 29845 の種類の名前から、中身に最も近いものを選んだ。STY、IMG、SND の 3 個は、識別番号を各ディレクトリーの README.md に書いた。IMG の PNG と SND の WAV は、文字を書く場所を持たない形式だからである。STY の CSS のファイルには、日本語のコメントを書かなかった。理由は、styles/README.md にある。
+
+次の 3 個の成果物は、CDR までのレビューに出さない。ACCP と MNTP は、表の 1 行にまとめた。
+
+| 記号 | 状態 | 理由 |
+|---|---|---|
+| ARCH | 除外 | 画面 1 個のデザインには、IEC 81346 の参照指定を付けるシステム要素がない |
+| ACCP、MNTP | 未着手 | 成果物の表は、QR より前のレビューで成熟度を求めない |
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

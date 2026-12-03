@@ -1,0 +1,173 @@
+[
+ {
+  "en": "This document",
+  "ja": "この規格",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "raw materials",
+  "ja": "原材料",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "configuration control data",
+  "ja": "構成統制のデータ",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "variants",
+  "ja": "バリアント",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "standard parts",
+  "ja": "標準部品",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "release",
+  "ja": "リリース",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "properties",
+  "ja": "プロパティー",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "product manufacturing information",
+  "ja": "製品製造情報",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "process planning",
+  "ja": "プロセス計画",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "geometry model",
+  "ja": "形状モデル",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "faceted-boundary geometry model",
+  "ja": "ファセットの境界の形状モデル",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "constructive solid geometry model",
+  "ja": "コンストラクティブソリッドジオメトリーの形状モデル",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "curved triangles",
+  "ja": "曲面の三角形",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "envelope",
+  "ja": "エンベロープ",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "mating",
+  "ja": "合致",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "part occurrences",
+  "ja": "部品のオカレンス",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "kinematics",
+  "ja": "運動学",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "composite design",
+  "ja": "複合材の設計",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "stacking sequence",
+  "ja": "積層の順序",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "ply orientation",
+  "ja": "プライの向き",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "electrical harness assembly",
+  "ja": "電気のハーネスアセンブリー",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "wire harness",
+  "ja": "ワイヤーハーネス",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "build information",
+  "ja": "造形の情報",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "requirements management",
+  "ja": "要件管理",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「様式」で訳さない。用語集の format は、図面などの様式を指す。ここの format はデータの表現の形式を指すので、「形式」で訳した"
+ },
+ {
+  "en": "presentation of the shape",
+  "ja": "形状の表示",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「表記」で訳さない。用語集の presentation は、寸法と単位の書き方を指す。ここの presentation は形状の表示を指すので、product-data.md の presentation（PMI の表示）の行と同じく「表示」で訳した"
+ },
+ {
+  "en": "internal and external sources",
+  "ja": "内部と外部のソース",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「出典」で訳さない。用語集の source は、用語の項目の出典を指す。ここの source は材料仕様の入手元を指すので、「ソース」で訳した"
+ },
+ {
+  "en": "surface conditions",
+  "ja": "表面の状態",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「条件」で訳さない。ここの condition は表面の状態を指すので、「状態」で訳した"
+ },
+ {
+  "en": "constraints",
+  "ja": "拘束",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「制約」で訳さない。CAD のアセンブリーの合致とパラメトリックな形状の constraint は、gps.md の constraint（当てはめの拘束）の行と同じく「拘束」で訳した"
+ },
+ {
+  "en": "intermediate stages",
+  "ja": "中間の段階",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「ステージ」で訳さない。ここの stage は開発の段階を指すので、「段階」で訳した"
+ },
+ {
+  "en": "analysis management / data",
+  "ja": "解析の管理 / データ",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "検査の誤りである。原文の行の終わりの analysis management と、次の行の頭の data が、用語集の management data の行に当たった。原文に management data の語はない"
+ }
+]

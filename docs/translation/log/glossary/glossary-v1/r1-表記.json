@@ -1,0 +1,145 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "glossary/interruptions",
+      "quote": "公用文の送り仮名の付け方では、複合語の名詞は送り仮名を省いた「割込み」の形になる。",
+      "rule": "Ⅰ-2",
+      "basis": "該当するのは、「公用文における漢字使用等について」に示された、以下の名詞である。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/age-related-forgetfulness",
+      "quote": "加齢に伴うもの忘れ",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/anxiety-disorders",
+      "quote": "COGA が Disorder を名前に残しているので「障害」の形をとった。",
+      "rule": "Ⅰ-1",
+      "basis": "書き表そうとする語に使える漢字とその音訓が常用漢字表にある場合には、その漢字を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/working-memory",
+      "quote": "コンピュータのメモリと取り違えにくい WAIC の訳をとった。",
+      "rule": "Ⅰ-1",
+      "basis": "書き表そうとする語に使える漢字とその音訓が常用漢字表にある場合には、その漢字を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/user-story",
+      "quote": "アジャイル開発のユーザーストーリーと同じ形をとる。",
+      "rule": "Ⅰ-1",
+      "basis": "書き表そうとする語に使える漢字とその音訓が常用漢字表にある場合には、その漢字を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/interactive-voice-response",
+      "quote": "電話のキー操作や音声で、コンピュータのシステムを操作する仕組みを指す。",
+      "rule": "Ⅰ-3",
+      "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/memory-impairment",
+      "quote": "memory をコンピュータの「メモリ」と訳すと、意味が変わる。",
+      "rule": "Ⅰ-3",
+      "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/memory-impairment",
+      "quote": "memory をコンピュータの「メモリ」と訳すと、意味が変わる。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/working-memory",
+      "quote": "コンピュータ",
+      "rule": "Ⅰ-3",
+      "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/working-memory",
+      "quote": "心理学では「ワーキングメモリ」とも呼ぶが、コンピュータのメモリと取り違えにくい",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/memory",
+      "quote": "コンピュータの「メモリ」と訳すと、意味が変わる。",
+      "rule": "Ⅰ-3",
+      "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/memory",
+      "quote": "コンピュータの「メモリ」と訳すと、意味が変わる。",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/neurodiversity",
+      "quote": "ニューロダイバーシティ",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/extension",
+      "quote": "ブラウザ",
+      "rule": "Ⅰ-3",
+      "basis": "英語の語末の－er、-or、-arなどに当たるものは、ア列の長音とし、長音符号を用いて書くのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/objective",
+      "quote": "COGA の8つの Objective を指す。",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/attention-deficit-hyperactivity-disorder",
+      "quote": "「注意欠陥・多動性障害（AD(H)D。多動を伴わない ADD を含む）」",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/anxiety-disorders",
+      "quote": "日本精神神経学会の DSM-5 の病名は「不安症／不安障害」で",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/intro",
+      "quote": "WAIC による",
+      "rule": "Ⅰ-6-ク",
+      "basis": "特に専門的な知識を持たない人に向けて書く文書においては、略語だけを用いることのないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/intro",
+      "quote": "WCAG 2.2 の訳に訳語がある語は",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/intro",
+      "quote": "W3C WAI の日本語訳の順に探す。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

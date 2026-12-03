@@ -1,0 +1,73 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 5.4 テキスト"
+---
+
+<!-- id: 5.4 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 248 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 385–455 -->
+
+### 5.4 テキスト
+
+テキストは、アノテーションに追加の情報を与えるのに使う、文字と記号の文字列である。箇条 5.1 から 0 は、テキストが特定の意味を持つ特別な場合について、テキストの表現を定める。
+
+#### 5.4.1 一般のテキスト
+
+キーワード：TXT。文脈のないテキストを表す。前後に専用の区切り文字を付けなくてもよい。注記：記号の間かテキストの間の空きは、キーボードで入力した空白（ホワイトスペース）を表し、マッピングしなくてもよい。
+
+TXT\w6X\wDIMØ1.0
+
+FCF\w⏊\w0.5\wA\nTXT\wEACH ELEMENT
+
+#### 5.4.2 一般の注記
+
+キーワードは NOTE である。
+
+テキストの下位の種類を使うと、より意味のある表現が可能になる。次の区切り文字は、NOTE の代わりに使うことが可能である。
+
+UNLESS OTHERWISE SPECIFIED, ALL DIMENSIONS ARE IN MILLIMETERS
+
+NOTE\wUNLESS OTHERWISE SPECIFIED, ALL DIMENSIONS ARE IN
+
+MILLIMETERS
+
+#### 5.4.3 特別な場合
+
+テキストの特別な使い方で、より多くの意味を与えることが可能である。この使い方は、Siemens の提案による。
+
+#### 5.4.3.1 バルーン（キーワード：BAL）
+
+BAL12
+
+#### 5.4.3.2 座標の注記
+
+キーワードは COR である。表示の例は、x=100.0000a y=0.0000b z=100.0000c I=0.0000d J=0.0000e K=0.0000f Label=g Level=h である。
+
+COR\wx=100.0000a\ny=0.0000b\nz=100.0000c\nI=0. 0000d\nJ=0.0000e\nK=0.0000f\nLabel=g\nLevel=h
+
+#### 5.4.3.3 企業の識別（キーワード：ENT）
+
+Siemens PLM Software 10824 Hope St. Cypress, CA 90630 Development Headquarters A1234
+
+ENT\wSiemens PLM Software\n10824 Hope St.Cypress, CA 90630\nDevelopment Headquarters\nA1234
+
+5.4.3.4
+
+材料の仕様のキーワードは MAT である。表示の例は、ABS (-1) Nomenclature Text Open Field Text である。
+
+MAT\wABS (-1)\n Nomenclature Text\nOpen Field Text
+
+#### 5.4.3.5 部品の ID（キーワード：PID）
+
+WorkingPMIExample.prt (-) ASSEMBLY, f1 – g2 WorkingPMIExample.prt (-) BEARING, f2
+
+PID\wWorkingPMIExample.prt (-) ASSEMBLY, f1 – g2
+
+PID\wWorkingPMIExample.prt (-) BEARING, f2
+
+#### 5.4.3.6 プロセス（キーワード：PRO）
+
+Chromium (-) CHROMIUM PLATE open
+
+PRO\wChromium (-)\nCHROMIUM PLATE\nopen
+
+#### 5.4.3.7 位置決めの指示子（キーワード：LOC）
+
+LOC\wS\wX\wOSKCF\wWorkingPMIExample.p rt\nNoteText HotSpot

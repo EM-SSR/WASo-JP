@@ -1,0 +1,40 @@
+{
+ "review": 218,
+ "owner": "和訳-7",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/audio/iso-7731/3.4.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-7731/3.5.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-7731/3.6.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-7731/3.7.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-7731/3.8.qmd",
+  "docs/md-ref/WAISO-JP/audio/iso-7731/README.md",
+  "docs/md-ref/WAISO-JP/audio/README.md"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

@@ -1,0 +1,94 @@
+[
+ {
+  "en": "exclusion zone",
+  "ja": "除外区域",
+  "unit": "toc"
+ },
+ {
+  "en": "template",
+  "ja": "テンプレート",
+  "unit": "toc"
+ },
+ {
+  "en": "family of graphical symbols",
+  "ja": "図記号のファミリー",
+  "unit": "toc"
+ },
+ {
+  "en": "unit system",
+  "ja": "ユニットシステム",
+  "unit": "toc"
+ },
+ {
+  "en": "human figure",
+  "ja": "人の姿",
+  "unit": "toc"
+ },
+ {
+  "en": "comprehensibility",
+  "ja": "理解のしやすさ",
+  "unit": "toc"
+ },
+ {
+  "en": "perceptual quality",
+  "ja": "知覚の品質",
+  "unit": "toc"
+ },
+ {
+  "en": "condition",
+  "ja": "安全状態標識",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の safe condition sign に当たった。用語集の safe condition sign の行のとおり「安全状態標識」と訳した"
+ },
+ {
+  "en": "equipment",
+  "ja": "防火標識",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の fire equipment sign に当たった。用語集の fire equipment sign の行のとおり「防火標識」と訳した"
+ },
+ {
+  "en": "drawing",
+  "ja": "描き方",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の Drawing the human figure など、動詞の draw（描く）に当たった。製図の図面ではないので「描き方」と訳した"
+ },
+ {
+  "en": "translations of referents",
+  "ja": "指示対象の翻訳",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "hose reel",
+  "ja": "ホースリール",
+  "unit": "3.1"
+ },
+ {
+  "en": "fire hose reel",
+  "ja": "消火用ホースリール",
+  "unit": "3.1"
+ }
+]

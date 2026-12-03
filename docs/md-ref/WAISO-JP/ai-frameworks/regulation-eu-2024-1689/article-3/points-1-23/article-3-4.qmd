@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (4) 導入者"
+---
+
+<!-- id: article-3-4 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 36 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 18–18 -->
+
+- (4) 「導入者」とは、自らの権限の下で AI システムを使う、自然人若しくは法人、公的当局、専門機関又はその他の団体をいう。ただし、職業でない個人的な活動の中で AI システムを使う場合は除く。

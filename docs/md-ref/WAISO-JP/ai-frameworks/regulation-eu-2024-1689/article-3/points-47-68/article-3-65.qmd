@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (65) システミックリスク"
+---
+
+<!-- id: article-3-65 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 62 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 54–54 -->
+
+- (65) 「システミックリスク」とは、汎用目的 AI モデルの高影響能力に特有のリスクで、EU の市場に大きな影響を与え、バリューチェーン全体へ大規模に伝わり得るものをいう。大きな影響の原因は、そのモデルの到達範囲か、公衆衛生、安全、公の安全、基本権又は社会全体への、実際の又は合理的に予見可能な悪い影響である。

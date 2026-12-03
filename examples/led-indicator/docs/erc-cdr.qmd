@@ -1,0 +1,168 @@
+---
+title: ERC と DRC の結果の記録（LED の表示灯、CDR）
+legal_owner: WASo-JP
+identification_number: LED-IND-ERC
+revision_index: B
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-3
+document_type: Test report
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の回路図、ネットリスト、基板の設計データに ERC と DRC をかけた結果の記録である。このドキュメントは、CDR に Baseline の成熟度で出す ERC と DRC の結果の記録（成果物 ERC）の版 B である。PDR に出した版 A は、docs/erc-pdr.qmd にある。
+
+結論として、検査に使った 12 個の規則のどれにも、違反はない。kicad-cli の ERC が出した 5 件の警告（lib_symbol_mismatch）は、規則 WE-1 のパラメーターで除外した種類である。各ネットクラスの導体の幅と間隔は、規則 WP-3 と WP-4 の下限以上である。
+
+規則 WD-17 は、記録の型の成果物を、作った後に変えないとする。このプロジェクトでは、記録の版は、承認したときに作り終えたものとして扱う。そこで、承認の前の版 B は、検査をやり直した結果に合わせて直した。PDR で承認した版 A は変えていない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SCH | LED の表示灯の回路図 | 検査した回路図とネットリスト（版 B） |
+| LED-IND-PCB | 基板の設計データ（LED の表示灯） | 検査した基板の設計データ（版 B） |
+| LED-IND-VERP | LED の表示灯の検証の計画 | 成果物にかける検査 |
+| docs/erc-pdr.qmd | ERC と DRC の結果の記録（LED の表示灯、PDR） | PDR の結果（版 A） |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | 規則 WE-1、WE-18、WE-22 |
+| docs/waiso/rules/pcb.md | pcb の規則 | 規則 WP-1〜WP-6、WP-14、WP-17、WP-18 |
+| src/WAISO-harness/waiso/checks/README.md | WAISO の検査の一覧 | 検査 erc、drc、conductor、refdes |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/led-indicator/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| GND | 接地（ground） |
+| SKiDL | 回路を Python で書くためのライブラリーの名前 |
+| WAISO | 電子回路を規格に沿って設計するハーネス（エージェントに作業の手順と道具を与える仕組み）の名前（docs/waiso/README.md） |
+| SHA-256 | ファイルの中身から求める 256 ビットのハッシュ値の方式（Secure Hash Algorithm 256） |
+| oz | 銅はくの重さの単位（ounce）。1 oz は、1 平方フィートに 1 オンスの銅を載せた厚さを表す |
+| SYRS、SDP、REVP、VERP、VERR、DOCL、HDR、ARCH、SCH、BOM、LAND、PCB、FAB、ASM、USRD | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 記録した日と対象
+
+検査した日は、2026-11-21 である。
+
+| 対象 | ファイル | 識別番号 | 改訂の記号 |
+|---|---|---|---|
+| 回路図 | kicad/led-indicator.kicad_sch | LED-IND-SCH | B |
+| ネットリスト | kicad/led-indicator.net | LED-IND-SCH | B |
+| 基板の設計データ | kicad/led-indicator.kicad_pcb（ネットクラスは kicad/led-indicator.kicad_pro） | LED-IND-PCB | B |
+
+回路図とネットリストは、circuit/led_indicator.py から作った。基板の設計データは、circuit/led_indicator_pcb.py から作った。どちらの Python も、CDR の検査の前に、この順で実行し直した。
+
+# 使った道具
+
+| 道具 | 版 | 使い方 |
+|---|---|---|
+| kicad-cli | 9.0.1 | ERC（sch erc）と DRC（pcb drc、回路図との照合を含む） |
+| SKiDL | 3.0.0 | 回路図とネットリストを作る |
+| KiCad の pcbnew（KiCad 9.0.1 の Python） | 9.0.1 | 基板の設計データを作る。導体の幅、文字の位置、外形を読む |
+| WAISO の検査（src/WAISO-harness/waiso/verify.py） | 次の表の SHA-256 の版 | 承認した規則のうちプログラムで判定するもの（規則の表の「範囲」の列が S の規則）で、kicad-cli の結果を規則ごとに分ける |
+
+WAISO の検査の版は、使ったファイルの SHA-256 の先頭 12 字で示す。版 B を承認する前に、メインエージェントが WAISO の検査を直した。そこで、今のファイルで検査をやり直した。次の表の値は、やり直したときのファイルの値である。
+
+| ファイル（src/WAISO-harness/waiso/） | SHA-256 の先頭 12 字 | 版 A の記録との比較 |
+|---|---|---|
+| verify.py | 747548556304 | 違う（版 A は 0d63e09067d6） |
+| rules.py | 83c0c97a36ce | 同じ |
+| checks/__init__.py | e032d4a25264 | 同じ |
+| checks/kicad.py | 71cafdb1cc0b | 同じ |
+| checks/refdes.py | f2e29cec2952 | 同じ |
+| checks/conductor.py | 7e95e46679bf | 同じ |
+
+ライターのセッションには、waiso_check のツールが出ていなかった。そこで、管理システムの状態（.work/society/state.db）を読み取りだけで開き、waiso_check と同じ関数（verify.py の text）を呼んだ。管理システムでは、109 個の規則が承認されている。
+
+# 結果
+
+## 規則ごとの違反の数
+
+次の表は、直した後のハーネスで、検査をやり直した結果である。
+
+| 対象 | 規則 | 検査 | 受け持つ違反の種類 | 違反の数 |
+|---|---|---|---|---:|
+| 回路図 | WE-1 | erc | 除外した lib_symbol_mismatch のほかの全て | 0 |
+| ネットリスト | WE-18 | refdes | format、duplicate | 0 |
+| ネットリスト | WE-22 | refdes | class | 0 |
+| 基板 | WP-1 | drc | unconnected_items、shorting_items、tracks_crossing | 0 |
+| 基板 | WP-2 | drc | invalid_outline | 0 |
+| 基板 | WP-3 | drc | track_width | 0 |
+| 基板 | WP-4 | drc | clearance | 0 |
+| 基板 | WP-5 | drc | annular_width | 0 |
+| 基板 | WP-6 | drc | silk_over_copper | 0 |
+| 基板 | WP-14 | conductor | parameter | 0 |
+| 基板 | WP-17 | drc | courtyards_overlap | 0 |
+| 基板 | WP-18 | drc | missing_courtyard、malformed_courtyard | 0 |
+
+12 個の規則のどれにも、違反はない。部品表（target「部品表」）と製造データ（target「製造データ」）には、範囲が S の承認した規則がない。
+
+## kicad-cli の結果
+
+規則で分ける前の kicad-cli の結果は、次のとおりである。この結果も、直した後のハーネスで得た。DRC をかけるときは、KiCad の設計規則のファイル（.kicad_dru）に、WP-3〜WP-5 のパラメーターの rules を全て足した。rules は、幅、間隔、アニュラーリングの幅の下限である。足したのは一時的なディレクトリーに写したファイルで、元のファイルは変えていない。
+
+| 検査 | 違反の種類 | 数 | 扱い |
+|---|---|---:|---|
+| ERC | lib_symbol_mismatch（警告） | 5 | 規則 WE-1 のパラメーターで除外した。理由は次の段落にある |
+| ERC | ほかの種類 | 0 | — |
+| DRC | 全ての種類 | 0 | — |
+| DRC | 未接続のパッド | 0 | — |
+| DRC | 回路図との照合（schematic_parity） | 0 | — |
+
+lib_symbol_mismatch は、XD1、RA1、PF1、#FLG01、#FLG02 の 5 個の記号に 1 件ずつ出た。SKiDL は、回路図を作るときに、ライブラリーの記号の写しを回路図に埋め込む。埋め込んだ写しは、ファイルの中の書き方が、ライブラリーの記号と一致しない。ERC は、この不一致を lib_symbol_mismatch の警告として出す。この違反は、回路の誤りを示さない（docs/waiso/rules/electrotechnical.md の「WE-1 の exclude」）。
+
+## 導体の幅と間隔
+
+各ネットクラスの導体の幅と間隔を、規則 WP-3、WP-4、WP-14 の値と比べた。幅と間隔の単位は mm である。「ネットクラスの値」は、kicad/led-indicator.kicad_pro のネットクラスの値である。
+
+| ネットクラス | 使うネット | 配線の幅 | ネットクラスの幅 | WP-3 の幅の下限 | ネットクラスの間隔 | WP-4 の間隔の下限 | WP-14 の値（電流、温度上昇、銅はく重量、層） |
+|---|---|---|---:|---:|---:|---:|---|
+| Default | GND、LED_A | GND が 0.5、LED_A が 0.3 | 0.3 | 0.115 | 0.2 | 0.13 | 0.5 A、10 °C、1 oz、外層 |
+| PWR15 | +5V | 0.8 | 0.8 | 0.781 | 0.2 | 0.13 | 2 A、10 °C、1 oz、外層 |
+| PWR30 | なし | — | 0.8 | 0.781 | 0.25 | 0.25 | 2 A、10 °C、1 oz、外層 |
+| PWR50 | なし | — | 0.8 | 0.781 | 0.6 | 0.6 | 2 A、10 °C、1 oz、外層 |
+
+どのネットクラスでも、幅と間隔は WP-3 と WP-4 の下限以上である。配線の幅は、どの配線も、そのネットクラスの幅以上である。表示灯のネットに流れる電流は、要求仕様（LED-IND-SYRS）の 9.5.19.2 の式で、最大 11.7 mA である。この 11.7 mA は、Default と PWR15 が想定する電流（0.5 A と 2 A）より小さい。
+
+XD1 のめっきした穴のアニュラーリングの幅は、(1.7 − 1.0) / 2 = 0.35 mm である。WP-5 の下限 0.05 mm 以上である。
+
+## 基板の設計データの値
+
+DRC は、次の値の基板の設計データにかけた。値は、pcbnew で基板のファイルから読んだ。
+
+| 項目 | 値 |
+|---|---|
+| 外形 | 縦 13.0 mm、横 19.0 mm の長方形（Edge.Cuts） |
+| 板厚 | 1.6 mm（基板の設定） |
+| 銅の層 | 2 層。配線は F.Cu だけに置いた |
+| 表題欄 | 題名「基板の設計データ（LED の表示灯）」、改訂の記号 B、発行日 2026-11-21、法的所有者 WASo-JP、識別番号 LED-IND-PCB（KiCad の comment 1） |
+| シルク印刷の識別 | 「LED-IND-PCB B」（規則 WP-7） |
+
+## 版 A からの変化
+
+| 項目 | 版 A（PDR） | 版 B（CDR） |
+|---|---|---|
+| 回路図の改訂の記号 | A | B。電源の印（#FLG01、#FLG02）を、部品表の書き出しから除いた |
+| 基板の改訂の記号 | A | B。表題欄に識別の値を書き、銅の層の数を 2 と指定した。シルク印刷の識別を「LED-IND-PCB B」にした |
+| 違反の数 | 0 | 0 |
+| kicad-cli の警告 | lib_symbol_mismatch が 5 件 | lib_symbol_mismatch が 5 件 |
+| 導体の幅と間隔 | 版 A と同じ値 | 版 A と同じ値 |
+
+部品の配置、配線、ネットクラスの値は、版 A から変えていない。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。PDR に出す（docs/erc-pdr.qmd） | 事例-2 |
+| B | 2026-11-21 | CDR に出す。CDR の版の回路図、ネットリスト、基板の設計データを検査し直した。導体の幅と間隔の表を足した。承認の前に、直した後のハーネスで検査をやり直し、検査の版の表を今のファイルの値にした | 事例-3、事例-5 |

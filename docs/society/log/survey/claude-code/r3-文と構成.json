@@ -1,0 +1,75 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+      "quote": "攻撃の成功率を AgentDojo（プロンプトインジェクションのベンチマーク）で 39.9 → 1.0 %、ASB（Agent Security Bench）で 70.3 → 3.9 %。人手の承認では 0 %",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/四つの仕組みに入れられるもの",
+      "quote": "設定ファイル、managed settings、プラグインのフックは、サブエージェントの中でも動く。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/この節のまとめ",
+      "quote": "### この節のまとめ",
+      "rule": "Ⅲ-2-イ",
+      "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+      "quote": "続けての差戻しは既定で 8 回が上限で、`CLAUDE_CODE_STOP_HOOK_BLOCK_CAP` で変えられる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/送る前の検閲",
+      "quote": "MessageDisplay は文を流す全てのアシスタントのメッセージで動く",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+      "quote": "設定の `Agent(名前)` の deny のルール",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+      "quote": "$C_{\\mathrm{rev}}$ は、ルール、用語集、見出しと原文と訳文の組である。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/管理 GUI からの指示と停止",
+      "quote": "管理 GUI から動いているエージェントへ送る方法は、次の四つである。",
+      "rule": "Ⅲ-3-ス",
+      "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/要件との対応",
+      "quote": "通信と管理システムへの記載は MCP のツールにし",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/これから確かめる問い",
+      "quote": "受信のソケットの認証のトークン",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    }
+  ]
+}

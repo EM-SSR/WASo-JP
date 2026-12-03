@@ -1,0 +1,89 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "user-stories",
+      "quote": "たいていはサイトを使える",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts",
+      "quote": "コンテンツの理解を助けるシンボルがほしい",
+      "rule": "Ⅰ-1",
+      "basis": "（実際の動作･状態等を表す場合は「…街へ行く」「…賞状を頂く」「…贈物を下さる」「…東から来る」「しっかり見る」「資格が欲しい」「声が良い」のように漢字を用いる。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "身ぶりや表情など",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/visual-presentation",
+      "quote": "ページのレイアウトがほしい",
+      "rule": "Ⅰ-1",
+      "basis": "（実際の動作･状態等を表す場合は「…街へ行く」「…賞状を頂く」「…贈物を下さる」「…東から来る」「しっかり見る」「資格が欲しい」「声が良い」のように漢字を用いる。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-4/assistance-and-support",
+      "quote": "ミスをしないように止めてくれるインターフェースがほしい。また、フォームの入力やそれに似たタスクをうまく終えられるように、助けてくれるインターフェースがほしい。",
+      "rule": "Ⅰ-1",
+      "basis": "（実際の動作･状態等を表す場合は「…街へ行く」「…賞状を頂く」「…贈物を下さる」「…東から来る」「しっかり見る」「資格が欲しい」「声が良い」のように漢字を用いる。）",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-4/assistance-and-support",
+      "quote": "タスクにかかる時間を知らせてもらう",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-4/undo",
+      "quote": "1つの簡単なステップで元の場所へ戻る",
+      "rule": "Ⅰ-4-カ",
+      "basis": "「ひとつ、ふたつ、みっつ…」は和語であり、常用漢字表で漢字の訓として整理されていることに従い「一つ、二つ、三つ…」と書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/task-management",
+      "quote": "タスクを終えるのにかかる時間",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/task-management",
+      "quote": "時間の見積もり",
+      "rule": "Ⅰ-2",
+      "basis": "公用文では、活用のない複合の語186語に関しては、「許容」とされている表記（誤読等のおそれがない場合は送り仮名を省く）をあえて用いることとなっている。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-8/adapt",
+      "quote": "長い時間がかかる",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-8/adapt",
+      "quote": "全てを覚えきれない",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-8/adapt",
+      "quote": "（私は、語を選ぶと絵を出してくれるプログラムを持っている）。",
+      "rule": "Ⅰ-5-(1)-エ",
+      "basis": "括弧の中で文が終わる場合には、閉じ括弧の前に句点を打つ。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2021-D-0980 VI. 規制上の申請で計算によるモデル化の信頼性を評価するための主要な概念"
+---
+
+<!-- id: VI | standard: FDA-2021-D-0980 | kind: body | words: 30 | source: docs/sources/standards/mechanical/simulation/fda-2023-fda-2021-d-0980-credibility-cms.txt 行 337–338 -->
+
+### VI. 規制上の申請で計算によるモデル化の信頼性を評価するための主要な概念
+
+この節は、上の V 節に示したフレームワークで使う主要な概念を記述し、論じる。

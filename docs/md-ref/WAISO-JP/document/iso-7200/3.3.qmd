@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7200 3.3 データ転送"
+---
+
+<!-- id: 3.3 | standard: ISO 7200 | kind: terms | words: 16 | source: docs/sources/standards/document-structure/iso-2004-7200-title-blocks-preview.md 行 45–47 -->
+
+### 3.3
+
+**データ転送**
+
+コンピューター上のあるプロセスから別のプロセスへ、順序立てた形でデータを移すこと。

@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (15) 使用説明書"
+---
+
+<!-- id: article-3-15 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 26 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 29–29 -->
+
+- (15) 「使用説明書」とは、提供者が導入者へ提供する情報で、特に AI システムの意図した目的と適正な使用を知らせるものをいう。

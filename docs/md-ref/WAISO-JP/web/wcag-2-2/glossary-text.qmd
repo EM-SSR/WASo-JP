@@ -1,0 +1,9 @@
+---
+pagetitle: "WCAG 2.2 用語集 テキスト"
+---
+
+<!-- id: glossary-text | standard: WCAG 2.2 | kind: terms | words: 18 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-2.md 行 147–149 -->
+
+**テキスト**
+
+プログラムによる解釈が可能な文字の並びで、自然言語で何かを表すもの。

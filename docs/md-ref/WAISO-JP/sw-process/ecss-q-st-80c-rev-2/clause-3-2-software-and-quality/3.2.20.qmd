@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.20 リアルタイム"
+---
+
+<!-- id: 3.2.20 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 48 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 321–327 -->
+
+**3.2.20**
+
+**リアルタイム**
+
+システムか運用の方式のうち、外部のプロセスが起こる実際の時間の中で計算するものに関わること。計算は、その結果を、外部のプロセスの制御、監視、外部のプロセスへの適時の応答に使えるように行う。
+
+[IEEE 610.12:1990]

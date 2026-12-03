@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF GVP 4.6 6 点群（COPS）の検証用のプロパティー"
+---
+
+<!-- id: 6 | standard: CAx-IF GVP 4.6 | kind: body | words: 65 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 526–527 -->
+
+### 6 点群（COPS）の検証用のプロパティー
+
+「点群（Cloud Of PointS）」のチェックの仕組みは、元のシステムで面の上にあるサンプリング点の組を与える。STEP の変換の後で、この点の、結果の曲面からのずれを調べる。これによって、面のずれが元の位置か形に対して許容する範囲に収まることについて、一定の信頼を得ることが可能である。

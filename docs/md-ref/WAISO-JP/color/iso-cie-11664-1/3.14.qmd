@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.14 CIE 1931 測色用標準観測者"
+---
+
+<!-- id: 3.14 | standard: ISO/CIE 11664-1 | kind: terms | words: 32 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 208–214 -->
+
+**3.14**
+
+**CIE 1931 測色用標準観測者**
+
+等色の性質が、CIE が 1931 年に採用した CIE 等色関数 $\bar{x}(\lambda), \bar{y}(\lambda), \bar{z}(\lambda)$ と一致する、理想の観測者。
+
+（出典：CIE S 017:— の項目 17-23-049）

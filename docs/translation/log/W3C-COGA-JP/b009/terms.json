@@ -1,0 +1,323 @@
+[
+ {
+  "en": "tense",
+  "ja": "時制",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "voice",
+  "ja": "態",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "present tense",
+  "ja": "現在形",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "active voice",
+  "ja": "能動態",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "passive voice",
+  "ja": "受動態",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "plain language guidance",
+  "ja": "平易な言葉遣いのガイド",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "Clear Language (User Story)",
+  "ja": "分かりやすい言葉",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "Support (User Story)",
+  "ja": "サポート",
+  "unit": "design-guide/objective-3/separate-each-instruction"
+ },
+ {
+  "en": "Visual Presentation (User Story)",
+  "ja": "視覚的な表示",
+  "unit": "design-guide/objective-3/use-white-spacing"
+ },
+ {
+  "en": "language impairment",
+  "ja": "言語障害",
+  "unit": "design-guide/objective-3/use-a-simple-tense-and-voice"
+ },
+ {
+  "en": "double negative",
+  "ja": "二重否定",
+  "unit": "design-guide/objective-3/avoid-double-negatives-or-nested-clauses"
+ },
+ {
+  "en": "nested clauses",
+  "ja": "入れ子の節",
+  "unit": "design-guide/objective-3/avoid-double-negatives-or-nested-clauses"
+ },
+ {
+  "en": "literal language",
+  "ja": "文字どおりの言葉",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "non-literal",
+  "ja": "文字どおりでない",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "metaphor",
+  "ja": "隠喩",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "simile",
+  "ja": "直喩",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "personalization semantics",
+  "ja": "パーソナライズのセマンティクス",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "best practices",
+  "ja": "ベストプラクティス",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "usability",
+  "ja": "ユーザビリティー",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "wellbeing",
+  "ja": "健康と暮らし",
+  "unit": "design-guide/objective-3/use-literal-language"
+ },
+ {
+  "en": "succinct",
+  "ja": "簡潔",
+  "unit": "design-guide/objective-3/keep-text-succinct"
+ },
+ {
+  "en": "bulleted list",
+  "ja": "行頭記号付きのリスト",
+  "unit": "design-guide/objective-3/keep-text-succinct"
+ },
+ {
+  "en": "numbered list",
+  "ja": "番号付きリスト",
+  "unit": "design-guide/objective-3/keep-text-succinct"
+ },
+ {
+  "en": "unordered list",
+  "ja": "順序なしリスト",
+  "unit": "design-guide/objective-3/keep-text-succinct"
+ },
+ {
+  "en": "bullet points",
+  "ja": "箇条書",
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media"
+ },
+ {
+  "en": "usability testing",
+  "ja": "ユーザビリティーテスト",
+  "unit": "design-guide/objective-3/keep-text-succinct"
+ },
+ {
+  "en": "multitasking",
+  "ja": "マルチタスク",
+  "unit": "design-guide/objective-3/keep-text-succinct"
+ },
+ {
+  "en": "formatting",
+  "ja": "書式",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "punctuation",
+  "ja": "句読点",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "accents",
+  "ja": "アクセント記号",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "diacritics、diacritic marks",
+  "ja": "ダイアクリティカルマーク",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation",
+  "note": "注記の案：文字に付けて発音を区別する記号を指す（r1 の作業中に、訳文から外して注記の案に移した）。"
+ },
+ {
+  "en": "text-to-speech",
+  "ja": "テキスト読み上げ",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "screen reader",
+  "ja": "スクリーンリーダー",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "assistive technology",
+  "ja": "支援技術",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "Roman numerals",
+  "ja": "ローマ数字",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "language tags",
+  "ja": "言語タグ",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "prosody",
+  "ja": "韻律",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "communication disability",
+  "ja": "コミュニケーション障害",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "abbreviation expansions",
+  "ja": "略語の展開",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "separators",
+  "ja": "区切り記号",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "symbols（文字や数字と並ぶ字形の記号）",
+  "ja": "記号",
+  "unit": "design-guide/objective-3/use-clear-unambiguous-formatting-and-punctuation"
+ },
+ {
+  "en": "speech synthesis",
+  "ja": "音声合成",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words"
+ },
+ {
+  "en": "phonetic readers",
+  "ja": "発音を頼りに読む人",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words"
+ },
+ {
+  "en": "decipher",
+  "ja": "読み解く",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words"
+ },
+ {
+  "en": "visual memory",
+  "ja": "視覚的な記憶",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words"
+ },
+ {
+  "en": "Yud",
+  "ja": "ヨッド",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words"
+ },
+ {
+  "en": "Vav",
+  "ja": "ワウ",
+  "unit": "design-guide/objective-3/include-symbols-and-letters-necessary-to-decipher-the-words"
+ },
+ {
+  "en": "summary",
+  "ja": "要約",
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media"
+ },
+ {
+  "en": "abstracts",
+  "ja": "アブストラクト",
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media"
+ },
+ {
+  "en": "executive summaries",
+  "ja": "エグゼクティブサマリー",
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media"
+ },
+ {
+  "en": "attention span",
+  "ja": "注意の持続時間",
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media"
+ },
+ {
+  "en": "lower secondary education level",
+  "ja": "中学校程度",
+  "unit": "design-guide/objective-3/provide-summary-of-long-documents-and-media"
+ },
+ {
+  "en": "if/then table",
+  "ja": "if/then の表",
+  "unit": "design-guide/objective-3/separate-each-instruction"
+ },
+ {
+  "en": "processing difficulties",
+  "ja": "処理の困難",
+  "unit": "design-guide/objective-3/separate-each-instruction"
+ },
+ {
+  "en": "white space",
+  "ja": "余白",
+  "unit": "design-guide/objective-3/use-white-spacing"
+ },
+ {
+  "en": "negative space",
+  "ja": "ネガティブスペース",
+  "unit": "design-guide/objective-3/use-white-spacing"
+ },
+ {
+  "en": "foreground",
+  "ja": "前景",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "background",
+  "ja": "背景",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "busy backgrounds",
+  "ja": "込み入った背景",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "background noise",
+  "ja": "背景雑音",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "auditory content",
+  "ja": "音声コンテンツ",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "eye fixations",
+  "ja": "注視",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "automatic word recognition",
+  "ja": "語の自動的な認識",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ },
+ {
+  "en": "audio track",
+  "ja": "オーディオトラック",
+  "unit": "design-guide/objective-3/ensure-foreground-content-is-not-obscured-by-background"
+ }
+]

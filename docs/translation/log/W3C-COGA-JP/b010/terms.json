@@ -1,0 +1,382 @@
+[
+ {
+  "en": "implied content",
+  "ja": "暗に示したコンテンツ",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "implied",
+  "ja": "暗に示した",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "ambiguous",
+  "ja": "曖昧な",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "body gestures",
+  "ja": "身振り",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "emotions",
+  "ja": "感情",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "jokes",
+  "ja": "冗談",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "sarcasm",
+  "ja": "皮肉",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "metaphors",
+  "ja": "隠喩",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "simile",
+  "ja": "直喩",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "facial expressions",
+  "ja": "表情",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "supplementary text",
+  "ja": "補足のテキスト",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "markup",
+  "ja": "マークアップ",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "best practices",
+  "ja": "ベストプラクティス",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "social media",
+  "ja": "ソーシャルメディア",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "graphics",
+  "ja": "グラフィック",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "animations",
+  "ja": "アニメーション",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "emojis",
+  "ja": "絵文字",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "alternative text",
+  "ja": "代替テキスト",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "text alternatives",
+  "ja": "テキストの代替",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "personalization semantics",
+  "ja": "パーソナライズのセマンティクス",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "once it is mature",
+  "ja": "仕様が成熟した後",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "Visual Presentation (User Story)",
+  "ja": "視覚的な表示",
+  "unit": "design-guide/objective-3/explain-implied-content"
+ },
+ {
+  "en": "numerical concepts",
+  "ja": "数の概念",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "Math Concepts (User Story)",
+  "ja": "数学の概念",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "dyscalculia",
+  "ja": "ディスカリキュリア",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "numeracy",
+  "ja": "数を扱う力",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "non-numeric, non-numerical",
+  "ja": "数でない",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "digital math",
+  "ja": "デジタルの数式",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "highlighting",
+  "ja": "強調表示",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "sequencing",
+  "ja": "順序付け",
+  "unit": "design-guide/objective-3/provide-alternatives-for-numerical-concepts"
+ },
+ {
+  "en": "zip or post codes",
+  "ja": "郵便番号",
+  "unit": "design-guide/objective-4"
+ },
+ {
+  "en": "social security number",
+  "ja": "社会保障番号",
+  "unit": "design-guide/objective-4"
+ },
+ {
+  "en": "timeouts",
+  "ja": "タイムアウト",
+  "unit": "design-guide/objective-4"
+ },
+ {
+  "en": "data loss",
+  "ja": "データの消失",
+  "unit": "design-guide/objective-4"
+ },
+ {
+  "en": "overwhelming",
+  "ja": "負担が大きすぎる",
+  "unit": "design-guide/objective-4"
+ },
+ {
+  "en": "Assistance and Support (User Story)",
+  "ja": "支援とサポート",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "loading indicator",
+  "ja": "「読み込み中」の表示",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "property (of the device)",
+  "ja": "プロパティー",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "orientation",
+  "ja": "画面の向き",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "hand-eye coordination",
+  "ja": "目と手の協調",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "cognitive processing speed",
+  "ja": "認知の処理速度",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "disorientation, disoriented",
+  "ja": "自分がどこにいるのか分からなくなる",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "cognitive overload",
+  "ja": "認知の過負荷",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "mental fatigue",
+  "ja": "精神的な疲れ",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "eye tracking",
+  "ja": "目で追う動き",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "loading icon",
+  "ja": "読み込み中のアイコン",
+  "unit": "design-guide/objective-4/ensure-controls-and-content-do-not-move-unexpectedly"
+ },
+ {
+  "en": "back button",
+  "ja": "「戻る」ボタン",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "back feature",
+  "ja": "「戻る」機能",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "user journey",
+  "ja": "ユーザージャーニー",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "breadcrumbs",
+  "ja": "パンくずリスト",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "anxiety",
+  "ja": "不安",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "home page",
+  "ja": "ホームページ",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "online form",
+  "ja": "オンラインのフォーム",
+  "unit": "design-guide/objective-4/let-users-go-back"
+ },
+ {
+  "en": "fees",
+  "ja": "手数料",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "charges",
+  "ja": "料金",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "transaction",
+  "ja": "取引",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "terms and conditions, conditions and terms",
+  "ja": "利用規約",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "informed decision",
+  "ja": "十分な情報に基づいた判断",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "user flow",
+  "ja": "ユーザーフロー",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "shopping cart",
+  "ja": "ショッピングカート",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "hidden fees",
+  "ja": "隠れた手数料",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "easy language",
+  "ja": "理解しやすい言葉",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "travel agent",
+  "ja": "旅行代理店",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "assistant",
+  "ja": "アシスタント",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "conditions of purchase",
+  "ja": "購入の条件",
+  "unit": "design-guide/objective-4/notify-users-of-fees-and-charges-at-the-start-of-a-task"
+ },
+ {
+  "en": "required fields",
+  "ja": "必須の入力欄",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "text field, input field",
+  "ja": "入力欄",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "autocomplete",
+  "ja": "自動補完",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "voice prompts",
+  "ja": "音声による入力",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "operating system",
+  "ja": "オペレーティングシステム",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "error messages",
+  "ja": "エラーメッセージ",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "error notification",
+  "ja": "エラーの通知",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "cognitive fatigue",
+  "ja": "認知の疲れ",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "online banking",
+  "ja": "オンラインバンキング",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "input format",
+  "ja": "入力形式",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ },
+ {
+  "en": "locale",
+  "ja": "ロケール",
+  "unit": "design-guide/objective-4/design-forms-to-prevent-mistakes"
+ }
+]

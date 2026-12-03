@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.13 スケッチ"
+---
+
+<!-- id: 3.1.13 | standard: ISO 29845 | kind: terms | words: 15 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 105–107 -->
+
+### 3.1.13
+
+**スケッチ**
+
+フリーハンドで又は CAD システムで作成し、尺度に合わせるとは限らない図面。

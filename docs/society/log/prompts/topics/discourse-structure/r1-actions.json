@@ -1,0 +1,261 @@
+[
+  {
+    "unit": "prompts/topics/discourse-structure/担当する要件",
+    "rule": "基-2-(1)-ウ",
+    "quote": "近いルールと遠いルールを別の校正者が判定できるかを調べる。各校正者が読む文章の範囲も、ここで扱う。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "LLM に文章のまとまりや構造の良し悪しを判定させたとき、人の判定とどれだけ一致するか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "近いルールは関係する内容を集め、遠いルールは文章を分ける。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "同じディレクトリにベタベタとファイルを並べたり",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+    "rule": "基-2-(1)-ア",
+    "quote": "「公用文作成の考え方」の解説（docs/md-ref/Official-Docs-JP/解説/Ⅲ_伝わる公用文のために/）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/担当する要件",
+    "rule": "Ⅰ-1",
+    "quote": "その良し悪しの測り方を調べる",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅰ-1",
+    "quote": "文章の部分どうしの関係",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅰ-6-ク",
+    "quote": "OASIS の規格",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅰ-6-ク",
+    "quote": "DITA（Darwin Information Typing Architecture）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い",
+    "rule": "Ⅰ-1",
+    "quote": "構造の良し悪しを判定させたとき",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/手掛かり",
+    "rule": "Ⅰ-6-ク",
+    "quote": "データセット GCDC",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅰ-5-(1)-エ",
+    "quote": "（git のインデックスにあり、surveyor.md の「先に読むもの」に書いた方法で読む）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅰ-1",
+    "quote": "文の順を入れ替えたほうが",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/担当する要件/近いルール",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "まとまりのない散文を検出する方法と、その精度も対象にする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/文章のまとまり",
+    "rule": "Ⅱ-4-ア",
+    "quote": "局所的な一貫性（local coherence）：隣り合う文の間のつながり。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/全体の構造",
+    "rule": "Ⅱ-4-イ",
+    "quote": "トピックベースのオーサリング：ドキュメントを、単独で読めるトピックの単位で書く方式。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/モジュール分割",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "多くの責務を一つに抱えたクラス（God Class）を検出する規則と、その精度",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/調べる問い/モジュール分割",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "ユーザーは、近いルールを万有引力に例えている。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/手掛かり/結束性と一貫性",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "京都大学ウェブ文書リードコーパス（KWDLC）の談話関係と、岸本ら 2020 の日本語の談話関係解析",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/手掛かり/LLM による判定",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "Fabbri ら 2021 の SummEval（要約の一貫性を含む人手評価）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/discourse-structure/既存の調査で扱ったもの/WASo-JP の調査",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "背景の文章で文の順を入れ替えたほうが、成績が良かった実験もある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/標題",
+    "rule": "Ⅲ-2-ア",
+    "quote": "文章のまとまりと、ファイルとディレクトリーへの分け方",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/担当する要件",
+    "rule": "Ⅲ-3-オ",
+    "quote": "文章のまとまりを決める性質と、その測り方を調べる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/担当する要件",
+    "rule": "Ⅲ-3-シ",
+    "quote": "文章のまとまりを決める性質と、その測り方",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/担当する要件",
+    "rule": "Ⅲ-3-オ",
+    "quote": "ドキュメントをファイルとディレクトリーに分ける単位と、その良し悪しの測り方を調べる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/担当する要件",
+    "rule": "Ⅲ-3-シ",
+    "quote": "近いルールと遠いルールを別の校正者が判定できるかを調べる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-オ",
+    "quote": "文章のまとまりは、どの性質で決まり、どう測るか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "指示語、接続詞、語の繰り返しによって、文と文がつながる仕組み",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-シ",
+    "quote": "日本語の研究とコーパス。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-ア",
+    "quote": "文章を話題ごとに区切る研究（テキストセグメンテーション）を調べ、段落や節の境目が話題の切れ目と合っているかを測る方法を探す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-キ",
+    "quote": "ドキュメントの全体の構造は",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "文章の部分どうしの関係（詳述、理由、対比など）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-オ",
+    "quote": "LLM に文章のまとまりや構造の良し悪しを判定させたとき、人の判定とどれだけ一致するか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-シ",
+    "quote": "局所的な一貫性と全体の構造を、別の評価者やモデルで評価した例を探す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-ウ",
+    "quote": "遠いルールの校正者に、ディレクトリーツリー、見出しの一覧、ファイルの全文のどれを渡すと判定できるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅲ-2-エ",
+    "quote": "既存の調査で扱ったもの",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-シ",
+    "quote": "背景の文章で文の順を入れ替えたほうが、成績が良かった実験もある。",
+    "action": "修正",
+    "decision": null
+  }
+]

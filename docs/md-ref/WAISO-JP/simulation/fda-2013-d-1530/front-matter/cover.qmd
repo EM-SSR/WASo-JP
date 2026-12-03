@@ -1,0 +1,23 @@
+---
+pagetitle: "FDA-2013-D-1530 表紙"
+---
+
+<!-- id: cover | standard: FDA-2013-D-1530 | kind: cover | words: 85 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 1–9 -->
+
+**医療機器の申請における**
+
+**計算モデル化研究の報告**
+
+**産業界と食品医薬品局の職員向けのガイダンス**
+
+**ドキュメントの発行日：2016 年 9 月 21 日**
+
+このガイダンスの案の発行日は、2014 年 1 月 17 日であった。
+
+このガイダンスについての質問は、Tina M. Morrison 博士（科学・工学研究所室 応用力学部、(301) 796-6310、tina.morrison@fda.hhs.gov）に問い合わせる。
+
+**米国保健福祉省 食品医薬品局**
+
+**医療機器・放射線保健センター 医療機器評価室**
+
+**科学・工学研究所室**

@@ -1,0 +1,41 @@
+{
+ "review": 220,
+ "owner": "和訳-6",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.5.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.6.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.7.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.8.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.9.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.10.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/3.11.qmd",
+  "docs/md-ref/WAISO-JP/ergonomics/iso-9241-110/README.md"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

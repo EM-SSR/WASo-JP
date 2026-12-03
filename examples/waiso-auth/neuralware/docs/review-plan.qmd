@@ -1,0 +1,105 @@
+---
+title: 部品の良否判定モデルのレビューの計画
+legal_owner: WASo-JP
+identification_number: PCHK-REVP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）のレビューの計画（成果物 REVP）である。SRR、PDR、CDR の 3 個のレビューについて、次のことを定める。
+
+- 決めること
+- 入力
+- 通る条件
+- 出席する役割
+
+この版 A は、PDR で求める Updated の成熟度で出す。CDR では、REVP に新しい成熟度を求めない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| docs/waiso-auth/neuralware/process.md | Neuralware の工程と成果物の表 | 各レビューの成果物と成熟度 |
+| docs/waiso-auth/formalization/review.md | 判定の値、所見、レビューを通る条件 | 通る条件の式 |
+| ECSS-E-ST-40C | Space engineering — Software | 5.3.4 のレビュー |
+| PCHK-SDP | 部品の良否判定モデルの開発の計画 | 成果物の一覧 |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| NW | Neuralware の分野の名前 |
+| SRR、PDR、CDR | システム要求レビュー、基本設計レビュー、詳細設計レビュー |
+| GUI、API | 画面で操作するユーザーインターフェース、プログラムから管理システムを呼ぶ口 |
+| PCHK と、SDP ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 各レビューで決めること
+
+| レビュー | 決めること |
+|---|---|
+| SRR | 要求（PCHK-SYRS）と、インターフェースの要求（PCHK-IRD）を、開発の基準にしてよいか。リスクと影響評価の範囲が十分か |
+| PDR | ソフトウェアの要求、構造、データ、獲得した知識が、要求を満たす設計の基になるか |
+| CDR | ソースコード、モデル、評価の結果が、要求を満たすか。満たさない要求の扱い |
+
+# 各レビューの入力
+
+各レビューの入力は、開発の計画（PCHK-SDP）の「工程と成果物」の表で、そのレビューに成熟度を書いた成果物である。次の 2 個も、入力にする。
+
+- 成果物ごとの waiso_check の所見
+- 管理システムの API（/api/waiso-auth/gates）が返す結果
+
+# 通る条件
+
+レビュー $k$ は、docs/waiso-auth/formalization/review.md の式で通る。
+
+```math
+\mathrm{pass}_{\mathrm{NW}}(k) \iff \forall \delta \in \Delta_{\mathrm{NW}} :\ \mu^{*}(\delta, k) \text{ がある} \Rightarrow
+\bigl(\sigma(\delta) = \text{承認} \land \hat\mu(\delta) \ge \mu^{*}(\delta, k) \land \mathrm{submit}(\delta)\bigr) \lor \sigma(\delta) = \text{除外}
+```
+
+$\mathrm{pass}_{\mathrm{NW}}(k)$ は、分野 Neuralware（NW）で、レビュー $k$ を通ることを表す。$\Delta_{\mathrm{NW}}$ は、Neuralware の成果物の表の行の集合である。$\mu^{*}(\delta, k)$ はレビュー $k$ で求める成熟度、$\hat\mu(\delta)$ は承認したときの成熟度、$\mathrm{submit}(\delta)$ は差戻しの所見がないことである。
+
+# 出席する役割
+
+| 役割 | すること |
+|---|---|
+| 人間の承認者 | 成果物を承認するか決める。判定の値が「人の確認」の所見について、判定の値を決める |
+| メインエージェント | 所見と gates の結果をまとめて示す |
+| ライター | 成果物の中身を説明し、所見に答える |
+
+# 日程
+
+SRR、PDR、CDR は、成果物をそろえた後に、同じ日にまとめて行う。日付は、人間の承認者が決める。
+
+# 資源
+
+管理 GUI の「所見」「承認待ち」のビューと、管理システムの API を使う。
+
+# 責任
+
+レビューを通るかを決めるのは、人間の承認者である。ライターは、差戻しの所見を直す。
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 3 個のレビューを同じ日に行うので、前のレビューの指摘を後の成果物に入れる時間がない | 指摘があれば、成果物の新しい版を作り、同じ日にレビューをやり直す |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR と PDR に出す | 例-3 |

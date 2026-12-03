@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.7 重要情報"
+---
+
+<!-- id: 3.1.7 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 35 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 47–49 -->
+
+### 3.1.7
+
+**重要情報**
+
+システムの安全な使い方、システムで作成した情報のセキュリティー、又はシステムが作成した若しくはシステムに保存した機微な個人情報の保護を記述する情報。

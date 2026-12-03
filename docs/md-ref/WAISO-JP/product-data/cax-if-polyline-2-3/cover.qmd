@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 表紙"
+---
+
+<!-- id: cover | standard: CAx-IF Polyline 2.3 | kind: cover | words: 37 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 1–10 -->
+
+このドキュメントは、推奨手順である。主題は、次のとおりである。
+
+PMI のポリラインによる表示（AP203／AP214）
+
+リリースは 2.3 である。
+
+発行日は 2014 年 10 月 13 日である。
+
+Jochen Boy PROSTEP AG Dolivostraße 11 64293 Darmstadt / Germany jochen.boy@prostep.com
+
+連絡先 Phil Rosché ACCR LLC. 125 King Charles Circle Summerville, SC 29485 USA phil.rosche@accr-llc.com

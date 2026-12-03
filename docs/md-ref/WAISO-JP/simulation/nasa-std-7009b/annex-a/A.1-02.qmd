@@ -1,0 +1,11 @@
+---
+pagetitle: "NASA-STD-7009B A.1 目的（2）"
+---
+
+<!-- id: A.1#02 | standard: NASA-STD-7009B | kind: body | words: 108 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 681–683 -->
+
+[M&S 37] 意思決定者への M&S の結果の報告には、M&S の開発者の資格と、M&S から結果を出すことに関わったユーザー、オペレーター又は解析者の資格を含めなければならない。この資格は、関係する教育、教育訓練及び経験を含み、これらに限らない。
+
+[M&S 38] 意思決定者への M&S の結果の報告には、附属書 A に示した M&S の開発と使用の記録を含めなければならない。
+
+[M&S 39] M&S の結果を意思決定者に報告するときは、[M&S 49] で決めた、M&S に基づく解析の結果に関係するリスクの受入れについて、その評価と根拠を含めなければならない。

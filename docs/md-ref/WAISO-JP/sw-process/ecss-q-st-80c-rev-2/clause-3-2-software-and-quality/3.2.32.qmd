@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.32 脅威"
+---
+
+<!-- id: 3.2.32 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 20 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 29–35 -->
+
+**3.2.32**
+
+**脅威**
+
+システムか組織に危害を与えることがある、望ましくないインシデントの潜在的な原因。
+
+[ISO/IEC 27000:2018]

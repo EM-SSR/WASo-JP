@@ -1,0 +1,19 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "prompts/surveyor/スキルの要件/検閲と可視化の要件",
+      "quote": "利用者は、これを万有引力にたとえている。",
+      "rule": "Ⅰ-1",
+      "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/surveyor/調査の目的と方針",
+      "quote": "「エージェント・ソサエティ」",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    }
+  ]
+}

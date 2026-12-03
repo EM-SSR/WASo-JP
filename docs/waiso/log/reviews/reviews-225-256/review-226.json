@@ -1,0 +1,43 @@
+{
+ "review": 226,
+ "owner": "和訳-8",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.7.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.8.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.9.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.10.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.11.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.12.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.13.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.14.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.15.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-1/3.16.qmd"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

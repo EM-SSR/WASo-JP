@@ -1,0 +1,11 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 B"
+---
+
+<!-- id: glossary-b | standard: NIST AI 100-2e2025 | kind: terms | words: 86 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 29–33 -->
+
+**B**
+
+バックドアパターン（backdoor pattern）：データのサンプルに加える変換か挿入で、バックドアポイズニング攻撃を受けたモデルに、攻撃者が指定した振る舞いを起こさせるもの。例えば、コンピュータービジョンでは、攻撃者がモデルをポイズニングする可能性がある。ポイズニングしたモデルでは、白いピクセルの正方形を挿入すると、攻撃者の望む標的のラベルが出る。（6、22、107 ページ）
+
+バックドアポイズニング攻撃（backdoor poisoning attack）：特定のバックドアパターンに従う入力に対して、攻撃者が選んだ振る舞いをモデルにさせるポイズニング攻撃。（6、42 ページ）

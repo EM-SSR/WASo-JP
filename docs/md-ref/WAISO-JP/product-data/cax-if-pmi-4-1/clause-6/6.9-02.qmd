@@ -1,0 +1,307 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.9 公差記入枠（2）"
+---
+
+<!-- id: 6.9#02 | standard: CAx-IF PMI 4.1 | kind: body | words: 1294 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1713–1970 -->
+
+#### 6.9.3 修飾子を持つ幾何公差
+
+修飾子を持つ幾何公差は、幾何公差のエンティティーと geometric_tolerance_with_modifiers のエンティティーを含む複合エンティティーとして、STEP にマッピングする。このエンティティーの modifiers の属性は、公差に適用する修飾の種類を定める。この属性は列挙型で、許す値は次のとおりである。
+
+**幾何公差の修飾子の値** .CIRCLE_A.
+
+.MAXIMUM_MATERIAL_REQUIREMENT. .LEAST_MATERIAL_REQUIREMENT. .RECIPROCITY_REQUIREMENT. .ANY_CROSS_SECTION. .FREE_STATE. .COMMON_ZONE. .MINOR_DIAMETER. .MAJOR_DIAMETER. .PITCH_DIAMETER. .LINE_ELEMENT. .NOT_CONVEX. .STATISTICAL_TOLERANCE.
+
+**記号** Ⓐ Ⓜ Ⓛ Ⓡ
+
+ACS
+
+Ⓕ
+
+CZ LD MD PD LE NC
+
+\<ST>
+
+.TANGENT_PLANE.
+
+Ⓣ
+
+.EACH_RADIAL_ELEMENT.
+
+.SEPARATE_REQUIREMENT. .UNITED_FEATURE.
+
+.ASSOCIATED_MINMAX_FEATURE. .ASSOCIATED_LEAST_SQUARE_FEATURE.
+
+.ASSOCIATED_MINIMUM_INSCRIBED_FEATURE.
+
+.ASSOCIATED_TANGENT_FEATURE.
+
+.ASSOCIATED_MAXIMUM_INSCRIBED_FEATURE.
+
+EACH RADIAL ELEMENT SEP REQT UF
+
+Ⓒ Ⓖ Ⓝ
+
+Ⓣ
+
+Ⓧ
+
+**注記** ISO 1101 ISO 1692 ISO 1692 ISO 1692 ISO 1101 ISO 10579 ISO 1101 ISO 1101 ISO 1101 ISO 1101 ISO 1101 ISO 1101 ASME Y14.5-2009 ASME Y14.5-2009
+
+注記：ISO 1101 は、次の値を使う。
+
+ASSOCIATED_MAXIMUM_INSCRIBED_FEATURE
+
+ASME Y14.5-2009
+
+ASME Y14.5-2009 ISO 1101
+
+ISO 1101（チェビシェフ） ISO 1101（ガウス）
+
+ISO 1101
+
+ISO 1101
+
+注記：ASME Y14.5-2009 が使うのは TANGENT_PLANE である。
+
+ISO 1101
+
+.REFERENCE_MINIMAX_FEATURE_WITHOUT_CONSTRAINT.
+
+C
+
+ISO 1101（チェビシェフ）
+
+.REFERENCE_MINIMAX_FEATURE_-
+
+WITH_EXTERNAL_MATERIAL_CONSTRAINT.
+
+CE
+
+ISO 1101（チェビシェフ）
+
+**幾何公差の修飾子の値** .REFERENCE_MINIMAX_FEATURE_WITH_INTERNAL_MATERIAL_CONSTRAINT.
+
+.REFERENCE_LEAST_SQUARE_FEATURE_WITHOUT_CONTRAINT.
+
+.REFERENCE_LEAST_SQUARE_FEATURE_WITH_EXTERNAL_MATERIAL_CONSTRAINT.
+
+.REFERENCE_LEAST_SQUARE_FEATURE_WITH_INTERNAL_MATERIAL_CONSTRAINT.
+
+.REFERENCE_MINIMUM_CIRCUMSCRIBED_FEATURE.
+
+.REFERENCE_MAXIMUM_INSCRIBED_FEATURE.
+
+.TOTAL_RANGE_DEVIATION.
+
+.PEAK_HEIGHT.
+
+.VALLEY_DEPTH.
+
+.STANDARD_DEVIATION.
+
+**表 14：幾何公差の修飾子の値**
+
+**記号**
+
+CI
+
+G
+
+GE
+
+GI
+
+X
+
+N T P V Q
+
+**注記** ISO 1101（チェビシェフ）
+
+ISO 1101（ガウス）
+
+ISO 1101（ガウス）
+
+ISO 1101（ガウス）
+
+ISO 1101
+
+ISO 1101 ISO 1101 ISO 1101 ISO 1101 ISO 1101
+
+次の例では、説明の目的で位置度公差を使う。
+
+**Part 21 の例**
+
+**図 58：修飾子を持つ幾何公差**
+
+`#274=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(0.1),#4);`
+
+`#277=(GEOMETRIC_TOLERANCE('',$, #274,#264) GEOMETRIC_TOLERANCE_WITH_MODIFIERS((.MAXIMUM_MATERIAL_REQUIREMENT. )) POSITION_TOLERANCE());`
+
+#### 6.9.4 不均等に配分した幾何公差
+
+この種類の公差の例を、次に示す。
+
+**図 59：不均等に配分した公差の例**
+
+不均等に配分した幾何公差を定めるには、円で囲んだ U の記号を使う。この概念を表すのに使う STEP のエンティティーは、unequally_disposed_geometric_tolerance という。このエンティティーは幾何公差の下位の型で、追加の値を持つ displacement という属性がある。
+
+#### 6.9.5 最大値を持つ幾何公差
+
+この種類の公差の例を、次に示す。
+
+**図 60：最大値を持つ公差の例**
+
+geometric_tolerance_with_maximum_tolerance のエンティティーは、geometric_tolerance_with_modifiers の下位の型である。最大値を指定する前に、修飾子として少なくとも一つの実体状態を指定しなければならないからである。この最大値を持つ追加の属性を、maximum_upper_tolerance という。
+
+#### 6.9.6 単位当たりの幾何公差
+
+この種類の公差の例を、次に示す。
+
+**図 61：単位当たりの公差の例**
+
+上の例に示すとおり、単位当たりの幾何公差には二つの形がある。一つは長さの単位に基づき、もう一つは面積の単位に基づく。この二つの形を表すのに使う STEP のエンティティーは、それぞれ geometric_tolerance_with_defined_unit と geometric_tolerance_with_defined_area_unit である。geometric_tolerance_with_defined_unit のエンティティーは、値を持つ unit_size という属性を一つ持つ。geometric_tolerance_with_defined_area_unit のエンティティーは geometric_tolerance_with_defined_unit の下位の型で、area_type と second_unit_size という追加の属性を持つ。area_type の属性は列挙型で、有効な値は次のとおりである。
+
+- .CIRCULAR.、.RECTANGULAR.、.SQUARE.
+
+#### 6.9.7 データムを持つ幾何公差
+
+ほとんどの幾何公差は、公差をどこから測るかを指定するために、一つ以上のデータムを必要とする。この条件を持つ公差記入枠を、図 62 に示す。
+
+Ø1.25 M A B C [BASIC]
+
+**図 62：データムを持つ幾何公差の例**
+
+STEP のファイルでは、これを図 63 に示すとおり、geometric_tolerance と geometric_tolerance_with_datum_reference の複合エンティティーで表す。
+
+**図 63：データムを参照する公差**
+
+公差記入枠では、データムがあれば、決まった順、つまり一次、二次、三次の順に現れる。この STEP の実装では、datum_system のエンティティーの constituents の属性を、順序付きの LIST として使う。そのため、公差でのデータムの優先順位は、datum_system のエンティティーが参照する datum_reference_compartment のエンティティーの順で与える。
+
+データム系の一意性についての注記：datum_system（例えば A|B|C）は、それぞれ一意でなければならないとされている。複数の公差が A|B|C を使うときは、それらの公差は同じ datum_system のインスタンスを参照しなければならない。
+
+- A|B|C と A|C|B は、別のものである。データムの順に意味がある。
+
+- A|B|C と A|BⓂ|C は、別のものである。general_datum_reference. modifiers を加えると、general_datum_reference の新しいインスタンスに値が入る。その結果、別の datum_system のインスタンスに値が入る。
+
+- datum_reference_compartment の各インスタンスを使うことが可能なのは、1 回だけである。二つの datum_system A|B|C と A|D|E があるときは、データム A の datum_reference_compartment のインスタンスが二つ必要である。
+
+自由度の拘束の修飾子を使うときは、データム座標系の軸系を、次に示すとおりに定める。
+
+**図 64：データムの参照と軸系を持つ公差**
+
+なお、図 47 に示すとおりデータムの参照を修飾するときは、datum_reference_compartment のエンティティーが持つ任意の modifiers の属性に、適切な修飾子のリストを入れる。modifiers の属性で許す列挙型の値を、次に挙げる。
+
+**データムの参照の修飾子の値** .FREE_STATE.
+
+.BASIC.
+
+.TRANSLATION. .LEAST_MATERIAL_REQUIREMENT. .MAXIMUM_MATERIAL_REQUIREMENT.
+
+.POINT. .LINE. .PLANE. .ORIENTATION. .ANY_CROSS_SECTION. .ANY_LONGITUDINAL_SECTION.
+
+**記号**
+
+Ⓕ
+
+BSC／BASIC
+
+▷ Ⓛ Ⓜ
+
+[PT] [SL] [PL] >\< [ACS] [ALS]
+
+**注記** ISO 10579
+
+ASME Y14.5-2009
+
+ASME Y14.5-2009 ISO 2692 ISO 2692
+
+ISO 5459。下の図 66 を参照する。ISO 5459。下の図 66 を参照する。ISO 5459。下の図 66 を参照する。
+
+ISO 5459 ISO 5459 ISO 5459
+
+**データムの参照の修飾子の値** .CONTACTING_FEATURE.
+
+**記号** [CF]
+
+.DISTANCE_VARIABLE.
+
+[DV]
+
+.DEGREE_OF_FREEDOM_CONSTRAINT_X. [x]
+
+.DEGREE_OF_FREEDOM_CONSTRAINT_Y. [y]
+
+.DEGREE_OF_FREEDOM_CONSTRAINT_Z. [z]
+
+.DEGREE_OF_FREEDOM_CONSTRAINT_U. [u]
+
+.DEGREE_OF_FREEDOM_CONSTRAINT_V. [v]
+
+.DEGREE_OF_FREEDOM_CONSTRAINT_W. [w]
+
+.MINOR_DIAMETER.
+
+[LD]
+
+.MAJOR_DIAMETER.
+
+[MD]
+
+.PITCH_DIAMETER.
+
+[PD]
+
+**表 15：単純なデータムの参照の修飾子の値**
+
+**注記** ISO 5459 ISO 5459 ASME Y14.5-2009 ASME Y14.5-2009 ASME Y14.5-2009 ASME Y14.5-2009 ASME Y14.5-2009 ASME Y14.5-2009 ISO 5459 ISO 5459 ISO 5459
+
+**Part 21 の例**
+
+`#1635=DATUM('D1',$,#41,.F.,'A'); #1672=DATUM_REFERENCE_COMPARTMENT('',$,#41,.F.,#1635,$); #1673=DATUM('D2',$,#41,.F.,'B'); #1709=DATUM_REFERENCE_COMPARTMENT('',$,#41,.F.,#1673,$); #1710=DATUM('D3',$,#41,.F.,'C'); #1746=DATUM_REFERENCE_COMPARTMENT('',$,#41,.F.,#1710,`
+
+`(SIMPLE_DATUM_REFERENCE_MODIFIER(.BASIC.), SIMPLE_DATUM_REFERENCE_MODIFIER(.TRANSLATION)));`
+
+`#1747=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(1.25),#28); #1751=DATUM_SYSTEM('DS1',$,#41,.F.,(#1672,#1709,#1746)); #1752=(GEOMETRIC_TOLERANCE('FC5',$,#1747,#1244)`
+
+`GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE((#1751)) GEOMETRIC_TOLERANCE_WITH_MODIFIERS(.MAXIMUM_MATERIAL_REQUIREMENT.)`
+
+`POSITION_TOLERANCE());` なお、データムの参照には、修飾子を持つものも、持たないものも使うことが可能である。
+
+なお、modifiers の属性は選択型なので、次に示す概念を表すことが可能である。
+
+**図 65：値を持つデータムの参照の修飾子の例**
+
+この場合は、datum_reference_compartment のエンティティーで、simple_datum_reference_modifier の型の代わりに datum_reference_modifier_with_value のエンティティーを使う。このエンティティーが、データムの参照を修飾するこの値を定める。
+
+例えば複雑な面にデータムを設定するとき、データムは平面、直線、点か、それらの組合せからなる。面に対して考える状況形体を限るために、修飾子 [PL]、[SL]、[PT] か、それらの組合せを、データムの文字に付けることが可能である。
+
+STEP では、これらの修飾子を、simple_datum_reference_modifier の値 .PLANE.、.LINE.、.POINT. でそれぞれ表す。そして、次の図 66 に示すとおり、状況形体の形状を関連付ける。
+
+**図 66：[PL] のデータム修飾子に状況形体を関連付けた例**
+
+#### 6.9.8 共通データム（ISO）か複数のデータム形体（ASME）
+
+同じ区画で参照する二つ以上のデータム（ISO）かデータム形体（ASME）が、データムの参照を指定するときに、同じ重要度を持つことがある。この条件を持つ公差記入枠を、図 67 に示す。
+
+Ø1.25 A M -B C
+
+**図 67：共通データム／複数のデータム**
+
+STEP のファイルでは、これを、各データムに datum_reference_element のエンティティーを使って実装する。datum_reference_compartment のエンティティーは、base の属性の中の common_datum_list の型を使って、「同じ重み」のデータムの参照をまとめる。common_datum_list は、少なくとも二つの要素を持つ順序付きのリストである。このインスタンス化を、図 68 に示す。
+
+**図 68：共通データム／複数のデータムのインスタンス化**
+
+この構造では、datum_reference_element のエンティティーの任意の modifiers の属性を使って、データムの参照ごとに修飾子の適用が可能である。また、datum_reference_compartment のエンティティーの任意の modifiers の属性を使って、組み合わせたデータムの参照に対しても、修飾子の適用が可能である。
+
+なお、入れ子の共通データム／複数のデータムの概念を扱うため、datum_reference_element のエンティティーは、それ自体の参照が可能である。この構造では、datum_reference_element のエンティティーの任意の modifiers の属性を、入れ子のどの水準でも使うことが可能である。
+
+**Part 21 の例**
+
+`#1635=DATUM('D1',$,#41,.F.,'A'); #1672=DATUM_REFERENCE_ELEMENT('',$,#41,.F.,#1635,(SIMPLE_DATUM_REFE RENCE_MODIFIER(.MAXIMUM_MATERIAL_REQUIREMENT.))); #1673=DATUM('D2',$,#41,.F.,'B'); #1709=DATUM_REFERENCE_ELEMENT('',$,#41,.F.,#1673,$); #1710=DATUM('D3',$,#41,.F.,'C'); #1736=DATUM_REFERENCE_COMPARTMENT(#1710,$); #1746=DATUM_REFERENCE_COMPARTMENT(COMMON_DATUM_LIST(#1672,#1709),`
+
+`$); #1747=LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(1.25),#28); #1751=DATUM_SYSTEM('DS1',$,#41,.F.,(#1746,#1736)); #1752=(GEOMETRIC_TOLERANCE('FC5',$,#1747,#1244)`
+
+`GEOMETRIC_TOLERANCE_WITH_DATUM_REFERENCE((#1751)) GEOMETRIC_TOLERANCE_WITH_MODIFIERS(.MAXIMUM_MATERIAL_REQUIREMENT.)`
+
+`POSITION_TOLERANCE());`

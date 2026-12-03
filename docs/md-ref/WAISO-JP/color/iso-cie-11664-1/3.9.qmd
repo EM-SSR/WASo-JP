@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/CIE 11664-1 3.9 三刺激値"
+---
+
+<!-- id: 3.9 | standard: ISO/CIE 11664-1 | kind: terms | words: 82 | source: docs/sources/standards/design/color/iso-cie-2019-11664-1-standard-observers-preview.md 行 148–156 -->
+
+**3.9**
+
+**三刺激値（複数形）**
+
+〈色刺激の〉 ある三色表色系で、対象の刺激の色との等色に必要な原刺激の量。
+
+注記 1：CIE 標準表色系では、三刺激値を、例えば次の組のどれかの記号で表す。組は、$R$、$G$、$B$ の組、$X$、$Y$、$Z$ の組、$R_{10}$、$G_{10}$、$B_{10}$ の組、$X_{10}$、$Y_{10}$、$Z_{10}$ の組である。
+
+（出典：CIE S 017:— の項目 17-23-038 を変更した。「amount of the three reference」を「amounts of the reference」に変えた。）

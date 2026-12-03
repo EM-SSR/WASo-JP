@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-4 3.13 安全色"
+---
+
+<!-- id: 3.13 | standard: ISO 3864-4 | kind: terms | words: 20 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 173–179 -->
+
+**3.13**
+
+**安全色**
+
+安全の意味を割り当てた、特別な性質を持つ特定の色。
+
+（出典：ISO 17724:2003 の定義 66）

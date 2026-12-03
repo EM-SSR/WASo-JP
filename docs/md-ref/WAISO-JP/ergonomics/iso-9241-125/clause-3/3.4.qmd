@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-125 3.4 カーソル"
+---
+
+<!-- id: 3.4 | standard: ISO 9241-125 | kind: terms | words: 20 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 119–125 -->
+
+**3.4**
+
+**カーソル**
+
+キーボード（又はキーボードのエミュレーター）によるユーザーとシステムのインタラクションが起きる場所の視覚的な表示。
+
+（出典：ISO 9241-171:2008 の 3.10）

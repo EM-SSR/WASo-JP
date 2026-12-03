@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.17 許容可能なリスク"
+---
+
+<!-- id: 3.17 | standard: ISO 3864-2 | kind: terms | words: 32 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 207–213 -->
+
+**3.17**
+
+**許容可能なリスク**
+
+社会の現在の価値観に基づき、ある状況で受け入れられるリスクのレベル。
+
+（出典：ISO/IEC Guide 51:2014 の 3.15 を変更した。注記 1 を削除した。）

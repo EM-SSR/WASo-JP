@@ -1,0 +1,110 @@
+---
+title: 穴付きの板の検証の計画
+legal_owner: WASo-JP
+identification_number: PLATE-VERP
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）の検証の計画（成果物 VERP）である。要求仕様（PLATE-SYRS）の各要求を、どの方法で、いつ、何を使って検証するかを定める。また、成果物にかける検査を定める。この版 A は、CDR に Updated の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PLATE-SYRS | 穴付きの板の要求仕様 | 要求と、9.5.18 の検証の方法 |
+| PLATE-ANA | 穴付きの板の変位の解析の報告書 | REQ-1 の解析 |
+| .claude/skills/waiso-for-cad/SKILL.md | waiso-for-cad で機械の設計を作り、審査する手順 | 検査の一覧 |
+
+.claude/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR、QR | 詳細設計レビュー、適格性確認レビュー |
+| PMI | 製品と製造の情報（Product and Manufacturing Information） |
+| GVP | 形状の検証用のプロパティー（Geometric Validation Properties） |
+| REQ | 要求の記号に付ける接頭辞 |
+| SYRS ほかの英大文字の記号 | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 検証の方法
+
+| 記号 | 方法 | 内容 |
+|---|---|---|
+| I | 検査 | 3D モデルの PMI、2D 図面、材料の証明書を読んで、値を確かめる |
+| A | 解析 | 式か FEM の解析で値を求め、要求の値と比べる |
+| T | 試験 | 試作品に荷重を加えて測る |
+
+試験は、次の 1 個である。
+
+- T-1（静的な荷重の試験）：試作品の穴に直径 10 mm のピンを通して台に固定する。自由端の面の中央に、おもりで 100 N を加える。ダイヤルゲージで、自由端の面の変位を測る。おもりを外した後に、もう一度変位を測る。ダイヤルゲージの目量は 0.001 mm にする。
+
+# 要求ごとの検証
+
+| 要求 | 方法 | 時期 | 使うもの | 合否を決める値 |
+|---|---|---|---|---|
+| REQ-1 | A | CDR | 解析の報告書（PLATE-ANA） | GCI で幅を付けた最大の変位が 0.5 mm 以下 |
+| REQ-1 | T | QR の前 | 試験 T-1 | 測った変位が 0.5 mm 以下 |
+| REQ-2 | T | QR の前 | 試験 T-1 | おもりを外した後の変位が 0.01 mm 以下 |
+| REQ-3 | I | CDR | 3D モデルの意味の PMI、2D 図面 | ⌀10 H7 |
+| REQ-4 | I | CDR | 3D モデルの意味の PMI | 直角度 ⌀0.05、データム A |
+| REQ-5 | I | CDR | 3D モデルの意味の PMI、2D 図面 | 80 mm、30 mm、6 mm |
+| REQ-6 | A | CDR | 3D モデルの GVP の体積と、材料のカードの密度 | 40 g 以下 |
+| REQ-7 | I | CDR、AR | 2D 図面の材料の欄、材料の証明書 | EN AW-5754 |
+
+# 成果物にかける検査
+
+| 成果物 | 検査 | 道具 |
+|---|---|---|
+| 3D モデル（STEP） | step-syntax、brep、freecad-check、freecad-bop、geom-quality、gvp-mass、gvp-centroid、pmi、gvp-assembly、drawing-ap242 | waiso_check（SFA 5.54、FreeCAD 1.1.4） |
+| 2D 図面（DXF） | drawing-dxf | waiso_check（ezdxf） |
+| メッシュと解析の結果 | mesh-count、mesh-quality | waiso_check（FreeCAD-WAISO の mesh_reader） |
+| 解析の報告書 | report-record、report-gci、report-vv20、report-range、report-units | waiso_check |
+| ドキュメント（qmd） | YAML のヘッダーと要求の文の検査 | waiso_check |
+
+検査の結果は、検査の結果の記録（PLATE-CHK）に書く。
+
+# 日程
+
+| 時期 | すること |
+|---|---|
+| CDR（2026-11-24 に準備） | I と A の検証。成果物の検査 |
+| CDR の後、QR の前 | 試作品を作り、試験 T-1 を行う |
+
+# 資源
+
+| 資源 | 内容 |
+|---|---|
+| 計算機 | FreeCAD 1.1.4、Gmsh 4.15.0、CalculiX 2.22 を入れた Windows 11 の計算機 |
+| 試験の器具 | 直径 10 mm のピン、台、10.2 kg のおもり（重力の加速度 9.81 m/s² で 100 N）、目量 0.001 mm のダイヤルゲージ |
+
+# 責任
+
+| 役割 | 責任 |
+|---|---|
+| ライター | I と A の検証、成果物の検査、検証の報告（PLATE-VERR）を書く |
+| 人間 | 試験 T-1 を行う人を決め、結果を承認する |
+
+# リスク
+
+| リスク | 影響 | 対策 |
+|---|---|---|
+| ピンと穴のすきまで、試験の変位が解析より大きくなる | REQ-1 の解析と試験が合わない | 試験の結果を解析の報告書の妥当性確認に足し、手順 2 から見直す |
+| おもりの位置がずれる | 荷重の位置が変わり、変位が変わる | 自由端の面の中央に印を付ける |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。SRR、PDR、CDR に出す | 例の作成-2 |

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 226 3.3 ラウドネスレベル"
+---
+
+<!-- id: 3.3 | standard: ISO 226 | kind: terms | words: 48 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 78–82 -->
+
+**3.3**
+
+**ラウドネスレベル**
+
+フォンを単位とする値で、与えた音と同じ大きさと判断される基準の音の音圧レベル（デシベル）と同じ数値を持つもの。基準の音は、正面から入射する、周波数 1,000 Hz の自由な正弦波の平面波である。

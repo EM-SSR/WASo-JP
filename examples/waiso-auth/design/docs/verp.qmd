@@ -1,0 +1,91 @@
+---
+title: 通知を設定する画面の検証の計画
+type: ドキュメント
+legal_owner: WASo-JP
+identification_number: NTF-SET-VERP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-1
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、スマートフォンのアプリで通知を設定する画面（以下、画面）のデザインが、要求仕様（docs/urq.qmd）の要求を満たすかを検証する計画を定める。このドキュメントは、検証の計画（成果物 VERP）の版 A である。ヘッダーの maturity には、成果物の表が詳細設計レビュー（CDR）で求める Updated を書いた。検証の結果は、検証の報告（docs/verr.qmd）に書く。
+
+このドキュメントに書いたパスのうち、docs/waiso-auth と src/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/design/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| NTF-SET-URQ | 通知を設定する画面のユーザーの要求と要求仕様 | 要求と、9.5.18 の検証の方法 |
+| docs/waiso-auth/design/checks.md | プロファイル Design の検査 | 検査の式としきい値 |
+| src/WAISO-harness/waiso_for_design/checks/README.md | Design の検査のモジュールの一覧 | 検査を呼ぶ関数 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CSS | スタイルシートの言語（Cascading Style Sheets） |
+| HTML | ウェブページの記述言語（HyperText Markup Language） |
+| SVG | ベクター画像の形式（Scalable Vector Graphics） |
+| PNG | ラスター画像の形式（Portable Network Graphics） |
+| px | CSS の長さの単位（pixel）。CSS px と書く |
+| REQ | 要求（requirement）の記号に付ける接頭辞 |
+| VERP | 成果物の記号。検証の計画 |
+
+# 検証の方法と手順
+
+方法の名前は、要求仕様の 9.5.18 と同じである。
+
+| 要求 | 方法 | 手順 | 道具 |
+|---|---|---|---|
+| REQ-1、REQ-2、REQ-15 | 目視の検査 | 画面の HTML を読み、要求が求める部品があるかと、部品の数を確認する | テキストエディター |
+| REQ-16 | 目視の検査 | スタイルシートを読み、オンのスイッチのつまみの位置を、オフのときの位置と比べる | テキストエディター |
+| REQ-3 | 実演 | Chromium で画面を開き、鳴らすボタンを押す。audio 要素の属性 paused が偽になることを確認する | Playwright 1.65.2 |
+| REQ-4 | 試験 | 検査 contrast を、しきい値 {text: 7, large-text: 4.5} で、トークン、スタイルシート、画面、SVG、PNG に当てる | ハーネスの contrast.check |
+| REQ-5 | 試験 | REQ-4 と同じ試験の、大きな文字の行を読む | 同上 |
+| REQ-6 | 試験 | 検査 contrast を、しきい値 {non-text: 3} で、トークン、スタイルシート、画面、SVG、PNG に当てる | 同上 |
+| REQ-7 | 試験 | 検査 target を、スタイルシートと画面に当てる | ハーネスの layout.target |
+| REQ-8 | 試験 | 検査 spacing を、スタイルシートと画面に当てる | ハーネスの layout.spacing |
+| REQ-9、REQ-10 | 試験 | 検査 loudness と true-peak を、音声に当てる | ハーネスの audio.loudness、audio.true_peak |
+| REQ-11〜REQ-13 | 試験 | 検査 color-difference を、トークンに当てる | ハーネスの color_difference.check |
+| REQ-14 | 試験 | 幅 390 CSS px、高さ 844 CSS px のビューポートで画面を開き、html 要素の scrollWidth と scrollHeight を測る | Playwright 1.65.2 |
+
+ハーネスの検査の関数は、src/WAISO-harness/waiso_for_design/checks/ にある。Design の規則が承認されるまで、`waiso_check` は Design の検査を当てない。そのため、この計画では、検査の関数を直接呼ぶ。規則の承認の後は、`waiso_check` で同じ検査を当てる。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | 全ての要求を検証し、検証の報告を書く |
+| 規則の承認の後 | `waiso_check` で審査し直す |
+
+# 資源
+
+検証に使う資源は、WASo-JP の端末と、「検証の方法と手順」の表の道具である。
+
+# 責任
+
+| 役割 | 責任 |
+|---|---|
+| ライター（例-1） | 検証を行い、検証の報告と検査の結果の記録を書く |
+| メインエージェント | 規則の承認の後に、`waiso_check` で審査し直す |
+
+# リスク
+
+| 記号 | リスク | 対策 |
+|---|---|---|
+| R-1 | ヘッドレスの Chromium が、音声の再生を止める | 再生が始まったかは、audio 要素の属性 paused の値で判定する。スピーカーの音は聞かない |
+| R-2 | 規則の承認の後に、規則のパラメーターが、この計画のしきい値と違う値になる | 審査し直した結果を、新しい版の検査の結果の記録に書く |
+
+# 変更の履歴
+
+| 日付 | 版 | 変更 |
+|---|---|---|
+| 2026-11-25 | A | 最初の版 |

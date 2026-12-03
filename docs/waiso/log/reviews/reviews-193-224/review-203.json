@@ -1,0 +1,41 @@
+{
+ "review": 203,
+ "owner": "和訳-5",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/toc.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-1.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-2.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/article-3.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/article-3-part2.qmd",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/README.md",
+  "docs/md-ref/WAISO-JP/ai-frameworks/regulation-eu-2024-1689/article-3/README.md",
+  "docs/md-ref/WAISO-JP/ai-frameworks/README.md"
+ ],
+ "state": "完了",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

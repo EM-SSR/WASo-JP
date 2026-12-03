@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7731 3 用語、定義及び記号"
+---
+
+<!-- id: 3 | standard: ISO 7731 | kind: terms | words: 32 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 81–85 -->
+
+## 3 用語、定義及び記号
+
+この規格で用いる用語及び定義は、次による。
+
+注記 この規格で参照する記号の定義は、附属書 A に示す。

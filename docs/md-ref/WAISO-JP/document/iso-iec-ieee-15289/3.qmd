@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3 用語、定義及び略語"
+---
+
+<!-- id: 3 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 6 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 7–7 -->
+
+### 3 用語、定義及び略語

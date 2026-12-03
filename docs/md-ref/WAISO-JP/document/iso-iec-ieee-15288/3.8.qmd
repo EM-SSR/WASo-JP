@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 15288 3.8 ベースライン"
+---
+
+<!-- id: 3.8 | standard: ISO/IEC/IEEE 15288 | kind: terms | words: 32 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2023-15288-system-life-cycle-preview-2.md 行 52–55 -->
+
+### 3.8
+
+**ベースライン**
+
+構成品目（3.11）の正式に承認したバージョンであって、媒体にかかわらず、構成品目のライフサイクル（3.21）の特定の時点で正式に指定し、固定したもの。
+
+（出典：IEEE Std 828-2012）

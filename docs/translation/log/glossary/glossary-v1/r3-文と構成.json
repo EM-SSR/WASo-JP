@@ -1,0 +1,40 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "glossary/autistic",
+      "quote": "別名のうち、autism spectrum disorder は「自閉スペクトラム症」、ASD は「自閉スペクトラム症（ASD）」、autism は「自閉症」、asperger syndrome は「アスペルガー症候群」、pervasive developmental disorder は「広汎性発達障害」と訳す。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/cognitive-and-learning-disabilities",
+      "quote": "COGA の learning disability は、日本の学習障害より広い。英国では、知的障害に近い意味で使う。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/mild-cognitive-impairment",
+      "quote": "MCI を加齢に伴う物忘れと認知症の間の段階とみなすことがあるとしている",
+      "rule": "Ⅲ-1-エ",
+      "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/voice-user-interfaces",
+      "quote": "user の訳語「ユーザー」と、docs/translation/standard/review.md の「ルール」の表（Ⅱ-3-ア、イ の行）にある「インターフェース」の表記に合わせた。",
+      "rule": "Ⅲ-3-ク",
+      "basis": "複数の修飾節が述部に掛かるときには、長いものから示した方が理解しやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/anxiety-disorders",
+      "quote": "米国精神医学会の DSM-5（精神疾患の診断・統計マニュアル 第5版）の日本語版は",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    }
+  ]
+}

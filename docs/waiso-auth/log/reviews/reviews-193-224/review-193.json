@@ -1,0 +1,1016 @@
+{
+ "review": 193,
+ "owner": "用語集-5",
+ "kind": "document",
+ "paths": [
+  "docs/md-ref/WAISO-JP/glossary.md",
+  "docs/md-ref/WAISO-JP/glossary/README.md",
+  "docs/md-ref/WAISO-JP/glossary/versions.md",
+  "docs/md-ref/WAISO-JP/glossary/version-6.md",
+  "docs/md-ref/WAISO-JP/glossary/lifecycle.md",
+  "docs/md-ref/WAISO-JP/glossary/simulation-nasa.md",
+  "docs/md-ref/WAISO-JP/glossary/product-data.md",
+  "docs/md-ref/WAISO-JP/glossary/design/rules.md",
+  "docs/md-ref/WAISO-JP/glossary/design/ergonomics.md",
+  "docs/md-ref/WAISO-JP/glossary/design/color-symbols.md",
+  "docs/md-ref/WAISO-JP/glossary/design/accessibility.md",
+  "docs/md-ref/WAISO-JP/glossary/software/testing.md",
+  "docs/md-ref/WAISO-JP/glossary/software/test-techniques.md",
+  "docs/md-ref/WAISO-JP/glossary/software/documentation.md",
+  "docs/md-ref/WAISO-JP/glossary/software/quality.md",
+  "docs/md-ref/WAISO-JP/glossary/software/ecss.md",
+  "docs/md-ref/WAISO-JP/glossary/software/process.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/README.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/rules.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/concepts.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/trustworthiness.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/safety.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/automotive-ai.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/ml.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/data.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/evaluation.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/management.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/applications.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/eu-ai-act.md",
+  "docs/md-ref/WAISO-JP/glossary/neuralware/attacks.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "〈データ〉データの単位を指す。",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。〈〉の書き方がそろっていない。ここや「〈社会〉組織が従う」「〈リスク〉リスクを維持する」は〈〉の直後に定義を続ける。一方、「〈人工知能〉の領域で」「〈統計〉の領域で」「〈分野〉として」は〈〉の後に「の領域で」「として」を付ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO/PAS 8800 では、正しいとみなすデータセットのアノテーションの集合を指す。",
+     "rule": "Ⅲ-1-エ",
+     "basis": "文語の名残に当たる言い方は、分かりやすい口語体に言い換える。解説は「～とみなし」を、「～とみて」のように日常の口語で書ける例に挙げている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "テストとレビューの語には、JSTQB の用語集の訳語を当てた。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。JSTQB は、対象のどのファイルでも元の名前を示さずに使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "括弧を付けたのは、次の 3 種類の行である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（直後の箇条書は 4 項目ある）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "ほかのライターが同じときに訳文を書いているので、外れの数は、比べたときの訳文の数である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。（「外れの数は」と「訳文の数である」が呼応せず、外れの数が訳文の数であると読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "バージョン 5 では、Design の規格と資料 28 本について、語の表を 4 本足す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（承認済みのバージョン 5 の変更を、これから行う形で書いている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "バージョン 5 は、2026-11-26 に、人間が承認した。バージョン 5 では、次の点を変える。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（承認済みと書いた直後に、変更をこれから行う形で書き、時制が食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI システムの提供者が、上市か使用開始した AI システムの使用から得た経験を集めてレビューし、是正か予防の処置の必要を特定するために行う、全ての活動を指す。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "危険事象について、EUC の安全状態を達成するか維持するために、電気・電子・プログラマブル電子（E/E/PE）の安全関連系か、ほかのリスク低減の対策で実装する機能を指す。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI 事業者ガイドライン（第 1.2 版）の第 1 部の AI モデルの定義の『入力データ』",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "新規。safety.md の insufficiency of specification の行の注記の語に合わせた。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Software の表も、同じ理由で glossary/software/ に置かれている。",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "「言われる」「述べられる」のように、動詞に「れる」「られる」を付けた受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- (21) conformity assessment body：[concepts.md](concepts.md)",
+     "rule": "基-2-(1)-エ",
+     "severity": "Minor",
+     "basis": "別のページやリンク先へ案内し、必要とする人が適宜情報を得られるようにしておく。ISO/IEC 12792 の表はバージョン 6 で trustworthiness.md に移したので、conformity assessment body の行は concepts.md にない。",
+     "censor": "F"
+    },
+    {
+     "quote": "ISO/IEC 42001 の performance と effectiveness、ISO/IEC TR 24027 の knowledge と bias、ISO/IEC TR 20226 の carbon footprint of a product は、[concepts.md](concepts.md) の行に入れた。",
+     "rule": "基-2-(1)-エ",
+     "severity": "Minor",
+     "basis": "別のページやリンク先へ案内し、必要とする人が適宜情報を得られるようにしておく。effectiveness の行と carbon footprint of a product の行は、バージョン 6 で trustworthiness.md に移したので、リンク先の concepts.md にない。",
+     "censor": "F"
+    },
+    {
+     "quote": "ISO/IEC TR 17903 の performance と effectiveness は [concepts.md](concepts.md) の行に、datatype は [data.md](data.md) の行に入れた。",
+     "rule": "基-2-(1)-エ",
+     "severity": "Minor",
+     "basis": "別のページやリンク先へ案内し、必要とする人が適宜情報を得られるようにしておく。effectiveness の行はバージョン 6 で trustworthiness.md に移したので、リンク先の concepts.md にない。",
+     "censor": "F"
+    },
+    {
+     "quote": "括弧を付けたのは、次の 3 種類の行である。",
+     "rule": "基-1-(1)-ア",
+     "severity": "Minor",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼されるべきである。「3 種類」と予告しているのに、続く箇条書きは 4 項目ある。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ハザードを招き得る、危険な振る舞い、RFIM の防止の問題、誤作動の振る舞いを指す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。RFIM の元の用語は、後の行（reasonably foreseeable indirect misuse、3.3.8）で初めて示される。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "バージョン 3：機械（CAD、CAE）の規格の語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。CAE の元の用語は、対象のどのファイルにも示されていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "[ml.md](ml.md)",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ファイル名の ml は machine learning を略した形である。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "規格の箇条を書く列（「概念の番号」の列か「箇条」の列）",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。（解説：公用文の内容に誤りや不正確な情報があってはならない。）表には「箇条」の列がない。concepts.md、safety.md、ml.md、data.md、evaluation.md、management.md に同じ文がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "EU の AI 法と、ISO 26262-1 の定義を引く ISO 21448 と ISO/PAS 8800 は、危害の発生確率と危害の重大さの組合せと定義する。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「ISO 26262-1 の定義を引く」が EU の AI 法にも係るのか分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "合理的に予見可能な誤使用を、防ぐことも、検知して緩和することもできないことにつながるものも含む。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。同じ ISO 21448 のほかの行（multiple-point functional insufficiency、performance insufficiency など）は「合理的に予見可能な間接の誤使用」と書いていて、この行（single-point functional insufficiency）だけ「間接の」が抜けている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PMI（製品と製造の情報。Product and Manufacturing Information）",
+     "rule": "基-2-(1)-イ",
+     "basis": "従来の公用文の書き表し方を守り表記の揺れを防ぐ。product-data.md は同じ PMI を「製品製造情報」と訳していて、訳語がそろっていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 9241-112 3.3、ISO 9241-125 3.5、3.7、ISO 9241-125 3.19、ISO/IEC 11581-10 3.18",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。ISO 9241-125 が 2 回出ている。また、ISO 9241-125 の 3.5（field）と 3.7（group）は、同じ表のほかの行の箇条である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Design の規格の語の表 4 本（222 行）と、Software の規格の語の表 7 本（425 行）と、Neuralware の規格の語の表 9 本（455 行）を足す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。同じセルで承認が済んだと書きながら、変更を予定の形（足す）で書いている。済んだ変更が、まだ行っていないように読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "足す表は、[software/README.md](software/README.md) に挙げた 7 本（425 行）である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。直前の文は「語の表を 7 本足した」と過去形で書いていて、済んだ変更を予定の形で書いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Design の 28 本の規格と資料の用語の 4 本の表の一覧",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。（解説：「の」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI 要素の、計算か観測か測定した値か条件と、真か指定したか理論的に正しい値か条件との、一つ以上の食い違いを指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「か」が 6 回続き、どの語が並ぶのか読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "評価が測定する一貫性を指す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。評価の測定が一貫している度合いとも、評価が測定する対象としての一貫性とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルには、次の 5 点を書いた。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。冒頭で挙げた 5 点の見出しの間に、5 点に含まれない「エディターの分け方」「経緯」「結論」の見出しが挟まり、見出しを追っても全体の内容がつかめない。",
+     "severity": "Major",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "サービスからなる",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "入出力の装置からなり得る",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "一つ以上のソフトウェアユニットからなる",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "合成のデータ要素の両方からなるデータセット",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "実世界の取得で作ったデータ要素からなるデータセット",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "人工的に作ったデータ要素からなるデータセット",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "処理要素のネットワークからなる",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1 個の人工ニューロンからなるニューラルネットワーク",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "状態の間の遷移からなる計算モデル",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "可視化などからなる、複合の概念",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "アカウンタビリティーからなる、人に基づくシステム",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "サンプリングの手順からなる",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "一つ以上の抽出単位からなる母集団",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "評価のしきい値を決めるもとになる",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。用語集のほかの行は「基にする」「基になる」と漢字で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "出力を生成するもとになるデータ",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。用語集のほかの行は「基にする」「基になる」と漢字で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "適切な決定と調整のもととして",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。用語集のほかの行は「基にする」「基になる」と漢字で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "multimodal models の項をもとに作った",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。用語集のほかの行は「基にする」「基になる」と漢字で書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "よいパフォーマンスを出す",
+     "rule": "Ⅰ-1",
+     "basis": "補助的な用法の「てよい」は仮名で書くが、実際の状態を表す場合は「声が良い」のように漢字を用いる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "参照対象との一致がよくなるように",
+     "rule": "Ⅰ-1",
+     "basis": "補助的な用法の「てよい」は仮名で書くが、実際の状態を表す場合は「声が良い」のように漢字を用いる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "用語の表のファイルは、次の 34 本である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。（「次の 34 本」と表の間に、5 文が入っている。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "英語の列に括弧を付けた語は、次の 7 語と、sample（統計の標本）と、control（リスクを維持か修正する対策）の 9 語である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「の 9 語」が control だけに係るようにも読める。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC 24029-2 は、closed-box testing を優先用語にする。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（同じファイルの black-box testing、closed box testing の行では、ISO/IEC 24029-2 3.18 を含めて種類を「許容」とし、表記もハイフンのない closed box testing である。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI 事業者ガイドライン（第 1.2 版）の第 1 部の AI モデルの定義の『入力データ』",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルには、次の 5 点を書いた。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "〈人工知能〉の領域で",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。（解説：慣用が定着しているとは言い難い面がある。むやみに使用しないようにし、必要な場合には文書内で用法を統一して使う。）用語集の「列の意味」は『』の用法を定めているが、〈〉の用法はどこにも定めていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$F_{\\mathrm{P,R}} = F_{\\mathrm{P}} / (F_{\\mathrm{P}} + T_{\\mathrm{N}})$",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。同じファイル（evaluation.md）の中で、同じ記号を「F<sub>P</sub>」「T<sub>N</sub>」と HTML で書き、ここでは TeX の数式で書いているので、表示する環境によって記号の見え方が分かれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "[ml.md](ml.md)",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ファイル名が machine learning の省略形の ml になっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "[pcb.md](pcb.md)",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。ファイル名が printed circuit board の省略形の pcb になっている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "バージョン 6 では、次の 21 本の規格の用語の項の語を足す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "バージョン 6：Design、Software、Neuralware の規格の用語の項のうち、OBP（ISO Online Browsing Platform）で取り直した項の語",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の 2 本、ISO/IEC/IEEE 24765、Neuralware の 3 本（ISO/IEC TS 8200、ISO/IEC TR 5469、ISO/PAS 8800）にある、同じテストの用語の箇条も、このファイルの行に並べた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC TR 24028 の data と data subject、ISO/IEC TR 24029-1 のデータの用語、ISO/IEC TR 17903 の datatype も、このファイルの行に入れた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このうち printed board を除く 118 行は、上の 2 本のプレビューで JIS の訳語を確かめられなかった。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "レコードは、データ項目の共通の構造を持ち、特定の領域か目的で表す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プロセスは、ドキュメントに記録する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "用語集のバージョンごとの対象の語、人間が決めた値、変更点。表はない",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "既にある 82 行の「概念の番号」の列に、21 本の規格の箇条を足す。足した行は、それぞれの表のファイルの冒頭の節に書いた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "概念の番号の列には、バージョン 1 の行では定義の中で参照された項目の番号を、バージョン 2 で足した行では語が出た規格と箇所を書いた。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## ISO/IEC 22989 の 3.5（信頼できることの用語）",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 分類の性能、制御可能性、実地試験とテスト、AI システムの品質の用語",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# レビューとユーザー向け情報の用語",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "Neuralware の表は、glossary/ の直下でなく、このディレクトリーに置いた。glossary/ の直下に置くと、直下の要素が、[docs/organize/rules.md](../../../../organize/rules.md) の D-2 の上限（32 個）を超えるからである。",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [design/rules.md](design/rules.md) | Design の 4 本の表に共通する決め方。表はない。バージョン 5 で足した |",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- 新しい行を 160 行足す。表ごとの行の数は、次の表のとおりである。",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### バージョン 5 で足した Neuralware の語",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### バージョン 2 の、バージョン 1 からの変更点",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "glossary.md には、次の 4 点を書いた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "用語の表のファイルは、次の表の 34 本である。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 106,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary/versions.md",
+    "censor": "S",
+    "fid": "S1-1"
+   },
+   "reason": "「層間剝離」は、versions.md のバージョン 2 の節にある既にある文で、この作業では変えていない。この文は、IPC の delamination の訳語の候補として、JIS C 5603 の訳語を引いている。プリント配線板の技術者に通じる語で、この語を除くと、JIS の訳語と照らす理由が書けなくなる。",
+   "decision": "認める",
+   "judge_reason": "versions.md の同じ文が「層間剝離」を「積層板の層の間が離れる意味を表す訳語」と説明し、この語を JIS C 5603 で確かめる delamination の訳語の候補として挙げているので、語そのものが記述の対象であり、別の語に替えると JIS の訳語と照らす理由が書けなくなる。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "層間剝離",
+    "line": 106,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.99、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary/versions.md",
+    "censor": "S",
+    "fid": "S1-2"
+   },
+   "reason": "S1-1 と同じ箇所の語である。「層間剝離」は、versions.md のバージョン 2 の節の既にある文で、この作業では変えていない。IPC の delamination の訳語の候補として、JIS C 5603 の訳語を引いた語で、プリント配線板の技術者に通じる。",
+   "decision": "認める",
+   "judge_reason": "versions.md の同じ文が「層間剝離」を、積層板の層の間が離れる意味の delamination の訳語の候補として挙げ、意味もその場で書いているので、ほかの語に替えると訳語の比較が成り立たない（ただし JIS C 5603 から引いた訳語だとはファイルに書かれておらず、本文で確かめる候補とされている）。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "rule": "珍しい語",
+    "quote": "運用者",
+    "line": 65,
+    "check": "rarity",
+    "message": "珍しい語である（s = 6.90、θ = 6.46）。読み手に通じる語に替えるか、ジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/md-ref/WAISO-JP/glossary/software/process.md",
+    "censor": "S",
+    "fid": "S1-4"
+   },
+   "reason": "「運用者」は、software/process.md の operator（システムを運用する者）の既にある行の訳語で、この作業では変えていない。根拠の列のとおり、JIS X 0160 の訳語に合わせた語で、ソフトウェアの技術者に通じる。この作業で足したのは、同じファイルの component の行の箇条だけである。",
+   "decision": "認める",
+   "judge_reason": "「運用者」は、software/process.md の operator（システムを運用する者）の行が定める訳語で、根拠の列に「JIS X 0160 の訳語に合わせた」と対象のファイルに書かれているため、用語集の訳語として別の語に替えるべきではない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "バージョン 5 では、Design の規格と資料 28 本について、語の表を 4 本足す。",
+    "rule": "基-2-(1)-ア",
+    "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（承認済みのバージョン 5 の変更を、これから行う形で書いている）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-6"
+   },
+   "reason": "指摘の文は、versions.md のバージョン 5 の節にある既にある文で、この作業では変えていない。バージョン 5 は 2026-11-26 に人間が承認した中身で、この作業の対象はバージョン 6 の行と、その説明である。承認された節の文を書き換えると、承認されたときの記録が変わる。バージョン 6 の中身は、新しい version-6.md に書いた。",
+   "decision": "却下",
+   "judge_reason": "対象のファイルにも参照された資料にも、承認したバージョンの節の文を変えてはならないという根拠は書かれていない。versions.md のバージョン 5 の節には承認の後に「2026-11-26 に、人間が承認した」が書き足されているうえ、バージョン 4 までの節は「足した」と書いているので、承認して終わったバージョン 5 の変更を「足す」とこれから行う形で書くのは、基-2-(1)-ア に照らして直すべき不正確な記述である。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "バージョン 5 は、2026-11-26 に、人間が承認した。バージョン 5 では、次の点を変える。",
+    "rule": "基-2-(1)-ア",
+    "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（承認済みと書いた直後に、変更をこれから行う形で書き、時制が食い違う）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-7"
+   },
+   "reason": "指摘の文は、versions.md の「バージョン 5 の変更点」の節にある既にある文で、この作業では変えていない。バージョン 5 は人間が承認した中身で、承認されたときの記録を書き換えることは、この作業の範囲の外である。この作業で versions.md に足したのは、冒頭の 1 文と、末尾の「バージョン 6」の節だけである。",
+   "decision": "却下",
+   "judge_reason": "versions.md は「2026-11-26 に、人間が承認した」と過去の承認を書いた直後に「次の点を変える」「足す」とこれから行う形で書いており時制の食い違いは本文にあり、対象のファイルにも参照資料にも承認済みの節の表現を直してはならないとする根拠はなく、基-2-(1)-ア は誤りを見つけたら速やかに訂正するとしているので、作業範囲の外という理由では指摘を退けられない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "AI システムの提供者が、上市か使用開始した AI システムの使用から得た経験を集めてレビューし、是正か予防の処置の必要を特定するために行う、全ての活動を指す。",
+    "rule": "Ⅲ-3-ア",
+    "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-8"
+   },
+   "reason": "指摘の文は、eu-ai-act.md の post-market monitoring system の既にある行の注記で、この作業では変えていない。この作業で eu-ai-act.md に加えたのは、personal data の行の箇条と注記、冒頭の 1 文の表の数の言い方、(21) の参照先だけである。バージョン 5 で人間が承認した行の注記は、この作業の範囲の外である。",
+   "decision": "認める",
+   "judge_reason": "指摘された文は、eu-ai-act.md にある post-market monitoring system の行の注記で、バージョン 5 で人間が承認した行である。version-6.md の変更点と trustworthiness.md の記述によれば、バージョン 6 で eu-ai-act.md に加えたのは personal data の行への箇条の追加などに限られ、この行は変えていないので、この作業の範囲の外とする反論は対象のファイルで裏付けられる。また、解説の 50～60 字は「読みにくくなっていないか意識するとよい」という目安で、論点が一つの定義の文を必ず分けるよう求める基準ではない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "危険事象について、EUC の安全状態を達成するか維持するために、電気・電子・プログラマブル電子（E/E/PE）の安全関連系か、ほかのリスク低減の対策で実装する機能を指す。",
+    "rule": "Ⅲ-3-ア",
+    "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-9"
+   },
+   "reason": "指摘の文は、safety.md の safety function の既にある行の注記で、この作業では変えていない。この行は JIS C 0508 の定義の構成に合わせた、バージョン 5 で人間が承認した行である。この作業で safety.md に加えたのは、冒頭の節、ISO 21448 の新しい行、既にある 5 行の箇条と注記だけである。",
+   "decision": "認める",
+   "judge_reason": "version-6.md と safety.md の冒頭の節によると、バージョン 6 で ISO/IEC TR 5469 について加えたのは既にある行の箇条の追加だけであり、safety function（3.11）の行はこの作業の変更点に含まれないため、バージョン 5 で承認済みのこの行の注記を Ⅲ-3-ア で直させる根拠は対象のファイルにない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "AI 事業者ガイドライン（第 1.2 版）の第 1 部の AI モデルの定義の『入力データ』",
+    "rule": "Ⅲ-3-キ",
+    "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-10"
+   },
+   "reason": "指摘の句は、根拠の列で資料の箇所を示す既にある書き方で、この作業では変えていない。資料名、版、部、項目を順に示すので「の」が続く。用語集の根拠の列は、全ての表で同じ形で資料の箇所を書いており、この行だけを変えると書き方がそろわなくなる。",
+   "decision": "認める",
+   "judge_reason": "指摘の句は、表の根拠の列で資料名、版、部、箇所を順に示す出典の書き方で、Ⅲ-3-キ の解説が例に挙げる地の文の「の」の連続とは違う。同じ形は対象のファイルの多くの行にあり（「AI 事業者ガイドライン（第 1.2 版）の第 1 部の注 17 の『ファインチューニング』」「JIS X 22989:2023 の 3.1.4 の注釈 2 にある『自動化』」など）、glossary.md の列の意味が決める根拠の列の書き方にも合っているので、この行だけを直す根拠は弱い。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "[ml.md](ml.md)",
+    "rule": "N-4",
+    "basis": "名前には、省略形や1文字より単語を使う。ファイル名の ml は machine learning を略した形である。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-3"
+   },
+   "reason": "ml.md は、バージョン 5 で人間が承認した既にあるファイルの名前で、この作業では名前を変えていない。用語集のほかのファイルと glossary.md、docs/waiso 以下の記録が、このファイル名でリンクしている。名前を変えると、それらのリンクが全て切れる。ML は、機械学習の分野で広く使う略語で、表の行（machine learning の行）にも略語として書いてある。",
+   "decision": "認める",
+   "judge_reason": "対象のファイル（glossary.md と neuralware/README.md）には、ml.md がバージョン 5 で足され 2026-11-26 に人間が承認されたこと、バージョン 6 では行を足しただけで名前は変えていないことが書かれており、trustworthiness.md、automotive-ai.md、data.md、attacks.md などがこの名前でリンクしているので、名前を変えるとリンクが切れるという反論の根拠は対象のファイルで確かめられ、ML という略語も ml.md の machine learning の行に書かれている。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "合理的に予見可能な誤使用を、防ぐことも、検知して緩和することもできないことにつながるものも含む。",
+    "rule": "基-2-(1)-ア",
+    "basis": "誤りのない正確な文書を作成する。同じ ISO 21448 のほかの行（multiple-point functional insufficiency、performance insufficiency など）は「合理的に予見可能な間接の誤使用」と書いていて、この行（single-point functional insufficiency）だけ「間接の」が抜けている。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-6"
+   },
+   "reason": "single-point functional insufficiency の行は、原文の定義に合わせて「間接の」を付けていない。ISO 21448 の 3.28 の定義（docs/sources/standards/neuralware/models/iso-2022-21448-sotif-preview-2.md 以降の写し、.work/units/waiso/units.jsonl の ISO 21448 3.28）は、「the inability to prevent or detect and mitigate a reasonably foreseeable misuse」と書き、indirect を含まない。3.19 と 3.22 の定義は「reasonably foreseeable indirect misuse」と書く。行ごとの違いは原文の違いである。",
+   "decision": "認める",
+   "judge_reason": "safety.md が参照する ISO 21448 の写しでは、3.28 の定義は「reasonably foreseeable misuse」と書き、3.19 と 3.22 は「indirect misuse」と書くので、行ごとの違いは原文どおりで誤りとは言えず、基-2-(1)-ア の指摘は根拠を欠く。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "ISO 9241-112 3.3、ISO 9241-125 3.5、3.7、ISO 9241-125 3.19、ISO/IEC 11581-10 3.18",
+    "rule": "基-2-(1)-ア",
+    "basis": "誤りのない正確な文書を作成する。ISO 9241-125 が 2 回出ている。また、ISO 9241-125 の 3.5（field）と 3.7（group）は、同じ表のほかの行の箇条である。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-8"
+   },
+   "reason": "ISO 9241-125 が 2 回出ていた点は直し、「ISO 9241-125 3.5、3.7、3.19」にまとめた。3.5 と 3.7 は、バージョン 5 で人間が承認したときから、この行にあった箇条である。ISO 9241-125 の 3.5（field）と 3.7（group）の定義は、user-interface element の語を使っているので、バージョン 5 のライターが、語が出る箇条としてこの行に書いた。この 2 個の箇条を除くかどうかは、バージョン 5 の行の判断を変えることになり、この作業の範囲の外である。",
+   "decision": "却下",
+   "judge_reason": "ISO 9241-125 の重複は直ったが、glossary.md の列の意味では「概念の番号」に書くのは同じ概念の規格と箇条であり、語が出た箇所を書けるのは記録から足した語だけである。そのため、水準が「無料」のこの行に、field と group の行の概念である 3.5 と 3.7 を書くのは誤りである。バージョン 5 の行の判断を作業の範囲の外とする根拠も、対象のファイルにはなく、基-2-(1)-ア は誤りを見付けたら速やかに訂正するよう求めている。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "このファイルには、次の 5 点を書いた。",
+    "rule": "Ⅲ-2-エ",
+    "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。冒頭で挙げた 5 点の見出しの間に、5 点に含まれない「エディターの分け方」「経緯」「結論」の見出しが挟まり、見出しを追っても全体の内容がつかめない。",
+    "severity": "Major",
+    "censor": "F",
+    "fid": "2-14"
+   },
+   "reason": "glossary.md の見出しは、「WAISO-JP の用語集」の下に、「表のファイル」「対象の語」「訳語の選び方」「列の意味」「バージョン」の 5 個だけである。冒頭で挙げた 5 点と、見出しは 1 対 1 で合う。指摘の「エディターの分け方」「経緯」「結論」の見出しは、このファイルにも、用語集のほかのどのファイルにもない（grep で確認した）。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の見出しは「表のファイル」「対象の語」「訳語の選び方」「列の意味」「バージョン」の 5 個で、冒頭で挙げた 5 点と対応しています。指摘が挙げた「エディターの分け方」「経緯」「結論」の見出しは、対象のファイルにも参照された資料にもないので、Ⅲ-2-エ の指摘は根拠を欠きます。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "AI 事業者ガイドライン（第 1.2 版）の第 1 部の AI モデルの定義の『入力データ』",
+    "rule": "Ⅲ-3-キ",
+    "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "3-23"
+   },
+   "reason": "1 回目の 1-10 と同じ箇所である。1-10 の反論は、ジャッジが認めた。この句は、根拠の列で、資料名、版、部、箇所を順に示す出典の書き方で、attacks.md の fine-tuning の行や concepts.md の automation の行など、用語集の多くの行が同じ形で書いている。この行だけを変えると、根拠の列の書き方がそろわなくなる。",
+   "decision": "認める",
+   "judge_reason": "指摘の句は根拠の列で資料名、版、部、箇所を順に示す出典の書き方であり、rules.md の「資料の名前と箇所を書いた」という決め方と、attacks.md の fine-tuning の行や concepts.md の automation の行などの同じ形の書き方が対象のファイルで確かめられ、同じ箇所の 1-10 の反論も認められているので、この行だけを直す理由はない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "[ml.md](ml.md)",
+    "rule": "N-4",
+    "basis": "名前には、省略形や1文字より単語を使う。ファイル名が machine learning の省略形の ml になっている。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "4-3"
+   },
+   "reason": "2 回目の 2-3 と同じ指摘で、2-3 の反論はジャッジが認めた。ml.md はバージョン 5 で人間が承認したファイルの名前で、この作業では変えていない。用語集のほかのファイルと glossary.md が、このファイル名でリンクしている。名前を変えると、それらのリンクが切れる。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルには、ml.md がバージョン 5 で足して承認したファイルであることが書かれており（glossary.md の表とその後の段落、neuralware/README.md）、glossary.md、README.md、trustworthiness.md、automotive-ai.md、data.md、evaluation.md、attacks.md がこの名前でリンクしているので、反論の根拠は対象の中で確かめられ、この作業で名前を変えるよう求める指摘は当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "[pcb.md](pcb.md)",
+    "rule": "N-4",
+    "basis": "名前には、省略形や1文字より単語を使う。ファイル名が printed circuit board の省略形の pcb になっている。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "4-4"
+   },
+   "reason": "pcb.md は、バージョン 2 から使っているファイルの名前で、この作業では中身も名前も変えていない。glossary.md、versions.md、assembly.md、docs/waiso の記録が、このファイル名でリンクしている。PCB はプリント配線板の分野で広く使う略語で、WAISO の分野の名前（waiso-for-pcb）にも使っている。2-3 の ml.md と同じく、名前を変えるとリンクが切れる。",
+   "decision": "認める",
+   "judge_reason": "対象の versions.md には、バージョン 2 で printed board の行を pcb.md に移したと書かれており、glossary.md、README.md、versions.md、lifecycle.md もこの名前でリンクしているので、この作業で変えていない既存のファイル名である。PCB は gps.md の GPS と同じく分野で定着した略語であり、N-4 の指摘でこの作業の範囲に名前の変更を求めるのは当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "## ISO/IEC 22989 の 3.5（信頼できることの用語）",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-15"
+   },
+   "reason": "concepts.md の主題は、ISO/IEC 22989 の AI の基本の概念である。3.5（信頼できることの用語）は、ISO/IEC 22989 の同じ箇条 3 の節で、AI の基本の概念の一部である。バージョン 6 では、この主題に合わない ISO/IEC TR 24028 と ISO/IEC 12792 の表を trustworthiness.md に分け、ファイルの主題を狭めた。過去のレビュー（docs/waiso-auth/log/reviews/review-179.json）でも、Neuralware の表の G-1 の指摘について、ジャッジは各ファイルが一つの主題を保つと判定した。",
+   "decision": "却下",
+   "judge_reason": "対象のファイルでは ISO/IEC 22989 の 3.2〜3.4、3.6、3.7 を主題ごとに data.md、ml.md、applications.md に分けており、3.5（信頼できることの用語）は「信頼できる AI」を主題とする trustworthiness.md と同じ主題であるため、3.5 が「AI の基本の概念の一部」だという反論の根拠はファイルに書かれておらず、concepts.md が二つの主題を持つという G-1 の指摘は正しい。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# 分類の性能、制御可能性、実地試験とテスト、AI システムの品質の用語",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-16"
+   },
+   "reason": "evaluation.md の主題は、AI システムの評価の用語である。分類の性能、制御可能性、テスト、品質は、どれも AI システムを評価する観点で、neuralware/README.md の表に「分類の性能、制御可能性、実地試験とテスト、AI システムの品質の用語」として載せた、バージョン 5 で人間が承認した構成である。バージョン 6 では、このファイルの規格（ISO/IEC TS 4213 と TS 8200）の行を足しただけで、主題は変えていない。",
+   "decision": "却下",
+   "judge_reason": "「AI システムの評価」という一つの主題は、evaluation.md にも neuralware/README.md、glossary.md、rules.md にも書かれておらず、見出しと README は四つの主題を並べているだけで、TS 8200 の行（ontology、transaction、finite state machine など）も評価の観点とは読めないので、反論の根拠は対象のファイルと参照された資料に示されておらず、バージョン 5 の承認も G-1 に合うことの根拠にはならない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# レビューとユーザー向け情報の用語",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-17"
+   },
+   "reason": "documentation.md の主題は、ソフトウェアのドキュメントとその確認の用語で、レビュー（ISO/IEC 20246）とユーザー向け情報（ISO/IEC/IEEE 26514、26515）は、どちらもドキュメントを作って確かめる作業の語である。バージョン 5 で人間が承認した構成で、この作業では、window、secondary window、function の行に箇条を足しただけである。ファイルの構成を変えることは、この作業の範囲の外である。",
+   "decision": "却下",
+   "judge_reason": "documentation.md の見出しと glossary.md の一覧は、このファイルの中身を「レビューの語と、ユーザー向け情報とアジャイル開発の語」と書いていて、反論の言う「ドキュメントとその確認」という一つの主題は対象のファイルのどこにも書かれていない。そのうえ ISO/IEC 20246 は、ドキュメントに限らず作業成果物の全般のレビューを扱う。versions.md によると、バージョン 5 では G-1 を根拠に documents.md を分けており、人間の承認があっても、作業の範囲の外であっても、G-1 に照らした指摘が正しいことは変わらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "Neuralware の表は、glossary/ の直下でなく、このディレクトリーに置いた。glossary/ の直下に置くと、直下の要素が、[docs/organize/rules.md](../../../../organize/rules.md) の D-2 の上限（32 個）を超えるからである。",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-18"
+   },
+   "reason": "neuralware/ は、主題で分けたディレクトリーである。中身は、Neuralware の規格の用語の表だけで、design/ と software/ も同じく分野の主題で分けている。指摘の文は、glossary/ の直下に置かない理由として D-2 の上限を補足しているだけで、分け方そのものは分野の主題による。この文はバージョン 5 で人間が承認した README の文で、この作業では変えていない。",
+   "decision": "認める",
+   "judge_reason": "neuralware/ の中身は Neuralware の規格の表と、その表に共通する決め方だけで、glossary/README.md も「表は、規格の分野で分けた」と書いているので、ディレクトリーの境目は主題で決まっており、D-2 の上限の文は直下に置かない理由を補っているだけで D-6 に反しない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| [design/rules.md](design/rules.md) | Design の 4 本の表に共通する決め方。表はない。バージョン 5 で足した |",
+    "rule": "Ⅲ-4-ア",
+    "basis": "文書の性格に応じて構成を工夫する。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-19"
+   },
+   "reason": "指摘の行は、glossary/README.md の表のファイルの一覧で、design/rules.md の中身と、足したバージョンを書いた行である。一覧の各行は、ファイル、中身、足したバージョンの順で書き、ほかの行と同じ構成である。指摘は、どの構成のどこが文書の性格に合わないかを示していない。この行は、この作業では変えていない。",
+   "decision": "認める",
+   "judge_reason": "指摘の行は glossary/README.md の一覧のほかの行と同じく、ファイル、中身、足したバージョンの順で書かれており、指摘は Ⅲ-4-ア に照らして構成のどこが文書の性格に合わないかを示していないため、反論を認める。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "### バージョン 5 で足した Neuralware の語",
+    "rule": "Ⅲ-2-エ",
+    "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-21"
+   },
+   "reason": "versions.md の見出しは、「対象の語」の節の下に、バージョンごとに「バージョン n で足した語」を並べている。指摘の見出しは、その一つで、見出しを追えば、どのバージョンで何の語を足したかが分かる。この見出しは、この作業で、承認の後の時制に合わせて「足す」を「足した」に直しただけである。",
+   "decision": "認める",
+   "judge_reason": "versions.md の「対象の語」の節では、指摘の見出しが「バージョン n で足した語」「バージョン 5 で足した Design の語」「バージョン 5 で足した Software の語」と同じ形で並び、節の中身（neuralware/ の表と rules.md を示すこと）とも合っているので、見出しを追えば内容と流れがつかめ、Ⅲ-2-エ に反するとは言えない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "### バージョン 2 の、バージョン 1 からの変更点",
+    "rule": "Ⅲ-2-ウ",
+    "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-22"
+   },
+   "reason": "指摘の見出しは、versions.md の「バージョンごとに決めた値と変更点」の節の下の 3 階層目の見出しで、階層はほかのバージョンの見出しとそろっている。バージョン 2 で人間が承認した節の見出しで、この作業では変えていない。指摘は、階層のどこが崩れているかを示していない。",
+   "decision": "認める",
+   "judge_reason": "指摘の見出しは versions.md で「## バージョンごとに決めた値と変更点」の下の 3 階層目にあり、ほかのバージョンの変更点の見出しと階層がそろっているので、Ⅲ-2-ウ の「中見出しや小見出しを適切に活用する」に反する点がファイルから読み取れない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "用語の表のファイルは、次の表の 34 本である。",
+    "rule": "基-1-(1)-ア",
+    "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-24"
+   },
+   "reason": "glossary.md の「表のファイル」の節の表は、34 行である（行を数えて確かめた）。用語集の表のファイルは、design/ の 4 本、software/ の 7 本、neuralware/ の 11 本、glossary/ の直下の 12 本で、合わせて 34 本である。文の数と表の行の数は合っている。3 回目の指摘（3-20）に合わせて、「次の表の 34 本」と書き、ほかの文は表の後に移した。",
+   "decision": "認める",
+   "judge_reason": "glossary.md の「表のファイル」の表は、直下 12 本、design/ 4 本、software/ 7 本、neuralware/ 11 本の合わせて 34 行で、文の「34 本」と合い、version-6.md の「32 本から 34 本になる」と neuralware/README.md の 11 本の一覧にも合うので、読み手の理解や信頼を損なう点は対象のファイルに見当たらない。"
+  }
+ ]
+}

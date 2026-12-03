@@ -1,0 +1,7 @@
+---
+pagetitle: "CAx-IF PMI 4.1 5 寸法公差の実装の指針"
+---
+
+<!-- id: 5 | standard: CAx-IF PMI 4.1 | kind: body | words: 6 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 505–505 -->
+
+### 5 寸法公差の実装の指針

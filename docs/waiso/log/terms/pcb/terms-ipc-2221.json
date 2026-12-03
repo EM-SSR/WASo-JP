@@ -1,0 +1,832 @@
+[
+ {
+  "en": "Scope",
+  "ja": "適用範囲",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Purpose",
+  "ja": "目的",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Presentation",
+  "ja": "表し方",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dimensional Units",
+  "ja": "寸法の単位",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Units of Measure",
+  "ja": "計量単位",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Interpretation",
+  "ja": "解釈",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Microvia",
+  "ja": "マイクロビア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Back-Drilling",
+  "ja": "バックドリル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stub",
+  "ja": "スタブ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Printed Board Type",
+  "ja": "プリント配線板のタイプ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Performance Classification",
+  "ja": "性能の分類",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Producibility Level",
+  "ja": "製造性のレベル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Applicable Documents",
+  "ja": "適用するドキュメント",
+  "unit": "toc#01"
+ },
+ {
+  "en": "General Requirements",
+  "ja": "一般要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Order of Precedence",
+  "ja": "優先順位",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Considerations",
+  "ja": "考慮事項",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Schematic/Logic Diagram",
+  "ja": "回路図／論理線図",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Density Evaluation",
+  "ja": "密度の評価",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Parts List",
+  "ja": "部品リスト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bare Printed Board",
+  "ja": "未実装のプリント配線板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "HiPot Testing",
+  "ja": "HiPot 試験",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Printed Board Assembly",
+  "ja": "プリント配線板アセンブリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Testability",
+  "ja": "試験容易性",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Boundary Scan Testing",
+  "ja": "バウンダリースキャン試験",
+  "unit": "toc#01"
+ },
+ {
+  "en": "In-Circuit Test",
+  "ja": "インサーキット試験",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Test Fixtures",
+  "ja": "試験の治具",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Power Distribution",
+  "ja": "電源分配",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Layout",
+  "ja": "レイアウト",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Feasibility",
+  "ja": "実現可能性",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dielectric",
+  "ja": "誘電体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Prepreg",
+  "ja": "プリプレグ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Adhesives",
+  "ja": "接着剤",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Laminate",
+  "ja": "積層板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electroless Copper Plating",
+  "ja": "無電解銅めっき",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electrolytic Copper Plating",
+  "ja": "電解銅めっき",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Immersion Gold",
+  "ja": "置換金",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Immersion Silver",
+  "ja": "置換銀",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Organic Solderability Preservative (OSP)",
+  "ja": "有機のはんだ付け性保護剤（OSP）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tin",
+  "ja": "すず",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Hot Air Solder Leveling (HASL)",
+  "ja": "熱風はんだレベリング（HASL）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Copper Foil",
+  "ja": "銅はく",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Resin Coated Copper Foil",
+  "ja": "樹脂付き銅はく",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Metal Core Substrates",
+  "ja": "メタルコアの基板",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Embedded (Buried)",
+  "ja": "内蔵（埋設）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Solder Mask",
+  "ja": "ソルダーマスク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conformal Coating",
+  "ja": "コンフォーマルコーティング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tarnish Protective Coating",
+  "ja": "変色を防ぐ保護コーティング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Marking and Legends",
+  "ja": "マーキングとレジェンド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fabrication",
+  "ja": "製造",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bow and Twist",
+  "ja": "反りとねじれ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "PC Card Form Factor",
+  "ja": "PC カードのフォームファクター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Constraining-Core",
+  "ja": "拘束コア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Assembly",
+  "ja": "組立て、アセンブリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tooling Rails",
+  "ja": "ツーリングレール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dimensioning Systems",
+  "ja": "寸法記入のシステム",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Feature",
+  "ja": "形体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Datum Features",
+  "ja": "データム形体",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Datum Reference Frame",
+  "ja": "データム系",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Panelization",
+  "ja": "面付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Palletization",
+  "ja": "パレット化",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Breakaway Tabs",
+  "ja": "分離用のタブ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Plated Edges",
+  "ja": "めっきした端面",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Electrical Clearance",
+  "ja": "電気的なクリアランス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Line-of-Sight",
+  "ja": "見通しの距離",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Dielectric Withstanding Voltage (DWV)",
+  "ja": "耐電圧（DWV）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Creepage",
+  "ja": "沿面距離",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Conductive Anodic Filament (CAF)",
+  "ja": "導電性陽極フィラメント（CAF）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Comparative Tracking Index (CTI)",
+  "ja": "比較トラッキング指数（CTI）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Microstrip",
+  "ja": "マイクロストリップ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Embedded Microstrip",
+  "ja": "エンベデッドマイクロストリップ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stripline",
+  "ja": "ストリップライン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Thermal Management",
+  "ja": "熱管理",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Housings",
+  "ja": "ハウジング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Heatsinks",
+  "ja": "ヒートシンク",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Coefficient of Thermal Expansion (CTE)",
+  "ja": "熱膨張係数（CTE）",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Mixed Assemblies",
+  "ja": "混載のアセンブリー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Design Envelope",
+  "ja": "設計の外形範囲",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flush Mounting",
+  "ja": "密着実装",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Filleting",
+  "ja": "フィレット付け",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Through-Hole",
+  "ja": "スルーホール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "One-Part Connectors",
+  "ja": "一体形のコネクター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Two-Part Connectors",
+  "ja": "二体形のコネクター",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Stiffeners",
+  "ja": "スティフナー",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flattened Round Leads",
+  "ja": "平たんにした丸リード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Eyelets",
+  "ja": "アイレット",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Jumper Wires",
+  "ja": "ジャンパー線",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Clinched Leads",
+  "ja": "クリンチしたリード",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Axial Leaded Components",
+  "ja": "アキシャルリードの部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Radial-Lead Components",
+  "ja": "ラジアルリードの部品",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Flat-Packs",
+  "ja": "フラットパック",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Termination",
+  "ja": "端子接続",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Fine Pitch",
+  "ja": "ファインピッチ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Bare Die",
+  "ja": "ベアダイ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tape Automated Bonding",
+  "ja": "テープオートメイテッドボンディング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "No-Lead Devices",
+  "ja": "リードなしのデバイス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Compliant Pin",
+  "ja": "コンプライアントピン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Annular Ring",
+  "ja": "アニュラーリング",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Thermal Relief",
+  "ja": "サーマルリリーフ",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Plane",
+  "ja": "プレーン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Standoff Terminals",
+  "ja": "スタンドオフ端子",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Location Tolerance",
+  "ja": "位置公差",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Unsupported Holes",
+  "ja": "非支持穴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Supported Holes",
+  "ja": "支持穴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Tooling Holes",
+  "ja": "ツーリング穴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Mounting Holes",
+  "ja": "取付け穴",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Blind Vias",
+  "ja": "ブラインドビア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Buried Vias",
+  "ja": "ベリードビア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Thermal Vias",
+  "ja": "サーマルビア",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Press-fit",
+  "ja": "プレスフィット",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Aspect Ratio",
+  "ja": "アスペクト比",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Etchback",
+  "ja": "エッチバック",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Via Fill",
+  "ja": "ビアの穴埋め",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Balanced Metallization",
+  "ja": "金属化のバランス",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Plating Thieves",
+  "ja": "めっき用のダミーパターン",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Manufacturing Allowances",
+  "ja": "製造上の余裕",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Test Points",
+  "ja": "テストポイント",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Offset Lands",
+  "ja": "オフセットランド",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Viewing",
+  "ja": "見る向き",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Deviation Requirements",
+  "ja": "逸脱の要件",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Phototool",
+  "ja": "フォトツール",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Artwork Master Files",
+  "ja": "アートワークのマスターファイル",
+  "unit": "toc#01"
+ },
+ {
+  "en": "Quality Assurance",
+  "ja": "品質保証",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Conformance Test Coupons",
+  "ja": "適合性試験のクーポン",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Legacy",
+  "ja": "従来の",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Registration",
+  "ja": "位置合わせ",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Peel Strength",
+  "ja": "ピール強度",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Surface Insulation Resistance",
+  "ja": "表面絶縁抵抗",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Controlled Impedance",
+  "ja": "インピーダンス制御",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Process Control",
+  "ja": "プロセス管理",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Appendix",
+  "ja": "附属書",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Positional Tolerance",
+  "ja": "位置度公差",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Bilateral Tolerance",
+  "ja": "両側公差",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Fiducials",
+  "ja": "フィデューシャル",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Geometric Dimensioning and Tolerancing",
+  "ja": "幾何公差方式",
+  "unit": "toc#02"
+ },
+ {
+  "en": "X-Out",
+  "ja": "X アウト",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Coined",
+  "ja": "コイニングした",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Interfacial",
+  "ja": "両面間",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Gang Solder Mask Window",
+  "ja": "一括のソルダーマスクの開口",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Pocket Solder Mask Window",
+  "ja": "個別のソルダーマスクの開口",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Propagated",
+  "ja": "展開した",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Stack-up",
+  "ja": "積層構成",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Comb Pattern",
+  "ja": "くし形パターン",
+  "unit": "toc#02"
+ },
+ {
+  "en": "Final Finish",
+  "ja": "最終仕上げ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Surface Finishes",
+  "ja": "表面仕上げ",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Emissivity",
+  "ja": "放射率",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Diameter True Position (DTP)",
+  "ja": "直径の真位置",
+  "unit": "toc#03"
+ },
+ {
+  "en": "Generic Requirements",
+  "ja": "一般要件",
+  "unit": "1"
+ },
+ {
+  "en": "Component Mounting or Interconnecting Structures",
+  "ja": "部品の実装構造又は相互接続構造",
+  "unit": "1"
+ },
+ {
+  "en": "Printed Board Design Layout",
+  "ja": "プリント配線板の設計レイアウト",
+  "unit": "1"
+ },
+ {
+  "en": "Layout Solvability",
+  "ja": "レイアウトの解決可能性",
+  "unit": "1"
+ },
+ {
+  "en": "Electrical Integrity",
+  "ja": "電気的な完全性",
+  "unit": "1"
+ },
+ {
+  "en": "Manufacturability",
+  "ja": "製造容易性",
+  "unit": "1"
+ },
+ {
+  "en": "DFX",
+  "ja": "DFX",
+  "unit": "1"
+ },
+ {
+  "en": "Yield",
+  "ja": "歩留り",
+  "unit": "1"
+ },
+ {
+  "en": "Sectional Standard",
+  "ja": "個別規格",
+  "unit": "1.1"
+ },
+ {
+  "en": "Performance Specification",
+  "ja": "性能仕様",
+  "unit": "1.1"
+ },
+ {
+  "en": "Acceptance Document",
+  "ja": "受入れのドキュメント",
+  "unit": "1.1"
+ },
+ {
+  "en": "Family of Design Documents",
+  "ja": "設計ドキュメントのファミリー",
+  "unit": "1.2"
+ },
+ {
+  "en": "Rigid/Flexible",
+  "ja": "リジッドフレキシブル",
+  "unit": "1.2"
+ },
+ {
+  "en": "High Density Interconnect (HDI)",
+  "ja": "高密度相互接続（HDI）",
+  "unit": "1.2"
+ },
+ {
+  "en": "Hard SI (metric) units",
+  "ja": "SI（メートル法）の単位で表した値を基とする",
+  "unit": "1.3"
+ },
+ {
+  "en": "Soft imperial (inch) units",
+  "ja": "ヤード・ポンド法（インチ）の単位に換算した値",
+  "unit": "1.3"
+ },
+ {
+  "en": "Metric Conversion Act of 1975",
+  "ja": "1975 年メートル法転換法",
+  "unit": "1.3.1"
+ },
+ {
+  "en": "National Institute of Standards and Technology",
+  "ja": "米国国立標準技術研究所",
+  "unit": "1.3.1"
+ },
+ {
+  "en": "Metric Directive",
+  "ja": "計量単位指令",
+  "unit": "1.3.1"
+ },
+ {
+  "en": "Printed Circuit Engineering",
+  "ja": "プリント回路エンジニアリング",
+  "unit": "1.3.1"
+ }
+]

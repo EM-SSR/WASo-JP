@@ -1,0 +1,140 @@
+---
+title: トレース行列（unitconv、CDR）
+type: トレース行列、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-TRC
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Report
+document_status: レビュー中
+maturity: Baseline
+trace:
+  requirements: [REQ-101, REQ-102, REQ-103, REQ-104, REQ-105, REQ-106, REQ-107, REQ-108]
+  design: [D-1, D-2, D-3, D-4, D-5]
+  code: [unitconv/__init__.py, unitconv/units.py, unitconv/convert.py, unitconv/validate.py]
+  tests: [UT-1, UT-2, UT-3, UT-4, UT-5, UT-6, UT-7, UT-8, UT-9, VT-1, VT-2, VT-3, VT-4]
+  links:
+    - [REQ-101, D-1]
+    - [REQ-101, D-3]
+    - [REQ-102, D-2]
+    - [REQ-103, D-3]
+    - [REQ-104, D-4]
+    - [REQ-105, D-4]
+    - [REQ-106, D-4]
+    - [REQ-107, D-5]
+    - [REQ-108, D-3]
+    - [D-1, unitconv/__init__.py]
+    - [D-2, unitconv/units.py]
+    - [D-3, unitconv/convert.py]
+    - [D-4, unitconv/validate.py]
+    - [D-5, unitconv/validate.py]
+    - [REQ-101, UT-7]
+    - [REQ-101, UT-8]
+    - [REQ-101, VT-1]
+    - [REQ-101, VT-3]
+    - [REQ-102, UT-8]
+    - [REQ-103, VT-2]
+    - [REQ-104, UT-1]
+    - [REQ-104, UT-2]
+    - [REQ-104, VT-4]
+    - [REQ-105, UT-4]
+    - [REQ-105, VT-4]
+    - [REQ-106, UT-3]
+    - [REQ-106, VT-4]
+    - [REQ-107, UT-5]
+    - [REQ-107, UT-6]
+    - [REQ-107, VT-4]
+    - [REQ-108, UT-9]
+  justified: []
+---
+
+# 範囲
+
+この記録は、パッケージ unitconv について、次の 4 種の要素を結ぶリンクを書く。
+
+- 要求
+- 設計の要素
+- コードの部分
+- 試験
+
+この記録は、CDR に Baseline の成熟度で出すトレース行列（成果物 TRC）の版 A である。リンクは、YAML のヘッダーの trace の欄にある。本文の表は、同じリンクを人間が読む形にしたものである。結論として、欠けたリンクはない。
+
+この記録は、作った後に内容を変えない（規則 WD-17）。次のレビューでは、新しい版の記録を別のファイルとして作る。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SRS | unitconv のソフトウェア要求仕様 | 要求 REQ-101〜REQ-108 |
+| UNITCONV-SDD | unitconv のソフトウェア設計ドキュメント | 設計の要素 D-1〜D-5 |
+| UNITCONV-TSTP | unitconv の単体と結合の試験計画 | 試験 UT-1〜UT-9 |
+| UNITCONV-SVS | unitconv の妥当性確認の仕様 | 試験 VT-1〜VT-4 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.8.3.2〜5.8.3.6（トレースの検証） |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+unitconv/ で始まるパスは、examples/waiso-auth/software/ からの相対パスである。docs/waiso/ と docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| D | 設計の要素（Design element）の ID の接頭辞 |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| TRC | 成果物の記号。トレース行列を指す（docs/waiso-auth/software/process.md の成果物の表） |
+| YAML | データを書く形式の名前（YAML Ain't Markup Language） |
+
+# 記録の内容
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-25 |
+| 対象の成果物 | UNITCONV-SRS の版 A、UNITCONV-SDD の版 A、ソースコード UNITCONV-SRC の版 A、UNITCONV-TSTP の版 A、UNITCONV-SVS の版 A |
+| 使ったツール | なし。リンクは、対象の成果物を読んで書いた |
+
+コードの部分は、ソースファイルを単位にした。
+
+# 結果
+
+## 要求、設計の要素、試験
+
+| 要求 | 設計の要素 | 試験 |
+|---|---|---|
+| REQ-101 | D-1、D-3 | UT-7、UT-8、VT-1、VT-3 |
+| REQ-102 | D-2 | UT-8 |
+| REQ-103 | D-3 | VT-2 |
+| REQ-104 | D-4 | UT-1、UT-2、VT-4 |
+| REQ-105 | D-4 | UT-4、VT-4 |
+| REQ-106 | D-4 | UT-3、VT-4 |
+| REQ-107 | D-5 | UT-5、UT-6、VT-4 |
+| REQ-108 | D-3 | UT-9 |
+
+## 設計の要素とコードの部分
+
+| 設計の要素 | コードの部分 |
+|---|---|
+| D-1 | unitconv/__init__.py |
+| D-2 | unitconv/units.py |
+| D-3 | unitconv/convert.py |
+| D-4 | unitconv/validate.py |
+| D-5 | unitconv/validate.py |
+
+## 欠けたリンク
+
+全ての要求は、設計の要素と試験へのリンクを持つ。全ての設計の要素は、コードの部分へのリンクを持つ。全てのコードの部分は、設計の要素へのリンクを持つ。そのため、justified（トレースできない理由を付けたコードの部分）は空である。
+
+# 結論
+
+「範囲」の節に挙げた 4 種の要素の間に、欠けたリンクはない。検査 sw-trace が数える欠け $n_{\mathrm{gap}}$ は、0 である（docs/waiso-auth/software/formalization.md の「トレースの欠け」）。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

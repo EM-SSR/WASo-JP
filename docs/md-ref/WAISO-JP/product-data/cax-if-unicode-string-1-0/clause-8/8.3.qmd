@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.3 溶接の区切り文字（WLD）"
+---
+
+<!-- id: 8.3 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 32 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 623–625 -->
+
+### 8.3 溶接の区切り文字（WLD）
+
+溶接記号のアノテーションを表す。WLD の後の情報は、どの情報が記号のどの区域にあるかを示す。
+
+WLD\w\w2\w3\w4 この例では、区域 1 は空である。

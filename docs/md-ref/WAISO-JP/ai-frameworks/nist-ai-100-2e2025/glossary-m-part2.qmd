@@ -1,0 +1,11 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 M（続き）"
+---
+
+<!-- id: glossary-m-part2 | standard: NIST AI 100-2e2025 | kind: terms | words: 61 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-3.md 行 11–15 -->
+
+モデルポイズニング（model poisoning）：モデルの制御で行うポイズニング攻撃。（5、6、37、41、111 ページ）
+
+モデルプライバシー攻撃（model privacy attacks）：モデルについての機微な情報を取り出す、機械学習モデルへの攻撃。（7 ページ）
+
+マルチモーダルモデル（multimodal models）：複数の感覚のモダリティーの情報を処理し、関係付けるモデル。各モダリティーは、視覚や触覚のような、人のコミュニケーションと感覚の主な経路を表す。（58 ページ）

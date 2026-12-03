@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7573 3.4 単位"
+---
+
+<!-- id: 3.4 | standard: ISO 7573 | kind: terms | words: 25 | source: docs/sources/standards/mechanical/drawing/iso-2008-7573-parts-lists-preview.md 行 89–95 -->
+
+### 3.4
+
+**単位**
+
+測定の基礎又は基準として採用したエンティティー。
+
+注記 1：SI 単位は、SI 接頭語を付けたものを含めて使うことが望ましい。

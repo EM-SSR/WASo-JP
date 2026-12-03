@@ -1,0 +1,19 @@
+---
+pagetitle: "ISO 129-1 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 129-1 | kind: foreword-changes | words: 87 | source: docs/sources/standards/mechanical/drawing/iso-2018-129-1-dimensions-tolerances-preview.md 行 124–133 -->
+
+この第 2 版は、第 1 版（ISO 129-1:2004）を技術的に改訂したもので、第 1 版を取り消して置き換える。
+
+前の版からの主な変更点は、次のとおりである。
+
+- この規格が寸法公差の適用を扱わないことを明確にした。
+
+- 性質指示記号、表面指示記号、展開長さ及び区間の記号を取り上げた。
+
+- 旗記号付きの注記とテキスト形式の指示を取り上げた。
+
+- 繰り返す形体と限定した領域の寸法記入を明確にした。
+
+ISO 129 シリーズの全ての部の一覧は、ISO のウェブサイトで見ることが可能である。

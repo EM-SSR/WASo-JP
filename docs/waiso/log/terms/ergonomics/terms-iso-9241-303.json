@@ -1,0 +1,314 @@
+[
+ {
+  "en": "Guiding principles",
+  "ja": "指針となる原則",
+  "unit": "toc"
+ },
+ {
+  "en": "Viewing conditions",
+  "ja": "視認の条件",
+  "unit": "toc"
+ },
+ {
+  "en": "Design viewing distance",
+  "ja": "設計上の視距離",
+  "unit": "toc"
+ },
+ {
+  "en": "Design viewing direction",
+  "ja": "設計上の視方向",
+  "unit": "toc"
+ },
+ {
+  "en": "Gaze and head tilt angles",
+  "ja": "視線と頭部の傾きの角度",
+  "unit": "toc"
+ },
+ {
+  "en": "virtual images",
+  "ja": "虚像",
+  "unit": "toc"
+ },
+ {
+  "en": "Luminance",
+  "ja": "輝度",
+  "unit": "toc"
+ },
+ {
+  "en": "Illuminance",
+  "ja": "照度",
+  "unit": "toc"
+ },
+ {
+  "en": "glare",
+  "ja": "グレア",
+  "unit": "toc"
+ },
+ {
+  "en": "Vibration",
+  "ja": "振動",
+  "unit": "toc"
+ },
+ {
+  "en": "Visual artefacts",
+  "ja": "視覚的なアーティファクト",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の visual artefacts は、ディスプレイの画像に現れる意図しない乱れ（不均一性、ひずみ、フリッカーなど）を指す。用語集の artefact の行（作成物）とは概念が違うので、画像の分野の語「アーティファクト」で訳した"
+ },
+ {
+  "en": "non-uniformity",
+  "ja": "不均一性",
+  "unit": "toc"
+ },
+ {
+  "en": "Geometric distortions",
+  "ja": "幾何学的なひずみ",
+  "unit": "toc"
+ },
+ {
+  "en": "faceplate",
+  "ja": "前面板",
+  "unit": "toc"
+ },
+ {
+  "en": "flicker",
+  "ja": "フリッカー",
+  "unit": "toc"
+ },
+ {
+  "en": "jitter",
+  "ja": "ジッター",
+  "unit": "toc"
+ },
+ {
+  "en": "Moiré effects",
+  "ja": "モアレの効果",
+  "unit": "toc"
+ },
+ {
+  "en": "Unintended depths effects",
+  "ja": "意図しない奥行きの効果",
+  "unit": "toc"
+ },
+ {
+  "en": "readability",
+  "ja": "可読性",
+  "unit": "toc"
+ },
+ {
+  "en": "Image polarity",
+  "ja": "画像の極性",
+  "unit": "toc"
+ },
+ {
+  "en": "Character stroke width",
+  "ja": "文字の線の幅",
+  "unit": "toc"
+ },
+ {
+  "en": "Between-character spacing",
+  "ja": "文字の間隔",
+  "unit": "toc"
+ },
+ {
+  "en": "coding",
+  "ja": "コード化",
+  "unit": "toc"
+ },
+ {
+  "en": "Blink coding",
+  "ja": "点滅によるコード化",
+  "unit": "toc"
+ },
+ {
+  "en": "Conspicuity",
+  "ja": "目立ちやすさ",
+  "unit": "toc"
+ },
+ {
+  "en": "Colour gamut",
+  "ja": "色域",
+  "unit": "toc"
+ },
+ {
+  "en": "Reference white",
+  "ja": "基準白色",
+  "unit": "toc"
+ },
+ {
+  "en": "Gamma and grey scale",
+  "ja": "ガンマとグレースケール",
+  "unit": "toc"
+ },
+ {
+  "en": "Image formation time",
+  "ja": "画像形成時間",
+  "unit": "toc"
+ },
+ {
+  "en": "Spatial resolution",
+  "ja": "空間解像度",
+  "unit": "toc"
+ },
+ {
+  "en": "Raster modulation",
+  "ja": "ラスターの変調",
+  "unit": "toc"
+ },
+ {
+  "en": "fill factor",
+  "ja": "フィルファクター",
+  "unit": "toc"
+ },
+ {
+  "en": "Pixel density",
+  "ja": "画素密度",
+  "unit": "toc"
+ },
+ {
+  "en": "Attractivity",
+  "ja": "魅力",
+  "unit": "toc"
+ },
+ {
+  "en": "subject visual quality",
+  "ja": "主観的な視覚の品質",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の subject は、題名の意味から subjective（主観的な）の書き誤りとみて「主観的な」と訳した。用語集の subject の行（実環境のテストの被験者）とは概念が違う"
+ },
+ {
+  "en": "Usability aspects",
+  "ja": "ユーザビリティーの側面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の aspects は一般の「側面」の意味である。用語集の aspect の行（ISO 10209 と ISO/IEC/IEEE 42010 の定義を持つ語）とは概念が違うので、「側面」と訳した"
+ },
+ {
+  "en": "Installation and set-up",
+  "ja": "設置と設定",
+  "unit": "toc"
+ },
+ {
+  "en": "visual perception",
+  "ja": "視知覚",
+  "unit": "toc"
+ },
+ {
+  "en": "Virtual display",
+  "ja": "仮想ディスプレイ",
+  "unit": "toc"
+ },
+ {
+  "en": "Performance objectives",
+  "ja": "パフォーマンスの目標",
+  "unit": "toc"
+ },
+ {
+  "en": "Eye relief",
+  "ja": "アイレリーフ",
+  "unit": "toc"
+ },
+ {
+  "en": "Convergence demand",
+  "ja": "両眼の寄せ運動の要求量",
+  "unit": "toc"
+ },
+ {
+  "en": "Horizontal disparity",
+  "ja": "水平方向の視差",
+  "unit": "toc"
+ },
+ {
+  "en": "Interocular",
+  "ja": "両眼の間の",
+  "unit": "toc"
+ },
+ {
+  "en": "Temporal asynchrony",
+  "ja": "時間的な非同期",
+  "unit": "toc"
+ },
+ {
+  "en": "Focal distance",
+  "ja": "焦点距離",
+  "unit": "toc"
+ },
+ {
+  "en": "Field curvature",
+  "ja": "像面湾曲",
+  "unit": "toc"
+ },
+ {
+  "en": "Selected bibliography",
+  "ja": "選んだ参考文献",
+  "unit": "toc"
+ },
+ {
+  "en": "References",
+  "ja": "文献",
+  "unit": "toc"
+ },
+ {
+  "en": "electronic visual displays",
+  "ja": "電子ディスプレイ",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "minor revision",
+  "ja": "小規模な改訂版",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "test methods",
+  "ja": "試験方法",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "pass/fail criteria",
+  "ja": "合否の基準",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "image-quality requirements",
+  "ja": "画像の品質要件",
+  "unit": "1"
+ },
+ {
+  "en": "eyesight",
+  "ja": "視力",
+  "unit": "1"
+ },
+ {
+  "en": "people with disabilities",
+  "ja": "障害のある人",
+  "unit": "1"
+ },
+ {
+  "en": "visual impairment",
+  "ja": "視覚の機能障害",
+  "unit": "1"
+ },
+ {
+  "en": "aspects",
+  "ja": "側面",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の aspects of the eyesight は一般の「側面」の意味である。用語集の aspect の行とは概念が違うので、「側面」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格には",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の定型の文 For the purpose of this document の purpose に当たった。この文は、JIS の形「この規格には、…の用語及び定義を適用する。」で訳した。用語集の purpose（目的）の意味で使っていない"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ }
+]

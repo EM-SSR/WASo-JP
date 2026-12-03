@@ -1,0 +1,4 @@
+{
+  "theorem_names": ["Calc.add_zero", "Calc.add_comm'", "Calc.em'"],
+  "permitted_axioms": []
+}

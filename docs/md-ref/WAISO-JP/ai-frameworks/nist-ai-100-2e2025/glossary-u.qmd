@@ -1,0 +1,9 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 U"
+---
+
+<!-- id: glossary-u | standard: NIST AI 100-2e2025 | kind: terms | words: 30 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-3.md 行 83–87 -->
+
+**U**
+
+教師なし学習（unsupervised learning）：モデルが、ラベルなしのデータのパターンに基づいて学ぶ機械学習の一種。例えば、データの点をクラスターにまとめるか、グループに分ける関数を学習する。

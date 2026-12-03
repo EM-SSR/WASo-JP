@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.6 否定要素"
+---
+
+<!-- id: 3.6 | standard: ISO 22727 | kind: terms | words: 15 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 107–111 -->
+
+**3.6**
+
+**否定要素**
+
+図記号が本来意図した意味を否定するための図記号要素。

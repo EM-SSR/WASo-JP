@@ -1,0 +1,209 @@
+[
+ {
+  "en": "Data set identification and control",
+  "ja": "データセットの識別と管理",
+  "unit": "toc"
+ },
+ {
+  "en": "Data management",
+  "ja": "データ管理",
+  "unit": "toc"
+ },
+ {
+  "en": "Protection marking",
+  "ja": "保護の表示",
+  "unit": "toc"
+ },
+ {
+  "en": "Model-only method",
+  "ja": "モデルだけの方法",
+  "unit": "toc"
+ },
+ {
+  "en": "Geometric scale",
+  "ja": "形状の尺度",
+  "unit": "toc"
+ },
+ {
+  "en": "Part reference numbers",
+  "ja": "照合番号",
+  "unit": "toc"
+ },
+ {
+  "en": "Greyscale",
+  "ja": "グレースケール",
+  "unit": "toc"
+ },
+ {
+  "en": "Transparency",
+  "ja": "透明度",
+  "unit": "toc"
+ },
+ {
+  "en": "Installation model",
+  "ja": "据付けのモデル",
+  "unit": "toc"
+ },
+ {
+  "en": "Direction-dependent specifications",
+  "ja": "方向に依存する仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "Resolved dimensions",
+  "ja": "解決した寸法",
+  "unit": "toc"
+ },
+ {
+  "en": "Datum applications",
+  "ja": "データムの適用",
+  "unit": "toc"
+ },
+ {
+  "en": "Display link",
+  "ja": "表示のリンク",
+  "unit": "toc"
+ },
+ {
+  "en": "attachment",
+  "ja": "関連付け",
+  "unit": "toc"
+ },
+ {
+  "en": "Welds",
+  "ja": "溶接",
+  "unit": "toc"
+ },
+ {
+  "en": "Arrow lines",
+  "ja": "矢印線",
+  "unit": "toc"
+ },
+ {
+  "en": "Display techniques",
+  "ja": "表示の手法",
+  "unit": "toc"
+ },
+ {
+  "en": "Represented line element",
+  "ja": "表した線要素",
+  "unit": "toc"
+ },
+ {
+  "en": "Orientation tolerances",
+  "ja": "姿勢公差",
+  "unit": "toc"
+ },
+ {
+  "en": "Conical surface",
+  "ja": "円すい面",
+  "unit": "toc"
+ },
+ {
+  "en": "computer-aided design",
+  "ja": "コンピューター支援設計",
+  "unit": "1"
+ },
+ {
+  "en": "CAx software developers",
+  "ja": "CAx のソフトウェアの開発者",
+  "unit": "1"
+ },
+ {
+  "en": "active CAD model",
+  "ja": "アクティブな CAD モデル",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "absolute origin",
+  "ja": "絶対原点",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "data elements",
+  "ja": "データ要素",
+  "unit": "3.2.2"
+ },
+ {
+  "en": "original",
+  "ja": "原本",
+  "unit": "3.2.2"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「様式」で訳さない。デジタル形式、物理的な形式、電子的な形式を指す。用語集の format（様式）とは別の意味である"
+ },
+ {
+  "en": "revision",
+  "ja": "改訂",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「改訂版」で訳さない。改訂する行為を指す。用語集の revision（改訂版）は、版そのものを指す"
+ },
+ {
+  "en": "system",
+  "ja": "座標系、方式",
+  "unit": "3.1.1",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。原文の coordinate system と grid reference system の一部に当たった。coordinate system は用語集の行の「座標系」、grid reference system は「区域表示の方式」で訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "切断面、中心面、アノテーション平面",
+  "unit": "3.1.2",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」で訳さない。原文の cutting plane、centre plane、annotation plane の一部に当たった。それぞれ用語集の行か、図形の平面の意味で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ },
+ {
+  "en": "system",
+  "ja": "座標系、方式",
+  "unit": "3.1.4",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。原文の coordinate system と grid reference system の一部に当たった。coordinate system は用語集の行の「座標系」、grid reference system は「区域表示の方式」で訳した"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "3.2.1",
+  "exception": true,
+  "reason": "用語集の訳語「様式」で訳さない。デジタル形式、物理的な形式、電子的な形式を指す。用語集の format（様式）とは別の意味である"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ },
+ {
+  "en": "system",
+  "ja": "座標系、方式",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。原文の coordinate system と grid reference system の一部に当たった。coordinate system は用語集の行の「座標系」、grid reference system は「区域表示の方式」で訳した"
+ },
+ {
+  "en": "plane",
+  "ja": "切断面、中心面、アノテーション平面",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「プレーン」で訳さない。原文の cutting plane、centre plane、annotation plane の一部に当たった。それぞれ用語集の行か、図形の平面の意味で訳した。用語集のバージョン 4 で、例外は要らなくなった"
+ }
+]

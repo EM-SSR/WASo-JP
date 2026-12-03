@@ -1,0 +1,185 @@
+[
+ {
+  "en": "Rationale",
+  "ja": "根拠",
+  "unit": "toc"
+ },
+ {
+  "en": "user-centred evaluation",
+  "ja": "ユーザー中心の評価",
+  "unit": "toc"
+ },
+ {
+  "en": "iterative",
+  "ja": "反復的",
+  "unit": "toc"
+ },
+ {
+  "en": "multidisciplinary",
+  "ja": "複数の分野の",
+  "unit": "toc"
+ },
+ {
+  "en": "Responsibility",
+  "ja": "責任",
+  "unit": "toc"
+ },
+ {
+  "en": "Timing",
+  "ja": "時期",
+  "unit": "toc"
+ },
+ {
+  "en": "user requirements",
+  "ja": "ユーザー要件",
+  "unit": "toc"
+ },
+ {
+  "en": "design solutions",
+  "ja": "設計による解決策",
+  "unit": "toc"
+ },
+ {
+  "en": "user-based testing",
+  "ja": "ユーザーによるテスト",
+  "unit": "toc"
+ },
+ {
+  "en": "Long-term monitoring",
+  "ja": "長期の監視",
+  "unit": "toc"
+ },
+ {
+  "en": "Sustainability",
+  "ja": "持続可能性",
+  "unit": "toc"
+ },
+ {
+  "en": "checklist",
+  "ja": "チェックリスト",
+  "unit": "toc"
+ },
+ {
+  "en": "Sample procedure",
+  "ja": "手順の例",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の sample procedure は、手順の例を指す。用語集の sample の行（機械学習のサンプル、統計の標本）とは概念が違うので、「例」と訳した"
+ },
+ {
+  "en": "minor revision",
+  "ja": "小規模な改訂版",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "editorial changes",
+  "ja": "編集上の変更",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "computer-based",
+  "ja": "コンピューターを用いた",
+  "unit": "1"
+ },
+ {
+  "en": "shrink-wrap",
+  "ja": "シュリンクラップ",
+  "unit": "1"
+ },
+ {
+  "en": "process control systems",
+  "ja": "プロセス制御システム",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の process control systems は、工業のプロセスを制御するシステムを指す。用語集の process control の行（IPC の製造のプロセス管理）とは概念が違うので、「プロセス制御システム」と訳した"
+ },
+ {
+  "en": "project management",
+  "ja": "プロジェクトマネジメント",
+  "unit": "1"
+ },
+ {
+  "en": "aspects",
+  "ja": "側面",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の aspects は一般の「側面」の意味である。用語集の aspect の行とは概念が違うので、「側面」と訳した"
+ },
+ {
+  "en": "framework",
+  "ja": "枠組み",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格には",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の定型の文 For the purposes of this document の purpose に当たった。この文は、JIS の形「この規格には、次の用語及び定義を適用する。」で訳した。用語集の purpose（目的）の意味で使っていない"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "completeness",
+  "ja": "完全さ",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "ユーザビリティーの有効さの正確さと完全さ（accuracy and completeness）を指す。用語集の effectiveness（ユーザビリティーの有効さ）の行の注記が「正確さと完全さ」と書く。completeness の行の「完成度」は、IPC のドキュメントの完成度を指し、概念が違う"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3.7",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "mock-up",
+  "ja": "モックアップ",
+  "unit": "3.9"
+ },
+ {
+  "en": "actual use",
+  "ja": "実際の使用",
+  "unit": "3.10",
+  "exception": true,
+  "reason": "原文の actual use は、予想した使用（anticipated use）と対になる、システムの実際の使用を指す。用語集の actual use の行（NASA-STD-7009B のモデルの実際の用途）とは概念が違うので、「実際の使用」と訳した"
+ },
+ {
+  "en": "anticipated use",
+  "ja": "予想した使用",
+  "unit": "3.10"
+ },
+ {
+  "en": "right, share, claim or interest",
+  "ja": "権利、分け前、請求権又は関心",
+  "unit": "3.11"
+ },
+ {
+  "en": "objective evidence",
+  "ja": "客観的な証拠",
+  "unit": "3.17"
+ },
+ {
+  "en": "operational environment",
+  "ja": "運用環境",
+  "unit": "3.17"
+ },
+ {
+  "en": "required characteristics",
+  "ja": "要求される特性",
+  "unit": "3.18"
+ }
+]

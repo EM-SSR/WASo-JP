@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF PMI 4.1 B.1 製品製造情報（PMI）"
+---
+
+<!-- id: B.1 | standard: CAx-IF PMI 4.1 | kind: terms | words: 192 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 4194–4196 -->
+
+### B.1 製品製造情報（PMI）
+
+製品製造情報（PMI）は、3D のコンピューター支援設計（CAD）のシステムで使う情報である。PMI は、製造、検査と維持のために、製品の構成部品の定義についての情報を伝える。この情報は、製品の幾何形状を補う。PMI は、寸法、公差、表面仕上げ、溶接記号、材料の仕様、3D アノテーション、ユーザー定義の属性などのデータを含む。PMI という用語を単独で使うときは、製品定義の中のある情報の内容を指す。つまり、どの情報を格納するかを示し、どう格納するかには関係しない。
+
+PMI は一般的な名称として広く受け入れられている。一方、幾何寸法公差（GD&T。Geometric Dimensioning and Tolerancing と書くこともある。）という用語も、同じ意味で使うことが多い。GD&T は、現在注目されている PMI の主な種類だからである。同じ意味で使うほかの用語には、General Tolerances and Annotations、Annotation、Smart Dimensions、Functional Tolerancing and Annotation（FT&A）、製品の幾何特性仕様（Geometric Product Specification、GPS）がある。その一部は、特定の CAD システムに固有である。PMI を定める業界の規格には、ASME Y14.5 と ASME Y14.41、ISO 1101 と ISO 16792 などがある。

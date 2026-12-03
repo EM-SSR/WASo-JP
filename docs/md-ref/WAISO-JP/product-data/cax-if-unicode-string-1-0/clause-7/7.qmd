@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7 表面性状の用語と区切り文字"
+---
+
+<!-- id: 7 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 39 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 512–513 -->
+
+### 7 表面性状の用語と区切り文字
+
+表面性状（表面仕上げとも呼ぶ）の記号は、表面の筋目（方向）、粗さとうねりを定める。仕上げた部品で目的の表面性状を得るために、多様な製造プロセスを使う。

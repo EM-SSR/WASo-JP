@@ -1,0 +1,54 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+      "quote": "外来語で言える語を漢語に直訳した語（メモリーを「記憶」と書く例）を、自動で見つけた研究はあるか。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "語の珍しさの値は、読み手が感じる難しさとどの程度一致するか。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+      "quote": "漢語に直訳した語",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/検閲の目的",
+      "quote": "技術者がふだん使う語かどうかは、どのコーパスの頻度で近似できるか。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "一覧を運用の中で育てた例では、項目をどう足したか。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/強いルール",
+      "quote": "強いルールのチェックは、送る前の全てのメッセージにかける。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い/弱いルール",
+      "quote": "近くの語のつながりの不自然さは、次の値で検出できるか。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

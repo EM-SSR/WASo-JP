@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.10 ドキュメント"
+---
+
+<!-- id: 3.1.10 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 43 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 59–63 -->
+
+### 3.1.10
+
+**ドキュメント**
+
+人が使うための、一意に識別した情報の単位。
+
+例：報告（3.1.22）、仕様（3.1.26）、マニュアル又は書籍で、印刷の形式か電子の形式のもの。
+
+注記 1：ドキュメントは、一つの情報項目である場合も、より大きな情報項目の一部である場合もある。

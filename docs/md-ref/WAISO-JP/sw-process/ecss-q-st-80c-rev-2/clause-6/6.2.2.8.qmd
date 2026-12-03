@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.8 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.8 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 49 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 248–252 -->
+
+**6.2.2.8**
+
+ECSS-Q-ST-80_0720090
+
+a. 供給者は、ソフトウェア要件の分析のアクティビティー（箇条 6.3.2 を参照）の一部として、ハードウェアとソフトウェアの相互作用解析（HSIA）に寄与しなければならない。そのために、供給者は、HSIA に含めたハードウェアの故障ごとに、そのハードウェアの故障が起きたときのソフトウェアの振る舞いを指定する要件を特定しなければならない。

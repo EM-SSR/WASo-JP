@@ -1,0 +1,11 @@
+[
+ {"en": "classification scheme", "ja": "分類体系", "unit": "catalog-abstract"},
+ {"en": "object class", "ja": "オブジェクトのクラス", "unit": "catalog-abstract"},
+ {"en": "letter code", "ja": "文字コード", "unit": "catalog-abstract"},
+ {"en": "reference designation", "ja": "参照指定", "unit": "catalog-abstract"},
+ {"en": "generic type", "ja": "汎用の型", "unit": "catalog-abstract"},
+ {"en": "horizontal standard", "ja": "水平規格", "unit": "catalog-abstract"},
+ {"en": "entry class", "ja": "エントリークラス", "unit": "catalog-abstract"},
+ {"en": "inherent function", "ja": "固有の機能", "unit": "catalog-abstract"},
+ {"en": "preferred term", "ja": "優先用語", "unit": "catalog-abstract"}
+]

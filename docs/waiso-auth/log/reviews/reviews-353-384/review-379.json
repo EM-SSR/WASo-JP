@@ -1,0 +1,335 @@
+{
+ "review": 379,
+ "owner": "語彙の修正 H6 のライター-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/math/design-branches.md",
+  "docs/waiso-auth/math/design-branches-tests.md",
+  ".work/tarski-mbom/code-design/criticality.qmd",
+  ".work/tarski-mbom/code-design/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "TMB-SYRS、TMB-VERP | ツイ数幾何の改訂の要求仕様と、検証の計画",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "reason": "SYRS と VERP の元の英語（System Requirements Specification、Verification Plan）を示していない。同じ表の TMB-SDP と criticality.qmd の TMB-SYRS は元の英語を示している。",
+     "censor": "W'"
+    },
+    {
+     "quote": "コードの設計の案を依頼と分類するために、このディレクトリーを 3 階層目に置く。",
+     "rule": "WI-16",
+     "basis": "described in terms that only allow a single interpretation, aided, if necessary, by a definition（ISO/IEC/IEEE 24765 3.4409、知識）",
+     "severity": "Minor",
+     "reason": "「依頼と分類する」は、案を依頼として分類する意味にも読めて、依頼と区別するという意図と逆の解釈ができる。",
+     "censor": "W'"
+    },
+    {
+     "quote": "行 $r$ が成り立たせた最初の kind。成り立った kind がないとき $\\bot$",
+     "rule": "WI-16",
+     "basis": "described in terms that only allow a single interpretation, aided, if necessary, by a definition（ISO/IEC/IEEE 24765 3.4409、知識）",
+     "severity": "Minor",
+     "reason": "成り立つのは kind の条件で、「行が kind を成り立たせる」という語のつながりでは、何が成り立つのかを一つに決められない。",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "コードの設計の案を依頼と分類するために、このディレクトリーを 3 階層目に置く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "reason": "「依頼と分類する」は、案を依頼として分類する意味にも、依頼と区別して分類する意味にも読める。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "人間は、既存の管理 GUI のビュー「定理の文」で、枝ごとの文を承認する（決定 7）。",
+     "rule": "WI-14",
+     "basis": "ISO/IEC/IEEE 24765 3.686（知識）：including all critical information and any necessary, relevant information for the intended audience",
+     "severity": "Minor",
+     "reason": "「決定 7」がどの文書の決定かが、節「参照するドキュメント」にもリンクにも示されておらず、読み手は根拠をたどれない。",
+     "censor": "F"
+    },
+    {
+     "quote": "この記録は、重要度の分類の案である（決定 45）。",
+     "rule": "WI-14",
+     "basis": "ISO/IEC/IEEE 24765 3.686（知識）：including all critical information and any necessary, relevant information for the intended audience",
+     "severity": "Minor",
+     "reason": "「決定 45」の出典が、節「参照するドキュメント」にもリンクにも示されていない。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "登録か呼出しが誤ると、全ての言語の証明のテストが誤る。H1〜H4 は、新しいモジュールの import を、__init__.py の末尾の行に追加する。最も重い機能の重大度は III である（仮説）。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "reason": "欄 reason は分類の理由を述べる欄である。しかし、この段落には、分類の理由とは別の話題である import の追加の箇所が入っている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーを 3 階層目に置く理由は、同じディレクトリーの README.md に記載した。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "reason": "重要度の分類の記録の範囲で、ディレクトリーの階層の理由について述べている。この記述は分類と関係のない副次的な内容である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ツイ数幾何と Common の改訂の開発の計画（Software Development Plan）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "reason": "助詞「の」が 3 回続いている（Common の改訂の開発の計画）。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "docs/waiso-auth/math/design-branches.md（14,127 字、見出し 24 個）",
+     "rule": "G-2",
+     "basis": "14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる。",
+     "reason": "design-branches.md は 14,127 字で、14,000 字の基準を超えている。試験の節を別のファイルに移した後も超えたままである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "実装のときは、次のファイルに、この設計を反映する。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。",
+     "reason": "見出し「実装で確認する点」の下に、確認する点ではない「設計を反映するファイルの一覧」が入っている。見出しだけを読んでも、この内容は分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "コードの設計の案を依頼のファイルと別のディレクトリーで管理するため、.work/tarski-mbom/ の下にこのディレクトリーを作成した。そのため、このディレクトリーは 3 階層目にある。",
+     "rule": "C-4",
+     "basis": "ライターの作業の報告と弁明は、コミットメッセージとログに記載する。",
+     "reason": "ディレクトリーが 3 階層目にあることを弁明する文になっている。ライターの作業の報告で、ファイルの一覧を示す README の保守者向けの情報ではない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| YAML | YAML Ain't Markup Language。記録のヘッダーの形式 |",
+     "rule": "Ⅲ-4-オ",
+     "basis": "書き連ねたものは、よく見直し、必要性の低い情報は分量を調整する段階で削る。",
+     "reason": "本文で YAML を使っておらず、略語表の必要性の低い行になっている。",
+     "severity": "Minor",
+     "text": "docs/waiso-auth/math/design-branches.md",
+     "censor": "F"
+    },
+    {
+     "quote": "| API | アプリケーションプログラミングインターフェース（Application Programming Interface） |",
+     "rule": "Ⅲ-4-オ",
+     "basis": "書き連ねたものは、よく見直し、必要性の低い情報は分量を調整する段階で削る。",
+     "reason": "design-branches-tests.md の本文に API という語は出てこず、略語表の必要性の低い行になっている。",
+     "severity": "Minor",
+     "text": "docs/waiso-auth/math/design-branches-tests.md",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathrm{Thm}_{\\mathrm{doc}}$ は、design.md「math-theorems」の定義のとおりである。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。",
+     "severity": "Minor",
+     "reason": "$\\mathrm{Thm}_{\\mathrm{doc}}$ は、このファイルのどの式でも使用されていない。段落の最初の文が、使わない記号の説明になっている。",
+     "censor": "N"
+    },
+    {
+     "quote": "承認は元の行の辞書を書き換えるので、既存の行は既存の形を保つ。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "severity": "Minor",
+     "reason": "記号 ?? の定義、statement_sha256 の有効性、承認の書込みの形という別々の話題が、1 個の段落に並ぶ。また、「書き換えるので、既存の形を保つ」の因果が読み取りにくい。",
+     "censor": "N"
+    },
+    {
+     "quote": "`lake env lean ファイル`。既存の関数 stmt を printers/lean.py に移し、処理は変えない",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。",
+     "severity": "Minor",
+     "reason": "列「実行」に、モジュールの移動というコードの変更の内容が入っている。この内容は節「モジュールの変更」の話題である。",
+     "censor": "N"
+    },
+    {
+     "quote": "Math の受理の式 $\\alpha(x)$ は、記録にある全ての枝の合格の AND である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "reason": "design-branches.md では、$\\alpha(t)$ は REQ-10 が求める枝の集合 $I(t)$ についての式で、記録にある枝 $B_{\\mathrm{rec}}(t)$ についての式と同じ値になるのは $B_{\\mathrm{rec}}(t) = I(t)$ のときだけである。また、$\\alpha$ は合格のほかに承認と SHA-256 の一致も条件にする。",
+     "censor": "N"
+    },
+    {
+     "quote": "共通の 15 個のケースは、5 系統の文の出力と MissingData の分岐を実行する。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "reason": "design-branches-tests.md の共通の試験 C-1〜C-15 に、Isabelle の系統の文の出力を実行するケースはない。共通のケースが 5 系統を実行するという記述は、試験の設計と合わない。",
+     "censor": "N"
+    },
+    {
+     "quote": "サーバーは、画面の文の SHA-256 と今の文の SHA-256 を照合し、違うときは承認を拒否する（仮説）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "reason": "直前の文は、承認する枝が画面の枝と違う誤りを挙げる。しかし、Lean の 3 本の枝の文と Z3 と cvc5 の文は同じ文字列なので（design-branches.md「枝の種類」）、SHA-256 の照合ではこの誤りを検出できない場合がある。補償の主張が、挙げた誤りに対して成り立たない。",
+     "censor": "N"
+    },
+    {
+     "quote": "分類の単位は、機能を有する最小のコンポーネントである。8 個のコンポーネントの分類 $c$ は、全て C である。",
+     "rule": "WI-29",
+     "basis": "ASD-STE100 6.5（知識）：Make sure that each paragraph has only one topic.",
+     "severity": "Minor",
+     "reason": "節「範囲」の最初の段落に、記録の性格、決定 45 の手順、分類の単位、分類の結果、対象、H1〜H6 の出典、欄の出典という複数の話題が並ぶ。範囲を示す段落に、分類の結果が入っている。",
+     "censor": "N"
+    },
+    {
+     "quote": "ソフトウェアの弱点の分類の一覧（Common Weakness Enumeration）。ISO/IEC 5055 は、弱点を 4 個の特性に分類する。欄 cwe-reliability、cwe-security、cwe-performance-efficiency、cwe-maintainability は、特性ごとに CWE の件数のしきい値を記載する",
+     "rule": "基-2-(2)-イ",
+     "basis": "伝えることを絞る。副次的な内容は、別に対応する。",
+     "severity": "Minor",
+     "reason": "略語の表の「元の用語」の欄に、ISO/IEC 5055 の分類と、記録の欄の説明が入っている。略語の展開と関係のない内容である。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "管理システムのサーバーのプロセスは、waiso_for_math と waiso_for_software を実行する。",
+     "rule": "WF-23（ECSS-Q-ST-80C Rev.2 6.2.2.10a、本文）",
+     "basis": "If it cannot be prevented that software components cause failures of higher criticality components, due to failure propagation or use of shared resources, then all the involved components shall be classified at the highest criticality category among them.",
+     "severity": "Minor",
+     "reason": "節「分離の手段」は、math-gui を含まない組のコンポーネントが同じプロセスでメモリーを共有するとしている。しかし、干渉の組 I には故障の伝搬の組しかなく、共有の資源による組（例：(math, rocq)、(rocq, adapter-registry)、(lean, smt)）が入っていない。今は全てが C なので c は変わらないが、各コンポーネントの欄 interferes は共有の資源を反映していない。",
+     "censor": "F"
+    },
+    {
+     "quote": "math-gui を含まない組のコンポーネントは、同じプロセスで実行され、メモリーを共有する。以上から、全てのコンポーネントで、欄 separations は空の列である。",
+     "rule": "WI-15（ISO/IEC/IEEE 24765 3.798、知識）",
+     "basis": "without internal conflicts",
+     "severity": "Minor",
+     "reason": "メモリーの共有を認めて分離がないと結論しているのに、表「干渉の組」と各コンポーネントの interferes が共有の資源による組を含まないので、記録の中で食い違っている。",
+     "censor": "F"
+    },
+    {
+     "quote": "reason: ビューの表示か POST の本文が誤ると、人間が承認する枝は、画面で参照した枝と違うことがある。サーバーは、画面の文の SHA-256 と今の文の SHA-256 を照合し、違うときは承認を拒否する（仮説）。",
+     "rule": "WF-21（ECSS-Q-ST-80C Rev.2 6.2.2.2a、本文）",
+     "basis": "The supplier shall perform a software dependability and safety analysis of the software products ... in order to determine the criticality of the individual software components.",
+     "severity": "Minor",
+     "reason": "design-branches.md は、Lean の 3 本の行と、Z3 と cvc5 の行の stmt が同じ文字列になるとしている。そのため、これらの枝の取り違えは SHA-256 の照合では検出できない。補償の手段の解析が、この場合を扱っていない。",
+     "censor": "F"
+    },
+    {
+     "quote": ".work/tarski-mbom/code-design/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "reason": "作業領域の下に 3 階層目のディレクトリーを新設している。README.md によれば、親 .work/tarski-mbom/ には request.md とこのディレクトリーしかないので、深さを増やす理由が弱い。",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": ".work/tarski-mbom/code-design/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "reason": "作業領域の下に 3 階層目のディレクトリーを新設している。README.md によれば、親 .work/tarski-mbom/ には request.md とこのディレクトリーしかないので、深さを増やす理由が弱い。",
+    "censor": "F",
+    "fid": "4-12"
+   },
+   "reason": "G-3 は 2 階層を「基準にする」規則で、深さ 3 を禁止する規則ではない。3 階層目の役割は、対象の .work/tarski-mbom/code-design/README.md の「範囲」に記載してある。親の .work/tarski-mbom/ はタスク tarski-mbom の作業領域でユーザーの依頼 request.md を有し、code-design/ はコードの設計の案を依頼と別に管理する。また、criticality.qmd の「範囲」の 3 段落目のとおり、人間が承認した後に、記録のコンポーネントは src/WAISO-harness/criticality.qmd に移り、この作業領域の案は役目を終える。役割で入れ子にした承認前の作業領域であり、基準からの逸脱の理由は対象のファイルに記載されている。",
+   "decision": "却下",
+   "judge_reason": "反論が挙げた criticality.qmd「範囲」の承認後の移動の記述は 3 段落目でなく 5 段落目にあり、README.md「範囲」も依頼と別に管理すると書くだけで、request.md のほかにファイル 2 個しかない案のために 3 階層目を新設する理由を示していないので、理由が弱いという指摘は正しい。"
+  }
+ ]
+}

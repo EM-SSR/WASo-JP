@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.22 再利用性"
+---
+
+<!-- id: 3.2.22 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 26 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 337–343 -->
+
+**3.2.22**
+
+**再利用性**
+
+ソフトウェアユニットかほかの作業成果物を、二つ以上のコンピュータープログラムかソフトウェアシステムで使える度合い。
+
+[IEEE 610.12:1990]

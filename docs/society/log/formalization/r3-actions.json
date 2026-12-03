@@ -1,0 +1,269 @@
+[
+ {
+  "unit": "和訳への適用",
+  "rule": "基-2-(1)-ウ",
+  "quote": "その訳文の集合は、docs/translation/standard/formalization.md の $X_3$ に当たり、次の式で計算する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "基-2-(1)-ウ",
+  "quote": "管理システムは、ファイルを段階 $\\lambda(f)$ の順に並べて連結する。",
+  "action": "反論",
+  "decision": "却下",
+  "note": "r1-rebuttal-2.json と同じ指摘。判定は却下。直すには段階の表と C_a の式を変える必要があり、ユーザーの指示（式と表は変えない）により未修正。"
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "基-2-(1)-ア",
+  "quote": "lint は、次の 2 行を検査する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$F$ 遠い | ドキュメントとファイル",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "基-2-(1)-ウ",
+  "quote": "確かめるのは、書き手が $o$ のとき $h$、それ以外のとき $o$ である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態の図",
+  "rule": "基-2-(1)-ウ",
+  "quote": "実線のエッジは起動、点線のエッジはメッセージで、ラベルは検閲の回と結果である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "基-2-(1)-ウ",
+  "quote": "メインエージェントは編集を原則として控え、編集するかはメインエージェントが判断する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者に渡すコンテクスト",
+  "rule": "基-2-(1)-ウ",
+  "quote": "共起を数える範囲（窓）を文の中に置き、共起の頻度を判定の材料として渡す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "基-2-(1)-ウ",
+  "quote": "該当箇所",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "基-2-(1)-ウ",
+  "quote": "$o$ は、エージェント $a$ について次の三つを管理システムに渡す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "記号",
+  "rule": "Ⅰ-2",
+  "quote": "添字の $c$ は、校正者の種類を表す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "メッセージと検閲",
+  "rule": "Ⅰ-6-ク",
+  "quote": "エージェントの間の通信（MCP のツール `send`）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者の数の上限と終了",
+  "rule": "Ⅰ-6-カ",
+  "quote": "- $o$ の最後の文が、承認された文である。\n右の項 $\\mathrm{grant}(h)$ は、人間がいつでも満たせる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$\\mathrm{review}^{*}_{\\mathrm{skill}}$ は、ドキュメントのレビューを、対象の種類「訳文」で行う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$S$ は $M$ の状態の集合である。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "記号",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$j_{k,c}$ | $k$ 回目の検閲で種類 $c \\in \\{W', N, F\\}$ を担当する校正者。毎回新しく起動する",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "状態機械",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$E$ はイベントの集合で、フックのイベントと MCP のツールの呼出しから成る。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "$T$ はタスクの集合である。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅱ-2-イ",
+  "quote": "珍しい語の判定には、頻度の表と親密度の表を主に使い、言語モデルの値を加える（決定 7）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅱ-2-イ",
+  "quote": "b \\in \\mathcal{B}_{\\mathrm{rest}}",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "Ⅱ-2-イ",
+  "quote": "\\lambda(f_{\\pi_a(i)}) \\le \\lambda(f_{\\pi_a(i+1)})",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ルールの分け方",
+  "rule": "Ⅲ-3-シ",
+  "quote": "lint が受け持つ項目（Ⅰ-4-エ、Ⅲ-1-ウ など）は、校正者の指摘の対象から外す（基準のそろえ方の 2 項目目）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅲ-3-シ",
+  "quote": "宛先がそのエージェントの新しいメッセージと、人間の指示を `additionalContext` で渡す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "冒頭",
+  "rule": "Ⅲ-3-シ",
+  "quote": "このドキュメントは、[一般化](generalization.md)の問題と[ユーザーの決定](decisions.md)から、スキル WASo-JP harness の動作を式で定める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-サ",
+  "quote": "lint は、次の 2 行を検査する。2 行は、generalization.md の最後の節で、レビューの基準をそろえるために決めたものである（決定の最後の行）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "強いルールの検査",
+  "rule": "Ⅲ-3-オ",
+  "quote": "しきい値 $\\theta$ は、Official-Docs-JP の全ての文で $s$ を求め、その分布の 99.5 パーセンタイルにする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "検閲の回",
+  "rule": "Ⅲ-3-ケ",
+  "quote": "差し戻された書き手は、直した $m'$ を $k+1$ 回目に出す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "違反を埋め込んだ文章",
+  "rule": "Ⅲ-3-シ",
+  "quote": "$\\mathrm{ins}(c, p_c)$ は、$m$ へ $p_c$ を入れた文章で、種類 $c$ の校正者が読む。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "違反を埋め込んだ文章",
+  "rule": "Ⅲ-4-エ",
+  "quote": "$k < 4$ の回では、$\\mathrm{send}$ の式の $\\hat V_{k,c}(m)$ を $\\hat V_{k,c}(x_{k,c}) \\setminus \\{p_c\\}$ とする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ドキュメントのレビュー",
+  "rule": "Ⅲ-3-ア",
+  "quote": "調査のまとめでは、judge.md の基準の 2 項目目に代えて、根拠が、出典の記録と調査のどちらかに書かれているかで判定する（基準のそろえ方の 4 項目目）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "コンテクストの組立て",
+  "rule": "Ⅲ-3-サ",
+  "quote": "重要さは、このように位置と分量と理由で示す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態の図",
+  "rule": "Ⅲ-3-シ",
+  "quote": "エージェントごとに subgraph を作り、その中に自分が起動したエージェントを置く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "状態の図",
+  "rule": "Ⅲ-3-イ",
+  "quote": "実線のエッジは起動、点線のエッジはメッセージで、ラベルは検閲の回と結果である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "フックと強制",
+  "rule": "Ⅲ-3-イ",
+  "quote": "回数はツールを呼ぶと 0 に戻り、上限は `CLAUDE_CODE_STOP_HOOK_BLOCK_CAP` で変えられる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "校正者の数の上限と終了",
+  "rule": "Ⅲ-4-エ",
+  "quote": "右の項 $\\mathrm{grant}(h)$ は、人間がいつでも満たせる。そのため、セッションは必ず終えられる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅲ-3-キ",
+  "quote": "W3C の COGA（Cognitive and Learning Disabilities Accessibility Task Force）のドキュメントの和訳では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "和訳への適用",
+  "rule": "Ⅲ-3-シ",
+  "quote": "$\\mathrm{review}^{*}_{\\mathrm{skill}}$ は、ドキュメントのレビューを、対象の種類「訳文」で行う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "ブートストラップ",
+  "rule": "Ⅲ-3-サ",
+  "quote": "強いルールの検査（lint の 2 行、$P$、珍しさ）",
+  "action": "修正",
+  "decision": null
+ }
+]

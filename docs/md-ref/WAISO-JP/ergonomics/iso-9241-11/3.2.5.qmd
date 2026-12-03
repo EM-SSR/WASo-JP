@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-11 3.2.5 人間工学"
+---
+
+<!-- id: 3.2.5 | standard: ISO 9241-11 | kind: terms | words: 53 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 213–221 -->
+
+**3.2.5**
+
+**人間工学（ergonomics）**
+
+**人間工学（human factors）**
+
+人間とシステムのほかの要素との相互作用の理解に関わる科学分野と、その専門職。この専門職は、人間の幸福とシステム全体のパフォーマンスを最適化するために、理論、原則、データ及び方法を設計に適用する。
+
+（出典：ISO 26800:2011 の 2.2 を変更した。注記を省いた。）

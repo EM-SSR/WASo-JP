@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 226 3.7 最小可聴値"
+---
+
+<!-- id: 3.7 | standard: ISO 226 | kind: terms | words: 25 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 104–108 -->
+
+**3.7**
+
+**最小可聴値**
+
+指定した条件の下、繰り返しの試行で人が 50 % の割合で正しく検出したと応答する音のレベル。

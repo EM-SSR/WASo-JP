@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7010 3.4 安全標識の原図"
+---
+
+<!-- id: 3.4 | standard: ISO 7010 | kind: terms | words: 21 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 87–91 -->
+
+**3.4**
+
+**安全標識の原図**
+
+指示対象、図形による表現及び用途の記述を関連付けた安全標識。

@@ -1,0 +1,54 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "user-stories/objective-1/clear-purpose",
+      "quote": "記憶障害、注意障害若しくは実行機能（計画や時間の管理などを行う認知の働き）の障害のあるユーザー、又はコミュニケーション障害があってシンボルを使うユーザー",
+      "rule": "Ⅱ-1",
+      "basis": "広報等では、特に「若しくは」は使わないようにし、例に示すような言い換えをするなどの工夫をする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-operation",
+      "quote": "記憶障害、学習障害若しくは実行機能の障害のあるユーザー、又はコミュニケーション障害があってシンボルを使うユーザー",
+      "rule": "Ⅱ-1",
+      "basis": "広報等では、特に「若しくは」は使わないようにし、例に示すような言い換えをするなどの工夫をする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-1/clear-operation",
+      "quote": "文脈の変更",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-3/clear-language-written-or-audio",
+      "quote": "情報処理の障害",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "専門用語として使われる言葉の中には、それと同じ言葉が日常語でも使われていることにより、専門用語の意味が、日常語の意味に誤解されることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/cognitive-stress",
+      "quote": "ソーシャルメディア、注意をそらすもの、騒音、トリガーなど",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-7/support",
+      "quote": "必要なサポートはどれも自分で決められるものである必要がある",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "user-stories/objective-8/adapt",
+      "quote": "認知の過負荷が大きすぎると",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

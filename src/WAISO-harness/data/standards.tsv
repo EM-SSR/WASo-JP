@@ -1,0 +1,219 @@
+id	title	group	edition	publisher	jis	jis_relation	sources
+ISO 29845	Technical product documentation — Document types	document	2011（第 1 版）	ISO			document-structure
+ISO 7200	Technical product documentation — Data fields in title blocks and document headers	document	2004（第 2 版）	ISO			document-structure
+ISO/IEC/IEEE 15289	Systems and software engineering — Content of life-cycle information items (documentation)	document	2019（第 4 版）	ISO/IEC/IEEE	JIS X 0171:2020	古い版	process/iso-iec-ieee
+ISO/IEC/IEEE 15288	Systems and software engineering — System life cycle processes	document	2023（第 2 版）	ISO/IEC/IEEE	JIS X 0170:2025	IDT	process/iso-iec-ieee
+ISO/IEC/IEEE 29148	Systems and software engineering — Life cycle processes — Requirements engineering	document	2018（第 2 版）	ISO/IEC/IEEE	JIS X 0166:2021	IDT	process/iso-iec-ieee
+IEC 61082-1	Preparation of documents used in electrotechnology — Part 1: Rules	electrotechnical	2014（第 3 版）	IEC	JIS C 1082-1:1999	古い版	electronics/documentation
+IEC 60617	Graphical symbols for diagrams	electrotechnical	2026 DB（第 1 版）	IEC	JIS C 0617:2024	MOD	electronics/documentation
+IEC 81346-1	Industrial systems, installations and equipment and industrial products — Structuring principles and reference designations — Part 1: Basic rules	electrotechnical	2022（第 2 版）	IEC	JIS C 0452-1:2004	古い版	electronics/documentation
+IEC 81346-2	Industrial systems, installations and equipment and industrial products — Structuring principles and reference designations — Part 2: Classification of objects and codes for classes	electrotechnical	2019（第 2 版）	IEC	JIS C 0452-2:2005	古い版	electronics/documentation
+IPC-2221	Generic Standard on Printed Board Design	pcb	Revision C（2023-12）	IPC			electronics/pcb
+IPC-2152	Standard for Determining Current Carrying Capacity in Printed Board Design	pcb	初版（2009-08）	IPC			electronics/pcb
+IPC-7351	Generic Requirements for Surface Mount Design and Land Pattern Standard	pcb	Revision B（2010-06）	IPC			electronics/pcb
+IPC-7352	Generic Guideline for Land Pattern Design	pcb	初版（2023-05）	IPC			electronics/pcb
+IPC-2611	Generic Requirements for Electronic Product Documentation	pcb	初版（2010-03）	IPC			electronics/pcb
+IPC-2612	Sectional Requirements for Electronic Diagramming Documentation (Schematic and Logic Descriptions)	pcb	初版（2010-03）	IPC			electronics/pcb
+IPC-6012	Qualification and Performance Specification for Rigid Printed Boards	pcb	Revision F（2023-09）	IPC			electronics/pcb
+IPC J-STD-001	Requirements for Soldered Electrical and Electronic Assemblies	pcb	Revision J（2024-03）	IPC			electronics/pcb
+IPC-A-610	Acceptability of Electronic Assemblies	pcb	Revision J（2024-03）	IPC			electronics/pcb
+ISO 128-1	Technical product documentation (TPD) — General principles of representation — Part 1: Introduction and fundamental requirements	drawing	2020（第 2 版）	ISO			mechanical/drawing/*-128-1-*
+ISO 128-2	Technical product documentation (TPD) — General principles of representation — Part 2: Basic conventions for lines	drawing	2022（第 2 版）	ISO			mechanical/drawing/*-128-2-*
+ISO 128-3	Technical product documentation (TPD) — General principles of representation — Part 3: Views, sections and cuts	drawing	2022（第 2 版）	ISO			mechanical/drawing/*-128-3-*
+ISO 128-100	Technical product documentation — General principles of representation — Part 100: Index	drawing	2020（第 1 版）	ISO			mechanical/drawing/*-128-100-*
+ISO 129-1	Technical product documentation (TPD) — Presentation of dimensions and tolerances — Part 1: General principles	drawing	2018（第 2 版）	ISO			mechanical/drawing/*-129-1-*
+ISO 5457	Technical product documentation — Sizes and layout of drawing sheets	drawing	1999（第 2 版）	ISO			mechanical/drawing/*-5457-*
+ISO 10209	Technical product documentation — Vocabulary — Terms relating to technical drawings, product definition and related documentation	drawing	2022（第 2 版）	ISO			mechanical/drawing/*-10209-*
+ISO 7573	Technical product documentation — Parts lists	drawing	2008（第 2 版）	ISO			mechanical/drawing/*-7573-*
+ISO 6433	Technical product documentation — Part references	drawing	2012（第 2 版）	ISO			mechanical/drawing/*-6433-*
+ISO 16792	Technical product documentation — Digital product definition data practices	drawing	2021（第 3 版）	ISO			mechanical/drawing/*-16792-*
+ISO 8015	Geometrical product specifications (GPS) — Fundamentals — Concepts, principles and rules	gps	2011（第 2 版）	ISO			mechanical/gps/*-8015-*
+ISO 1101	Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out	gps	2017（第 4 版）	ISO			mechanical/gps/*-1101-*
+ISO 5459	Geometrical product specifications (GPS) — Geometrical tolerancing — Datums and datum systems	gps	2024（第 3 版）	ISO			mechanical/gps/*-5459-*
+ISO 14405-1	Geometrical product specifications (GPS) — Dimensional tolerancing — Part 1: Linear sizes	gps	2025（第 3 版）	ISO			mechanical/gps/*-14405-1-*
+ISO 286-1	Geometrical product specifications (GPS) — ISO code system for tolerances on linear sizes — Part 1: Basis of tolerances, deviations and fits	gps	2010（第 2 版）	ISO			mechanical/gps/*-286-1-*
+ISO 286-2	Geometrical product specifications (GPS) — ISO code system for tolerances on linear sizes — Part 2: Tables of standard tolerance classes and limit deviations for holes and shafts	gps	2010（第 2 版）	ISO			mechanical/gps/*-286-2-*
+ISO 2768	Geometrical product specifications (GPS) — Dimensional tolerancing — Tolerance limits for general specification of linear and angular sizes	gps	2026（第 2 版）	ISO			mechanical/gps/*-2768-*
+ISO 22081	Geometrical product specifications (GPS) — Geometrical tolerancing — General geometrical specifications and general size specifications	gps	2021（第 1 版）	ISO			mechanical/gps/*-22081-*
+ISO 10303-21	Industrial automation systems and integration — Product data representation and exchange — Part 21: Implementation methods: Clear text encoding of the exchange structure	product-data	2016（第 3 版）	ISO			mechanical/product-data/*-10303-21-*
+ISO 10303-242	Industrial automation systems and integration — Product data representation and exchange — Part 242: Application protocol: Managed model-based 3D engineering	product-data	2025（第 4 版）	ISO			mechanical/product-data/*-10303-242-*
+ISO 10303-59	Industrial automation systems and integration — Product data representation and exchange — Part 59: Integrated generic resource: Quality of product shape data	product-data	2022（第 4 版）	ISO			mechanical/product-data/*-10303-59-*
+CAx-IF PMI 4.1	Recommended Practices for the Representation and Presentation of Product Manufacturing Information (PMI) (AP242)	product-data	4.1（2024-06-20）	CAx-IF			mechanical/product-data/caxif-2024-pmi-v41-*
+CAx-IF GVP 4.6	Recommended Practices for Geometric and Assembly Validation Properties	product-data	4.6（2023-04-21）	CAx-IF			mechanical/product-data/caxif-2023-gvp-v46-*
+CAx-IF Unicode String 1.0	CAx-IF Recommended Practices for PMI Unicode String Specifications	product-data	1.0（2023-04-25）	CAx-IF			mechanical/product-data/caxif-2023-unicode-v10-*
+CAx-IF Polyline 2.3	Recommended Practices for PMI Polyline Presentation (AP203/AP214)	product-data	2.3（2014-10-13）	CAx-IF			mechanical/product-data/caxif-2014-polyline-v23-*
+NASA-STD-7009B	Standard for Models and Simulations	simulation	B（2024-03-05）	NASA			mechanical/simulation/nasa-*
+FDA-2013-D-1530	Reporting of Computational Modeling Studies in Medical Device Submissions	simulation	最終版（2016-09-21）	FDA			mechanical/simulation/fda-2016-*
+FDA-2021-D-0980	Assessing the Credibility of Computational Modeling and Simulation in Medical Device Submissions	simulation	最終版（2023-11-17）	FDA			mechanical/simulation/fda-2023-*
+ASME V&V 10	Standard for Verification and Validation in Computational Solid Mechanics	simulation	2019（R2025）	ASME			mechanical/simulation/asme-*-vv-10-*
+ASME V&V 20	Standard for Verification and Validation in Computational Fluid Dynamics and Heat Transfer	simulation	2009（R2021）	ASME			mechanical/simulation/asme-*-vv-20-*
+ASME V&V 40	Assessing Credibility of Computational Modeling through Verification and Validation: Application to Medical Devices	simulation	2018	ASME			mechanical/simulation/asme-*-vv-40-*
+ASME VVUQ 1	Verification, Validation, and Uncertainty Quantification Terminology in Computational Modeling and Simulation	simulation	2022	ASME			mechanical/simulation/asme-*-vvuq-1-*
+ASME VVUQ 10.2	The Role of Uncertainty Quantification in Verification and Validation of Computational Solid Mechanics Models	simulation	2021	ASME			mechanical/simulation/asme-*-vvuq-10-2-*
+NAFEMS ESQMS:01	Engineering Simulation Quality Management Standard	simulation	2020	NAFEMS			mechanical/simulation/nafems-*-esqms-01-*
+JSCES S-HQC001	工学シミュレーションの品質マネジメント	simulation	2017（第 3 版）	日本計算工学会			mechanical/simulation/jsces-*-hqc001-*
+WCAG 2.2	Web Content Accessibility Guidelines (WCAG) 2.2	web	2024-12-12（W3C 勧告）	W3C			design/web/w3c-2024-wcag-22-*
+ISO 9241-11	Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts	ergonomics	2018（第 2 版）	ISO			design/ergonomics/iso-2018-9241-11-*
+ISO 9241-110	Ergonomics of human-system interaction — Part 110: Interaction principles	ergonomics	2020（第 2 版）	ISO			design/ergonomics/iso-2020-9241-110-*
+ISO 9241-112	Ergonomics of human-system interaction — Part 112: Principles for the presentation of information	ergonomics	2025（第 2 版）	ISO			design/ergonomics/iso-2025-9241-112-*
+ISO 9241-125	Ergonomics of human-system interaction — Part 125: Guidance on visual presentation of information	ergonomics	2017（第 1 版）	ISO			design/ergonomics/iso-2017-9241-125-*
+ISO 9241-210	Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems	ergonomics	2019（第 2 版）	ISO			design/ergonomics/iso-2019-9241-210-*
+ISO 9241-303	Ergonomics of human-system interaction — Part 303: Requirements for electronic visual displays	ergonomics	2011（第 2 版）	ISO			design/ergonomics/iso-2011-9241-303-*
+ISO/CIE 11664-1	Colorimetry — Part 1: CIE standard colorimetric observers	color	2019（第 1 版）	ISO			design/color/iso-cie-2019-11664-1-*
+ISO/CIE 11664-6	Colorimetry — Part 6: CIEDE2000 colour-difference formula	color	2022（第 2 版）	ISO			design/color/iso-cie-2022-11664-6-*
+ISO 3864-1	Graphical symbols — Safety colours and safety signs — Part 1: Design principles for safety signs and safety markings	symbols	2011（第 2 版）	ISO			design/symbols/iso-2011-3864-1-*
+ISO 3864-2	Graphical symbols — Safety colours and safety signs — Part 2: Design principles for product safety labels	symbols	2016（第 2 版）	ISO			design/symbols/iso-2016-3864-2-*
+ISO 3864-3	Graphical symbols — Safety colours and safety signs — Part 3: Design principles for graphical symbols for use in safety signs	symbols	2024（第 3 版）	ISO			design/symbols/iso-2024-3864-3-*
+ISO 3864-4	Graphical symbols — Safety colours and safety signs — Part 4: Colorimetric and photometric properties of safety sign materials	symbols	2011（第 1 版）	ISO			design/symbols/iso-2011-3864-4-*
+ISO 7010	Graphical symbols — Safety colours and safety signs — Registered safety signs	symbols	2019（第 3 版）	ISO			design/symbols/iso-2019-7010-*
+ISO 22727	Graphical symbols — Creation and design of public information symbols — Requirements	symbols	2007（第 1 版）	ISO			design/symbols/iso-2007-22727-*
+ISO/IEC 11581-10	Information technology — User interface icons — Part 10: Framework and general guidance	symbols	2010（第 1 版）	ISO			design/symbols/iso-iec-2010-11581-10-*
+ISO/IEC Guide 71	Guide for addressing accessibility in standards	accessibility	2014（第 2 版）	ISO			design/accessibility/iso-iec-2014-guide-71-*
+ISO 24500	Ergonomics — Accessible design — Auditory signals for consumer products	accessibility	2010（第 1 版）	ISO			design/accessibility/iso-2010-24500-*
+ISO 24501	Ergonomics — Accessible design — Sound pressure levels of auditory signals for consumer products	accessibility	2010（第 1 版）	ISO			design/accessibility/iso-2010-24501-*
+ISO 24502	Ergonomics — Accessible design — Specification of age-related luminance contrast for coloured light	accessibility	2010（第 1 版）	ISO			design/accessibility/iso-2010-24502-*
+ISO 24503	Ergonomics — Accessible design — Tactile dots and bars on consumer products	accessibility	2011（第 1 版）	ISO			design/accessibility/iso-2011-24503-*
+ISO 24504	Ergonomics — Accessible design — Sound pressure levels of spoken announcements for products and public address systems	accessibility	2014（第 1 版）	ISO			design/accessibility/iso-2014-24504-*
+ISO 24505-1	Ergonomics — Accessible design — Part 1: Colour combinations for young and older people without visual impairments	accessibility	2025（第 1 版）	ISO			design/accessibility/iso-2025-24505-1-*
+ISO 24505-2	Ergonomics — Accessible design — Part 2: Colour combinations for people with colour deficiency and low vision	accessibility	2025（第 1 版）	ISO			design/accessibility/iso-2025-24505-2-*
+ITU-R BS.1770-5	Algorithms to measure audio programme loudness and true-peak audio level	audio	2023-11（-5）	ITU			design/audio/itu-r-2023-bs-1770-5-*
+EBU R 128	Loudness normalisation and permitted maximum level of audio signals	audio	2023-11（V5）	EBU			design/audio/ebu-2023-r-128-*
+ISO 226	Acoustics — Normal equal-loudness-level contours	audio	2023（第 3 版）	ISO			design/audio/iso-2023-226-*
+ISO 7731	Ergonomics — Danger signals for public and work areas — Auditory danger signals	audio	2003（第 2 版）	ISO			design/audio/iso-2003-7731-*
+ISO/IEC 22989	Information technology — Artificial intelligence — Artificial intelligence concepts and terminology	ai-concepts	2022（第 1 版）	ISO			neuralware/concepts/iso-iec-2022-22989-*
+ISO/IEC 23053	Framework for Artificial Intelligence (AI) Systems Using Machine Learning (ML)	ai-concepts	2022（第 1 版）	ISO			neuralware/concepts/iso-iec-2022-23053-*
+ISO/IEC 5338	Information technology — Artificial intelligence — AI system life cycle processes	ai-concepts	2023（第 1 版）	ISO			neuralware/concepts/iso-iec-2023-5338-*
+ISO/IEC 12792	Information technology — Artificial intelligence (AI) — Transparency taxonomy of AI systems	ai-concepts	2025（第 1 版）	ISO			neuralware/concepts/iso-iec-2025-12792-*
+ISO/IEC TS 4213	Information technology — Artificial intelligence — Assessment of machine learning classification performance	ai-evaluation	2022（第 1 版）	ISO			neuralware/evaluation/iso-iec-2022-ts-4213-*
+ISO/IEC TS 8200	Information technology — Artificial intelligence — Controllability of automated artificial intelligence systems	ai-evaluation	2024（第 1 版）	ISO			neuralware/evaluation/iso-iec-2024-ts-8200-*
+ISO/IEC TR 24029-1	Artificial Intelligence (AI) — Assessment of the robustness of neural networks — Part 1: Overview	ai-evaluation	2021（第 1 版）	ISO			neuralware/evaluation/iso-iec-2021-tr-24029-1-*
+ISO/IEC 24029-2	Artificial intelligence (AI) — Assessment of the robustness of neural networks — Part 2: Methodology for the use of formal methods	ai-evaluation	2023（第 1 版）	ISO			neuralware/evaluation/iso-iec-2023-24029-2-*
+NIST AI 100-1	Artificial Intelligence Risk Management Framework (AI RMF 1.0)	ai-frameworks	2023-01（1.0）	NIST			neuralware/frameworks/nist-2023-ai-100-1-*
+NIST AI 600-1	Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile	ai-frameworks	2024-07	NIST			neuralware/frameworks/nist-2024-ai-600-1-*
+NIST AI 100-2e2025	Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations	ai-frameworks	2025-03	NIST			neuralware/frameworks/nist-2025-ai-100-2e2025-*
+Regulation (EU) 2024/1689	Artificial Intelligence Act	ai-frameworks	2024-07-12	EU			neuralware/frameworks/eu-2024-ai-act-*
+Regulation (EU) 2026/1744	Digital Omnibus on AI	ai-frameworks	2026-07-24	EU			neuralware/frameworks/eu-2026-ai-act-amendment-*
+AI 事業者ガイドライン	AI 事業者ガイドライン	ai-frameworks	第 1.2 版（2026-03-31）	総務省・経済産業省			neuralware/frameworks/mic-meti-2026-*
+AISI 評価観点ガイド	AI セーフティに関する評価観点ガイド	ai-frameworks	第 1.20 版（2026-07-07）	AISI			neuralware/frameworks/aisi-2026-evaluation-*
+AISI レッドチーミング手法ガイド	AI セーフティに関するレッドチーミング手法ガイド	ai-frameworks	第 1.10 版（2025-03-31）	AISI			neuralware/frameworks/aisi-2025-red-teaming-*
+ISO/IEC 42001	Information technology — Artificial intelligence — Management system	ai-management	2023（第 1 版）	ISO			neuralware/management/iso-iec-2023-42001-*
+ISO/IEC 23894	Information technology — Artificial intelligence — Guidance on risk management	ai-management	2023（第 1 版）	ISO			neuralware/management/iso-iec-2023-23894-*
+ISO/IEC 42005	Information technology — Artificial intelligence (AI) — AI system impact assessment	ai-management	2025（第 1 版）	ISO			neuralware/management/iso-iec-2025-42005-*
+ISO/IEC TR 24027	Information technology — Artificial intelligence (AI) — Bias in AI systems and AI aided decision making	ai-management	2021（第 1 版）	ISO			neuralware/management/iso-iec-2021-tr-24027-*
+ISO/IEC TR 24028	Information technology — Artificial intelligence — Overview of trustworthiness in artificial intelligence	ai-management	2020（第 1 版）	ISO			neuralware/management/iso-iec-2020-tr-24028-*
+ISO/IEC TR 5469	Artificial intelligence — Functional safety and AI systems	ai-management	2024（第 1 版）	ISO			neuralware/management/iso-iec-2024-tr-5469-*
+ISO/IEC TS 25058	SQuaRE — Guidance for quality evaluation of artificial intelligence (AI) systems	ai-models	2024（第 1 版）	ISO			neuralware/models/iso-iec-2024-ts-25058-*
+ISO/IEC TR 24372	Information technology — Artificial intelligence (AI) — Overview of computational approaches for AI systems	ai-models	2021（第 1 版）	ISO			neuralware/models/iso-iec-2021-tr-24372-*
+ISO/IEC TR 17903	Information technology — Artificial intelligence — Overview of machine learning computing devices	ai-models	2024（第 1 版）	ISO			neuralware/models/iso-iec-2024-tr-17903-*
+ISO/IEC TR 20226	Information technology — Artificial intelligence — Environmental sustainability aspects of AI systems	ai-models	2025（第 1 版）	ISO			neuralware/models/iso-iec-2025-tr-20226-*
+ISO 21448	Road vehicles — Safety of the intended functionality	ai-models	2022（第 1 版）	ISO			neuralware/models/iso-2022-21448-*
+ISO/PAS 8800	Road vehicles — Safety and artificial intelligence	ai-models	2024（第 1 版）	ISO			neuralware/models/iso-2024-pas-8800-*
+ISO/IEC 25059	SQuaRE — Quality model for AI systems	ai-quality	2023（第 1 版）	ISO			neuralware/quality/iso-iec-2023-25059-*
+ISO/IEC 5259-1	Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 1: Overview, terminology, and examples	ai-quality	2024（第 1 版）	ISO			neuralware/quality/iso-iec-2024-5259-1-*
+ISO/IEC 5259-2	Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 2: Data quality measures	ai-quality	2024（第 1 版）	ISO			neuralware/quality/iso-iec-2024-5259-2-*
+ISO/IEC 5259-3	Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 3: Data quality management requirements and guidelines	ai-quality	2024（第 1 版）	ISO			neuralware/quality/iso-iec-2024-5259-3-*
+ISO/IEC 5259-4	Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 4: Data quality process framework	ai-quality	2024（第 1 版）	ISO			neuralware/quality/iso-iec-2024-5259-4-*
+ISO/IEC 5259-5	Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 5: Data quality governance framework	ai-quality	2025（第 1 版）	ISO			neuralware/quality/iso-iec-2025-5259-5-*
+ECSS-E-ST-40C Rev.1	Space engineering — Software	sw-process	2025-04-30（Rev.1）	ECSS			software/process/ecss-2025-e-st-40c-*
+ECSS-Q-ST-80C Rev.2	Space product assurance — Software product assurance	sw-process	2025-04-30（Rev.2）	ECSS			software/process/ecss-2025-q-st-80c-*
+ISO/IEC/IEEE 12207	Systems and software engineering — Software life cycle processes	sw-process	2026（第 2 版）	ISO			software/process/iso-iec-ieee-2026-12207-*
+ISO/IEC/IEEE 42010	Software, systems and enterprise — Architecture description	sw-design	2022（第 2 版）	ISO			software/design-description/iso-iec-ieee-2022-42010-*
+ISO/IEC/IEEE 29119-1	Software and systems engineering — Software testing — Part 1: General concepts	sw-testing	2022（第 2 版）	ISO			software/testing/iso-iec-ieee-2022-29119-1-*
+ISO/IEC/IEEE 29119-2	Software and systems engineering — Software testing — Part 2: Test processes	sw-testing	2021（第 2 版）	ISO			software/testing/iso-iec-ieee-2021-29119-2-*
+ISO/IEC/IEEE 29119-3	Software and systems engineering — Software testing — Part 3: Test documentation	sw-testing	2021（第 2 版）	ISO			software/testing/iso-iec-ieee-2021-29119-3-*
+ISO/IEC/IEEE 29119-4	Software and systems engineering — Software testing — Part 4: Test techniques	sw-testing	2021（第 2 版）	ISO			software/testing/iso-iec-ieee-2021-29119-4-*
+ISO/IEC/IEEE 29119-5	Software and systems engineering — Software testing — Part 5: Keyword-driven testing	sw-testing	2024（第 2 版）	ISO			software/testing/iso-iec-ieee-2024-29119-5-*
+ISO/IEC 25010	SQuaRE — Product quality model	sw-quality	2023（第 2 版）	ISO			software/quality/iso-iec-2023-25010-*
+ISO/IEC 25023	SQuaRE — Measurement of system and software product quality	sw-quality	2016（第 1 版）	ISO			software/quality/iso-iec-2016-25023-*
+ISO/IEC 5055	Information technology — Software measurement — Software quality measurement — Automated source code quality measures	sw-quality	2021（第 1 版）	ISO			software/quality/iso-iec-2021-5055-*
+ISO/IEC 20246	Software and systems engineering — Work product reviews	sw-review	2017（第 1 版）	ISO			software/review/iso-iec-2017-20246-*
+ISO/IEC/IEEE 26514	Systems and software engineering — Design and development of information for users	sw-documentation	2022（第 1 版）	ISO			software/documentation/iso-iec-ieee-2022-26514-*
+ISO/IEC/IEEE 26515	Systems and software engineering — Developing information for users in an agile environment	sw-documentation	2018（第 2 版）	ISO			software/documentation/iso-iec-ieee-2018-26515-*
+ISO/IEC/IEEE 16326	Systems and software engineering — Life cycle processes — Project management	sw-documentation	2019（第 2 版）	ISO			software/documentation/iso-iec-ieee-2019-16326-*
+ISO/IEC/IEEE 24765	Systems and software engineering — Vocabulary	sw-vocabulary	2017（第 2 版）	ISO			software/vocabulary/iso-iec-ieee-2017-24765-*
+ISO/IEC Directives Part 2	ISO/IEC Directives, Part 2 — Principles and rules for the structure and drafting of ISO and IEC documents	docs-writing	2021（第 9 版）	ISO/IEC			document-structure/iso-iec-2021-directives-part2-*
+DocBook 5.2	The DocBook Schema Version 5.2	docs-formats	5.2（2024-02-06、OASIS Standard）	OASIS			documentation/formats/oasis-2024-docbook-52-*
+DITA 1.3	Darwin Information Typing Architecture (DITA) Version 1.3	docs-formats	1.3 Errata 02（2018-06-19）	OASIS			documentation/formats/oasis-2018-dita-13-*
+Diátaxis	Diátaxis	docs-formats	Web サイト	Daniele Procida			document-structure/diataxis-*
+S1000D	International specification for technical publications using a common source database	docs-formats	Issue 6	ASD、AIA、A4A			documentation/formats/*-s1000d-*
+ASD-STE100	Simplified Technical English	docs-writing	Issue 9（2025-01）	ASD			documentation/writing/*-ste100-*
+ISO/IEC/IEEE 26511	Systems and software engineering — Requirements for managers of information for users of systems, software, and services	docs-information-for-users	2018（第 2 版）	ISO/IEC/IEEE			documentation/information-for-users/iso-iec-ieee-2018-26511-*
+ISO/IEC/IEEE 26512	Systems and software engineering — Requirements for acquirers and suppliers of information products and services	docs-information-for-users	2026（第 3 版）	ISO/IEC/IEEE			documentation/information-for-users/iso-iec-ieee-2026-26512-*
+ISO/IEC/IEEE 26513	Systems and software engineering — Requirements for testers and reviewers of information for users	docs-information-for-users	2017（第 1 版）	ISO/IEC/IEEE			documentation/information-for-users/iso-iec-ieee-2017-26513-*
+IEC/IEEE 82079-1	Preparation of information for use (instructions for use) of products — Part 1: Principles and general requirements	docs-information-for-users	2019（第 2.0 版）	IEC/IEEE			documentation/information-for-users/iec-ieee-2019-82079-1-*
+ISO 24495-1	Plain language — Part 1: Governing principles and guidelines	docs-writing	2023（第 1 版）	ISO			documentation/writing/iso-2023-24495-1-*
+JIS Z 8301	規格票の様式及び作成方法	docs-writing	2019（2024-06-20 確認）	日本規格協会			document-structure/jsa-2019-jis-z-8301-*
+ISO 2145	Documentation — Numbering of divisions and subdivisions in written documents	docs-references	1978（第 2 版）	ISO			documentation/references/iso-1978-2145-*
+ISO 214	Documentation — Abstracts for publications and documentation	docs-references	1976（第 1 版）	ISO			documentation/references/iso-1976-214-*
+ISO 7144	Documentation — Presentation of theses and similar documents	docs-references	1986（第 1 版）	ISO			documentation/references/iso-1986-7144-*
+ISO 690	Information and documentation — Guidelines for bibliographic references and citations to information resources	docs-references	2021（第 4 版）	ISO			documentation/references/iso-2021-690-*
+ISO 999	Information and documentation — Guidelines for the content, organization and presentation of indexes	docs-references	1996（第 2 版）	ISO			documentation/references/iso-1996-999-*
+ISO 704	Terminology work — Principles and methods	docs-terminology	2022（第 4 版）	ISO			documentation/terminology/iso-2022-704-*
+ISO 1087	Terminology work and terminology science — Vocabulary	docs-terminology	2019（第 2 版）	ISO			documentation/terminology/iso-2019-1087-*
+ISO 10241-1	Terminological entries in standards — Part 1: General requirements and examples of presentation	docs-terminology	2011（第 1 版）	ISO			documentation/terminology/iso-2011-10241-1-*
+ISO 30042	Management of terminology resources — TermBase eXchange (TBX)	docs-terminology	2019（第 2 版）	ISO			documentation/terminology/iso-2019-30042-*
+ISO/IEC/IEEE 24748-1	Systems and software engineering — Life cycle management — Part 1: Guidelines for life cycle management	mg-planning	2024（第 2 版）	ISO/IEC/IEEE			
+ISO/IEC/IEEE 24748-4	Systems and software engineering — Life cycle management — Part 4: Systems engineering management planning	mg-planning	2026（第 2 版）	ISO/IEC/IEEE			management/planning/iso-iec-ieee-2026-24748-4-*
+ECSS-M-ST-10C Rev.1	Space project management — Project planning and implementation	mg-planning	2009-03-06（Rev.1）	ECSS			management/planning/ecss-2009-m-st-10c-rev1-*
+ECSS-M-ST-10-01C	Space management — Organization and conduct of reviews	mg-planning	2008-11-15	ECSS			management/planning/ecss-2008-m-st-10-01c-*
+NPR 7120.5F	NASA Space Flight Program and Project Management Requirements	mg-planning	F（2021-08-03 発効、Change 4）	NASA			management/planning/nasa-2021-npr-7120-5f-*
+NPR 7123.1D	NASA Systems Engineering Processes and Requirements	mg-planning	D（2023-07-05 発効、Change 2）	NASA			management/planning/nasa-2023-npr-7123-1d-*
+ECSS-M-ST-60C	Space project management — Cost and schedule management	mg-schedule-cost	2008-07-31	ECSS			management/schedule-cost/ecss-2008-m-st-60c-*
+GAO-16-89G	GAO Schedule Assessment Guide: Best Practices for Project Schedules	mg-schedule-cost	2015-12	GAO			management/schedule-cost/gao-2015-16-89g-*
+GAO-20-195G	Cost Estimating and Assessment Guide: Best Practices for Developing and Managing Program Costs	mg-schedule-cost	2020-03	GAO			management/schedule-cost/gao-2020-20-195g-*
+ISO 21508	Project, programme and portfolio management — Earned value management	mg-schedule-cost	2026（第 2 版）	ISO			management/schedule-cost/iso-2026-21508-*
+ISO 21500	Project, programme and portfolio management — Context and concepts	mg-project	2021（第 2 版）	ISO	JIS Q 21500:2018	古い版	management/project/iso-2021-21500-*
+ISO 21502	Project, programme and portfolio management — Guidance on project management	mg-project	2020（第 1 版）	ISO			management/project/iso-2020-21502-*
+ISO 21503	Project, programme and portfolio management — Guidance on programme management	mg-project	2022（第 2 版）	ISO	JIS Q 21503:2021	古い版	management/project/iso-2022-21503-*
+ISO 21504	Project, programme and portfolio management — Guidance on portfolio management	mg-project	2022（第 2 版）	ISO			management/project/iso-2022-21504-*
+ISO 21505	Project, programme and portfolio management — Guidance on governance	mg-project	2017（第 1 版）	ISO			management/project/iso-2017-21505-*
+ISO 21506	Project, programme and portfolio management — Vocabulary	mg-project	2024（第 1 版）	ISO			management/project/iso-2024-21506-*
+ISO 21511	Work breakdown structures for project and programme management	mg-project	2018（第 1 版）	ISO			management/project/iso-2018-21511-*
+ISO 10006	Quality management — Guidelines for quality management in projects	mg-project	2017（第 3 版）	ISO			management/project/iso-2017-10006-*
+ISO 31000	Risk management — Guidelines	mg-risk	2018（第 2 版）	ISO	JIS Q 31000:2019	IDT	management/risk/iso-2018-31000-*
+IEC 31010	Risk management — Risk assessment techniques	mg-risk	2019（第 2 版）	IEC	JIS Q 31010:2022	IDT	management/risk/iec-2019-31010-*
+ECSS-M-ST-80C	Space project management — Risk management	mg-risk	2008-07-31	ECSS			management/risk/ecss-2008-m-st-80c-*
+ISO 56001	Innovation management system — Requirements	mg-innovation	2024（第 1 版）	ISO			management/innovation/iso-2024-56001-*
+ISO 56002	Innovation management — Innovation management system — Guidance	mg-innovation	2019（第 1 版）	ISO			management/innovation/iso-2019-56002-*
+ISO 55000	Asset management — Vocabulary, overview and principles	mg-asset	2024（第 2 版）	ISO	JIS Q 55000:2025	IDT	management/asset/iso-2024-55000-*
+ISO 55001	Asset management — Asset management system — Requirements	mg-asset	2024（第 2 版）	ISO	JIS Q 55001:2025	IDT	management/asset/iso-2024-55001-*
+ISO 55002	Asset management — Management systems — Guidelines for the application of ISO 55001	mg-asset	2018（第 2 版）	ISO			management/asset/iso-2018-55002-*
+ISO/IEC 19770-1	Information technology — IT asset management — Part 1: IT asset management systems — Requirements	mg-asset	2017（第 3 版）	ISO			management/asset/iso-iec-2017-19770-1-*
+JCGM 100	Evaluation of measurement data — Guide to the expression of uncertainty in measurement	math-uncertainty	2008-09（第 1 版）	JCGM			math/uncertainty/jcgm-2008-100-*
+JCGM 200	International vocabulary of metrology — Basic and general concepts and associated terms (VIM)	math-uncertainty	2012（第 3 版）	JCGM			math/uncertainty/jcgm-2012-200-*
+MathML 3.0	Mathematical Markup Language (MathML) Version 3.0 2nd Edition	math-markup	2014-04-10（W3C 勧告）	W3C			math/markup/w3c-2014-mathml-30-*
+OpenMath 2.0	The OpenMath Standard	math-markup	2.0 Revision 2（2019-07）	OpenMath Society			math/markup/openmath-2019-20r2-*
+DLMF	NIST Digital Library of Mathematical Functions	math-notation	1.2.8（2026-09-15）	NIST			math/notation/nist-2026-dlmf-*
+ISO/IEC 10967-1	Information technology — Language independent arithmetic — Part 1: Integer and floating point arithmetic	math-numerics	2012（第 2 版）	ISO/IEC			math/numerics/iso-iec-2012-10967-1-*
+ISO/IEC 10967-2	Information technology — Language independent arithmetic — Part 2: Elementary numerical functions	math-numerics	2001（第 1 版）	ISO/IEC			math/numerics/iso-iec-2001-10967-2-*
+ISO/IEC 10967-3	Information technology — Language independent arithmetic — Part 3: Complex integer and floating point arithmetic and complex elementary numerical functions	math-numerics	2006（第 1 版）	ISO/IEC			math/numerics/iso-iec-2006-10967-3-*
+ISO/IEC 13568	Information technology — Z formal specification notation — Syntax, type system and semantics	math-formal-specification	2002（第 1 版）	ISO/IEC			math/formal-specification/iso-iec-2002-13568-*
+ISO/IEC 14977	Information technology — Syntactic metalanguage — Extended BNF	math-formal-specification	1996（第 1 版）	ISO/IEC			math/formal-specification/iso-iec-1996-14977-*
+ISO/IEC 40314	Information technology — Mathematical Markup Language (MathML) Version 3.0 2nd Edition	math-markup	2016（第 1 版）	ISO/IEC			math/markup/iso-iec-2016-40314-*
+ISO 80000-1	Quantities and units — Part 1: General	math-quantities	2022（第 2 版）	ISO	JIS Z 8000-1:2014	古い版	math/quantities/iso-2022-80000-1-*
+ISO 80000-2	Quantities and units — Part 2: Mathematics	math-quantities	2019（第 2 版）	ISO	JIS Z 8000-2:2022	IDT	math/quantities/iso-2019-80000-2-*
+IEC 80000-13	Quantities and units — Part 13: Information science and technology	math-quantities	2025（第 2 版）	IEC			math/quantities/iec-2025-80000-13-*
+ISO/IEC 60559	Information technology — Microprocessor Systems — Floating-Point arithmetic	math-numerics	2020（第 1 版）	ISO/IEC			math/numerics/iso-iec-2020-60559-*
+ISO 3534-1	Statistics — Vocabulary and symbols — Part 1: General statistical terms and terms used in probability	math-statistics	2006（第 2 版）	ISO			math/statistics/iso-2006-3534-1-*
+ISO 3534-2	Statistics — Vocabulary and symbols — Part 2: Applied statistics	math-statistics	2006（第 2 版）	ISO			math/statistics/iso-2006-3534-2-*
+ISO 3534-3	Statistics — Vocabulary and symbols — Part 3: Design of experiments	math-statistics	2013（第 3 版）	ISO			math/statistics/iso-2013-3534-3-*
+ISO 3534-4	Statistics — Vocabulary and symbols — Part 4: Survey sampling	math-statistics	2014（第 1 版）	ISO			math/statistics/iso-2014-3534-4-*
+ISO 5725-1	Accuracy (trueness and precision) of measurement methods and results — Part 1: General principles and definitions	math-statistics	2023（第 2 版）	ISO			math/statistics/iso-2023-5725-1-*
+ISO 5725-2	Accuracy (trueness and precision) of measurement methods and results — Part 2: Basic method for the determination of repeatability and reproducibility of a standard measurement method	math-statistics	2025（第 3 版）	ISO			math/statistics/iso-2025-5725-2-*
+ISO 5725-3	Accuracy (trueness and precision) of measurement methods and results — Part 3: Intermediate precision and alternative designs for collaborative studies	math-statistics	2023（第 2 版）	ISO			math/statistics/iso-2023-5725-3-*
+ISO 5725-4	Accuracy (trueness and precision) of measurement methods and results — Part 4: Basic methods for the determination of the trueness of a standard measurement method	math-statistics	2020（第 2 版）	ISO			math/statistics/iso-2020-5725-4-*
+ISO 5725-5	Accuracy (trueness and precision) of measurement methods and results — Part 5: Alternative methods for the determination of the precision of a standard measurement method	math-statistics	2025（第 2 版）	ISO			math/statistics/iso-2025-5725-5-*
+ISO 5725-6	Accuracy (trueness and precision) of measurement methods and results — Part 6: Use in practice of accuracy values	math-statistics	1994（第 1 版）	ISO			math/statistics/iso-1994-5725-6-*
+ISO 16269-4	Statistical interpretation of data — Part 4: Detection and treatment of outliers	math-statistics	2010（第 1 版）	ISO			math/statistics/iso-2010-16269-4-*
+ISO 16269-6	Statistical interpretation of data — Part 6: Determination of statistical tolerance intervals	math-statistics	2014（第 2 版）	ISO			math/statistics/iso-2014-16269-6-*
+ISO 16269-7	Statistical interpretation of data — Part 7: Median — Estimation and confidence intervals	math-statistics	2001（第 1 版）	ISO			math/statistics/iso-2001-16269-7-*
+ISO 16269-8	Statistical interpretation of data — Part 8: Determination of prediction intervals	math-statistics	2004（第 1 版）	ISO			math/statistics/iso-2004-16269-8-*
+ISO/IEC Guide 98-1	Guide to the expression of uncertainty in measurement — Part 1: Introduction	math-uncertainty	2024（第 2 版）	ISO/IEC			math/uncertainty/iso-iec-2024-guide-98-1-*
+ISO/IEC Guide 98-3	Uncertainty of measurement — Part 3: Guide to the expression of uncertainty in measurement (GUM:1995)	math-uncertainty	2008（第 1 版）	ISO/IEC			math/uncertainty/iso-iec-2008-guide-98-3-*
+ISO/IEC Guide 98-4	Uncertainty of measurement — Part 4: Role of measurement uncertainty in conformity assessment	math-uncertainty	2012（第 1 版）	ISO/IEC			math/uncertainty/iso-iec-2012-guide-98-4-*
+ISO/IEC Guide 98-6	Uncertainty of measurement — Part 6: Developing and using measurement models	math-uncertainty	2021（第 1 版）	ISO/IEC			math/uncertainty/iso-iec-2021-guide-98-6-*
+ISO/IEC Guide 99	International vocabulary of metrology — Basic and general concepts and associated terms (VIM)	math-uncertainty	2007（第 1 版）	ISO/IEC			math/uncertainty/iso-iec-2007-guide-99-*
+ISO/IEC 13817-1	Information technology — Programming languages, their environments and system software interfaces — Vienna Development Method — Specification Language — Part 1: Base language	math-formal-specification	1996（第 1 版）	ISO/IEC			math/formal-specification/iso-iec-1996-13817-1-*
+NID 7120.148	NASA Space Flight Program and Project Management Requirements	mg-planning	2024-12-09 発効（NPR 7120.5F の暫定の指令。失効の日付は 2025-12-09）	NASA			management/planning/nasa-2024-nid-7120-148-*
+Knuth 1989	Mathematical Writing (D. E. Knuth, T. Larrabee, P. M. Roberts; MAA Notes 14)	math-notation	1989（MAA Notes 14。Stanford CS-TR-88-1193 の版を含む）	Mathematical Association of America			math/notation/knuth-1989-mathematical-writing-*
+Inglis 2015	Beauty Is Not Simplicity: An Analysis of Mathematicians' Proof Appraisals (M. Inglis, A. Aberdein; Philosophia Mathematica 23(1))	math-notation	2015	Oxford University Press			math/notation/inglis-2015-beauty-*

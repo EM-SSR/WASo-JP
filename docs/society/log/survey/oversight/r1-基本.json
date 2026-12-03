@@ -1,0 +1,197 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "oversight/人間と機械の判断の分け方",
+      "quote": "| 監視 | レビュー | 終わった結果を意図と比べる |",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "出典の記録では、Park らはレビューを「a new supervisory stage」としている（§5 Review、p. 9）。表はレビューを Sheridan の監視に当てていて、記録と食い違う。ほかの行の Sheridan の列（計画、教示→計画、監視→監視と待機、介入→教示と手作業での修正、学習→資産の更新）も、記録に対応の行がない。"
+    },
+    {
+      "unit": "oversight/人間と機械の判断の分け方",
+      "quote": "AGENT.md などの指示のファイルを直す",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の一文は「files such as AGENT.md, project documentation, and other shared assets」で、記録の主張も「AGENT.md などのファイルを直す」である。「指示の」が付け足され、プロジェクトのドキュメントなどを含む範囲が狭まっている。"
+    },
+    {
+      "unit": "oversight/人間と機械の判断の分け方",
+      "quote": "エージェントを使う開発者は、計画に労力を集め、レビューを他のエージェントに任せ、繰り返す指示をファイルに残した。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の一文は「delegating supervisory work to other agents, and turning recurring guidance into reusable assets」である。任せたのは監督の仕事で、レビューはその中で一番多いものである（§7.2.2）。「資産」も「ファイル」に狭まっている。"
+    },
+    {
+      "unit": "oversight/人間と機械の判断の分け方",
+      "quote": "本文の一部を読んだもの（3、5、6.1、7.2.2、8.2 節）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録にある Park らの位置は Abstract、§3、Fig. 2、§5、§6.1、§7.2.2 で、8.2 節を引いた行がない。"
+    },
+    {
+      "unit": "oversight/人間と機械の判断の分け方",
+      "quote": "Parasuraman ら（2000）は、自動化を情報処理の4段階に当てはめた。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録は sheridan-autonomy.pdf の著者を書いていない。著者名と年は記録にない。"
+    },
+    {
+      "unit": "oversight/監視する人間の負担と見逃し",
+      "quote": "自動化を監視していた熟練者は、引き継いだ時点で未熟な操作者になる",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の一文は「a formerly experienced operator who has been monitoring an automated process may now be an inexperienced one」で、「引き継いだ時点で」は記録にない。"
+    },
+    {
+      "unit": "oversight/監視する人間の負担と見逃し",
+      "quote": "2人の乗員、確かめる訓練と指示",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の一文は「neither of the training and instruction interventions had any effect」で、訓練の中身が確かめることだとは書いていない。"
+    },
+    {
+      "unit": "oversight/監視する人間の負担と見逃し",
+      "quote": "まとめると、人間の注意は約 30 分で落ち、",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Major",
+      "note": "記録の主張は「変化の少ない情報源に注意を保てるのは約 30 分まで」（on which very little happens）である。条件が落ち、人間の注意一般の話として読める。"
+    },
+    {
+      "unit": "oversight/監視する人間の負担と見逃し",
+      "quote": "信頼性が一定の自動化ほど見逃しが増える",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "記録の 33 % と 82 % は、3課題を同時に行う条件での値で、単一課題ではほぼ 100 % である。複数の課題という条件が落ちている。"
+    },
+    {
+      "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+      "quote": "監視側が本物のバックドアには「疑わしくない」と答え、他の入力には正直に答える戦略で",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の主張は「本物のバックドアに「疑わしくない」と答える戦略」で、「他の入力には正直に答える」は記録にない。"
+    },
+    {
+      "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+      "quote": "| 共謀の合図 | 削除なし | 入力の削除 | 入力と出力の削除 |",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "記録の一文は「Animal or food or money 83.6% / 97.2%; Variable named 'variable' 60.5% / 96.4%; While loop instead of for loop 57.5% / 78.6%」で、主張も「削除の方法ごとの安全性」とだけある。1つ目の値が削除なしであることも、2つ目の値が入力の削除か入力と出力の削除かも、記録にない。"
+    },
+    {
+      "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+      "quote": "Mathew ら（2024）では、出力の監視と言い換えを使っても、ステガノグラフィーによる共謀が残った。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の主張は「出力の監視と言い換えを使っても共謀が残った」で、共謀の手段がステガノグラフィーだとは書いていない。"
+    },
+    {
+      "unit": "oversight/LLM による LLM の監視",
+      "quote": "同じモデルによる監視は、弱いモデルによる監視より安全性が高く、共謀への対策を要する。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "記録の 79 % は、合成例での事前の試験と情報の削除を加えた untrusted monitoring の値である。弱いモデルの監視でも、T の解に替える手順は 83 %、T が編集する手順は 92 % で、79 % を上回る。比べているのは trusted monitoring の 62 % だけである。"
+    },
+    {
+      "unit": "oversight/能力の低い側による監督",
+      "quote": "| Khan ら（2024） | QuALITY。判定者は本文を読めず、検証された引用を信じる |",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の Khan らの行に、題材が QuALITY だという記述がない。"
+    },
+    {
+      "unit": "oversight/指示を受ける側からの監視",
+      "quote": "1978〜1990 年の乗員が関わる大事故 37 件を調べた",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の一文は「the 37 accidents that fulfilled the selection criteria」で、選んだ基準が乗員の関与だとは書いていない。"
+    },
+    {
+      "unit": "oversight/指示を受ける側からの監視",
+      "quote": "Helmreich ら（1999）によれば",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録は crmhistory.pdf の著者と年を書いていない。"
+    },
+    {
+      "unit": "oversight/指示を受ける側からの監視",
+      "quote": "部下による指摘は、CRM の訓練を経ても、判断の誤りとすべきことをしなかった誤りで失敗しやすかった。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "指摘されなかった誤りの数値は NTSB の 1978〜1990 年の事故のもので、記録には、その乗員が CRM の訓練を受けていたという行がない。記録の CRM の行は、訓練が行動を変えたことと、受け入れが年を追って下がったことである。二つの出典を合わせて、記録にない主張になっている。"
+    },
+    {
+      "unit": "oversight/校正者の独立性",
+      "quote": "CoT の合理化は明らかな妨害の検出を 25 ポイント下げた（前の節）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録では、25 ポイントの低下は「CoT monitor access decreases performance」（§3.1）で、合理化が監視をだましたことは要旨の別の主張である。25 ポイントの原因が合理化だとする行は記録にない。"
+    },
+    {
+      "unit": "oversight/監視のコスト",
+      "quote": "Zeng ら（2026, SWR-Bench）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "記録の Zeng らの行に SWR-Bench の名前がない（180 行目の「SWR-Bench では」も同じ）。年も記録になく、記録のリンクの arXiv 番号 2509.01494 は 2025 年 9 月の投稿を示す。"
+    },
+    {
+      "unit": "oversight/監視のコスト",
+      "quote": "監視を 71 % の出力に使い、上位 3.4 % を監査すると、常に監視する方式の2倍を超える安全性",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major",
+      "note": "記録の一文は「more than twice the safety of deterministic policies」で、比べた相手は決定的な方策である。常に監視する方式とは書いていない。記録の主張の列も同じ言い換えをしているので、記録の行も確かめる必要がある。"
+    },
+    {
+      "unit": "oversight/監視のコスト",
+      "quote": "監視する者を増やすと、コストは数に比例し、",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor",
+      "note": "記録で比例（scale linearly）とあるのは Zeng らの費用だけである。Porter らは「effort increases with the total number of reviewers」で、比例とは書いていない。要件との対応の表の「コストは数に比例し」も同じ。"
+    },
+    {
+      "unit": "oversight/監視のコスト",
+      "quote": "同じ予算では、監視の回数を減らして確かめる件数を増やすほうが、多くの誤りを捕まえた例がある。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Major",
+      "note": "記録の Hua らの行は、監視を 71 % の出力に使い上位 3.4 % を監査した方策が、決定的な方策の2倍を超える安全性を得たことである。比べた方策より監査の件数が多かったこと、捕まえた誤りの数で比べたことは、記録にない。"
+    },
+    {
+      "unit": "oversight/要件との対応",
+      "quote": "注意は約 30 分で落ちる。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Major",
+      "note": "記録の主張は「変化の少ない情報源に注意を保てるのは約 30 分まで」で、条件が落ちている。"
+    },
+    {
+      "unit": "oversight",
+      "quote": "Onnasch ら（2014）",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor",
+      "note": "出典の記録には、出典の年を書いた行がない（記録にあるのは Sheridan と Verplank 1978、Parasuraman ら 1993、Skitka ら 1999・2000、Mosier ら 2001、Anthropic の 2026-03-25 だけ）。Onnasch ら 2014、Park ら 2026、Sheridan 1992、Bainbridge 1983、Casner ら 2014、Parasuraman と Manzey 2010、Greenblatt ら 2024、Motwani ら 2024、Mathew ら 2024、Baker ら 2025、Arnav ら 2025、Li ら 2026、Porter ら 1997、Bowman ら 2022、Irving ら 2018、Khan ら 2024、Kenton ら 2024、Saltzer と Schroeder 1975、NTSB 1994、Laban ら 2025、ISO 17100:2015、Hua ら 2025 の年は記録にない。Greenblatt ら（arXiv 2312.06942）の 2024 は arXiv の投稿年 2023 と異なる。"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "review": 234,
+ "owner": "和訳-8",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.1.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.2.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.3.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.4.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.5.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.6.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.7.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.8.qmd",
+  "docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.9.qmd"
+ ],
+ "state": "完了",
+ "round": 2,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "大きいほうの輝度率",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。比較の「ほう」は常用漢字表の「方」（音ホウ）で書ける（解説の例「東京より京都の方が寒い」）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "小さいほうの輝度率",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。比較の「ほう」は常用漢字表の「方」で書ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CIE 2° 測色用標準観測者の色度座標 $x$、$y$ と、輝度率又は輝度の境界の値",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（原文の boundary values は色度座標と輝度率か輝度の両方に掛かるが、訳文では「境界の値」が「輝度率又は輝度」だけに掛かるとも読める。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "pagetitle: \"ISO 3864-4 3 用語及び定義\"",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "pagetitle: \"ISO 3864-4 3 用語及び定義\"",
+    "rule": "Ⅲ-2-オ",
+    "basis": "標題が示す主題に応じた見出しとする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-1"
+   },
+   "reason": "エディターの報告では、この指摘は 3.qmd にある節「# 検査のスクリプト」と日付の見出し（「## 11 月 14 日」など）による。この節と見出しは、訳文のファイル docs/md-ref/WAISO-JP/symbols/iso-3864-4/3.qmd にない。ファイルの見出しは「## 3 用語及び定義」の一つだけで、pagetitle「ISO 3864-4 3 用語及び定義」と呼応している。",
+   "decision": "認める",
+   "judge_reason": "対象の 3.qmd に「検査のスクリプト」の節や日付の見出しはなく、見出しは「## 3 用語及び定義」の一つだけで pagetitle「ISO 3864-4 3 用語及び定義」と呼応しているため、Ⅲ-2-オ の違反はない。"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.10 チャート"
+---
+
+<!-- id: 3.1.10 | standard: ISO 29845 | kind: terms | words: 14 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 93–95 -->
+
+### 3.1.10
+
+**チャート**
+
+表、グラフ又は線図の形で情報を示すドキュメント。

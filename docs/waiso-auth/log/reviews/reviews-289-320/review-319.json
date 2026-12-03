@@ -1,0 +1,823 @@
+{
+ "review": 319,
+ "owner": "設計の改訂-1",
+ "kind": "document",
+ "paths": [
+  "D:/work/WASo-JP/docs/waiso-auth/decisions/bootstrap-docs-management-math.md",
+  "D:/work/WASo-JP/docs/waiso-auth/decisions.md",
+  "D:/work/WASo-JP/docs/waiso-auth/decisions/README.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/questions-bootstrap-docs-management-math.md",
+  "D:/work/WASo-JP/docs/waiso-auth/formalization/review.md",
+  "D:/work/WASo-JP/docs/waiso-auth/management/README.md",
+  "D:/work/WASo-JP/docs/waiso-auth/management/checks.md",
+  "D:/work/WASo-JP/docs/waiso-auth/management/design.md",
+  "D:/work/WASo-JP/docs/waiso-auth/management/formalization.md",
+  "D:/work/WASo-JP/docs/waiso-auth/management/rules.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/bootstrap-docs-management-math-code.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/bootstrap-docs-management-math-design.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/bootstrap-docs-management-math-schedule.md",
+  "D:/work/WASo-JP/docs/waiso-auth/profiles/README.md",
+  "D:/work/WASo-JP/docs/waiso-auth/documentation/checks.md",
+  "D:/work/WASo-JP/docs/waiso-auth/documentation/rule-candidates.md",
+  "D:/work/WASo-JP/docs/waiso-auth/documentation/design.md",
+  "D:/work/WASo-JP/docs/waiso-auth/documentation/formalization.md",
+  "D:/work/WASo-JP/docs/waiso-auth/documentation/README.md",
+  "D:/work/WASo-JP/docs/waiso-auth/formalization/README.md",
+  "D:/work/WASo-JP/docs/waiso-auth/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "・lint と type の指摘の数：0",
+     "rule": "基-2-(2)-エ",
+     "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。質問の文は「静的解析と型の検査の指摘の数」で、「type の指摘」は型の検査を指すと読み取れない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "lint と type の指摘の数 0",
+     "rule": "基-2-(2)-エ",
+     "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。「type の指摘」だけでは、型の検査の指摘であることが通じない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "cpm.backward は、finish の EF から逆の順序で LS と LF を計算し",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。LS と LF は、このファイルの略語の表にも、参照先の checks.md「略語」（ES、EF、TF だけ）にもない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "resources（資源 → (lo、ml、hi)）",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "（）や「」の中に、更に（）や「」を用いる場合にも、そのまま重ねて用いる。全角の括弧の中に、読点「、」を区切りに使った半角の括弧が入っていて、同じ表の actual（start、end、cost）と書き方がそろっていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "そこで、群の分け方は、群の数が 32 に近づいた時点で決める。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。「近づいた時点」は、群の数が幾つになった時点かを示さない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "分け方は、群の数が 32 個に近づいた時点で決める",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "数や量に関わるものは、できる限り具体的な数字を示す。「近づいた時点」では、決める時期が一つに決まらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "NID 7120.148 を MG の規格に追加するか",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。このファイルには略語の節も略語の表もなく、MG、SW、GUI、NID、NPR の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ミクロでは、管理システムが記録の変わるごとに検査し、所見を管理 GUI に出す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。checks.md の略語の表に GUI がなく、ファイルの中で元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "organize/plan.py の register に、引数 adjust を追加する。この言葉に従い、設計のドキュメントで $x(\\delta, k)$ を呼ぶ用語を、ECSS の用語テーラリング（tailoring）の表の値に修正した。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の用語テーラリング（tailoring）の表の値に修正した",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "フェーズ 3 のコードの docs、management、math の 3 個のコンポーネントの分類は、C である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "レビューの合否と決定の式は、rules.md「レビューの合否と決定」にある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（rules.md の節の名前は「レビューの合格基準と決定」である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| [management/rules.md](rules.md) | MG の規則、既定の値、レビューの合否 | 5 | 規則 | 規則の表に書く 41 個の行（WR-1〜WR-41）と、しきい値と、成果物が書く計算の値。次の節からなる。<br>・規則<br>・既定の値と、成果物が書くしきい値<br>・レビューの合否と決定 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（rules.md の題名と節の名前は「レビューの合格基準」である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| [management/README.md](management/README.md) | management：waiso-for-management の設計の一覧 | 4 | 一覧 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（management/README.md の変更の履歴は 5 行である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| [formalization/README.md](formalization/README.md) | formalization：WAISO-Auth の定式化のファイルの一覧と、共通の記号 | 6 | 一覧 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（formalization/README.md の題名は「formalization：WAISO-Auth の定式化のファイルの一覧」である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PROCESS_MD は docs/waiso-auth/management/process.md である。このファイルは、まだない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（management/README.md は process.md を一覧に挙げている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この 4 本のファイルは、そのプロジェクトの SDD である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（直前に挙げたファイルは 3 本で、「この 4 本」が指すファイルが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テーラリングの表の値 $x(\\delta, k)$ の変更（決定 55。テーラリングは、規格の要求ごとにプロジェクトで適用するかどうかを表に書く ECSS の手続で、[management/formalization.md](../management/formalization.md)「テーラリング」が定義する）",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| [management/README.md](management/README.md) | management：waiso-for-management の設計の一覧 | 4 | 一覧 |",
+     "rule": "WD-10",
+     "basis": "ISO 7200 5.1.4（無料）：承認の後に内容を変えたドキュメントは、前の版と違う revision_index を持つ。management/README.md の変更の履歴は 5 行あり、自身の一覧も改訂 5 とするが、親の一覧は前の版の改訂 4 のままである",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "| [formalization/README.md](formalization/README.md) | formalization：WAISO-Auth の定式化のファイルの一覧と、共通の記号 | 6 | 一覧 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、全てのドキュメントを題名と共に載せる。formalization/README.md の題名は記号を symbols.md に移した後の「formalization：WAISO-Auth の定式化のファイルの一覧」で、一覧の題名と一致しない",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [management/rules.md](rules.md) | MG の規則、既定の値、レビューの合否 | 5 | 規則 | 規則の表に書く 41 個の行（WR-1〜WR-41）と、しきい値と、成果物が書く計算の値。次の節からなる。<br>・規則<br>・既定の値と、成果物が書くしきい値<br>・レビューの合否と決定 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、題名と共に載せる。rules.md の題名は「MG の規則、既定の値、レビューの合格基準」、節は「レビューの合格基準と決定」で、一覧の題名と節の名前が一致しない",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "D:/work/WASo-JP/docs/waiso-auth/documentation/design.md（14,054 字、見出し 25 個）",
+     "rule": "G-2",
+     "basis": "14,000 字か見出し 40 個を超えるファイルは、全てを詰め込んだファイル（神ファイル）の候補として確かめる。documentation/design.md は 14,054 字で、14,000 字を超えている",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "除外の 11 行は、REVP、VERP、IRD、ICD、SVALP、SVS、TSTP、OPS、ACCP、MNTP、HDR である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。このファイルの略語の表には、これらの略語の元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "成果物 $\\delta$ をレビュー $k$ に出す要求をテーラリングで外したかを表す",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "分かりやすく言い換えることが困難なものは、説明を付ける。ユーザーがジャーゴンの改善を求めた決定の中で、外来語「テーラリング」の意味をこのファイルで説明していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "MG のプロファイルに関わる決定は、50、52、53、54、55、56、57 である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。このファイルは、MG の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "MG 以外の分野では、全ての $\\delta$ と $k$ で $x(\\delta, k) = 0$ である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。このファイルは、MG の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "L（LLM のエディター）と H（人間）の両方が評定する規則",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。このファイルの略語の表は、LLM の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "地域の語、俗語、ジャーゴンを用語に使わない",
+     "rule": "Ⅱ-3-イ",
+     "basis": "日常使う漢語や和語に言い換える。「ジャーゴン」は、多くの読み手にとってなじみが薄い外来語である。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "成果物が書く印",
+     "rule": "基-2-(2)-エ",
+     "basis": "専門用語や外来語をむやみに用いないようにし、読み手に通じる言葉を選ぶ。threshold の値 artifact を「印」と呼ぶと、何を表すのかが伝わらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "15289 の型が記録の行は REVD の 1 行で、adjust の後も、REVD の成熟度は Baseline である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「15289 の型が記録の行は」で主語の句の中に別の主語述語が入り、何が何であるかの呼応が読み取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "しきい値は、命令の網羅率 0.90、判定の網羅率 0.80、静的解析（lint）と型の検査（type）の指摘の数 0、ISO/IEC 5055 の 4 個の特性の弱点の数 0 である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "lid.176、MathML 3 の RelaxNG のスキーマ、Strawberry Perl と LaTeXML、Z の型検査器 fuzz の全部を取得する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## 範囲\n\nこのファイルは、[bootstrap-docs-management-math.md](bootstrap-docs-management-math.md) の計画について、メインエージェントが 2026-11-28 に質問フォームで聞いた 7 個の質問と、選択肢の文を並べる。",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。questions-bootstrap-docs-management-math.md には「参照するドキュメント」の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Docs、MG、Math の計画：ハーネスのコードと、管理システムと管理 GUI のフェーズ",
+     "rule": "WD-14",
+     "basis": "ISO/IEC/IEEE 15289 7.3（知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。種類が「計画」のこのファイルには、どの節もない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Docs、MG、Math の計画：作業の間の辺、所要時間、資源、予算",
+     "rule": "WD-14",
+     "basis": "ISO/IEC/IEEE 15289 7.3（知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。種類が「計画」のこのファイルには、責任とリスクの節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 購入した本文のユニットの保存先と和訳、S1000D の版、NID 7120.148、フェーズ 3 の設計への決定（決定 64〜70）",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題の文字数は、読み手の負担にならないよう、１行に収めるのが適当である。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## SW の工程の表の成果物",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。標題が「フェーズ 3 の共通の部分の設計」のファイルに、工程の表の登録、重要度の分類の記録、決めた点の一覧という設計以外の主題が入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルの値は、次の 2 個を除いて、全て計画が書く値（決定 57）である。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "複数の論点があるとき、文書の分量が多いときには、内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。schedule.md の「範囲」の節に、値の出所、スクリプトの一覧、改訂で変えた値、略語の表が、見出しなしで入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "・Docs、MG、Math の一般化（[generalization-docs-management-math.md](profiles/generalization-docs-management-math.md)）と、判定の式（[judgment-docs-management-math.md](profiles/judgment-docs-management-math.md)）<br>・質問 31〜42（[questions-docs-management-math.md](profiles/questions-docs-management-math.md)）",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され（る）べきである。README.md の profiles/ の行は「次のファイルを置く」としながら、bootstrap-docs-management-math.md、-code、-schedule、-design、questions-bootstrap-docs-management-math.md を挙げていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LaTeXML（Strawberry Perl が必要である）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "FDA 2023 の手順 1 から $i$ までの記録の規則",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。FDA の元の用語は、後の「許諾」の節で初めて示される。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "IEC、IPC、JIS、ASME",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。同じ表の NASA、FDA、NIST、CAx-IF には元の用語があり、IPC と ASME には元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "人間が、その印を承認する。",
+     "rule": "基-2-(2)-エ",
+     "basis": "専門用語や外来語をむやみに用いないようにし、読み手に通じる言葉を選ぶ。「印」は maj(q) = 1 の値を指すが、その意味が書かれていない。決定 69 でユーザーが、意味が通じないとした「除外の印」と同じ種類の呼び名である。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| RID | ECSS のレビューで問題を記録する様式（Review Item Discrepancy） |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。checks.md の略語の表とその本文に、ECSS の元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "JCL は、NPR 7120.5F の 2.4.3.1 の確率",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用いる。checks.md の略語の表とその本文に、NPR の元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "プロファイル MG の式。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「成る→なる」の例外として、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "計画の式と、13 個の検査。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "しきい値と、成果物が書く計算の値。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "パッケージ waiso_for_management の設計。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "各行の値を選んだ理由。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$K'_{\\text{MG}}$ は、次の 13 個の検査からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "検査と手順が使う計算の値 $\\Theta^{\\varnothing}_{\\mathrm{calc}}$ からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "フェーズ 3 のうち、3 個のパッケージの外の部分の設計。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。同じファイルの bootstrap.md の行は「9 個のフェーズから成る」と漢字で書いていて、ファイルの中で表記が混在している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$K'_{\\text{Docs}}$ は、次の 10 個の検査からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "15289 の 7 個の一般の型と、記録の型からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$K'_{\\text{Docs}}$ は、10 個の検査からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "パッケージ waiso_for_docs の設計。次の節からなる。",
+     "rule": "Ⅰ-1",
+     "basis": "公用文の漢字使用では、「本表と付表から成る」などは漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "検査の名前には、接頭辞 docs- を付ける。MG の検査 mg-items と名前が重ならないようにするためである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。MG の検査は既に接頭辞 mg- を持つので、Docs の名前が重なるのは接頭辞のない items 同士で、この理由の書き方は不正確である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査の名前には、接頭辞 mg- を付ける。Docs の検査 docs-items と名前が重ならないようにするためである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。Docs の検査は既に接頭辞 docs- を持つので、名前が重なるのは接頭辞のない items 同士で、この理由の書き方は不正確である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この順は、[schedule.md](../profiles/bootstrap-docs-management-math-schedule.md)「CPM の結果」の計算の順である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。標本を引く順を書いた節は、schedule.md の「CPM の結果」ではなく「JCL」である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルに残すのは、まだ入れていない次のファイルへの変更である。次の変更は、society/formalization.md への変更である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「次のファイル」と「次の変更」が、後に続くものを指すのか別の意味なのか、すぐには分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "process.md がタスク 194 で書かれたことに合わせて",
+     "rule": "Ⅲ-3-ケ",
+     "basis": "受身形の表現は、文の構造を難しくしたり責任の所在を曖昧にしたりする場合がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Docs、MG、Math の計画の、購入した本文のユニットの保存先、S1000D の版、NID 7120.148 と、フェーズ 3 の設計の重要度の分類、外部の取得、organize/plan.py の変更、SW の工程の表の除外の行",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| [profiles/questions-docs-management-math.md](profiles/questions-docs-management-math.md) | 質問 31〜42 |\n| [formalization/gui-usability-questions.md](formalization/gui-usability-questions.md) | 質問 43〜45 |",
+     "rule": "基-2-(1)-エ",
+     "basis": "基-2-(1)-エ「別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく」。変更の履歴は、参照するドキュメントの節に質問のファイルを残したとする。しかし、決定 64〜70 の質問のファイル profiles/questions-bootstrap-docs-management-math.md が、decisions.md の参照するドキュメントの表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "・13 個の検査の設計",
+     "rule": "基-1-(1)-ア",
+     "basis": "基-1-(1)-ア「読み手に過不足なく理解され、また、信頼され」。management/README.md の design.md の行は「次の節からなる」として節を並べる。しかし、design.md の節の名前は「検査ごとの設計」で、「確認する点」の節も挙げていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "・10 個の検査の設計",
+     "rule": "基-1-(1)-ア",
+     "basis": "基-1-(1)-ア「読み手に過不足なく理解され、また、信頼され」。documentation/README.md の design.md の行は「次の節からなる」として節を並べる。しかし、design.md の節の名前は「検査ごとの設計」で、「外部のツール」「確認する点」の節も挙げていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 既定の値と、成果物が書くしきい値",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ「見出しを追えば全体の内容がつかめるようにする」。この節には小節「成果物が書く計算の値」があり、しきい値でない値（κ、EAC の式など）も定める。見出しは、しきい値だけを示している。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 責任\n\n作業ごとの書き手は、「作業と WBS」の表の書き手の列にある。",
+     "rule": "WD-14",
+     "basis": "WD-14（ISO/IEC/IEEE 15289 7.3、知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。bootstrap-docs-management-math-schedule.md は種類が計画で、責任、リスク、資源の量と予算の節を持つ。しかし、日程の節がない（日程の値は「所要時間の三点見積り」と「CPM の結果」にある）。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "決定 33〜47 の節の見出しに、3 個のプロファイルの名前を書いた（この節は、後で decisions/ に移した）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "対象外（規則が適用されない）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "人間が管理 GUI で、規則 $q$ とファイルの SHA-256 $H(\\delta)$ の組に決めた判定の値である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Design、SW、NW の一般化",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "Docs、MG、Math の一般化",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "質問と選択肢の文は、質問フォームに出した文のままである。ただし、決定 68 の質問の 1 個の語は、表記のルールの禁止の語なので、ルールが示す語に修正した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "LaTeXML（Strawberry Perl が必要である。）、Z の型検査器（fuzz）です。",
+     "rule": "Ⅲ-1-イ",
+     "basis": "一つの文・文書内では、常体と敬体のどちらかで統一する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\hat\\nu(\\delta)$ は、米国食品医薬品局（FDA）の 2023 年の指針の手順 1 から $i$ までの記録の規則が全て合格になる最大の $i$ である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "通る条件は、organize の P-3 に、四つの項（$\\hat\\mu$、$\\mathrm{submit}$、$\\hat\\nu$、$\\mathrm{hum}$ の項）と、テーラリングの前提を追加した式である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "FDA、IEC、IPC、JIS、ASME の元の用語を書き、maj(q) の呼び名を値にした",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝える。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、formalization.md の成果物の表を、process.md の表の形（13 個のレビューの列と、15289 の型と工程の列）で書いたファイルである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "jcl.estimate は、parameters.use で、分布、標本の数、乱数の種の 3 個の値を読む。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "今の群の数 14 では、D-2 を満たす。そこで、群の分け方は、群の数が 32 個を超える前に決める。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのうち、日程に関わるリスクは、人間の作業の所要時間の悲観の値と、クリティカルパスにある作業 t18 の遅延である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "直下の 4 個の要素（\\_\\_init\\_\\_.py など）の役割は、waiso_for_design の同じ名前の要素と同じである。",
+     "rule": "基-2-(2)-ア",
+     "basis": "発信者の視点からではなく、読み手の求めていることが何であるのかに配慮した内容とするよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そこで、waiso_auth.process に init(store) を追加し、waiso_auth.plugin.init が呼ぶ。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルに残すのは、まだ society/formalization.md に入れていない変更である。society/formalization.md は、このファイルを書いた時点では変えていない。",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。（F-3：1つのファイルには、1つの主題を書く。）management/formalization.md はプロファイル MG の定式化を主題とするが、この節は society/formalization.md の「記録」と「状態機械」の節に入れる変更（タスクの 4 個の記録、作業中に移る条件）を持ち、別のファイルの主題を書いている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルと、上の 3 本のファイルは、そのプロジェクトの SDD である。変更の履歴の前の 3 個の節には、次の事項を書く。\n\n- SW の工程の表の成果物\n- 重要度の分類の記録を置くディレクトリー\n- 決めた点",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。（F-3：1つのファイルには、1つの主題を書く。）共通の部分の設計（SDD）のファイルに、SW の工程の表への成果物の登録と、ユーザーとメインエージェントの決定の表という、設計とは別の主題を入れている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Docs、MG、Math の計画：作業の間の辺、所要時間、資源、予算",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は辺、所要時間、資源、予算だけを挙げるが、見出しには「CPM の結果」「JCL」「成果物が書く値」「検査の見込み」「日程」「責任」「リスク」があり、標題と見出しが呼応しない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 2,
+   "finding": {
+    "quote": "# Docs、MG、Math の計画：ハーネスのコードと、管理システムと管理 GUI のフェーズ",
+    "rule": "WD-14",
+    "basis": "ISO/IEC/IEEE 15289 7.3（知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。種類が「計画」のこのファイルには、どの節もない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-12"
+   },
+   "reason": "code.md の節の構成は、この改訂の前からあり、今回の作業（決定 67〜70 の記録、テーラリングへの用語の修正、検査の名前の接頭辞）の範囲の外である。今回 code.md で変えたのは、フェーズ 3 の行のテーラリングの語だけである。日程、資源、責任、リスクは、同じ計画の schedule.md と、計画の本体 bootstrap-docs-management-math.md が持つ。節の構成を変えるには計画の本体の改訂が必要で、メインエージェントの指示の外である。",
+   "decision": "却下",
+   "judge_reason": "WD-14 は種類が「計画」の各ファイルに日程、資源、責任、リスクの節を求め、code.md にはどの節もないので指摘は正しく、改訂の範囲の外という理由は規則に照らした根拠にならず、参照先の schedule.md にもリスクの節が見当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "# Docs、MG、Math の計画：作業の間の辺、所要時間、資源、予算",
+    "rule": "WD-14",
+    "basis": "ISO/IEC/IEEE 15289 7.3（知識）：計画の型の成果物は、日程、資源、責任、リスクの節を持つ。種類が「計画」のこのファイルには、責任とリスクの節がない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-13"
+   },
+   "reason": "schedule.md の節の構成は、この改訂の前からあり、今回の作業の範囲の外である。今回 schedule.md で変えたのは、検査の見込みの節の検査の名前に接頭辞 mg- を付けたことと、LH の行の LLM の元の用語だけである。責任とリスクの節は、計画の本体 bootstrap-docs-management-math.md が持つ。節を追加するには計画の改訂が必要で、メインエージェントの指示の外である。",
+   "decision": "却下",
+   "judge_reason": "schedule.md は profiles/README.md で種類が「計画」の独立した成果物で、WD-14 が求める責任とリスクの節を持たないので指摘は正しく、変更の範囲の外であることは規則の違反を消す理由にならず、計画の本体がそれらの節を持つことも対象のファイルと参照された資料からは確かめられない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "## SW の工程の表の成果物",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。標題が「フェーズ 3 の共通の部分の設計」のファイルに、工程の表の登録、重要度の分類の記録、決めた点の一覧という設計以外の主題が入っている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-15"
+   },
+   "reason": "「SW の工程の表の成果物」「重要度の分類の記録を置くディレクトリー」「決めた点」の 3 個の節は、このファイルの範囲の節が、SDD の一部として書くと定めた事項である。フェーズ 3 のコードは waiso-for-software の手順の SW のプロジェクトで、その SDD は工程の表の成果物と重要度の分類の記録の置き方を設計の一部として持つ。メインエージェントの指示も、節「人間が承認する点」をこのファイルの中で「決めた点」に改めることである。主題は、フェーズ 3 の共通の部分の設計の一つである。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルの範囲の節は、このファイルを SW のプロジェクトの SDD と定め、3 個の節を書く事項として挙げており、その 3 個の節はどれもフェーズ 3 の共通の部分の設計の一部である（工程の表の節は SDD 自身とそのトレースを定め、重要度の節は components.find が記録を見付ける仕組みを定め、決めた点の節は設計の決定を並べる）ので、主題が二つ以上あるとは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "このファイルの値は、次の 2 個を除いて、全て計画が書く値（決定 57）である。",
+    "rule": "Ⅲ-2-イ",
+    "basis": "複数の論点があるとき、文書の分量が多いときには、内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。schedule.md の「範囲」の節に、値の出所、スクリプトの一覧、改訂で変えた値、略語の表が、見出しなしで入っている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-16"
+   },
+   "reason": "schedule.md の範囲の節の構成は、この改訂の前からあり、今回の作業の範囲の外である。今回 schedule.md で変えたのは、検査の見込みの節の検査の名前と、LH の行だけで、範囲の節は変えていない。範囲の節を分けるのは、計画の日程のファイルの改訂で、メインエージェントの指示の外である。",
+   "decision": "却下",
+   "judge_reason": "schedule.md の範囲の節には、値の出所、スクリプトの一覧、改訂で変えた値、略語の表という別々のまとまりが見出しなしで並んでおり、これは「内容のまとまりごとに論点を簡潔に示す見出しを付ける」とする Ⅲ-2-イ の解説に照らして正しい指摘であり、今回の改訂の範囲の外だという反論は、判定の基準である対象のファイルの記述によって指摘を否定するものではない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "このファイルと、上の 3 本のファイルは、そのプロジェクトの SDD である。変更の履歴の前の 3 個の節には、次の事項を書く。\n\n- SW の工程の表の成果物\n- 重要度の分類の記録を置くディレクトリー\n- 決めた点",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。（F-3：1つのファイルには、1つの主題を書く。）共通の部分の設計（SDD）のファイルに、SW の工程の表への成果物の登録と、ユーザーとメインエージェントの決定の表という、設計とは別の主題を入れている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-18"
+   },
+   "reason": "同じ節について、前の回の指摘 2-15 への反論 2507 を、ジャッジが認めた。範囲の節は、このファイルと 3 本の design.md を SW のプロジェクトの SDD と定め、この 3 個の節を書く事項として挙げる。「SW の工程の表の成果物」は SDD のトレースの行を、「重要度の分類の記録を置くディレクトリー」は components.find が記録を見付ける仕組みを、「決めた点」は設計の決定と決めた者を定める。どれもフェーズ 3 の共通の部分の設計で、主題は一つである。",
+   "decision": "認める",
+   "judge_reason": "範囲の節がこのファイルをフェーズ 3 の SW のプロジェクトの SDD と定めており、SW の工程の表の成果物（SDD と 3 本の design.md のトレース）、components.find が記録を見付けるディレクトリー、決めた者を添えた設計の決定は、どれもフェーズ 3 の共通の部分の設計という一つの主題に入るので、G-1 の違反とは言えない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "このファイルに残すのは、まだ society/formalization.md に入れていない変更である。society/formalization.md は、このファイルを書いた時点では変えていない。",
+    "rule": "G-1",
+    "basis": "1 ファイルに一つの主題を書く。（F-3：1つのファイルには、1つの主題を書く。）management/formalization.md はプロファイル MG の定式化を主題とするが、この節は society/formalization.md の「記録」と「状態機械」の節に入れる変更（タスクの 4 個の記録、作業中に移る条件）を持ち、別のファイルの主題を書いている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-17"
+   },
+   "reason": "節「ほかのファイルへの変更」が持つのは、MG の決定 56 が定める内容である。タスクの 4 個の記録は、management/checks.md の計画 P_micro の入力で、作業中に移る条件は MG の受理の条件 accept(P_micro) を使う。どちらもプロファイル MG の式の一部で、このファイルの主題（プロファイル MG の定式化）に入る。この節は、その式を society/formalization.md のどの節に入れるかを書くだけである。同じ形の節は、tree.md と review.md への変更を入れるまで、このファイルにあった（変更の履歴の 2 行目）。",
+   "decision": "認める",
+   "judge_reason": "タスクの 4 個の記録は、checks.md「管理システムのタスクの計画」が P_micro の入力として引き、型の表の TPL（決定 56）とも結び付いており、作業中に移る条件も MG の受理の条件 accept(P_micro) で書かれているので、節「ほかのファイルへの変更」はプロファイル MG の定式化という主題の中にあり、別の主題を書いているとは言えない。"
+  }
+ ]
+}

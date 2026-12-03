@@ -1,0 +1,75 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "# Claude Code の機能でスキルを実装できる範囲の調査",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/一次資料",
+      "quote": "調査エージェントは、調査する時点のドキュメントで確かめ、版と日付を次のように記録する。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/担当する要件",
+      "quote": "このトピックは、スキルのうち Claude Code の機能で実装する部分を扱う。",
+      "rule": "Ⅲ-4-イ",
+      "basis": "文書の結論は、できれば最初の段落で示しておく。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+      "quote": "通信と管理システムへの記載を MCP のツールで送るとき",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/通信",
+      "quote": "Claude Code には、エージェントどうしがメッセージを送り合う仕組み（`SendMessage` のツールと、複数のセッションをチームとして動かす agent teams）がある。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/通信",
+      "quote": "そのメッセージを、フックで止めるか、管理システムへ回せるか。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/コンテクストの連結",
+      "quote": "SubagentStart のフックでのコンテクストの追加",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/コンテクストの連結",
+      "quote": "PreToolUse のフックでの Agent ツールの入力の書き換え",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+      "quote": "Official-ASIC-jp の調査の docs/survey/04_verifiers_and_context.md の「6 Claude Code のフックの仕組み」",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+      "quote": "フィールドの名前と動きは版で変わるので、今の版で確かめ直す。",
+      "rule": "Ⅲ-4-エ",
+      "basis": "自分が伝えたいことを優先するのではなく、読み手の立場になって、求められる情報を見極め、整理した上で文書作成に入りたい。",
+      "severity": "Minor"
+    }
+  ]
+}

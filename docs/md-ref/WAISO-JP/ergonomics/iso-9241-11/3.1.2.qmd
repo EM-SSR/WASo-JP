@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 9241-11 3.1.2 製品"
+---
+
+<!-- id: 3.1.2 | standard: ISO 9241-11 | kind: terms | words: 13 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 33–37 -->
+
+**3.1.2**
+
+**製品**
+
+人又は機械が作るか、生み出す物品。

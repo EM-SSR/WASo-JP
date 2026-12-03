@@ -1,0 +1,19 @@
+---
+pagetitle: "ISO 3864-1 3.2 距離係数"
+---
+
+<!-- id: 3.2 | standard: ISO 3864-1 | kind: terms | words: 34 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 67–79 -->
+
+**3.2**
+
+**距離係数**
+
+**$z$**
+
+標識の観察距離を決めるために使う、標識の高さ（$h$）と観察距離（$l$）の関係。
+
+$$
+z = l/h
+$$
+
+（出典：ISO 17724:2003 の 28）

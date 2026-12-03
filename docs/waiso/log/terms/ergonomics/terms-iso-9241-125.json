@@ -1,0 +1,292 @@
+[
+ {
+  "en": "Scaling",
+  "ja": "拡大縮小",
+  "unit": "toc"
+ },
+ {
+  "en": "Gestalt Principles",
+  "ja": "ゲシュタルトの原則",
+  "unit": "toc"
+ },
+ {
+  "en": "paper forms",
+  "ja": "紙の書式",
+  "unit": "toc"
+ },
+ {
+  "en": "check boxes",
+  "ja": "チェックボックス",
+  "unit": "toc"
+ },
+ {
+  "en": "radio buttons",
+  "ja": "ラジオボタン",
+  "unit": "toc"
+ },
+ {
+  "en": "List organization",
+  "ja": "リストの編成",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の organization は、情報を並べて編成することを指す。用語集の organization の行（組織）とは概念が違うので、「編成」と訳した"
+ },
+ {
+  "en": "pane",
+  "ja": "ペイン",
+  "unit": "toc"
+ },
+ {
+  "en": "iconified window",
+  "ja": "アイコン化したウィンドウ",
+  "unit": "toc"
+ },
+ {
+  "en": "Designation of cursor and pointer position",
+  "ja": "カーソルとポインターの位置の指示",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の designation は、位置を指し示すことを指す。用語集の designation の行（部品表の呼び方）とは概念が違うので、「指示」と訳した"
+ },
+ {
+  "en": "Deviation from the rules",
+  "ja": "規則からの逸脱",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の deviation は、規則から外れることを指す。用語集の deviation の行（サイズ差）とは概念が違うので、「逸脱」と訳した"
+ },
+ {
+  "en": "Line orientation",
+  "ja": "線の向き",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の orientation は、線の向きを指す。用語集の orientation の行（幾何特性の姿勢）とは概念が違うので、「向き」と訳した"
+ },
+ {
+  "en": "Truncation",
+  "ja": "切り詰め",
+  "unit": "toc"
+ },
+ {
+  "en": "colour deficits",
+  "ja": "色覚の異常",
+  "unit": "toc"
+ },
+ {
+  "en": "Legend",
+  "ja": "凡例",
+  "unit": "toc"
+ },
+ {
+  "en": "memory colour",
+  "ja": "記憶色",
+  "unit": "toc"
+ },
+ {
+  "en": "visual periphery",
+  "ja": "視野の周辺",
+  "unit": "toc"
+ },
+ {
+  "en": "Drawing attention",
+  "ja": "注意を引くこと",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の draw attention は、注意を引くことを指す。用語集の drawing の行（図面）とは概念が違うので、「注意を引く」と訳した"
+ },
+ {
+  "en": "Restricted use of warning colours",
+  "ja": "警告色の使用の制限",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の restricted use は、警告色を使う場面を限ることを指す。用語集の restricted use の行（制限された用途）とは概念が違うので、「使用の制限」と訳した"
+ },
+ {
+  "en": "modalities",
+  "ja": "モダリティー",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "alt text",
+  "ja": "代替テキスト",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "sight-impaired users",
+  "ja": "視覚に障害のあるユーザー",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "syntactic or semantic aspects",
+  "ja": "構文的な側面又は意味的な側面",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の aspects は一般の「側面」の意味である。用語集の aspect の行とは概念が違うので、「側面」と訳した"
+ },
+ {
+  "en": "organization of information",
+  "ja": "情報の編成",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の organization は、情報を並べて編成することを指す。用語集の organization の行（組織）とは概念が違うので、「編成」と訳した"
+ },
+ {
+  "en": "heuristic evaluation",
+  "ja": "ヒューリスティック評価",
+  "unit": "1"
+ },
+ {
+  "en": "Latin-based language usage",
+  "ja": "ラテン文字に基づく言語の使い方",
+  "unit": "1"
+ },
+ {
+  "en": "tactile/haptic presentation",
+  "ja": "触覚的な提示又はハプティックな提示",
+  "unit": "1"
+ },
+ {
+  "en": "modality shifting",
+  "ja": "モダリティーの切替え",
+  "unit": "1"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格には",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の定型の文 For the purposes of this document の purpose に当たった。この文は、JIS の形「この規格には、次の用語及び定義を適用する。」で訳した。用語集の purpose（目的）の意味で使っていない"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document か、For the purposes of this document の document に当たった。用語集の this document（規格）の行の訳語「この規格」で訳したので、document の行の訳語「ドキュメント」は訳文にない"
+ },
+ {
+  "en": "section or region",
+  "ja": "区画又は区域",
+  "unit": "3.2"
+ },
+ {
+  "en": "Key",
+  "ja": "記号の説明",
+  "unit": "3.2"
+ },
+ {
+  "en": "status updates",
+  "ja": "状態の更新",
+  "unit": "3.2.4"
+ },
+ {
+  "en": "progress indication",
+  "ja": "進捗の表示",
+  "unit": "3.2.4"
+ },
+ {
+  "en": "system of alphanumeric characters",
+  "ja": "英数字の体系",
+  "unit": "3.3",
+  "exception": true,
+  "reason": "原文の system は、記号を組み立てる体系を指す。用語集の system の行（ISO/IEC/IEEE 15288 のシステム）とは概念が違うので、「体系」と訳した"
+ },
+ {
+  "en": "computer science",
+  "ja": "計算機科学",
+  "unit": "3.3"
+ },
+ {
+  "en": "keyboard emulator",
+  "ja": "キーボードのエミュレーター",
+  "unit": "3.4"
+ },
+ {
+  "en": "input data",
+  "ja": "データの入力",
+  "unit": "3.5.1",
+  "exception": true,
+  "reason": "原文の input data は、名詞の「入力データ」でなく、データを入力する動作（動詞の input と目的語の data）を指す。そのため、用語集の input data の行の訳語「入力データ」で訳さず、「データの入力」と訳した"
+ },
+ {
+  "en": "highlighting",
+  "ja": "強調表示",
+  "unit": "3.8"
+ },
+ {
+  "en": "underscoring",
+  "ja": "下線",
+  "unit": "3.8"
+ },
+ {
+  "en": "pointing device",
+  "ja": "ポインティングデバイス",
+  "unit": "3.15"
+ },
+ {
+  "en": "chromaticness or colourfulness",
+  "ja": "色み又はカラフルネス",
+  "unit": "3.16"
+ },
+ {
+  "en": "drawing attention",
+  "ja": "注意を引く",
+  "unit": "3.14",
+  "exception": true,
+  "reason": "原文の draw attention は、注意を引くことを指す。用語集の drawing の行（図面）とは概念が違うので、「注意を引く」と訳した"
+ },
+ {
+  "en": "user-interface object",
+  "ja": "ユーザーインターフェース要素",
+  "unit": "3.19",
+  "exception": true,
+  "reason": "原文の user-interface object は、用語集の user-interface element、user-interface object の行のとおり「ユーザーインターフェース要素」と訳した。object の行の訳語「オブジェクト」は、この複合語の中では使わない"
+ },
+ {
+  "en": "format",
+  "ja": "表示形式",
+  "unit": "3.21",
+  "exception": true,
+  "reason": "原文の window format は、ウィンドウの並べ方の形式を指す。用語集の windowing format、tiled window format、overlapping window format の行の訳語（ウィンドウの表示形式、タイル表示形式、重ね表示形式）に合わせて「形式」と訳した。format の行の訳語「様式」は、ここでは使わない"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "3.21.1",
+  "exception": true,
+  "reason": "原文の window format は、ウィンドウの並べ方の形式を指す。用語集の windowing format、tiled window format、overlapping window format の行の訳語（ウィンドウの表示形式、タイル表示形式、重ね表示形式）に合わせて「形式」と訳した。format の行の訳語「様式」は、ここでは使わない"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "3.21.2",
+  "exception": true,
+  "reason": "原文の window format は、ウィンドウの並べ方の形式を指す。用語集の windowing format、tiled window format、overlapping window format の行の訳語（ウィンドウの表示形式、タイル表示形式、重ね表示形式）に合わせて「形式」と訳した。format の行の訳語「様式」は、ここでは使わない"
+ },
+ {
+  "en": "format",
+  "ja": "形式",
+  "unit": "3.21.3",
+  "exception": true,
+  "reason": "原文の window format は、ウィンドウの並べ方の形式を指す。用語集の windowing format、tiled window format、overlapping window format の行の訳語（ウィンドウの表示形式、タイル表示形式、重ね表示形式）に合わせて「形式」と訳した。format の行の訳語「様式」は、ここでは使わない"
+ },
+ {
+  "en": "mixed windowing format",
+  "ja": "混合表示形式",
+  "unit": "3.21.3",
+  "exception": true,
+  "reason": "原文の mixed windowing format は、用語集の mixed windowing format の行の訳語「混合表示形式」で訳した。その中の windowing format は、windowing format の行の訳語「ウィンドウの表示形式」で訳さない"
+ },
+ {
+  "en": "transitory elements",
+  "ja": "一時的な要素",
+  "unit": "3.21.3"
+ }
+]

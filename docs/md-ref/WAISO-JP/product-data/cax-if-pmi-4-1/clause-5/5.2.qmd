@@ -1,0 +1,142 @@
+---
+pagetitle: "CAx-IF PMI 4.1 5.2 識別した公差への値の適用"
+---
+
+<!-- id: 5.2 | standard: CAx-IF PMI 4.1 | kind: body | words: 1033 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 807–963 -->
+
+### 5.2 識別した公差への値の適用
+
+前の節に示したとおり公差を識別して、関係する形状か位相の部分に付けた後は、公差の値を割り当てることが可能である。適用が可能な値と修飾子（modifier／qualifier）の種類は、次のとおりである。
+
+- 呼び値
+
+- 修飾子を持つ呼び値
+
+- プラス／マイナスの限界を持つ呼び値
+
+- 値の範囲
+
+- 公差クラス
+
+#### 5.2.1 呼び値
+
+呼び値を持つ寸法の構造を、図 15 に示す。この寸法は、measure_representation_item.name = “nominal value” で識別する。値の範囲を定めないときも、この値は常に与えなければならない（後の箇条 5.2.4 を参照）。
+
+なお、図の dimensional_location は、dimensional_size のエンティティーである場合もある。
+
+なお、length_measure_with_unit は、plane_angle_measure_with_unit のエンティティーである場合もある。
+
+**図 15：呼び値のインスタンス化**
+
+shape_dimension_representation の name の属性は、その値に意味を持つ。値は、使う公差の原則に応じて、次の表 5 のとおりに定める。
+
+**公差の原則**
+**shape_dimension_representation.name**
+
+**独立（ASME）[ ]**
+
+'independency'
+
+**包絡の条件（ISO）[ ]**
+
+'envelope requirement'
+
+**箇条 4 で指定したデフォルトを使う**
+
+''（空の文字列）
+
+**表 5：公差の原則**
+
+#### 5.2.2 修飾子を持つ呼び値
+
+この場合は、寸法に呼び値、つまり測定の決まった値を、公差の限界を付けずに適用する。ただし、値が最大値か最小値かで、値を限ることが可能である。ほかの限り方を許すこともある。限り方は Part 21 のインスタンス化で文字列にマッピングするので、入れる値に制限はない。この種類の寸法の例を、次に示す。
+
+**図 16：修飾子を持つ呼び値の例**
+
+寸法の値に修飾子を適用するのに使うエンティティーは type_qualifier で、図 17 に示すとおり、文字列の型の属性を一つ持つ。この新しいエンティティーを参照するには、qualified_representation_item が必要である。なお、図の dimensional_location は、dimensional_size のエンティティーである場合もある。なお、図の length_measure_with_unit は、plane_angle_measure_with_unit のエンティティーである場合もある。
+
+dimensional_ location
+dimension
+dimensional_ characteristic_ representation
+representation
+shape_ dimension_ representation
+items S[1:?]
+measure_ representation_ item && qualified_ representation_ item &&
+measure_with_unit && length_measure_with_unit &&
+representation_item
+qualifiers S[1:?]
+type_ qualifier
+
+**図 17：修飾子を持つ呼び値のインスタンス化**
+name
+
+修飾子の種類と、name の属性の有効な値を、表 6 に示す。
+
+**値の修飾子**
+**type_qualifier.name**
+
+**最大値**
+
+‘maximum’
+
+**最小値**
+
+‘minimum’
+
+**平均値**
+
+‘average’
+
+**表 6：値の修飾子**
+
+#### 5.2.3 プラス／マイナスの限界を持つ呼び値
+
+公差を、呼び値と、その公差のプラスとマイナスのサイズ差か限界の組で表すときは、図 19 に示すエンティティーを使って STEP のファイルをインスタンス化する。この種類の寸法の例を、次に示す。
+
+**図 18：プラス／マイナスの限界を持つ呼び値の例**
+
+**図 19：プラス／マイナスの限界を持つ呼び値のインスタンス化**
+
+プラス／マイナスの公差の値は、measure_with_unit のエンティティーにある。このエンティティーは、tolerance_value のエンティティーの upper と lower の属性が参照する。公差の値について小数点以下の桁数を定めるには、measure_qualification のインスタンスを付けることが可能である。このインスタンスは、適用する修飾子にリンクする。公差の値には、独自の定義を持たせることが可能である。また、値の様式の種類の修飾子を、呼び値と共有させることも可能である。なお、tolerance_value が上の限界か下の限界かは決まっている。それでも、分かりやすさのために、値を呼び値からのオフセットとして与えることが望ましい。例えば、通常は下の限界を負の数、上の限界を正の数にすることが望ましい。なお、二つの正の数か、二つの負の数を持つことも可能である。要件は、上の限界の値が下の限界の値より大きいことだけである。
+
+#### 5.2.4 値の範囲
+
+寸法を表現するのでなく表示する別の方法は、寸法を、適用した公差の範囲である値の範囲として示すことである。規格の元のマッピングでは、この方法は二つの値を与える。一つは上の限界、もう一つは下の限界である。しかし、実装してみると、過半数の CAD システムは公差の値を呼び値とプラス／マイナスのサイズ差で持つことが分かった。これらのシステムは、このデータの表示を別に扱う。そのため、この方法で呼び値がないと、データを再びインポートするときに呼び値が失われ、問題が起きた。これを和らげるために、呼び値を表す第 3 の値をマッピングに加えた。この種類の寸法の例を、次に示す。
+
+**図 20：値の範囲の例**
+
+この STEP のインスタンス化を、図 21 に示す。
+
+**図 21：値の範囲のインスタンス化**
+
+どの measure_representation_item がどの値を表すかを決めるために、measure_representation_item は、representation_item.name の属性の文字列で識別しなければならない。文字列は、“nominal value”、“upper limit” と “lower limit” のどれかである。
+
+#### 5.2.5 公差クラス
+
+公差クラスの寸法の例を、次に示す。
+
+**図 22：公差クラスの例**
+
+この種類の寸法の実装には、図 23 に示すとおり、limits_and_fits のエンティティーを使う。form_variance の属性は、ISO 286 が定める許容限界とはめあいの公差の分類で使う、基礎となるサイズ差、つまり「位置の文字」を表す。ISO 286 で定めた記号だけを与えなければならない。サイズ差を分類するときは、穴には記号 “A” から “ZC” を、軸には “a” から “zc” を使ってもよい。zone_variance の属性は、公差を適用するはめあいの種類を表す。この属性の値は、指定しなくてもよい。通常、公差は外側か内側の形体に適用する。
+
+該当するときは、次の値を使わなければならない。
+
+“hole”：公差を内側の形体に適用する。
+
+“shaft”：公差を外側の形体に適用する。
+
+公差を内側と外側のどちらの形体に適用するかは、基礎となるサイズ差の位置の文字から決めることが可能である。そのため、zone_variance は指定しなくてもよい。grade の属性は、公差の品質、つまり精度のグレードを表す。ISO 286 で定めた記号だけを与えなければならない。グレードは、ISO 286 で定めた 18 の国際的な基本サイズ公差等級の一つである。source の属性には、現時点では値を入れない。
+
+dimensional_ size
+toleranced_dimension plus_minus_ tolerance
+dimension
+range
+dimensional_ characteristic_ representation
+representation
+limits_and_ fits
+shape_ dimension_ representation
+items S[1:?]
+measure_ representation_
+item
+
+**図 23：公差クラスのインスタンス化**

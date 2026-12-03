@@ -1,0 +1,26 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "次の三つが、結果とトークンの消費に与える効果を調べる。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Major"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "メインエージェントが自分で書くファイルは、少なめにする。利益が大きい場合は、メインエージェントが書いてよい。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/organization/調べる問い",
+      "quote": "割り振りと取りまとめに専念する構成",
+      "rule": "基-2-(1)-ウ",
+      "basis": "基となる情報の内容や意味を損なわない。",
+      "severity": "Minor"
+    }
+  ]
+}

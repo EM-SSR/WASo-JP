@@ -1,0 +1,56 @@
+[
+ {
+  "en": "Parts lists arrangement",
+  "ja": "部品リストの配置",
+  "unit": "toc"
+ },
+ {
+  "en": "column layout",
+  "ja": "列のレイアウト",
+  "unit": "toc"
+ },
+ {
+  "en": "assembly drawing",
+  "ja": "組立図",
+  "unit": "toc"
+ },
+ {
+  "en": "procurement",
+  "ja": "調達",
+  "unit": "1"
+ },
+ {
+  "en": "maintenance",
+  "ja": "保守",
+  "unit": "1"
+ },
+ {
+  "en": "SI units",
+  "ja": "SI 単位",
+  "unit": "3.4"
+ },
+ {
+  "en": "multiple prefixes",
+  "ja": "SI 接頭語",
+  "unit": "3.4"
+ },
+ {
+  "en": "occurrence of an object",
+  "ja": "オブジェクトが現れる",
+  "unit": "3.2"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "用語集の訳語「目的」で訳さない。原文の For the purpose(s) of this document の一部に当たった。この定型の文は、JIS の形「この規格で用いる…」で訳した"
+ }
+]

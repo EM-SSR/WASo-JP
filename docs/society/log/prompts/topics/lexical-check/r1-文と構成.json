@@ -1,0 +1,82 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/lexical-check",
+      "quote": "禁止する語と言い回し、ジャーゴンの検出",
+      "rule": "Ⅲ-2-ア",
+      "basis": "また、その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/担当する要件",
+      "quote": "対象の言語は日本語である。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "外来語と直訳した語の頻度の比",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "形態素解析の結果の上のパターン",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "違反の指摘を加える読み方に当たる構成：ルールベースのチェックが見逃した違反を、校正者（大規模言語モデル（LLM）のサブエージェント）が指摘に足すと、再現率はどれだけ上がり、誤検出はどれだけ増えるか。",
+      "rule": "Ⅲ-3-ア",
+      "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "上の方法をローカルで動かすと、1件当たりの処理時間と必要なメモリーはどの程度か。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/調べる問い",
+      "quote": "近くの語のつながりの不自然さ",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/手掛かり",
+      "quote": "BEA 2024 の多言語の語彙平易化の shared task",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/手掛かり",
+      "quote": "語の難しさと語彙平易化：Yimam ら 2018 の CWI shared task、Shardlow の語彙平易化のサーベイ、BEA 2024 の多言語の語彙平易化の shared task（日本語を含む）、Kajiwara らの日本語の語彙平易化",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/手掛かり",
+      "quote": "言語モデルの値：Meister らの局所典型性、Hans らの Binoculars、Kuribayashi ら 2021（日本語の読み時間と perplexity の関係）、KenLM（n-gram の言語モデルのツール）",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/lexical-check/手掛かり",
+      "quote": "ジャーゴンと専門用語：August らの科学コミュニケーションの研究、Guo ら 2024 の読み手ごとのジャーゴン判定、国立国語研究所の「外来語」言い換え提案と「病院の言葉」を分かりやすくする提案、日本語の専門用語抽出（termextract）",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    }
+  ]
+}

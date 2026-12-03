@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (2) リスク"
+---
+
+<!-- id: article-3-2 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 19 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 16–16 -->
+
+- (2) 「リスク」とは、危害の発生の確率と、その危害の重大さの組合せをいう。

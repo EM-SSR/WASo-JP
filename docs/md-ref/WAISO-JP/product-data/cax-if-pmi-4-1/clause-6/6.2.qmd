@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.2 公差と寸法の関連付け"
+---
+
+<!-- id: 6.2 | standard: CAx-IF PMI 4.1 | kind: body | words: 34 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1125–1127 -->
+
+### 6.2 公差と寸法の関連付け
+
+公差は、shape_aspect のエンティティーを参照する代わりに、dimensional_location か dimensional_size のエンティティーを参照して、次に示す概念を表してもよい。
+
+**図 28：寸法を持つ公差の例**

@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.7 導体幅"
+---
+
+<!-- id: 1.4.7 | standard: IPC-2152 | kind: terms | words: 26 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 539–541 -->
+
+### 1.4.7 導体幅
+
+特に指定がない限り、プリント配線板上で無作為に選んだ点で、真上から見て観察できる導体の幅。

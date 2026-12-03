@@ -1,0 +1,898 @@
+[
+ {
+  "en": "Subject matter",
+  "ja": "対象事項",
+  "unit": "article-1"
+ },
+ {
+  "en": "General provisions",
+  "ja": "総則",
+  "unit": "toc"
+ },
+ {
+  "en": "high-risk AI system",
+  "ja": "高リスク AI システム",
+  "unit": "article-1"
+ },
+ {
+  "en": "prohibited AI practices",
+  "ja": "禁止する AI の行為",
+  "unit": "toc"
+ },
+ {
+  "en": "internal market",
+  "ja": "域内市場",
+  "unit": "article-1"
+ },
+ {
+  "en": "human-centric",
+  "ja": "人間中心",
+  "unit": "article-1"
+ },
+ {
+  "en": "trustworthy",
+  "ja": "信頼できる",
+  "unit": "article-1"
+ },
+ {
+  "en": "fundamental rights",
+  "ja": "基本権",
+  "unit": "article-1"
+ },
+ {
+  "en": "Charter",
+  "ja": "憲章",
+  "unit": "article-1"
+ },
+ {
+  "en": "the Union",
+  "ja": "EU",
+  "unit": "article-1"
+ },
+ {
+  "en": "harmonised rules",
+  "ja": "整合規則",
+  "unit": "article-1"
+ },
+ {
+  "en": "market surveillance",
+  "ja": "市場監視",
+  "unit": "article-1"
+ },
+ {
+  "en": "enforcement",
+  "ja": "執行",
+  "unit": "article-1"
+ },
+ {
+  "en": "SMEs",
+  "ja": "中小企業（SME）",
+  "unit": "article-1"
+ },
+ {
+  "en": "start-ups",
+  "ja": "スタートアップ",
+  "unit": "article-1"
+ },
+ {
+  "en": "third country",
+  "ja": "第三国",
+  "unit": "article-2"
+ },
+ {
+  "en": "product manufacturer",
+  "ja": "製品の製造業者",
+  "unit": "article-2"
+ },
+ {
+  "en": "affected persons",
+  "ja": "影響を受ける者",
+  "unit": "article-2"
+ },
+ {
+  "en": "Union harmonisation legislation",
+  "ja": "EU 整合法令",
+  "unit": "article-2"
+ },
+ {
+  "en": "Member State",
+  "ja": "加盟国",
+  "unit": "article-2"
+ },
+ {
+  "en": "national security",
+  "ja": "国家安全保障",
+  "unit": "article-2"
+ },
+ {
+  "en": "international organisation",
+  "ja": "国際機関",
+  "unit": "article-2"
+ },
+ {
+  "en": "judicial cooperation",
+  "ja": "司法協力",
+  "unit": "article-2"
+ },
+ {
+  "en": "safeguards",
+  "ja": "保護措置",
+  "unit": "article-2"
+ },
+ {
+  "en": "intermediary services",
+  "ja": "仲介サービス",
+  "unit": "article-2"
+ },
+ {
+  "en": "collective agreements",
+  "ja": "労働協約",
+  "unit": "article-2"
+ },
+ {
+  "en": "free and open-source licences",
+  "ja": "フリー及びオープンソースのライセンス",
+  "unit": "article-2"
+ },
+ {
+  "en": "adaptiveness",
+  "ja": "適応性",
+  "unit": "article-3-1"
+ },
+ {
+  "en": "machine-based system",
+  "ja": "機械ベースのシステム",
+  "unit": "article-3-1"
+ },
+ {
+  "en": "public authority",
+  "ja": "公的当局",
+  "unit": "article-3-3"
+ },
+ {
+  "en": "agency",
+  "ja": "専門機関",
+  "unit": "article-3-3"
+ },
+ {
+  "en": "body",
+  "ja": "団体",
+  "unit": "article-3-3"
+ },
+ {
+  "en": "written mandate",
+  "ja": "書面の委任",
+  "unit": "article-3-5"
+ },
+ {
+  "en": "commercial activity",
+  "ja": "商業の活動",
+  "unit": "article-3-10"
+ },
+ {
+  "en": "technical documentation",
+  "ja": "技術ドキュメンテーション",
+  "unit": "article-3-12"
+ },
+ {
+  "en": "malfunctioning",
+  "ja": "誤作動",
+  "unit": "article-3-14"
+ },
+ {
+  "en": "certification",
+  "ja": "認証",
+  "unit": "article-3-21"
+ },
+ {
+  "en": "corrective or preventive actions",
+  "ja": "是正処置又は予防処置",
+  "unit": "article-3-25"
+ },
+ {
+  "en": "learnable parameters",
+  "ja": "学習可能なパラメーター",
+  "unit": "article-3-29"
+ },
+ {
+  "en": "dactyloscopic data",
+  "ja": "指紋のデータ",
+  "unit": "article-3-34"
+ },
+ {
+  "en": "criminal offences",
+  "ja": "犯罪",
+  "unit": "article-3-38"
+ },
+ {
+  "en": "criminal proceedings",
+  "ja": "刑事手続",
+  "unit": "article-3-38"
+ },
+ {
+  "en": "criminal penalties",
+  "ja": "刑罰",
+  "unit": "article-3-45"
+ },
+ {
+  "en": "public security",
+  "ja": "公の安全",
+  "unit": "article-3-45"
+ },
+ {
+  "en": "Commission",
+  "ja": "欧州委員会",
+  "unit": "article-3-47"
+ },
+ {
+  "en": "European Data Protection Supervisor",
+  "ja": "欧州データ保護監察官",
+  "unit": "article-3-48"
+ },
+ {
+  "en": "competent authority",
+  "ja": "所管当局",
+  "unit": "article-3-54"
+ },
+ {
+  "en": "self-supervision",
+  "ja": "自己教師ありの手法",
+  "unit": "article-3-63"
+ },
+ {
+  "en": "value chain",
+  "ja": "バリューチェーン",
+  "unit": "article-3-65"
+ },
+ {
+  "en": "vertically integrated",
+  "ja": "垂直統合",
+  "unit": "article-3-68"
+ },
+ {
+  "en": "risk management system",
+  "ja": "リスクマネジメントシステム",
+  "unit": "article-9"
+ },
+ {
+  "en": "risk management measures",
+  "ja": "リスクマネジメントの措置",
+  "unit": "article-9"
+ },
+ {
+  "en": "vulnerable groups",
+  "ja": "弱い立場の集団",
+  "unit": "article-9"
+ },
+ {
+  "en": "delegated acts",
+  "ja": "委任法令",
+  "unit": "article-11"
+ },
+ {
+  "en": "small and microenterprises",
+  "ja": "小企業及び零細企業",
+  "unit": "article-11"
+ },
+ {
+  "en": "cybersecurity",
+  "ja": "サイバーセキュリティー",
+  "unit": "article-15"
+ },
+ {
+  "en": "metrology",
+  "ja": "計量",
+  "unit": "article-15"
+ },
+ {
+  "en": "benchmark",
+  "ja": "ベンチマーク",
+  "unit": "article-15"
+ },
+ {
+  "en": "resilient",
+  "ja": "耐性を持つ",
+  "unit": "article-15"
+ },
+ {
+  "en": "technical redundancy",
+  "ja": "技術的な冗長性",
+  "unit": "article-15"
+ },
+ {
+  "en": "fail-safe",
+  "ja": "フェールセーフ",
+  "unit": "article-15"
+ },
+ {
+  "en": "feedback loops",
+  "ja": "フィードバックループ",
+  "unit": "article-15"
+ },
+ {
+  "en": "vulnerabilities",
+  "ja": "ぜい弱性",
+  "unit": "article-15"
+ },
+ {
+  "en": "pre-trained",
+  "ja": "事前訓練済み",
+  "unit": "article-15"
+ },
+ {
+  "en": "model evasion",
+  "ja": "モデル回避",
+  "unit": "article-15"
+ },
+ {
+  "en": "internal control",
+  "ja": "内部管理",
+  "unit": "article-43"
+ },
+ {
+  "en": "immigration or asylum authorities",
+  "ja": "出入国管理若しくは難民認定の当局",
+  "unit": "article-43"
+ },
+ {
+  "en": "human oversight",
+  "ja": "人による監督",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "datasheets",
+  "ja": "データシート",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "provenance",
+  "ja": "由来",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "labelling procedures",
+  "ja": "ラベル付けの手順",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "data cleaning",
+  "ja": "データクリーニング",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "outliers detection",
+  "ja": "外れ値の検出",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "test logs",
+  "ja": "テストのログ",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "Official Journal of the European Union",
+  "ja": "欧州連合官報",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "EU declaration of conformity",
+  "ja": "EU 適合宣言",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "post-market monitoring plan",
+  "ja": "市販後モニタリング計画",
+  "unit": "annex-iv"
+ },
+ {
+  "en": "essential requirements",
+  "ja": "必須の要件",
+  "unit": "annex-vi"
+ },
+ {
+  "en": "risk profile",
+  "ja": "リスクプロファイル",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "acceptable use policies",
+  "ja": "許容される使用についての方針",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "licence",
+  "ja": "ライセンス",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "curation",
+  "ja": "キュレーション",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "data points",
+  "ja": "データ点",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "adversarial testing",
+  "ja": "敵対的テスト",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "alignment",
+  "ja": "アラインメント",
+  "unit": "annex-xi"
+ },
+ {
+  "en": "codes of practice",
+  "ja": "実践規範",
+  "unit": "toc"
+ },
+ {
+  "en": "codes of conduct",
+  "ja": "行動規範",
+  "unit": "toc"
+ },
+ {
+  "en": "European Artificial Intelligence Board",
+  "ja": "欧州人工知能会議",
+  "unit": "toc"
+ },
+ {
+  "en": "advisory forum",
+  "ja": "諮問フォーラム",
+  "unit": "toc"
+ },
+ {
+  "en": "scientific panel of independent experts",
+  "ja": "独立した専門家の科学パネル",
+  "unit": "toc"
+ },
+ {
+  "en": "single points of contact",
+  "ja": "単一の窓口",
+  "unit": "toc"
+ },
+ {
+  "en": "Union safeguard procedure",
+  "ja": "EU のセーフガード手続",
+  "unit": "toc"
+ },
+ {
+  "en": "formal non-compliance",
+  "ja": "形式上の不適合",
+  "unit": "toc"
+ },
+ {
+  "en": "economic operators",
+  "ja": "経済事業者",
+  "unit": "toc"
+ },
+ {
+  "en": "administrative fines",
+  "ja": "行政上の制裁金",
+  "unit": "toc"
+ },
+ {
+  "en": "penalties",
+  "ja": "罰則",
+  "unit": "toc"
+ },
+ {
+  "en": "standardisation deliverables",
+  "ja": "標準化の成果物",
+  "unit": "toc"
+ },
+ {
+  "en": "fundamental rights impact assessment",
+  "ja": "基本権影響評価",
+  "unit": "toc"
+ },
+ {
+  "en": "source",
+  "ja": "リスクの源",
+  "unit": "annex-iv",
+  "exception": true,
+  "reason": "原文の sources は、リスクの源を指す。用語の項目の出典（SOURCE）ではないので、「源」と訳した"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "annex-iv",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "annex-iv",
+  "exception": true,
+  "reason": "原文の scope は、データセットかテストが及ぶ範囲を指す。規格の箇条の適用範囲ではないので、「範囲」と訳した"
+ },
+ {
+  "en": "source",
+  "ja": "データソース",
+  "unit": "annex-xi",
+  "exception": true,
+  "reason": "原文の data sources は、データの取得元を指す。用語の項目の出典（SOURCE）ではないので、「データソース」と訳した"
+ },
+ {
+  "en": "operation",
+  "ja": "浮動小数点演算",
+  "unit": "annex-xi",
+  "exception": true,
+  "reason": "原文の operation は、floating-point operation の一部である。用語集の floating-point operation の行の訳語「浮動小数点演算」で訳した"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "annex-xi",
+  "exception": true,
+  "reason": "原文の scope は、データセットかテストが及ぶ範囲を指す。規格の箇条の適用範囲ではないので、「範囲」と訳した"
+ },
+ {
+  "en": "subject matter",
+  "ja": "対象事項",
+  "unit": "article-1",
+  "exception": true,
+  "reason": "原文の Subject matter は、規則が扱う事項を示す条の見出しである。FDA の指針の対象分野とは概念が違うので、「対象事項」と訳した"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-1",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "SME",
+  "ja": "中小企業（SME）",
+  "unit": "article-1",
+  "exception": true,
+  "reason": "原文の SME は、small and medium-sized enterprise の略語である。用語集の SME（subject matter expert）とは別の語なので、「中小企業（SME）」と訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-1",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-11",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "SME",
+  "ja": "中小企業（SME）",
+  "unit": "article-11",
+  "exception": true,
+  "reason": "原文の SME は、small and medium-sized enterprise の略語である。用語集の SME（subject matter expert）とは別の語なので、「中小企業（SME）」と訳した"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-15",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "example",
+  "ja": "敵対的サンプル",
+  "unit": "article-15",
+  "exception": true,
+  "reason": "原文の example は、adversarial examples の一部である。用語集の adversarial example の行の訳語「敵対的サンプル」で訳した"
+ },
+ {
+  "en": "source",
+  "ja": "オープンソース",
+  "unit": "article-2",
+  "exception": true,
+  "reason": "原文の source は、open-source の一部である。「オープンソース」と訳した。用語の項目の出典（SOURCE）ではない"
+ },
+ {
+  "en": "activity",
+  "ja": "活動",
+  "unit": "article-2",
+  "exception": true,
+  "reason": "原文の activity は、人か組織が行う行為一般を指す法の語である。プロセスの中のタスクの集合を指す用語集の activity とは概念が違うので、「活動」と訳した"
+ },
+ {
+  "en": "competence",
+  "ja": "権限",
+  "unit": "article-2",
+  "exception": true,
+  "reason": "原文の competences は、国家安全保障に関する加盟国の権限を指す。意図した結果を達成する能力を指す用語集の competence（力量）とは概念が違うので、「権限」と訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-2",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "security",
+  "ja": "国家安全保障",
+  "unit": "article-2",
+  "exception": true,
+  "reason": "原文の security は、national security か public security の一部で、国や社会の安全を指す法の語である。情報とデータの保護を指す用語集の security（セキュリティー）とは概念が違う"
+ },
+ {
+  "en": "activity",
+  "ja": "活動",
+  "unit": "article-3-10",
+  "exception": true,
+  "reason": "原文の activity は、人か組織が行う行為一般を指す法の語である。プロセスの中のタスクの集合を指す用語集の activity とは概念が違うので、「活動」と訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-10",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-11",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-16",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-23",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-25",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-3",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-3",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "validation",
+  "ja": "検証データ",
+  "unit": "article-3-30",
+  "exception": true,
+  "reason": "原文の validation は、validation data（validation data set）の一部である。用語集の validation data の行の訳語「検証データ」で訳した"
+ },
+ {
+  "en": "validation",
+  "ja": "検証データセット",
+  "unit": "article-3-31",
+  "exception": true,
+  "reason": "原文の validation は、validation data（validation data set）の一部である。用語集の validation data の行の訳語「検証データ」で訳した"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-32",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "activity",
+  "ja": "活動",
+  "unit": "article-3-4",
+  "exception": true,
+  "reason": "原文の activity は、人か組織が行う行為一般を指す法の語である。プロセスの中のタスクの集合を指す用語集の activity とは概念が違うので、「活動」と訳した"
+ },
+ {
+  "en": "security",
+  "ja": "公の安全",
+  "unit": "article-3-45",
+  "exception": true,
+  "reason": "原文の security は、national security か public security の一部で、国や社会の安全を指す法の語である。情報とデータの保護を指す用語集の security（セキュリティー）とは概念が違う"
+ },
+ {
+  "en": "security",
+  "ja": "公の安全",
+  "unit": "article-3-46",
+  "exception": true,
+  "reason": "原文の security は、national security か public security の一部で、国や社会の安全を指す法の語である。情報とデータの保護を指す用語集の security（セキュリティー）とは概念が違う"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-47",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-48",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "infrastructure",
+  "ja": "重要インフラ",
+  "unit": "article-3-49",
+  "exception": true,
+  "reason": "原文の infrastructure は、critical infrastructure の一部である。用語集の critical infrastructure の行の訳語「重要インフラ」で訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-5",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "article-3-53",
+  "exception": true,
+  "reason": "原文の scope は、データセットかテストが及ぶ範囲を指す。規格の箇条の適用範囲ではないので、「範囲」と訳した"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-3-57",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "object",
+  "ja": "物",
+  "unit": "article-3-60",
+  "exception": true,
+  "reason": "原文の objects は、ディープフェイクが似せる実在の物を指す。ISO 29845 の定義のオブジェクトとは概念が違うので、「物」と訳した"
+ },
+ {
+  "en": "infrastructure",
+  "ja": "重要インフラ",
+  "unit": "article-3-62",
+  "exception": true,
+  "reason": "原文の infrastructure は、critical infrastructure の一部である。用語集の critical infrastructure の行の訳語「重要インフラ」で訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-63",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-64",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-65",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "security",
+  "ja": "公の安全",
+  "unit": "article-3-65",
+  "exception": true,
+  "reason": "原文の security は、national security か public security の一部で、国や社会の安全を指す法の語である。情報とデータの保護を指す用語集の security（セキュリティー）とは概念が違う"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-66",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "operation",
+  "ja": "浮動小数点演算",
+  "unit": "article-3-67",
+  "exception": true,
+  "reason": "原文の operation は、floating-point operation の一部である。用語集の floating-point operation の行の訳語「浮動小数点演算」で訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-68",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "article-3-9",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-43",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "concern",
+  "ja": "対象にする",
+  "unit": "article-9",
+  "exception": true,
+  "reason": "原文の concern は、「…に関わる」の意味の動詞である。用語集の concern（関心事）は名詞で、概念が違う。リスクが「…だけを対象にする」と訳した"
+ },
+ {
+  "en": "include",
+  "ja": "含めてもよい",
+  "unit": "article-9",
+  "exception": true,
+  "reason": "原文の may include は、許容の文である。forms.md の許容の形で「含めてもよい」と訳したので、「含む」の字が訳文にない"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "article-9",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "subject matter",
+  "ja": "対象事項",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の Subject matter は、規則が扱う事項を示す条の見出しである。FDA の指針の対象分野とは概念が違うので、「対象事項」と訳した"
+ },
+ {
+  "en": "service",
+  "ja": "使用開始",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の service は、putting into service（put into service）の一部である。用語集の putting into service の行の訳語「使用開始」で訳した。サービスの概念ではない"
+ },
+ {
+  "en": "registration",
+  "ja": "登録",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の Registration は、高リスク AI システムを EU データベースに登録することを指す。プリント基板の位置合わせとは概念が違うので、「登録」と訳した"
+ },
+ {
+  "en": "SME",
+  "ja": "中小企業（SME）",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の SME は、small and medium-sized enterprise の略語である。用語集の SME（subject matter expert）とは別の語なので、「中小企業（SME）」と訳した"
+ },
+ {
+  "en": "general",
+  "ja": "汎用目的",
+  "unit": "toc",
+  "exception": true,
+  "reason": "原文の general は、general-purpose AI model（system）の一部である。用語集の general-purpose AI model の行の訳語「汎用目的」で訳した。見出しの General ではない"
+ }
+]

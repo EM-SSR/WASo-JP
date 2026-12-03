@@ -1,0 +1,123 @@
+---
+title: 検査の結果の記録（穴付きの板、CDR）
+legal_owner: WASo-JP
+identification_number: PLATE-CHK
+revision_index: A
+date_of_issue: 2026-11-24
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例の作成-2
+document_type: Test report
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: CAD
+---
+
+# 範囲
+
+このドキュメントは、穴付きの板（以下、板）の CAD の成果物を、WASo-JP の waiso_check で審査した結果の記録（成果物 CHK）である。この版 A は、CDR に Baseline の成熟度で出す。記録なので、作った後に内容を変えない。成果物を直して審査し直したときは、新しい版を作る。
+
+このドキュメントのパスは、examples/waiso-auth/cad/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| .claude/skills/waiso-for-cad/SKILL.md | waiso-for-cad で機械の設計を作り、審査する手順 | 検査の一覧 |
+| PLATE-VERP | 穴付きの板の検証の計画 | 成果物にかける検査 |
+| PLATE-MDL、PLATE-DRW、PLATE-ANA | 審査した成果物 | 「記録した日と対象」の表 |
+
+.claude/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| STEP、AP242 | 製品データの交換の規格 ISO 10303、その応用規格 242 |
+| DXF | CAD の図面を交換する形式（Drawing Exchange Format） |
+| PDF | 印刷の体裁を保つドキュメントの形式（Portable Document Format） |
+| GVP | 形状の検証用のプロパティー（Geometric Validation Properties） |
+| PMI | 製品と製造の情報（Product and Manufacturing Information） |
+| SFA | NIST の STEP File Analyzer and Viewer |
+| NIST | 米国国立標準技術研究所（National Institute of Standards and Technology） |
+| VTK | 解析の結果を可視化するライブラリーと、そのファイルの形式（Visualization Toolkit） |
+| CDR | 詳細設計レビュー |
+| CHK、MDL、DRW、MESH、ANA | 成果物の記号。docs/waiso-auth/cad/process.md の成果物の表で定めた |
+
+# 記録した日と対象
+
+記録した日は 2026-11-24 である。対象は、次の成果物である。
+
+| 識別 | 改訂の記号 | ファイル | 審査の型 |
+|---|---|---|---|
+| PLATE-MDL | A | model/plate.step | 3D モデル、2D 図面（AP242） |
+| PLATE-DRW | A | drawing/plate.dxf | 2D 図面（DXF） |
+| PLATE-DRW | A | drawing/plate.pdf | 2D 図面（PDF） |
+| PLATE-MESH | A | analysis/ の inp、frd、vtu（9 個） | メッシュと解析の結果 |
+| PLATE-ANA | A | analysis/ana.qmd | 解析の報告書 |
+| PLATE-SYRS | A | docs/syrs.qmd | 要求仕様 |
+| PLATE-SDP、PLATE-REVP、PLATE-VERP、PLATE-ARCH、PLATE-BOM、PLATE-FAB、PLATE-USRD、PLATE-DRWL | A | docs/ の qmd と drawing/drawings.qmd | ドキュメント |
+
+# 使った道具
+
+| 道具 | 版 | 使い道 |
+|---|---|---|
+| WASo-JP の waiso_check | — | 承認した規則で審査する |
+| NIST の SFA（sfa-cl） | 5.54 | STEP の構文の検査（step-syntax） |
+| FreeCAD（FreeCADCmd） | 1.1.4 | 形状の検査（brep、freecad-check、freecad-bop、geom-quality、gvp-mass、gvp-centroid）、inp と frd の読み込み |
+| ezdxf | uv が取った版 | DXF の寸法と文字の読み込み（drawing-dxf） |
+| FreeCAD-WAISO の mesh_reader | src/FreeCAD-WAISO | メッシュの数と要素の品質の測度 |
+
+# 結果
+
+## 成果物ごとの所見の数
+
+| ファイル | 差戻し | 注意 | 注意のうち人の確認 | 注意のうち情報不足 | 提出 |
+|---|---|---|---|---|---|
+| model/plate.step（3D モデル） | 0 | 6 | 3 | 3 | できる |
+| model/plate.step（2D 図面（AP242）） | 0 | 6 | 3 | 3 | できる |
+| drawing/plate.dxf | 0 | 0 | 0 | 0 | できる |
+| drawing/plate.pdf | — | — | — | — | 型に当てる承認した規則がない |
+| analysis/Mesh_grid1.inp、Mesh_grid1.frd、grid1.vtu | 0 | 各 12 | 0 | 各 12 | できる |
+| analysis/Mesh_grid2.inp、Mesh_grid2.frd、grid2.vtu | 0 | 各 12 | 0 | 各 12 | できる |
+| analysis/Mesh_grid3.inp、Mesh_grid3.frd、grid3.vtu | 0 | 各 12 | 0 | 各 12 | できる |
+| analysis/ana.qmd | 0 | 8 | 6 | 2 | できる |
+| docs/syrs.qmd | 0 | 0 | 0 | 0 | できる |
+| docs/sdp.qmd、revp.qmd、verp.qmd、arch.qmd、bom.qmd、fab.qmd、usrd.qmd | 0 | 0 | 0 | 0 | できる |
+| drawing/drawings.qmd | 0 | 0 | 0 | 0 | できる |
+
+## 3D モデルの注意の所見
+
+| 規則 | 判定の値 | 理由 |
+|---|---|---|
+| WM-29 | 人の確認 | 尺度 1:1 は、人間が確かめる |
+| WM-30 | 人の確認 | 完全にモデル化しない形体の注記は、人間が確かめる。板には、ねじ山などの形体がない |
+| WS-28 | 人の確認 | 注記の点が注記の平面にあるかは、人間が確かめる |
+| WS-18 | 情報不足 | 板は 1 個の部品で、アセンブリーではない。そのため、アセンブリーの検証用のプロパティーがない |
+| WS-33、WS-34 | 情報不足 | FreeCAD-WAISO は、PMI の検証用のプロパティーを STEP に書かない |
+
+waiso_check は、3D モデルに step-syntax（WS-1〜WS-3）、形状（WS-4〜WS-11）、GVP（WS-14〜WS-16）、2D 図面（AP242）（WM-25、WM-26、WM-33、WG-21）の規則を当てた。どれも所見を出さなかった。
+
+## メッシュの注意の所見
+
+9 個のファイルの所見は、全て同じ 12 件の情報不足である（WV-44〜WV-48、WV-50、WV-52〜WV-57）。所見の文は、「規則のしきい値に当たる、値のある要素の種類と測度の組がない」である。格子の要素は 2 次の四面体（10 節点）で、Verdict の 4 月版は線形の要素にだけ範囲を持つ（docs/waiso-auth/cad/formalization.md「メッシュ」）。負のヤコビアンの規則（WV-49）と、最大の角の規則（WV-51）は、値のある組で判定し、所見を出さなかった。節点と要素の数（WV-42）と、結果の欄の値（WV-43）も、所見を出さなかった。
+
+## 解析の報告書の注意の所見
+
+| 規則 | 判定の値 | 理由 |
+|---|---|---|
+| WV-6、WV-7 | 情報不足 | 出典のある比較の値がないので、欄 vv20 を書いていない |
+| WV-15、WV-16、WV-20、WV-31、WV-34、WV-36 | 人の確認 | 人間が報告書を読んで決める |
+
+格子収束指数（WV-3〜WV-5）、記録の項目（WV-1、WV-2）、入力の範囲（WV-8）、単位（WV-9）の規則は、所見を出さなかった。
+
+## DXF の文字のコードページ
+
+FreeCAD 1.1.4 の TechDraw は、DXF（AutoCAD R14 の形式）のヘッダーの $DWGCODEPAGE を ANSI_1252 にし、文字列を UTF-8 で書いた。そのため、DXF を ezdxf で読むと、⌀、±、⊥、⏥ の文字が化ける。寸法の値は DIMENSION の実体の測った値で、公差クラス H7 は ASCII の文字なので、drawing-dxf の検査には影響しない。PDF の図面では、記号は正しく出る。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-24 | 最初の版。CDR に出す | 例の作成-2 |

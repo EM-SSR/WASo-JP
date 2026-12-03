@@ -1,0 +1,289 @@
+[
+ {
+  "unit": "スキルの要件",
+  "rule": "基-2-(1)-ウ",
+  "quote": "依頼の中心は、後半の検閲の要件である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "スキルの要件/オーケストレーションの要件/オーケストレーション",
+  "rule": "基-2-(1)-ウ",
+  "quote": "部下のエージェントは、管理 GUI を通してメインエージェントを監視する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "スキルの要件/検閲の要件/校正者",
+  "rule": "基-2-(2)-カ",
+  "quote": "必ずサブエージェントのサブエージェントの手で一段目のサブエージェントを校正してください。相互監視が必要です。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "スキルの要件/検閲の要件/強いルール",
+  "rule": "基-2-(1)-ウ",
+  "quote": "校正者も、強いルールに違反の項目を追加できる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "スキルの要件/検閲の要件/弱いルール",
+  "rule": "基-2-(2)-カ",
+  "quote": "校正者は近くの語のつながりを読み、ジャーゴンを指摘する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "文体",
+  "rule": "基-2-(1)-ウ",
+  "quote": "仮説は仮説と明示し、率直に言い切る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "文体",
+  "rule": "基-2-(1)-ウ",
+  "quote": "仕組みと結果は、数式と表を中心に書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の目的",
+  "rule": "Ⅰ-3",
+  "quote": "「エージェント・ソサエティ」",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "調査の目的",
+  "rule": "Ⅰ-6-ク",
+  "quote": "W3C",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の目的",
+  "rule": "Ⅰ-6-ク",
+  "quote": "COGA",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の目的",
+  "rule": "Ⅰ-6-ク",
+  "quote": "LLM（大規模言語モデル）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "調査の目的",
+  "rule": "Ⅰ-1",
+  "quote": "構造化したうえでブートストラップを順番に進める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "スキルの要件/オーケストレーションの要件/オーケストレーション",
+  "rule": "Ⅰ-6-ク",
+  "quote": "管理 GUI（グラフィカルユーザーインターフェース）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "文体",
+  "rule": "Ⅰ-1",
+  "quote": "読み手を慮った書き方にする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "終えるとき",
+  "rule": "Ⅰ-1",
+  "quote": "を修正した、または",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/コンテクストの表示と編集",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "作業の進捗は、グラフを",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/コンテクストの表示と編集",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "区画（コンパートメント）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/検閲の要件/検閲の対象",
+  "rule": "Ⅱ-4-イ",
+  "quote": "検閲の目的は、ジャーゴンをやめさせることである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "利用者の依頼を、オーケストレーションの要件と検閲の要件に分けて示す。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/検閲の要件/近いルール",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "近いルール",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/調査の目的",
+  "rule": "Ⅱ-2-イ",
+  "quote": "厳密な定式化を書き、構造化したうえでブートストラップを順番に進める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/調査の目的",
+  "rule": "Ⅱ-3-ウ",
+  "quote": "このスキルは、単なるスウォームというより「エージェント・ソサエティ」と呼べるものである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/作業の分担",
+  "rule": "Ⅱ-6-ア",
+  "quote": "例えば、文法の指令と語彙の指令は別のサブエージェントが扱う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor",
+  "rule": "Ⅲ-2-ア",
+  "quote": "# 調査エージェントの指示書",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/調査の目的",
+  "rule": "Ⅲ-3-ア",
+  "quote": "利用者が求めているのは、スキルの要件を LLM（大規模言語モデル）に対するコンテクストエンジニアリングの問題として一般化し、先行研究を参照して考えることである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/調査の目的",
+  "rule": "Ⅲ-2-エ",
+  "quote": "## 調査の目的 … **結論に書くのは、出典で確かめられたことである。** 出典で答えが出ない点は、ドキュメントの最後の節に問いとして書く。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件",
+  "rule": "Ⅲ-4-イ",
+  "quote": "依頼の中心は、後半の検閲の要件である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件",
+  "rule": "Ⅲ-2-カ",
+  "quote": "調査のドキュメントでは、各箇条の先頭の名前で項目を指す。 … - 全体 … - オーケストレーション … - 管理 GUI … - ルールの分担",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/全体",
+  "rule": "Ⅲ-2-イ",
+  "quote": "- 全体",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/オーケストレーション",
+  "rule": "Ⅲ-2-イ",
+  "quote": "### オーケストレーションの要件 … - オーケストレーション",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/管理 GUI",
+  "rule": "Ⅲ-3-キ",
+  "quote": "オーケストレーション用のチャットのセッションの両方が使う",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/コンテクストの表示と編集",
+  "rule": "Ⅲ-3-サ",
+  "quote": "人間は、その画面でコンテクストの供給を監視し、編集する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/オーケストレーションの要件/フック",
+  "rule": "Ⅲ-3-シ",
+  "quote": "docs/pdf のガイドを統合し、docs/translation に書かれた校正の手順を実行するフックを設計する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/検閲の要件/検閲の対象",
+  "rule": "Ⅲ-2-エ",
+  "quote": "- 検閲の対象 … 検閲の目的は、ジャーゴンをやめさせることである。 … ルールには、docs/translation に書かれた WASo-JP のルールを使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/スキルの要件/検閲の要件/強いルール",
+  "rule": "Ⅲ-3-シ",
+  "quote": "校正者も、強いルールに違反の項目を追加できる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/調べ方",
+  "rule": "Ⅲ-4-エ",
+  "quote": "出典ごとに、読んだ範囲（本文、本文の一部、要旨）を記録する。 … | 主張 | 出典のリンク | 位置 | 出典の値か一文 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/ドキュメントの形",
+  "rule": "Ⅲ-3-ス",
+  "quote": "その後に、出典の一覧を読んだ範囲ごとに並べる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/文体",
+  "rule": "Ⅲ-3-オ",
+  "quote": "文の書き方は、簡易技術英語（ASD-STE100）に準拠した技術文書を、自然な日本語に訳したものとする。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/文体",
+  "rule": "Ⅲ-2-エ",
+  "quote": "## 文体 … 見出しとファイル名には、内容を表す語を使う。 … パスは、リポジトリーのルートからの相対パスで書く。 … asd-ste100 スキル、meiseki スキルのほか、役に立つスキルを自分で参照し、適宜使う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/レビュー/レビューエージェントの起動",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "観点は、基本、表記、用語、文と構成の四つである。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "surveyor/終えるとき",
+  "rule": "Ⅲ-2-ウ",
+  "quote": "## 終えるとき",
+  "action": "修正",
+  "decision": null
+ }
+]

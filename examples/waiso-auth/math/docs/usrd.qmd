@@ -1,0 +1,77 @@
+---
+title: 有限和の公式の取扱説明書
+type: ユーザーマニュアル、記述、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-USRD
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Technical specification
+document_status: Preliminary
+maturity: Preliminary
+---
+
+# 範囲
+
+この取扱説明書は、有限和の公式の形式の証明を、手元の端末でビルドし、定理の文を出力する手順を説明する。読み手は、Lean 4 のプロジェクトを扱う技術者である。この取扱説明書は、CDR に Preliminary の成熟度で提出する取扱説明書（成果物 USRD）の版 A である。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| SUMS-FRM | 有限和の公式の定式化 | 定理と Lean の宣言の対応 |
+| SUMS-THM | 有限和の公式の定理と証明の対応の記録 | 定理の文と SHA-256 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| SHA-256 | 文字列から 256 ビットの値を計算するハッシュ関数の名前（Secure Hash Algorithm 256-bit） |
+| USRD | 成果物の記号。取扱説明書を指す（software/process.md の成果物の表） |
+
+# 実行の環境
+
+- Lean 4.36.0。lean/lean-toolchain が版を指定する
+- lake 5.0.0。Lean のインストールに含まれる
+- 外部のライブラリーは使用しない
+
+# 手順
+
+パスは、examples/waiso-auth/math/ からの相対パスである。
+
+1. ディレクトリー lean/ に移動する。
+2. `lake build` を実行する。出力の最後の行が「Build completed successfully」であることを確認する。
+3. 次の 2 行を記載したファイルを、lean/ に作成する。例えば、ファイルの名前は Check.lean である。lean/ で `lake env lean Check.lean` を実行すると、定理 Sums.sum_odd の文が出力される。ほかの定理の文は、2 行目の名前を「宣言の一覧」の定理の名前に置き換えて出力する。
+
+```
+import Sums
+#check @Sums.sum_odd
+```
+
+4. 出力の空白の連なりを空白 1 個にし、UTF-8 の SHA-256 を計算する。値は、SUMS-THM の表の値と一致する。
+
+# 宣言の一覧
+
+| 宣言 | 内容 | 定式化のドキュメントのラベル |
+|---|---|---|
+| Sums.sumTo | 和 $\sum_{i=0}^{n-1} f(i)$ を表す関数 | なし |
+| Sums.sum_odd | 奇数の和の公式 | thm-sum-odd |
+| Sums.two_mul_sum_succ | 1 から $n$ までの整数の和の公式 | thm-sum-succ |
+| Sums.mul_succ_mod_two | 積 $n(n+1)$ の偶奇 | cor-mul-succ |
+
+# 誤りの表示
+
+| 表示 | 原因 | 対応 |
+|---|---|---|
+| `error: build failed` | 証明の 1 個が、Lean のカーネルに受理されない | 表示の前の行のファイルと行の番号で、証明を修正する |
+| `unknown constant` | `#check` の宣言の名前が誤っている | 宣言の一覧の名前を使用する |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

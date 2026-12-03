@@ -1,0 +1,26 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 6.1 部品／製品の水準の検証用のプロパティー"
+---
+
+<!-- id: 6.1 | standard: CAx-IF Polyline 2.3 | kind: body | words: 178 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 664–687 -->
+
+### 6.1 部品／製品の水準の検証用のプロパティー
+
+ファイルが持つ PMI の情報を要約してユーザーに示すため、検証用のプロパティーは、ファイルの最上位の部品（製品）で定めることが可能である。
+
+**6.1.1 ファイルごとのアノテーションの総数** この値は、ファイルの中のアノテーションの総数を持つ。アノテーションの意味の上の由来（PMI か、ほかのものか）と、どのビューに割り当てたかは問わない。name の属性に使うことを提案する文字列を、下の図 22 に示す。
+
+**図 22：ファイルの中のアノテーションの総数を表す、PMI の検証用のプロパティー**
+
+**6.1.2 ビューの総数** ファイルの中のビューの総数も、ファイルの最上位の製品にリンクする。STEP のファイルの構造は、アノテーションの総数と同じである（図 22 を参照）。違うのは、name の属性に提案する文字列だけで、次のとおりである。
+
+**属性 property_definition.name**
+**representation.name**
+**value_representation_item.name**
+**value_representation_item.value_component**
+
+**推奨する値 'pmi validation property' '' 'number of views'**
+
+**（ビューの数）**
+
+**表 3：検証用のプロパティー「number of view」の属性の値**

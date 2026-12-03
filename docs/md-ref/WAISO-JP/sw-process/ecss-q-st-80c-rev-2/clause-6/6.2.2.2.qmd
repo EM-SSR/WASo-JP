@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.2 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.2 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 49 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 190–196 -->
+
+**6.2.2.2**
+
+ECSS-Q-ST-80_0720083
+
+a. 供給者は、ソフトウェア製品のディペンダビリティーと安全性の解析をしなければならない。この解析では、安全性とディペンダビリティーについてシステムレベルで解析した結果を使わなければならない。解析の目的は、個々のソフトウェアコンポーネントの重要度を決めることである。
+
+期待される出力：ソフトウェアのディペンダビリティーと安全性の解析の報告 [PAF、-；PDR]。

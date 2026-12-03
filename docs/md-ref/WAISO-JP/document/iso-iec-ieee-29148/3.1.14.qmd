@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.14 情報項目"
+---
+
+<!-- id: 3.1.14 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 32 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 157–160 -->
+
+### 3.1.14
+
+**情報項目**
+
+人が使うために作成、保存及び提供する、個別に識別可能な情報のまとまり。
+
+（出典：ISO/IEC/IEEE 15289:2017 の 3.1.13 を変更した。注記 1 と注記 2 を削除した。）

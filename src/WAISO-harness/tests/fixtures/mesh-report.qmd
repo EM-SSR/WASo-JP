@@ -1,0 +1,11 @@
+---
+title: 試験用のメッシュの記録
+type: 解析の報告書
+mesh:
+  nodes: "4"
+  elements: "1"
+  files:
+    - tetra.inp
+---
+
+試験用の、正四面体 1 個のメッシュの記録である。

@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (6) 輸入者"
+---
+
+<!-- id: article-3-6 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 39 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 20–20 -->
+
+- (6) 「輸入者」とは、EU の域内に所在するか設立された自然人又は法人で、第三国で設立された自然人又は法人の名前又は商標を付けた AI システムを上市する者をいう。

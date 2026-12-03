@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 128-1 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 128-1 | kind: foreword-changes | words: 66 | source: docs/sources/standards/mechanical/drawing/iso-2020-128-1-fundamental-requirements-preview.md 行 39–44 -->
+
+この第 2 版は、第 1 版（ISO 128-1:2003）を技術的に改訂したもので、第 1 版を取り消して置き換える。前の版からの主な変更点は、次のとおりである。
+
+- 索引を ISO 128-100 に移した。
+
+- 引用を、ISO 128 シリーズの改訂した部を指すように更新した。
+
+ISO 128 シリーズの全ての部の一覧は、ISO のウェブサイトで見ることが可能である。

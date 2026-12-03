@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 7731 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 7731 | kind: foreword-changes | words: 16 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 63–63 -->
+
+この第 2 版は、第 1 版（ISO 7731:1986）を技術的に改訂したもので、第 1 版を取り消して置き換える。

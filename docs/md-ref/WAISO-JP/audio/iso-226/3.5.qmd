@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 226 3.5 等ラウドネスレベル曲線"
+---
+
+<!-- id: 3.5 | standard: ISO 226 | kind: terms | words: 22 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 90–94 -->
+
+**3.5**
+
+**等ラウドネスレベル曲線**
+
+音圧レベルと周波数の平面の上の曲線で、同じ大きさと判断される純音を座標で表す点を結んだもの。

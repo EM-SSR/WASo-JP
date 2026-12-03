@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 29845 3.1.8 設計モデル"
+---
+
+<!-- id: 3.1.8 | standard: ISO 29845 | kind: terms | words: 18 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 84–87 -->
+
+### 3.1.8
+
+**設計モデル**
+
+データセットのうち、モデルの形状と補足の形状を含む部分。
+
+（出典：ISO 16792:2006 の 3.10）

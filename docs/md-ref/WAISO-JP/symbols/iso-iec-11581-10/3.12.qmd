@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO/IEC 11581-10 3.12 選択"
+---
+
+<!-- id: 3.12 | standard: ISO/IEC 11581-10 | kind: terms | words: 44 | source: docs/sources/standards/design/symbols/iso-iec-2010-11581-10-icons-preview.md 行 244–254 -->
+
+**3.12**
+
+**選択**
+
+後のアクションの対象にするアイコンを、明示的に識別すること。
+
+**例**
+
+マウスを使うときは、マウスのボタンを 1 回クリックして選択する。
+
+注記 1：ISO/IEC TR 11580:2007 の定義 2.10 を基にした。

@@ -1,0 +1,100 @@
+[
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "強いルールは、完全に禁止する語と言い回しを定めるルールである。ルールベースのエージェントでも検出できる程度のものとする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "基-2-(1)-ウ",
+    "quote": "弱いルールの校正者は、近くの語のつながりのみを読む。そのため、文脈の飛躍は許す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅱ-5-ア-(ア)",
+    "quote": "1トピックを1ファイルに書く方式の効果",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/手掛かり",
+    "rule": "Ⅱ-4-イ",
+    "quote": "Hearst 1997 の TextTiling（語の結束による話題の区切り）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅱ-5-ウ-(イ)",
+    "quote": "文章全体に点数を付ける評価で、LLM の点数と人の点数がどれだけ一致したかも集める。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅱ-5-ウ-(ア)",
+    "quote": "先行研究の区分（結束性と一貫性、語の単位と文の単位）で分けられるか",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-2-イ",
+    "quote": "## 調べる問い",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-サ",
+    "quote": "これらの方法で、まとまりのない箇所を検出したときの適合率と再現率",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-オ",
+    "quote": "局所的な一貫性を扱う理論とモデルは、次のとおりである。…ニューラルモデルによる一貫性の評価",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-シ",
+    "quote": "メニューの階層とウェブサイトの構造の研究が候補である。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-4-イ",
+    "quote": "弱いルールの校正者は、近くの語のつながりのみを読む。そのため、文脈の飛躍は許す。近いルールが扱う局所的な一貫性も、隣り合う文のつながりである。二つのルールが重なる範囲を、先行研究の区分（結束性と一貫性、語の単位と文の単位）で分けられるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-キ",
+    "quote": "ユーザーは、構造化を、要素を分類して仕分けることと捉えている。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/調べる問い",
+    "rule": "Ⅲ-3-キ",
+    "quote": "LLM の校正者は、まとまりのない散文や神ファイルを、箇所を特定して指摘できるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "discourse-structure/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-オ",
+    "quote": "Chroma の実験は、探す情報の周りに関係のない文章を置いた。",
+    "action": "修正",
+    "decision": null
+  }
+]

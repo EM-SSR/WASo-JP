@@ -1,0 +1,929 @@
+{
+ "review": 322,
+ "owner": "実装に合わせた修正-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/README.md",
+  "docs/waiso-auth/log/reviews/README.md",
+  "docs/waiso-auth/management/design.md",
+  "docs/waiso-auth/management/README.md",
+  "docs/waiso-auth/math/design.md",
+  "docs/waiso-auth/math/README.md",
+  "docs/waiso-auth/documentation/design.md",
+  "docs/waiso-auth/documentation/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "次の節からなる。<br>・範囲",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1（3）ウに「「本表と付表から成る」などは漢字で書く」とあり、常用漢字表の訓「成る」を使って「から成る」と書く。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "次の節からなる。<br>・モジュールの構成",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1（3）ウに「「本表と付表から成る」などは漢字で書く」とあり、常用漢字表の訓「成る」を使って「から成る」と書く。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "次の節からなる。<br>・表の読み方",
+     "rule": "Ⅰ-1",
+     "basis": "解説 Ⅰ-1（3）ウに「「本表と付表から成る」などは漢字で書く」とあり、常用漢字表の訓「成る」を使って「から成る」と書く。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "（`--quiet --pmml=- 式` で MathML を出す。Strawberry Perl の perl.exe で直接呼ぶ）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "「括弧の中で文が終わる場合には、句点（。）を打つ。」とあり、括弧の中で最初の文には句点があるのに、最後の文「直接呼ぶ」には句点がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "checks/ の 7 個の検査は、入力の種類ごとに 4 本のファイルにまとめた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（checks/__init__.py の行と参照するドキュメントの表は 8 個の検査とし、symbols.py、numbers.py、formal.py、theorems.py の 4 本が持つ検査も 2＋2＋3＋1＝8 個である）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "その表は、13 個のレビューの列と、15289 の型と工程の列を持つ。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「その表」が、このファイルの表と、ほかのプロファイルの process.md の表のどちらを指すのか分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "unc-bad.qmd：$u_c$ の値（checks.md の欄 uc）が 0.0123 で、推定値の位が違い、$u_c$ が式（10）と合わない",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "101 字の和文、読点 4 個の文、漢字が 7 字続く文、名詞が 4 個続く文、26 語の英文、セミコロンの文",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "パッケージ waiso_for_math の設計。次の節からなる。<br>・モジュールの構成<br>・既にあるコードとの接続（Software の検査の再利用）<br>・8 個の検査の設計<br>・定理の文の承認の画面<br>・試験の設計",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする（見出しを追えば全体がつかめるようにする）。math/README.md の design.md の行が挙げる節の名前は、design.md の実際の見出し（「検査ごとの設計」「確認する点」など）と一致せず、「確認する点」が抜けている。ほかの README は節の名前を各ファイルに合わせているのに、この行だけそろっていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "log/reviews/{範囲}/review-{ID}.json",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。記録が docs/waiso-auth/log/reviews/{範囲}/ に置かれていて、docs/waiso-auth を起点にしても 3 階層になり、基準より深い。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "plugin.py | 管理システムへのつなぎ。ツール waiso_plan、API、作業中に移る条件の関数 start_refusals、GUI のビュー",
+     "rule": "Ⅰ-6-ク",
+     "basis": "Ⅰ-6-ク は「略語は、元になった用語を示してから用い、必要に応じて説明を添える」とする。management/design.md の略語の表で追加した略語は SDD、JSON、LS、LF、MPXJ で、API と GUI は表に入っていない。一方、同じ形の math/design.md は API と GUI を略語の表に追加している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "・Docs、MG、Math の計画（[bootstrap-docs-management-math.md](profiles/bootstrap-docs-management-math.md)）と、そのコード、日程、設計のファイル",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「のファイル」が「設計」だけに係るのか、「コード、日程、設計」の全てに係るのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、プロファイル MG の Python のパッケージ waiso_for_management の設計を定める。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「の」が 4 回続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "タスクの 4 個の記録と作業中への遷移の場所は、",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「の場所」が「遷移」だけに係るのか、「記録」にも係るのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個とも、qmd の YAML の欄を読むだけの短い検査だからである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。mg-items は items.miss を呼び、kind に missing-section と empty-section を持つので、見出しも読む。「YAML の欄を読むだけ」は不正確である。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "比べ方は `waiso_auth.thresholds.judge` が判定する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。「比べ方は」と「判定する」が呼応しない。判定するのは比べた結果であり、比べ方ではない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "先行のない作業（start 以外）、後続のない作業（finish 以外）、先行の辺が全て FF か SF の作業、後続の辺が全て SS か SF の作業",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。4 個の条件を一続きに並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "evm.py が評価できる木の節点は、5 個の変数の名前、数の定数、四則演算、符号の演算である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "TPL では完了したタスクの budget を BCWP に、actual.cost を ACWP に数える。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「完了したタスクの」が actual.cost にも係るのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "metric が cpi のとき、$\\hat v_q(\\delta) = \\mathrm{CPI}$ の 1 行を返し、thresholds.judge が判定する",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。「返し」の主語（検査、省略されている）と「判定する」の主語（thresholds.judge）が文の途中で変わる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "mg-float の WR-5 は、review.md の 4 値をそれぞれの条件の例で試す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。規則 WR-5 は「試す」の主体ではない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2026-11-28 に、実装の REVIEWS と process.md の表を照らして確認した。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。「確認する点」の節に、確認が済んだ作業の報告が入っている。確認を済ませたことは変更の履歴にも書いてある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "タスク 194 のライターが書いた。",
+     "rule": "基-2-(2)-イ",
+     "basis": "副次的な情報は、別のページで対応するとよい。management/design.md と math/design.md で、設計の内容と関係のない、ファイルを書いた作業者の経緯が本文に入っている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "process.md を書くライターと YAML の欄の名前を、メインエージェントが決めた点に合わせて書いた。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「process.md を書く」が「ライター」だけに係るのか、「YAML の欄の名前」にも係るのかが判然としない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、プロファイル Math の Python のパッケージ waiso_for_math の設計を定める。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個のパッケージの外の変更は、",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、表現を工夫して伝える。math/design.md は「3 個のパッケージ」がどれかを示していない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "1 個の検査の行を、kinds で複数の規則に分ける（WT-11〜WT-13、WT-18 と WT-19）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。誰が行を分けるのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "statements.approve が、その時点の $H(\\mathrm{stmt}(t))$ を statement_sha256 に、承認を status に、承認した人と日付を approved_by と approved に書く",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "mpmath の版は、配布元から入る 1.3.0 にした。1.4.1 は、配布元から入らない。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、表現を工夫して伝える。「配布元から入る」が何を指すか（インストールできるかなど）が分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "math-recompute の WT-17 は、review.md の 4 値をそれぞれの条件の例で試す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。規則 WT-17 は「試す」の主体ではない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "外部のライブラリーを使う処理は jobs/ に置き、runner.py が uv の環境で走らせる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。jobs/nouns.mjs は kuromoji（npm）を使うので、uv の環境では走らない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "比べ方と日付の条件は、`waiso_auth.thresholds.judge` が判定する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の呼応が読み取れるようにする。「比べ方」と「判定する」が呼応しない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この処理を関数 `process.row(store, path)` に分け、target_maturity と docs-status の両方が使う。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。「分け」の主語（省略されている）と「使う」の主語が文の途中で変わる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この処理を関数 `process.row(store, path)` に分け、target_maturity と docs-status の両方が使う。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。節の初めの文と節「成果物の条件の計算」では deliv.py も process.row を使うとしているのに、「両方」は 2 個だけを挙げている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "読み込みは、共通の部分の設計が waiso に追加する terms.py が行う。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。一つの文に「が」が 2 回続き、主語が分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アンカー `#id` は、ファイルの中の位置の名前で、参照先の見出しの id と比べる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。「アンカーは…名前で」から、主語が省略された「比べる」に変わる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "deliv.py の `deliv(store, path)` は、$\\mathrm{deliv}(\\delta)$ の 7 個の項を、それぞれ真か偽で返す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。後の文で計算の仕方が書かれている項は、行、成熟度、miss、unresolved、submit、hum の 6 個で、7 個目の項の計算が書かれていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "docs-readability は、review.md「しきい値と記録による判定」の 4 値を、それぞれの条件の例で試す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。検査 docs-readability は「試す」の主体ではない。試すのは試験である。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "読む順に並べる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。何を並べるのかが示されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規格、成果物の型と必須の項目 $R(y)$、成果物の条件 $\\mathrm{deliv}(\\delta)$、判定者、既にある成果物の type",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規格と箇条、水準、判定者、対象、検査",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "{範囲} は、{ID} を含む、32 個ずつの番号の範囲のディレクトリー（1-32、33-64 など）である。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。記録が docs/waiso-auth/log/reviews/{範囲}/ に置かれ、docs/waiso-auth から 3 階層の深さになっており、基準を超えている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "13 個のレビューの日本語の名前は、management/process.md の名前に一致する。2026-11-28 に、実装の REVIEWS と process.md の表を照らして確認した。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。見出し「確認する点」の下に、確認が済んだ事項と決めた事項（「WBS、CMR、PRG、RAR、REVD の YAML の欄の名前は、「日程とドキュメント」の表のとおりにする。」）があり、見出しと中身が合っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "4 個の点は、2026-11-28 に、実装と決定 68 で次のとおりに決まった。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。math/design.md の見出し「確認する点」の下は、全て決まった値になっており、見出しが節の中身を表していない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "profiles/ の行の計画のファイルの並びを直した",
+     "rule": "基-2-(2)-エ",
+     "basis": "用法で判定する語「直す」は「修正する」と書く（「見直す」は使える）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "係り方と主語が分かりにくい文を直し",
+     "rule": "基-2-(2)-エ",
+     "basis": "用法で判定する語「直す」は「修正する」と書く（「見直す」は使える）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "主語の分かりにくい文を直した",
+     "rule": "基-2-(2)-エ",
+     "basis": "用法で判定する語「直す」は「修正する」と書く（「見直す」は使える）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "指摘に従い文を直した",
+     "rule": "基-2-(2)-エ",
+     "basis": "用法で判定する語「直す」は「修正する」と書く（「見直す」は使える）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "log/reviews/ の行の記録のパスを、レビューの番号の範囲のディレクトリーの下のパスにした",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が 6 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "{範囲} は、{ID} を含む、32 個ずつの番号の範囲のディレクトリー（1-32、33-64 など）である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。読点で区切った「{ID} を含む」が「32 個ずつの番号の範囲」と「ディレクトリー」のどちらに係るかが分からない。また「の」が続く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PROCESS_MD は docs/waiso-auth/management/process.md である。このファイルは、formalization.md の成果物の表を書き直したファイルである。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語と指示される語は近くに置く。この設計のファイルは自身を「このファイル」と呼んでいるため、ここでの「このファイル」が process.md なのか design.md なのかが紛らわしい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PROCESS_MD は docs/waiso-auth/math/process.md である。このファイルは、formalization.md「工程と成果物」の表を、ほかのプロファイルの process.md の表の形で書き直したファイルである。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語と指示される語は近くに置く。範囲の節で「このファイル」は design.md を指しており、ここでの「このファイル」が process.md なのかが紛らわしい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "計画 $\\mathcal{P} = (A,\\ E_{\\mathcal{P}},\\ h,\\ d,\\ \\rho,\\ b)$ のデータクラスと、TPL、日程、WBS から $\\mathcal{P}$ を作る関数 load(file)",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「データクラスと、TPL、日程、WBS」が四つの並びにも読めて、TPL、日程、WBS が load の入力であることが分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "上の水準の作業は、TPL では parent_plan の日程の account の作業、日程では要約の作業",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が続き、どの語がどの語に係るかが分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次に、写したプロジェクトの em' の文を変える。そうすると、statement-changed の行を返す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。前の文の主語は試験をする人で、「行を返す」の主語（検査）が書かれていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "symbols.py は数式の記号、numbers.py は数値、formal.py は形式言語、theorems.py は定理を読む。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。4 組の対応が一つの文に並んでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "`artifact.register` で、.zed を {Z 仕様}、.ebnf を {文法}、.mml を {数式の MathML} にする。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。3 組の対応が一つの文に並んでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "8 個の検査の入力、指摘の種類、判定の式と、28 個の規則の候補（WT-1〜WT-28）",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。4 個の事項が一つの文に並んでいる。ほかの行は箇条書にしている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "10 個の検査の入力、kind、違反の式と、しきい値 $\\Theta^{0}_{\\text{Docs}}$",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。4 個の事項が一つの文に並んでいる。ほかの行は箇条書にしている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個のパッケージの外の変更は、共通の部分の設計にある。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。このファイルでは「3 個のパッケージ」が何を指すのかが書かれておらず、「共通の部分の設計」へのリンクもない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "jobs/blocks.py は、markdown-it-py と mdit-py-plugins の front_matter と dollarmath でファイルを読む。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「と」と「の」が重なり、front_matter と dollarmath が mdit-py-plugins だけに属するのかが分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "見出しの段が 6 段、子が 1 個の見出し、子の前の段落がある",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "三つ以上の情報を並べるときには、箇条書を利用する。三つの違反が形のそろわないまま一つの文に並んでいる。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査の名前に接頭辞 docs- を付けた 4 本のファイルと、process.md と、このファイルの行を修正した。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。接頭辞を付けたのがファイルなのか検査の名前なのかが分からず、「行」が三つの全てに係るのかも分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "log/reviews/{範囲}/review-{ID}.json",
+     "rule": "G-3",
+     "basis": "G-3：ディレクトリーの深さは 2 階層を基準にする。レビューの記録は docs/waiso-auth の下の log/reviews/{範囲}/ の 3 階層目（129-160 など）に置いてあり、基準の深さを超える。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$T_4$ は定数で、今は「(\\*)」を持つ。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "の (英語、訳語) の対である。",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "記録の保存先を、レビューの番号の範囲のディレクトリーにしたことに合わせて",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（log/reviews/README.md の変更の履歴で「の」が 3 回続く）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "management/process.md の表は、13 個のレビューの列と、15289 の型と工程の列を持つ。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「15289 の」が「型」だけに係るのか、「型と工程」の両方に係るのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\kappa$ と $\\lambda$ は、`semp(file)` が、同じ organize のプロジェクトで承認した SEMP の行から読む。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（何と「同じ」プロジェクトなのかが書かれていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "mg-risk-index、mg-items、mg-gate の 3 個の検査は、checks/documents.py の 1 本にまとめた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CPI = BCWP / ACWP、SPI = BCWP / BCWS、TCPI = (BAC − BCWP) / (EAC − ACWP) である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "schedule.plan.json は、schedule.md の 18 個の作業の三点見積りと辺と、TPL の parameters の値を写した TPL である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。（「の」が続いて、「辺」が何の辺かも分かりにくい）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "MPXJ の Python のパッケージが使う Java の版と、この端末の Java（Amazon Corretto 25）で MPXJ が動くか",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。（「Java の版」と「MPXJ が動くか」という二つの確認点が、一つの項目の中で一つの述語に掛けられている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・PROCESS_MD の文の「このファイル」を process.md にした。plan.py と mg-vertical-trace の行の係り方を修正した。項目の規則が欄の名前を使う文は、節「日程とドキュメント」に移した",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。（三つの別々の変更が一つの箇条に入っていて、箇条書の一部なのかどうかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "モジュール exclusions.py を tailoring.py に、Σ の表 mg_exclusions を mg_tailoring に、列 excluded を tailored_out にした",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "id が thm-、lem-、cor-、prp- で始まるもの",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・$u_c$ の値（checks.md の欄 uc）は 0.0123 である",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（違反として入れた点なのに、何の違反になるのかを書かず、値だけを示している）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・Z の型検査器を fuzz にし、節「math-z」を追加した。確認する点の 4 項目を、実装と決定 68 で決まった値にした。latexmlmath の引数を書いた",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。（一つの箇条に三つの別々の変更が入っている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "・レビューの指摘に従い、3 個以上の並びを箇条書にし、主語の分かりにくい文を修正した。PROCESS_MD の文から、書いた作業者を除いた。節「確認する点」の名前を「実装で決まった点」にした",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。（一つの箇条に複数の別々の変更が入っている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design.md を実装に合わせて改訂したので、design.md とこのファイルの行の改訂を合わせた。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（math/README.md。「design.md の行とこのファイルの行の改訂の値を更新した」のか、「design.md 本体とこのファイルの改訂をそろえた」のかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design.md を実装に合わせて改訂したので、design.md とこのファイルの行の改訂を合わせた。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（management/README.md。「design.md と」が「このファイルの行」と並ぶのか、「合わせた」に係るのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "design.md を実装に合わせて改訂したので、design.md とこのファイルの行の改訂を合わせた。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（documentation/README.md。「design.md と」が「このファイルの行」と並ぶのか、「合わせた」に係るのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "jobs/blocks.py は、markdown-it-py と、mdit-py-plugins の 2 個のプラグイン（front_matter、dollarmath）でファイルを読む。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「markdown-it-py と mdit-py-plugins」の 2 個がプラグインだとも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "waiso_auth.plugin.init は、この関数を呼ぶ。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（直前の段落では「この関数」が process.row を指しているので、この文の「この関数」が init(store) なのか process.row なのかが紛れる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "YAML のキー recorded、target、tool、tool_version、result である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則のパラメーターに threshold: artifact、compare: >=、tolerance を書く",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "target_maturity、docs-status、deliv.py は、この関数を使う。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "行、状態、成熟度の項は process.row と organize.plan.required で、miss は items.miss で計算する。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（7 個の項の計算の方法が、2 文に分けて並べてある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "jobs/nouns.mjs は、1 個のファイルの和文の文を全て受け取り",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査の名前の節を、checks.md の名前の修正に合わせた。指摘に従い文を修正した",
+     "rule": "基-2-(1)-オ",
+     "basis": "伝えるべき内容は取捨選択し、文書の目的に照らして必要となる情報に絞って、その範囲を正確に書くよう努める。（どの文をどう直したのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "指摘に従い、文を修正した",
+     "rule": "基-2-(1)-オ",
+     "basis": "伝えるべき内容は取捨選択し、文書の目的に照らして必要となる情報に絞って、その範囲を正確に書くよう努める。（documentation/design.md の 3 版目。どの文をどう直したのかが分からない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "documentation/、management/、math/、log/reviews/README.md の行を追加した。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "log/reviews/、documentation/、management/、math/ の行の改訂を、各ファイルの変更の履歴の行の数に合わせた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "formalization.md、checks.md、rule-candidates.md の行の並びを箇条書にし",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファイルの表に、題名、改訂、種類の列を追加した",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。（management/README.md、math/README.md、documentation/README.md の変更の履歴に、同じ文がある）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Math は Neuralware を読み込まない（tree.md「依存の木と部分の場所」）。",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。math/design.md が引く tree.md は、参照するドキュメントの表になく、リンクも付いていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "メインエージェントは、フェーズ 4 で、この 2 個を guard.md の形 B の集合 $\\mathcal{A}_h$ に入れる。",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。math/design.md が引く guard.md は、参照するドキュメントの表になく、どのパスのファイルかも示されていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "WT-17 の試験では、math-recompute で、review.md の 4 値をそれぞれの条件の例で試す。",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。math/design.md が引く review.md は、参照するドキュメントの表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "表の 21 行のうち、13 行は software/process.md の行を使い、8 行は Math の成果物である。",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。math/design.md が引く software/process.md は、参照するドキュメントの表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "この順は、[schedule.md](../profiles/bootstrap-docs-management-math-schedule.md)「JCL」の計算の順である。",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。management/design.md が引く schedule.md は、参照するドキュメントの表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "（ECSS-E-ST-40C Rev.1 の附属書 S.1）",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。management/design.md が引く規格 ECSS-E-ST-40C Rev.1 は、参照するドキュメントの表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| SDD | ソフトウェア設計ドキュメント（Software Design Document。[software/process.md](../software/process.md)） |",
+     "rule": "WD-13（ISO/IEC/IEEE 15289 7、知識）",
+     "basis": "各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。documentation/design.md が引く software/process.md は、参照するドキュメントの表にない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| log/reviews/{範囲}/review-{ID}.json | レビュー {ID} の記録 | 回の番号 | 記録 | レビュー {ID} の回ごとの指摘と判定。管理システムが書く |",
+     "rule": "WD-4（ISO 29845 4.7.2、知識）",
+     "basis": "ドキュメントの一覧は、WAISO の全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。この行はパスの型だけを示し、個々の記録の識別番号と改訂の記号を載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "範囲は、1-32、33-64 のように、32 個ずつに分ける。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。記録は docs/waiso-auth/log/reviews/{範囲}/ に置かれ、docs/waiso-auth の下で 3 階層になる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "log/reviews/{範囲}/review-{ID}.json",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。記録が docs/waiso-auth/log/reviews/{範囲}/ に置かれていて、docs/waiso-auth を起点にしても 3 階層になり、基準より深い。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-10"
+   },
+   "reason": "記録のディレクトリーの深さは、このファイルの記述では決まらない。記録のパスは、承認した計画 profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) = log/range(i)/review-i.json で決まっている。この式は、D-2（直下の要素を 32 個までにする規則）を満たすために、範囲のディレクトリーを 1 段加えた。メインエージェントは、この式で 325 本の記録を既に移し、管理システムのコードも、この式で記録を書く。この作業の指示は、コードとログを変えず、ドキュメントの記述を新しいパスに合わせることである。README.md のパスを浅く書くと、実際の記録の場所と合わなくなる。G-3 の 2 階層は基準で、D-2 の上限を守るための 1 段の追加は、計画で決めた例外である。",
+   "decision": "認める",
+   "judge_reason": "記録のパス log/reviews/{範囲}/review-{ID}.json は、対象の log/reviews/README.md が引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 range(i) と path_rev(i) で決まっていて、このドキュメントは実際の場所を書いているだけなので、G-3 の 2 階層という基準から外れていることはこのファイルの記述の欠陥ではない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "{範囲} は、{ID} を含む、32 個ずつの番号の範囲のディレクトリー（1-32、33-64 など）である。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。記録が docs/waiso-auth/log/reviews/{範囲}/ に置かれ、docs/waiso-auth から 3 階層の深さになっており、基準を超えている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-32"
+   },
+   "reason": "1 回目の 1-10 と同じ指摘で、その反論 2513 は認められた。記録のパスは、README.md が引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) と range(i) で決まっている。メインエージェントは、この式で記録を既に移し、管理システムのコードも、この式で記録を書く。README.md は記録の実際の場所を書いているので、文を直しても深さは変わらない。",
+   "decision": "認める",
+   "judge_reason": "記録のパス {範囲}/review-{ID}.json は、log/reviews/README.md が引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) と range(i) で決まっており、指摘された文はその実際の場所を書いているだけなので、この文を直しても G-3 の深さは変わらない。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "log/reviews/{範囲}/review-{ID}.json",
+    "rule": "G-3",
+    "basis": "G-3：ディレクトリーの深さは 2 階層を基準にする。レビューの記録は docs/waiso-auth の下の log/reviews/{範囲}/ の 3 階層目（129-160 など）に置いてあり、基準の深さを超える。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-20"
+   },
+   "reason": "1 回目の 1-10 と 2 回目の 2-32 と同じ指摘で、反論 2513 と 2514 は認められた。記録のパスは、README.md が引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) と range(i) で決まっている。管理システムのコードは、この式で記録を書き、既にある記録も、この式のパスに移してある。README.md は記録の実際の場所を書いているので、文を直しても深さは変わらない。",
+   "decision": "認める",
+   "judge_reason": "記録のパス log/reviews/{範囲}/review-{ID}.json は、log/reviews/README.md が引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) と range(i) で決まる実際の置き場所であり、文書の記述を直しても階層の深さは変わらないので、G-3 の指摘は文書の修正の対象にならない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "範囲は、1-32、33-64 のように、32 個ずつに分ける。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。記録は docs/waiso-auth/log/reviews/{範囲}/ に置かれ、docs/waiso-auth の下で 3 階層になる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-40"
+   },
+   "reason": "1-10、2-32、3-20 と同じ指摘で、反論 2513、2514、2515 は認められた。記録のパスは、README.md が引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) と range(i) で決まっている。管理システムのコードは、この式で記録を書き、既にある記録も、この式のパスに移してある。README.md は記録の実際の場所を書いているので、文を直しても深さは変わらない。",
+   "decision": "認める",
+   "judge_reason": "記録を置く 3 階層のパスは、対象のファイルが引く profiles/bootstrap-docs-management-math-code.md「ログの出力先」の式 path_rev(i) と range(i) で決まっており、対象の文はその実際の場所を書いているだけなので、この文を直しても G-3 の深さは変わらず、指摘は当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| log/reviews/{範囲}/review-{ID}.json | レビュー {ID} の記録 | 回の番号 | 記録 | レビュー {ID} の回ごとの指摘と判定。管理システムが書く |",
+    "rule": "WD-4（ISO 29845 4.7.2、知識）",
+    "basis": "ドキュメントの一覧は、WAISO の全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。この行はパスの型だけを示し、個々の記録の識別番号と改訂の記号を載せていない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-39"
+   },
+   "reason": "同じ行への同じ指摘は、レビュー 301 の 3-15 と 4 回目の指摘で反論が認められた（docs/waiso-auth/log/reviews/289-320/review-301.json）。review-{ID}.json は、管理システムがレビューの回ごとに書き足す記録で、このレビュー 322 の間にも、ファイルの数と各ファイルの回の数が増えている。1 本ずつの表は、書いた直後に事実と合わなくなる。表の行は、識別番号を log/reviews/{範囲}/review-{ID}.json、改訂の記号を記録が持つ最後の回の番号と定める。{ID} はレビューの番号で一意で、{範囲} は {ID} から range(i) の式で一つに決まる。そのため、各記録の識別番号と改訂の記号は、この行の規則で一つに決まる。この回の変更は、パスに {範囲} を加えただけで、行の形は変えていない。",
+   "decision": "認める",
+   "judge_reason": "log/reviews/README.md は、記録をレビューの回ごとに管理システムが書くことを定めており、識別番号を docs/waiso-auth を起点にしたパス {範囲}/review-{ID}.json と定め、{範囲} を引いた式 range(i) で一つに決め、改訂の記号を記録が持つ最後の回の番号と定めているので、この行の規則で各記録の識別番号と改訂の記号が一つに決まり、WD-4 が求める事項は対象のファイルに書かれている。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "検査の名前の節を、checks.md の名前の修正に合わせた。指摘に従い文を修正した",
+    "rule": "基-2-(1)-オ",
+    "basis": "伝えるべき内容は取捨選択し、文書の目的に照らして必要となる情報に絞って、その範囲を正確に書くよう努める。（どの文をどう直したのかが分からない）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "4-26"
+   },
+   "reason": "指摘した文は、documentation/design.md の変更の履歴の 2 行目で、この作業の前の版の変更を記録した行である。この作業では、この行を書いていないし、変えてもいない。その版でどの文をどう直したかは、その版のレビューの記録（docs/waiso-auth/log/reviews/ の review-{ID}.json）にあり、この作業の範囲では確かめられない。記録にない内容を推測で書き足すと、過去の変更を誤って記録することになる（基-2-(1)-ア）。そのため、この行は元のままにする。",
+   "decision": "認める",
+   "judge_reason": "指摘の行は documentation/design.md の過去の版の変更の履歴で、どの文をどう直したかは対象のファイルにもそこで参照された資料にも書かれていないので、推測で書き足せば基-2-(1)-アに反し、厳密さを求めすぎないとする基-2-(1)-オも詳しく書くことを求めていない。"
+  }
+ ]
+}

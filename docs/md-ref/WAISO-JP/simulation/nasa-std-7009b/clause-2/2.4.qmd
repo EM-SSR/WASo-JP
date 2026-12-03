@@ -1,0 +1,11 @@
+---
+pagetitle: "NASA-STD-7009B 2.4 優先順位"
+---
+
+<!-- id: 2.4 | standard: NASA-STD-7009B | kind: body | words: 75 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 97–101 -->
+
+### 2.4 優先順位
+
+2.4.1 この規格が定める要件と標準の慣行は、NASA のほかのドキュメンテーションにある既存の要件と標準の慣行を、置き換えず、免除もしない。
+
+2.4.2 この規格とほかの要件のドキュメントとが矛盾するときは、委任を受けた NASA の技術権限者が解決する。この規格と任意の合意規格（VCS）とが矛盾するときは、この規格を優先する。ただし、適用する政府の規則が VCS を引用している場合を除く。

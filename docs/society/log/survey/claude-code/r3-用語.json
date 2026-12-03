@@ -1,0 +1,68 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+      "quote": "AgentSpec の規則 $r$ は、トリガー $\\eta_r$、述語の集合 $P_r$、強制 $E_r$ の組である。",
+      "rule": "Ⅱ-4-ウ",
+      "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/実行時に外部から関与する仕組みの研究",
+      "quote": "違反のときの動作は拒否と人の確認を基本とする。",
+      "rule": "Ⅱ-5-ア",
+      "basis": "誤解や混同を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/この節のまとめ",
+      "quote": "まとめると、PreToolUse は、許可、拒否、人の確認の三つの結果を全て返せる。",
+      "rule": "Ⅱ-5-ア",
+      "basis": "誤解や混同を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/この節のまとめ",
+      "quote": "### この節のまとめ\n\nまとめると、",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/この節のまとめ",
+      "quote": "### この節のまとめ\n\nまとめると、",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/Claude Code の仕組みとフック/四つの仕組みに入れられるもの",
+      "quote": "フックは、スキルを呼んだ後、セッションの終わりまで動く",
+      "rule": "Ⅱ-5-ア",
+      "basis": "誤解や混同を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/八つの関与の操作と要件ごとの実装/校正者の起動と受け取るもの",
+      "quote": "`omitClaudeMd` を付けると、CLAUDE.md は managed policy のファイルだけになる。",
+      "rule": "Ⅱ-4-イ",
+      "basis": "専門用語の中には、言葉自体はよく知られていても、意味が知られていないものがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/claude-code/これから確かめる問い",
+      "quote": "続けての差戻しの上限（既定で 8 回） | 回の数は管理システムで数える",
+      "rule": "Ⅱ-5-ア",
+      "basis": "誤解や混同を避ける。",
+      "severity": "Major"
+    },
+    {
+      "unit": "society/survey/claude-code/これから確かめる問い",
+      "quote": "今分かっている範囲",
+      "rule": "Ⅱ-5-イ-(イ)",
+      "basis": "時期についても、明確な日付や時間を示せば、誤解が起こらない。",
+      "severity": "Minor"
+    }
+  ]
+}

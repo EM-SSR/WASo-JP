@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-210 3.4 効率"
+---
+
+<!-- id: 3.4 | standard: ISO 9241-210 | kind: terms | words: 27 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 130–138 -->
+
+**3.4**
+
+**効率**
+
+達成した結果に対して使った資源。
+
+注記 1：典型的な資源は、時間、人の労力、費用及び材料を含む。
+
+（出典：ISO 9241-11:2018 の 3.1.13）

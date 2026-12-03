@@ -1,0 +1,183 @@
+---
+pagetitle: "CAx-IF GVP 4.6 8 課す属性の値の要約"
+---
+
+<!-- id: 8 | standard: CAx-IF GVP 4.6 | kind: body | words: 408 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 661–770 -->
+
+### 8 課す属性の値の要約
+
+この推奨手順は、属性の値に次の制約を課す。
+
+**検証用のプロパティー**
+
+**全体の体積**
+**表面積（\*\*）**
+
+**重心**
+
+**独立したサーフェスの面積**
+
+**独立したサーフェスの重心**
+
+**独立した曲線の長さ**
+
+**独立した曲線の重心**
+
+**適用する形状の種類**
+
+**ソリッド**
+**ソリッド**
+**ソリッド**
+**サーフェス**
+
+**サーフェス**
+
+**曲線**
+
+**曲線**
+
+**点**
+
+**PROPERTY_DEFINITION .NAME**
+**'geometric validation property'**
+**'geometric validation property'**
+**'geometric validation property'**
+**'geometric validation property'**
+
+**'geometric validation property'**
+
+**'geometric validation property'**
+
+**'geometric validation property'**
+
+**REPRESENTATION .NAME（\*）**
+
+**'' / 'volume'**
+
+**'' / 'surface area'**
+
+**'' / 'centroid'**
+
+**'' / 'independent surface area'**
+
+**'' / 'independent surface centroid'**
+
+**'' / 'independent curve length'**
+
+**'' / 'independent curve centroid'**
+
+**独立した点の数**
+
+**'geometric validation property'**
+
+**'' / 'number of independent points'**
+
+**独立した点の重心**
+**バウンディングボックス**
+
+**点群（COPS）**
+
+**点**
+
+**ソリッド、サーフェス、曲線**
+
+**ソリッド、サーフェス**
+
+**'geometric validation property'**
+**'geometric validation property'**
+**'geometric validation property'**
+
+**'' / 'independent points centroid'**
+
+**'' / 'bounding box'**
+
+**'smooth sampling points', 'sharp sampling points'**
+
+**REPRESENTATION_ITEM の下位の型**
+**VOLUME_MEASURE**
+**AREA_MEASURE**
+**CARTESIAN_POINT**
+
+**AREA_MEASURE**
+
+**CARTESIAN_POINT**
+
+**LENGTH_MEASURE**
+
+**CARTESIAN_POINT**
+**VALUE_REPRES._ITEM (COUNT_MEASURE)（AP203e1 / AP214）**
+**INTEGER_REPRES._ITEM（AP203e2 / AP242）**
+**CARTESIAN_POINT**
+
+**CARTESIAN_POINT（2 個）**
+
+**CARTESIAN_POINT（多数）**
+
+**REPRESENTATION_ITEM.NAME**
+**'volume measure'**
+**'surface area measure'**
+**'centre point'**
+**'independent surface area measure'**
+**'surface centre point'**
+
+**'curve length measure'**
+
+**'curve centre point'**
+
+**'number of independent points'**
+
+**'independent points centre point'**
+**'bounding box corner point'**
+
+**'sampling point'**
+
+**検証用のプロパティー**
+
+**適用する形状の種類**
+
+**-/-**
+
+**PROPERTY_DEFINITION .NAME**
+
+**REPRESENTATION .NAME（\*）**
+
+**子の数**
+
+**'assembly validation property'**
+**'' / 'number of children'**
+
+**仮想のソリッドの重心の位置**
+
+**-/-**
+**'assembly validation property'**
+**'' / 'notional solids centroid'**
+
+**図 21：課す属性の値の表**
+
+**REPRESENTATION_ITEM の下位の型**
+**VALUE_REPRES._ITEM (COUNT_MEASURE)**
+
+**（AP203e1 / AP214）**
+**INTEGER_REPRES._ITEM**
+
+**（AP203e2 / AP242）**
+
+**REPRESENTATION_ITEM.NAME**
+
+**'number of children'**
+
+**CARTESIAN_POINT**
+
+**'centre point'**
+
+図 21 の脚注の説明は、次のとおりである。
+
+（\*）：箇条 4.12 で定めるように、同じモデルの要素について同じ種類の複数の検証用のプロパティーを一つのプロパティーにまとめるときは、REPRESENTATION.NAME は空の文字列になる。これは、次のことを意味する。
+
+o REPRESENTATION.NAME の文字列が空であることは、その REPRESENTATION に複数のプロパティーがあると見込めることを意味する。
+
+o REPRESENTATION.NAME が入っていることは、その表現が、示した検証用のプロパティーの値だけを含むことを意味する。
+
+o この規則の唯一の例外は、COPS である。COPS では、'smooth' と 'sharp' のサンプリング点を区別するのに REPRESENTATION.NAME を使うからである。つまり、COPS をほかの形状の検証用のプロパティーとまとめることは不可能である。
+
+（\*\*）：CATIA に基づくシステムは、全体の表面積の代わりに「ぬれ」面積を計算する。つまり、ボイドを考慮しない。このシステムでは、偽のエラーの報告を避けるために、REPRESENTATION_ITEM.NAME は 'wetted area measure' でなければならない。

@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.36 妥当性確認"
+---
+
+<!-- id: 3.2.36 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 19 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 55–59 -->
+
+**3.2.36**
+
+**妥当性確認**
+
+〈文脈：ソフトウェア〉要件が最終の製品に正しく完全に実装されていることを確認するプロセス。

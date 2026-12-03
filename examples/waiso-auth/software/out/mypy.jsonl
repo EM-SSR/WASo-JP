@@ -1,0 +1,2 @@
+{"file": "tests\\test_validate.py", "line": 4, "column": 0, "end_line": 4, "end_column": 1, "message": "Cannot find implementation or library stub for module named \"pytest\"", "hint": null, "code": "import-not-found", "severity": "error"}
+{"file": "tests\\test_convert.py", "line": 5, "column": 0, "end_line": 5, "end_column": 1, "message": "Cannot find implementation or library stub for module named \"pytest\"", "hint": "See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports", "code": "import-not-found", "severity": "error"}

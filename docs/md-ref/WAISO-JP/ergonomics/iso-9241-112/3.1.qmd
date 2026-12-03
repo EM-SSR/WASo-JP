@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-112 3.1 ユーザー"
+---
+
+<!-- id: 3.1 | standard: ISO 9241-112 | kind: terms | words: 55 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 91–99 -->
+
+**3.1**
+
+**ユーザー**
+
+システム、製品又はサービスと対話する人。
+
+注記 1：システム、製品又はサービスのユーザーは、システムを操作する人、システムの出力を利用する人、及びシステムを支援する人（保守と教育訓練を提供する人を含む。）を含む。
+
+（出典：ISO 9241-11:2018 の 3.1.7）

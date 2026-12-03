@@ -1,0 +1,47 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "密度（エッジ数/ノード数）6 で 50 ノード以上、密度 2 で 100 ノード超になると、人間の正答が試行の半数を下回る。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "28 名に、最初の時点で示したノードの位置と経路を、最後の時点で答えさせた。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "LLM の性能はグラフの書き方で課題により 4.8〜61.8 % 変わり、最良の書式はモデルごとに違う。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "同じ記事のサブエージェントへの指示の書き方は、docs/translation/survey/split-translation.md の「Anthropic の2つの記事」にある。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "このスキルの要素は、PROV-DM の次の要素に当たる。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "society/survey/visualization",
+      "quote": "二つを比べた研究は、今回の調査では未確認。このスキルの状態で測る",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    }
+  ]
+}

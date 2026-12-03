@@ -1,0 +1,11 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2.4 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2.4 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 39 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 212–216 -->
+
+**6.2.2.4**
+
+ECSS-Q-ST-80_0720086
+
+a. 供給者は、ソフトウェアの重要度の解析の結果に基づき、エンジニアリングの対策を適用しなければならない。この対策の目的は、クリティカルなソフトウェアコンポーネントの数を減らし、クリティカルソフトウェアに関わるリスクを軽減することである（箇条 6.2.3 を参照）。

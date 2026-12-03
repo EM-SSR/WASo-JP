@@ -1,0 +1,7 @@
+---
+pagetitle: "NASA-STD-7009B 2 適用するドキュメント"
+---
+
+<!-- id: 2 | standard: NASA-STD-7009B | kind: body | words: 3 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 80–80 -->
+
+### 2. 適用するドキュメント

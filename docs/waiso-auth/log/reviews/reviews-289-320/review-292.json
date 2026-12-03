@@ -1,0 +1,106 @@
+{
+ "review": 292,
+ "owner": "一般化と質問-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/profiles/generalization-docs-management-math.md",
+  "docs/waiso-auth/profiles/judgment-docs-management-math.md",
+  "docs/waiso-auth/profiles/questions-docs-management-math.md",
+  "docs/waiso-auth/formalization/gui-usability.md",
+  "docs/waiso-auth/profiles/README.md",
+  "docs/waiso-auth/formalization/README.md",
+  "docs/waiso-auth/README.md"
+ ],
+ "state": "対応中",
+ "round": 1,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Blocksworld で直した計画では、1 件当たりの直しの回数の平均が 3.68 回であった。",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "分かりやすく言い換えることが困難なものは、説明を付ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LLMCompiler は、作業の非巡回グラフで、ReAct と比べて費用を最大で 6.7 分の 1 にした",
+     "rule": "Ⅱ-3-ウ",
+     "basis": "そうした語は、そのまま使った上で、その意味を分かりやすい言葉で明確に説明することが望まれる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "計画の $E$ は作業の間の依存の辺で、tree.md の $E$ はパッケージの依存の辺である。このドキュメントでは、二つを分けるため、計画の辺の集合を $E_{\\mathcal{P}}$ と書く。",
+     "rule": "基-2-(1)-ア",
+     "severity": "Minor",
+     "basis": "誤解なく伝えるよう努める。formalization/README.md の記号の表では $\\mathcal{P}$ が部分の集合を表すが、このドキュメントは $\\mathcal{P}$ を計画にも使う。分けているのは $E$ だけで、$\\mathcal{P}$ の重なりには触れていない。",
+     "censor": "N"
+    },
+    {
+     "quote": "Math の美しさの評定の扱い",
+     "rule": "Ⅲ-3-キ",
+     "severity": "Minor",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「の」が 3 回続いている。",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# formalization：WAISO-Auth の定式化\n\nこのディレクトリーのファイルは、",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。formalization/README.md には、この 3 個の節がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| ファイル | 中身 |\n|---|---|\n| [tree.md](tree.md) |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。formalization/README.md のファイルの表には、題名、改訂、種類の列がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [formalization/README.md](formalization/README.md) | formalization：WAISO-Auth の定式化 | 1 | 一覧 |",
+     "rule": "WD-10",
+     "basis": "ISO 7200 5.1.4（無料）：承認の後に内容を変えたドキュメントは、前の版と違う revision_index を持つ。変更の履歴によると、2026-11-28 に formalization/README.md へ gui-usability.md の行を足しているのに、改訂の記号は 1 のままである（このファイルに変更の履歴がないので、変更を改訂に反映できない）。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "3 個のプロファイル（design、software、neuralware）の一般化は、[profiles/generalization.md](../profiles/generalization.md) にある。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。この一覧のドキュメントの案内は 3 個のプロファイルの時点のままで、Docs、MG、Math の一般化（generalization-docs-management-math.md）と、その記号と略語の表を案内していない。表の分野のディレクトリーも pcb と cad しか載せていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# ドキュメント、マネジメント、数学のプロファイルと管理 GUI について、ユーザーに決めてもらう点",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。標題と範囲が、3 個のプロファイルと管理 GUI の設計という二つの主題を一つのファイルにまとめている（質問 43〜45 は gui-usability.md の主題である）。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

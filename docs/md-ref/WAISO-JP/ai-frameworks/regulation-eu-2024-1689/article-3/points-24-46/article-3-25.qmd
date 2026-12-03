@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (25) 市販後モニタリングシステム"
+---
+
+<!-- id: article-3-25 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 51 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 39–39 -->
+
+- (25) 「市販後モニタリングシステム」とは、AI システムの提供者が、自らが上市するか使用開始する AI システムの使用から得た経験を収集しレビューするために行う、全ての活動をいう。その目的は、必要な是正処置又は予防処置を直ちに適用する必要を特定することである。

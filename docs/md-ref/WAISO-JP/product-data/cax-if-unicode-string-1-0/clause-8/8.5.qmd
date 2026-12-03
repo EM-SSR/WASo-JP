@@ -1,0 +1,21 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.5 全周と全周でない"
+---
+
+<!-- id: 8.5 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 56 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 636–643 -->
+
+### 8.5 全周と全周でない
+
+溶接の範囲の指示子。
+
+#### 8.5.1 全周（A）
+
+溶接のアノテーションの指示で、旗の指示子の後に付ける。
+
+WLDFAN\w\w\◺\TXT1/2“ 溶接、旗あり、全周、反転しない。
+
+WLDFNN\w\w\◺\TXT1/2“ 溶接、旗あり、全周でない、反転しない。
+
+#### 8.5.2 全周でない（N）
+
+溶接のアノテーションの指示で、旗の指示子の後に付ける。

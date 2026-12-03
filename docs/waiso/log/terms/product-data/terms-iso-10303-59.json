@@ -1,0 +1,61 @@
+[
+ {
+  "en": "constructs",
+  "ja": "構成要素",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "high level data elements",
+  "ja": "上位のデータ要素",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "application interpreted constructs",
+  "ja": "アプリケーション解釈構成要素",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "application modules",
+  "ja": "アプリケーションモジュール",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "thresholds",
+  "ja": "しきい値",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "design intent",
+  "ja": "設計意図",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "aesthetic quality",
+  "ja": "美的な品質",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "highlight lines",
+  "ja": "ハイライト線",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "curvature distribution",
+  "ja": "曲率の分布",
+  "unit": "catalog-abstract"
+ },
+ {
+  "en": "This document",
+  "ja": "この規格",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "用語集の訳語「ドキュメント」で訳さない。原文の this document の一部に当たった。this document は、用語集の this document の行の「この規格」で訳した"
+ },
+ {
+  "en": "does",
+  "ja": "扱わない",
+  "unit": "catalog-abstract",
+  "exception": true,
+  "reason": "検査の誤りである。原文の does が、用語集の DoE の行に、語末の es の当てはめで当たった。原文に DoE はない"
+ }
+]

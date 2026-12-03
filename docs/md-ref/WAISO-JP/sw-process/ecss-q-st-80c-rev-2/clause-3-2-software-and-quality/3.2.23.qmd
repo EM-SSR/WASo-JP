@@ -1,0 +1,15 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.23 ソフトウェア"
+---
+
+<!-- id: 3.2.23 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 52 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 345–353 -->
+
+**3.2.23**
+
+**ソフトウェア**
+
+処理装置で実行する命令とデータの集合。
+
+注記 1 処理装置には、ハードウェアの場合（例えば、プロセッサー）と、ソフトウェアの場合（例えば、仮想マシンかインタープリター）がある。
+
+注記 2 処理装置には、データだけを必要とするものがある。例えば、状態機械の構成や、ニューラルネットワークの構成データである。

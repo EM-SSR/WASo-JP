@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-210 3.3 有効さ"
+---
+
+<!-- id: 3.3 | standard: ISO 9241-210 | kind: terms | words: 15 | source: docs/sources/standards/design/ergonomics/iso-2019-9241-210-human-centred-design-preview.md 行 122–128 -->
+
+**3.3**
+
+**有効さ**
+
+指定した目標をユーザーが達成する正確さと完全さ。
+
+（出典：ISO 9241-11:2018 の 3.1.12）

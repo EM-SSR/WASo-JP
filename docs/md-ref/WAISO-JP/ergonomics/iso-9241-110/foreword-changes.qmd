@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-110 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 9241-110 | kind: foreword-changes | words: 58 | source: docs/sources/standards/design/ergonomics/iso-2020-9241-110-interaction-principles-preview.md 行 62–68 -->
+
+この第 2 版は、第 1 版（ISO 9241-110:2006）を大きく技術的に改訂したもので、第 1 版を取り消して置き換える。
+
+前の版からの主な変更点は、次のとおりである。
+
+- 個別化の原則を、制御可能性の原則に統合した。
+- ユーザーエンゲージメントについての新しい原則を作った。
+- 既存の原則と一般的な設計の推奨事項を改訂した。

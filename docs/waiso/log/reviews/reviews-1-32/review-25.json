@@ -1,0 +1,395 @@
+{
+ "review": 25,
+ "owner": "工程の表-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso/process.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "SRR から ORR までの列は、そのレビューで求める成熟度である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ERC と DRC の結果の記録",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SRR と PDR の間のレビュー（MDR/SDR）で Baseline にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PDR から SIR まで Update にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ORR で Preliminary、FRR で Baseline にする",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「15289 の型」は 15289 の汎用の型で、「15288 の工程」は、その成果物を作る ISO/IEC/IEEE 15288 の工程である。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表の 1 行は、ISO/IEC/IEEE 15289 の情報項目 1 個に当たる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（REVP と DOCL の理由は、15289 にその項目がないとしており、この記述と食い違う）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "QR の後の変更を Updated、AR で引き渡す版を Final にした",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（表では Updated は QR の列にあり、QR の後の変更ではない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の表 A-1 は、設計のドキュメントを PDR と CDR に出す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（SCH の行の根拠の列に ECSS-E-ST-40C 表 A-1 がない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "製造のデータは、CDR の後に試作のために書き出す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（表は FAB に CDR で Preliminary を求めており、CDR の後に書き出すという記述と食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "QR から後の値は知識で決めた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（SRR の Initial と PDR の Preliminary も、引用した NASA の値（SIR で Initial、ORR で Preliminary）とは異なり、知識で決めた値に当たる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PDR から SIR まで Update にする",
+     "rule": "基-2-(2)-ア",
+     "basis": "専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。（SIR、MDR/SDR、FRR は文書内で説明していない）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "SRR から ORR までの列は、そのレビューで求める成熟度である。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書を書き始める前に、何を、どのような目的で、どのような根拠（法令、通知、調査・統計データ等）に基づいて、誰に向けて発信しようとしているのか、整理しておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ヘッダーの項目（7200 の箇条 5）は SRR で決め、各ドキュメントの版が変わるたびに直す。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISO/IEC/IEEE 15289 の箇条 10 に個別の項目がある成果物は、その項目を根拠に書く。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "IPC-2221 3.5（無料）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Initial | Preliminary | Preliminary | Baseline",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC 61082-1、IEC 60617、IEC 81346-1、IEC 81346-2 は、目次を入手できていない",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "管理システムはこの表を読み、各レビューを通れるかを判定する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS の表は出すレビューだけを決め、NASA の表のレビューの列は WAISO の列と違うからである。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "（決定 2）",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "（決定 11）",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "既定の値は KiCad のライブラリーの規約（KLC）による",
+     "rule": "基-2-(2)-イ",
+     "basis": "分かりやすさが重視される文書では、優先して伝えるべき情報を絞り込んでおく。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "29148 の箇条 9.5 の項目で、要求仕様のひな形を作る",
+     "rule": "基-2-(2)-イ",
+     "basis": "分かりやすさが重視される文書では、優先して伝えるべき情報を絞り込んでおく。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「根拠」の列は、「規格 箇条（水準）」の形で書く。水準は次の三つである。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "複数の論点があるとき、文書の分量が多いときには、内容のまとまりごとに、論点を簡潔に示す見出しを付けるとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "IEC 61082-1、IEC 60617、IEC 81346-1、IEC 81346-2 は、目次を入手できていない（docs/sources/standards/electronics/documentation/README.md）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "既定の値は KiCad のライブラリーの規約（KLC）による（決定 2）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "書き出しは、人間が承認する操作である（決定 11）",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この表は、WAISO で作る成果物と、各レビューで成果物に求める成熟度を定める",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "この後の変更は、構成管理の手続きで行う",
+     "rule": "Ⅰ-2",
+     "basis": "送り仮名の付け方は、「送り仮名の付け方」（昭和48年内閣告示第２号）に基づくものとする。また、その具体的な運用については、「公用文における漢字使用等について」（平成22年内閣訓令第１号）の「２ 送り仮名の付け方について」及び「３ その他」に基づくものとする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "IEC 61082-1、IEC 60617、IEC 81346-1、IEC 81346-2 の目次をまだ入手していない",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "回路図、部品表、ランドパターン、基板の設計データを固定し、試作に進めるかを決める",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "パラメーターの既定の値は KLC の値を使う",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "主な部品のパッケージは PDR で決まり、ランドパターンは CDR で基板の設計の前に固定する",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NASA の表 3.0-1 は、運用の手順を CDR で Preliminary、SIR で Baseline、ORR で Update にする",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# WAISO の工程と成果物の表",
+     "rule": "Ⅲ-2-ア",
+     "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ECSS の表 A-1 は、受入れの試験の計画を QR と AR に出す",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ECSS の表 A-1 は、レビューの計画を SRR と PDR に出す。15289 の目次にはレビューの計画の項目がないので、型は箇条 7.3 の計画にした",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "NASA の表 3.0-1 は、運用の手順を CDR で Preliminary、SIR で Baseline、ORR で Update にする",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": "# WAISO の工程と成果物の表",
+    "rule": "Ⅲ-2-ア",
+    "basis": "何について書かれた文書であるのかが一目で分かるように、標題（タイトル）には、主題となる案件を示す言葉を入れる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-7"
+   },
+   "reason": "題名「WAISO の工程と成果物の表」は、作業の指示で決められた題名である。題名は主題（WAISO という設計のハーネスの、工程と成果物の表）を示しており、冒頭の段落で WAISO が電子回路を設計するハーネスの名前であることと、表の目的を書いている。題名を変えると指示に反する。",
+   "decision": "認める",
+   "judge_reason": "指摘の根拠は主題を示す言葉を標題に入れることだが、標題「WAISO の工程と成果物の表」は主題の WAISO の工程と成果物を具体的に示し、「表」で文書の性格も示しており、冒頭の段落で WAISO と表の目的を書いているので、Ⅲ-2-ア に反しない（作業の指示で決められたという点は対象のファイルで確かめられないため、判定の根拠にしない）。"
+  }
+ ]
+}

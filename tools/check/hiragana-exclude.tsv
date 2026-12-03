@@ -1,0 +1,9 @@
+規則	語	根拠のファイル	根拠
+ja-hiragana-fukushi	更に	docs/md-ref/Official-Docs-JP/解説/Ⅰ_表記の原則/1_漢字の使い方.md	（3）イの接続詞の例「さらに（副詞の「更に」「更なる」は漢字で書く。）」
+ja-hiragana-fukushi	既に	docs/md-ref/Official-Docs-JP/解説/Ⅰ_表記の原則/1_漢字の使い方.md	（3）オの副詞の例「既に→すでに」。公用文では漢字で書き、解説・広報等では仮名で書くこともある
+ja-hiragana-fukushi	飽くまで	docs/md-ref/Official-Docs-JP/解説/Ⅰ_表記の原則/1_漢字の使い方.md	（3）オの副詞の例「飽くまで→あくまで」と（1）エの例。公用文では漢字で書き、解説・広報等では仮名で書くこともある
+ja-hiragana-fukushi	正に	docs/md-ref/Official-Docs-JP/解説/Ⅰ_表記の原則/1_漢字の使い方.md	（3）オの副詞の例「正に→まさに」。公用文では漢字で書き、解説・広報等では仮名で書くこともある
+ja-hiragana-fukushi	若しくは	docs/md-ref/Official-Docs-JP/解説/Ⅰ_表記の原則/1_漢字の使い方.md	（3）イの「〔漢字を使って書く接続詞〕 及び 又は 並びに 若しくは」。（1）エと（3）オの例「若しくは→もしくは」は、解説・広報等で仮名で書く場合
+ja-hiragana-fukushi	最も	https://www.police.pref.kanagawa.jp/assets/entry/notice/txt/a00021.txt	公用文における漢字使用等について（平成 22 年内閣訓令第 1 号）1（2）イの「次のような副詞及び連体詞は、原則として、漢字で書く。」の副詞の例
+ja-hiragana-fukushi	僅か	https://www.police.pref.kanagawa.jp/assets/entry/notice/txt/a00021.txt	公用文における漢字使用等について（平成 22 年内閣訓令第 1 号）1（2）イの副詞の例
+ja-hiragana-fukushi	正しく	docs/md-ref/Official-Docs-JP/解説/Ⅰ_表記の原則/1_漢字の使い方.md	（3）ウ「動詞、副詞、形容詞は、漢字で書くことを基本とする」。辞書の項目は副詞の「まさしく」だが、形態素解析は形容詞「正しい」の連用形も同じ副詞と読む

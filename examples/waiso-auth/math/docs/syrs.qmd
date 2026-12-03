@@ -1,0 +1,94 @@
+---
+title: 有限和の公式の要求仕様
+type: 要求仕様、仕様、ドキュメント
+domain: Math
+legal_owner: WASo-JP
+identification_number: SUMS-SYRS
+revision_index: A
+date_of_issue: 2026-11-30
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: Math の例-1
+document_type: Requirement specification
+document_status: Updated
+maturity: Updated
+---
+
+# 範囲
+
+このドキュメントは、成果物の集合の要求を規定する。この成果物の集合は、自然数の有限和の公式を定式化し、公式を形式の証明で確認する。このドキュメントは、CDR に Updated の成熟度で提出する要求仕様（成果物 SYRS）の版 A である。成果物の集合を、このドキュメントでは「この例」と呼ぶ。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使用した箇所 |
+|---|---|---|
+| ISO/IEC/IEEE 29148 | Systems and software engineering, Life cycle processes, Requirements engineering | 9.5 の項目 |
+| ISO/IEC Directives Part 2 | Principles and rules for the structure and drafting of ISO and IEC documents | 27.5 の数式の規則 |
+| ISO/IEC 40314 | Mathematical Markup Language (MathML) Version 3.0 2nd Edition | MathML の適合の条件 |
+| ISO/IEC 10967-1 | Language independent arithmetic, Part 1 | 1 個の演算の最大誤差 |
+| Quarto の Cross References | https://quarto.org/docs/authoring/cross-references.html | 定理の div と、ラベルの接頭辞 |
+| math/formalization.md | プロファイル Math の定式化（docs/waiso-auth/math/formalization.md） | 定理の受理の条件 |
+| SUMS-VERP | 有限和の公式の検証の計画 | 要求ごとの検証の方法 |
+
+# 定義
+
+| 用語 | 意味 |
+|---|---|
+| 定理 | SUMS-FRM の Quarto の定理の div で、ラベルの接頭辞が thm-、lem-、cor-、prp- のどれかであるもの（Quarto の Cross References） |
+| 形式の証明 | Lean 4 で記載した定理の文と証明。Lean のカーネルが証明を受理する |
+| 定理の文の承認 | 人間が、自然言語の定理と Lean の文を比較し、同じ命題であると判断すること |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC、IEEE | 国際標準化機構（International Organization for Standardization）、国際電気標準会議（International Electrotechnical Commission）、米国電気電子学会（Institute of Electrical and Electronics Engineers） |
+| CDR | 詳細設計レビュー（Critical Design Review）。欧州宇宙標準化協力機構（ECSS）の ECSS-E-ST-40C が規定するレビュー |
+| GUI | グラフィカルユーザーインターフェース（Graphical User Interface） |
+| MathML | 数式のマークアップ言語（Mathematical Markup Language） |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| SYRS | 成果物の記号。要求仕様を指す（software/process.md の成果物の表） |
+
+# システムの目的
+
+読み手は、技術ドキュメントの数式の正しさを確認できなければならない。この例は、初等的な有限和の公式を題材に、次の流れを示す。
+
+1. 定理を定式化のドキュメントに記載する。
+2. 定理ごとに Lean 4 の形式の証明を記載する。
+3. 人間が定理の文を承認する。
+
+# システムの範囲
+
+この例は、次の 3 個の命題だけを定理として扱う。数値計算は、定理の式の値を binary64 で計算した記録の確認にだけ使用する。
+
+- 最初の $n$ 個の奇数の和は $n^2$ である。
+- 1 から $n$ までの整数の和の 2 倍は $n(n+1)$ である。
+- 積 $n(n+1)$ は偶数である。
+
+# 機能要件
+
+- REQ-1：定式化のドキュメントは、3 個の命題を、それぞれ 1 個の定理の div で記載しなければならない。
+- REQ-2：各定理は、Lean 4 の形式の証明を有しなければならない。証明は、sorry と、Lean の標準の公理の外の公理を使用してはならない。
+- REQ-3：形式の証明は、Lean の標準のライブラリーだけを使用しなければならない。
+- REQ-4：各定理の Lean の文は、人間が承認した文と同じでなければならない。
+- REQ-5：定式化のドキュメントの数式は、記号表で意味を定義していない記号を使用してはならない。
+- REQ-6：定理の数式は、ISO/IEC 40314 に適合する MathML のファイルで提供しなければならない。
+- REQ-7：$n = 100$ のときの定理の式を binary64 の 1 個の演算で計算した値は、ISO/IEC 10967-1 の最大誤差の範囲になければならない。
+
+# 検証
+
+| 要求 | 検証の方法 | 判定に使用するテスト |
+|---|---|---|
+| REQ-1 | テスト | math-theorems（no-record の行がない） |
+| REQ-2 | テスト | sw-proof と math-theorems（proof-rejected の行がない） |
+| REQ-3 | 検査 | lakefile.toml に require の行がないことを確認する |
+| REQ-4 | テスト | math-theorems（not-approved と statement-changed の行がない） |
+| REQ-5 | テスト | math-symbols |
+| REQ-6 | テスト | math-mathml |
+| REQ-7 | テスト | math-recompute |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-30 | 最初の版 | Math の例-1 |

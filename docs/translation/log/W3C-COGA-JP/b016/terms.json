@@ -1,0 +1,146 @@
+[
+  {
+    "en": "acquired brain injury, ABI",
+    "ja": "後天性脳損傷",
+    "unit": "glossary"
+  },
+  {
+    "en": "sensory overload",
+    "ja": "感覚過負荷",
+    "unit": "glossary",
+    "note": "注記の案：音、光、人混みなどの感覚の刺激を受け止めきれず、苦痛や混乱が起きる状態を指す（r2 の用語 Ⅱ-2-イ の指摘による）。"
+  },
+  {
+    "en": "cognitive function",
+    "ja": "認知機能",
+    "unit": "glossary"
+  },
+  {
+    "en": "cognitive process",
+    "ja": "認知プロセス",
+    "unit": "glossary"
+  },
+  {
+    "en": "fluid reasoning",
+    "ja": "流動性推論",
+    "unit": "glossary",
+    "note": "注記の案：初めて出会う問題を、知識に頼らず考えて解く力を指す。読み手に知られていない心理学の用語である（r1 の基本 基-2-(2)-エ と用語 Ⅱ-2-イ の指摘による）。"
+  },
+  {
+    "en": "impulse inhibition",
+    "ja": "衝動の抑制",
+    "unit": "glossary"
+  },
+  {
+    "en": "coordination",
+    "ja": "協調運動",
+    "unit": "glossary"
+  },
+  {
+    "en": "concussion",
+    "ja": "脳しんとう",
+    "unit": "glossary"
+  },
+  {
+    "en": "stroke",
+    "ja": "脳卒中",
+    "unit": "glossary"
+  },
+  {
+    "en": "dementia",
+    "ja": "認知症",
+    "unit": "glossary"
+  },
+  {
+    "en": "accessible",
+    "ja": "アクセシブル",
+    "unit": "glossary"
+  },
+  {
+    "en": "keypad",
+    "ja": "キーパッド",
+    "unit": "glossary"
+  },
+  {
+    "en": "non-speech vocalizations",
+    "ja": "言葉にならない発声",
+    "unit": "glossary"
+  },
+  {
+    "en": "call center",
+    "ja": "コールセンター",
+    "unit": "glossary"
+  },
+  {
+    "en": "depression",
+    "ja": "うつ病",
+    "unit": "glossary"
+  },
+  {
+    "en": "post-traumatic stress disorder",
+    "ja": "心的外傷後ストレス障害",
+    "unit": "glossary"
+  },
+  {
+    "en": "well-being",
+    "ja": "良好な状態",
+    "unit": "glossary"
+  },
+  {
+    "en": "mental health condition",
+    "ja": "メンタルヘルスの疾患",
+    "unit": "glossary"
+  },
+  {
+    "en": "inattention",
+    "ja": "不注意",
+    "unit": "glossary"
+  },
+  {
+    "en": "hyperactivity-impulsivity",
+    "ja": "多動性・衝動性",
+    "unit": "glossary"
+  },
+  {
+    "en": "neurodiverse",
+    "ja": "ニューロダイバース",
+    "unit": "glossary"
+  },
+  {
+    "en": "labels（診断の呼び名の意味。画面のラベルではない）",
+    "ja": "呼び名",
+    "unit": "glossary"
+  },
+  {
+    "en": "pattern（an ongoing pattern の意味。デザインパターンではない）",
+    "ja": "（続いて見られる）",
+    "unit": "glossary"
+  },
+  {
+    "en": "Conversational interfaces",
+    "ja": "対話型インターフェース",
+    "unit": "glossary"
+  },
+  {
+    "en": "Google Assistant",
+    "ja": "Google アシスタント",
+    "unit": "glossary"
+  },
+  {
+    "en": "Age Appropriate Forgetfulness、Age Related Memory Loss、easy reading、easy to read、easy to understand（Sometimes called の行の別名）",
+    "ja": "英語のまま残した（別名を見出しと同じ訳語にすると、別名の列挙の意味がなくなるため）",
+    "unit": "glossary"
+  },
+  {
+    "en": "anxiety（Mental Health の例の一つ）",
+    "ja": "不安症",
+    "unit": "glossary",
+    "note": "注記の案：病名として並ぶ anxiety は、日常の「不安」と区別するため「不安症」と訳す。Anxiety Disorders の見出しの訳語は「不安障害」のまま。"
+  },
+  {
+    "en": "Alternative and Augmentative Communication System、Neurodiversity（初出の説明）",
+    "ja": "（訳文には足さない）",
+    "unit": "glossary",
+    "note": "用語集の注記は初出に説明を添えるよう求めているが、訳文は原文の内容のままにした（translator.md の更新による）。説明は用語集の注記に残す。"
+  }
+]

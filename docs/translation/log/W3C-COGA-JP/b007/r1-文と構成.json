@@ -1,0 +1,117 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "design-guide/introduction",
+      "quote": "デザインとデザインのプロセスのアクセシビリティを高めるための、実践的な指針を示す。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1",
+      "quote": "そうすると、起こり得るアクションの結果をユーザーが理解しやすくなり、混乱も減らせる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-purpose-of-your-page-clear",
+      "quote": "記憶や注意に障害のある人のほか、加齢に伴う物忘れや注意欠陥（多動性）障害（AD(H)D）のために気が散りやすい人も含まれる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "このユーザーは、このサイトでは買物ができず、情報を提供しているだけだと思うかもしれない。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-familiar-hierarchy-and-design",
+      "quote": "ナビゲーションの仕組みとアイコンについての、プラットフォーム（オペレーティングシステム）ごとのユーザーインターフェースのデザイン",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "一度覚えた要素は、サイト全体で使うべきである。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "覚えにくい3つ目のページに進むと、認知負荷が大きくなりすぎ、タスクを完了できなくなる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "また、主語は、文の途中でできるだけ変えない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "これには、テキストのブロック、アイコン、画像、箇条書の並べ方も含まれる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-each-step-clear",
+      "quote": "複数のステップからなるプロセスでは、次のものを示すことが含まれる。",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "似たコントロールと動きが少し違うだけでも、毎回使い方を覚え直さなければならないユーザーもいる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "標準的なボタンのデザイン（立体的な長方形）を使い、標準的なユーザーのアクションに対応し、押されたときにそれが分かりやすいボタン。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "完全に分かりやすく、曖昧さがないものにするべきである。",
+      "rule": "Ⅲ-1-オ",
+      "basis": "「べき」がサ行変格活用の動詞（「する」「～する」）に続くときは、「～するべき…」としないで「～すべき…」とするのが原則である。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "コントロールと関係するセクションを、境界線やほかの視覚的な手掛かりで囲むと、分かりやすくなる。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "このボックスは、分かりやすい境界線で囲まれ、背景の色が違い、「蔵書目録」という見出しの付いたセクションの中にある。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Major"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "サイトのメインのナビゲーションの右上にある。",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "重要なテキスト、見出し、メディアのセクション、「お問い合わせ」ボタン、「ヘルプ」ボタンの隣に、一般的なアイコンを置く。",
+      "rule": "Ⅲ-3-ウ",
+      "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+      "severity": "Minor"
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+ "review": 164,
+ "owner": "定式化-2",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/design/formalization.md",
+  "docs/waiso-auth/design/checks.md",
+  "docs/waiso-auth/design/process.md",
+  "docs/waiso-auth/design/README.md",
+  "docs/waiso-auth/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$l$ は LLM の評定である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。formalization.md の「略語」の表に LLM がなく、元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "人間は、管理 GUI で評定を入れる。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。formalization.md の中で GUI の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\Delta_{\\text{Design}}$ は、PCB と CAD の表と共通の 11 行に",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。formalization.md の中で PCB と CAD の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| 評価の報告書、利用の状況の記述、ユーザーの要求 | qmd | .qmd | YAML のヘッダーの type で型を決める |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。formalization.md の「略語」の表に qmd と YAML がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| 音声 | WAV（リニア PCM） | .wav | — |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。PCM の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "左、右、中央、LFE、左サラウンド、右サラウンド。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。checks.md の中で LFE の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "この値を UI の報知音にも当てる（仮説）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。checks.md の中で UI の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "色は、colour-science で CIE XYZ（D65）に変換し、$L = Y$ にする。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。checks.md の中で CIE の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "項がないときは、Playwright の既定の 1280 × 720 で開く。",
+     "rule": "Ⅰ-4-イ",
+     "basis": "四桁以上の数は三桁ごとにコンマで区切って書く。1280 にコンマがない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| fg-not-found | 人の確認 | PNG の領域の id | $f$ | 前景の色の画素が領域にない |",
+     "rule": "N-4",
+     "basis": "名前には、省略形や1文字より単語を使う。kind の名前に foreground の省略形 fg を使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Design だけの行は、利用の状況の記述、ユーザーの要求、6 個の形式の成果物、検査の結果の記録、評価の報告書である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査ごとに、入力の形式、取り出す値、式、しきい値と出典、指摘の形を書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WCAG 2.2 の 1.4.12 は、文字の大きさに対して、行の高さ 1.5 倍、段落の後の間隔 2 倍、字間 0.12 倍、語間 0.16 倍まで広げても、内容と機能が失われないことを求める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の水準は、WCAG 2.2、BS.1770-5、R 128 で「本文」になる。有料の ISO の規格では、OBP で読んだ箇条が「無料」、ほかの箇条が「知識」になる。",
+     "rule": "基-2-(1)-オ",
+     "basis": "文書の目的に照らして必要となる情報の範囲を正確に示す。（表で「全文が無料」の群に入れた ISO/IEC Guide 71:2014 の水準が、どちらの文にも当たらず決まらない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "日本語の文字の目安は、WCAG 2.2 が各言語の拡大文字の大きさに任せている。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$f$ は、border-top-width が正で border-top-style が none と hidden でなければ border-top-color、それ以外で background-color の不透明度が正なら background-color である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "型が color のトークン $t$ の $extensions の \"org.waiso\" の contrast の各項",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ファイルの最上位の $extensions の \"org.waiso\" の thresholds にある",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### 評価の報告書の欄を使う検査",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになり、おのずから標題と関連し対応するものとなる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# プロファイル Design の定式化",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# プロファイル Design の検査",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# Design の工程と成果物の表",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# design：waiso-for-design の設計の一覧",
+     "rule": "WD-13",
+     "basis": "WD-13（ISO/IEC/IEEE 15289 7、知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\Pi_{\text{Design}}$",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（formalization.md の範囲の節。「\\text」の「\\t」がタブ文字に化けて「\t」の後に「ext」が残り、式が意図どおりに表示されない。同じファイルのほかの箇所は「\\text{Design}」である）",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "（ISO は決定 1、W3C、ITU、EBU は決定 37）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（formalization.md の略語の表に ITU、EBU、W3C の元の用語がない。process.md では ITU と EBU を表に挙げている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ポインターの的が小さい",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7（知識）：要求の文は、範囲の決まらない語で、値や条件を表さない。（formalization.md の検査の表の ψ_q で、「小さい」は値を決めない。しきい値の 24 × 24 CSS px は checks.md にある）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "区別する色の対の $\\Delta E_{00}$ が小さいか、合わせる色の対の $\\Delta E_{00}$ が大きい",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7（知識）：要求の文は、範囲の決まらない語で、値や条件を表さない。（違反の条件を、しきい値を示さずに「小さい」「大きい」で書いている）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "このファイルは、waiso-for-design が出すプロファイル $\\Pi_{\text{Design}}$ を定める。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "途中の成果物では、$\\eta(q, \\delta) = L$ なので、LLM の評定の違反は不適合になり、差戻しになる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "同じ節は、ベクター画像と音声を CDR の成果物に挙げる。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\Pi_{\text{Design}}$",
+     "rule": "基-1-(1)-ア",
+     "basis": "解説は、公用文は「読み手に過不足なく理解され」るべきであるとする。範囲の節の式で \\text の「\\t」がタブ文字になっていて、記号が正しく表示されない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "色の対のコントラスト比 $\\kappa$ が、4.5、7、3 などのしきい値を下回る",
+     "rule": "Ⅱ-5-イ-(ウ)",
+     "basis": "伝える必要がある事柄は、全て示すか、本当に必要なものだけを取り上げ、できるだけこれらの語を使わずに書くようにするとよい。（checks.md のしきい値は 4.5、7、3 の 3 個で全てである）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "色の対のコントラスト比 $\\kappa$ が、4.5、7、3 などのしきい値を下回る",
+     "rule": "WD-25",
+     "basis": "ISO/IEC/IEEE 29148 5.2.7（知識）：要求の文は、範囲の決まらない語で、値や条件を表さない。違反の条件 ψ_q のしきい値を「など」で表している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "axe-core の messageKey、または理由",
+     "rule": "Ⅰ-1",
+     "basis": "「公用文における漢字使用等について」に基づき、接続詞は〔漢字を使って書く接続詞〕 及び 又は 並びに 若しくは とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "LUFS、LU、dBTP | ラウドネスの単位、ラウドネスの差の単位、true-peak のレベルの単位",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。「元の用語」の欄に説明だけがあり、元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SVG、CSS、HTML | ベクター画像の形式、スタイルシートの言語、ウェブページの記述言語",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。「元の用語」の欄に説明だけがあり、元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PNG、WAV、PCM | ラスター画像の形式、音声のファイルの形式、パルス符号変調（Pulse Code Modulation）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。PNG と WAV には元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "qmd、YAML | Quarto が読む Markdown のファイルの形式、qmd のヘッダーに使うデータの形式",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。YAML には元の用語がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "全文が無料の 4 本の規則は、水準が「本文」になる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "型は、7 形式の型と、qmd で書く利用の状況の記述とユーザーの要求の 9 個である",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての規格で $\\pi(s) = \\text{可}$ である（ISO は決定 1、W3C、ITU、EBU は決定 37）。",
+     "rule": "Ⅲ-3-ス",
+     "basis": "読点をどこに打つかによって、文の意味が変わることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "規則の版 1 を書くライターが、規則ごとに印 $\\mathrm{aes}(q) \\in \\{0, 1\\}$ を理由と共に付け、人間が承認する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO 9241-210 の箇条 7 の 4 活動を、活動を終えるレビューに対応させる。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathit{kind}$ は、各検査の表の名前である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "行が複数の区分を持つときの順を足したものである",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$b$ は、領域の内側の縁 1 画素の画素値の最頻値である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$b$ は、$e$ のバウンディングボックスの中心で document.elementsFromPoint が返す要素のうち、$e$ とその子孫を除いた最初の図形の fill である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$b$ は、親から先祖をたどり、background-color の不透明度が 1 の最初の要素の色である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "トークンの型は、トークンの $type、先祖のグループの $type、参照先のトークンの型の順で決める。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PCB と CAD の表と同じく、その中身はまだ読んでいない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CAD の表の 3D モデルの行と同じく、QR では CDR の後の変更を反映した版を Updated に、AR では引き渡す版を Final にした",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "DTCG の形式の JSON",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。formalization.md の「略語」の表は HTML、CSS、YAML などを元の用語と共に挙げるが、JSON はこの表になく、元の用語を示さずに使っている。checks.md も、ほかの略語はこの表にあるとしている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "sRGB の成分",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。checks.md と formalization.md のどちらの「略語」の表にも sRGB がなく、元の用語を示さずに使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "白色点を D65 とした CIELAB に変換する",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。CIE は checks.md の略語の表にあるが、CIELAB はどちらの略語の表にもなく、元の用語も説明もない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "評価した成果物の、パスと SHA-256 の組の列",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。SHA-256 はどちらの略語の表にもなく、元の用語を示さずに使っている。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "この要素は、ブラウザーの既定の外観を持つことがある（1.4.11 の例外）",
+     "rule": "Ⅰ-5-(1)-オ",
+     "basis": "文末に括弧がある場合、それが部分的な注釈であれば閉じた括弧の後に句点を打つ。同じ箇条書の項目の前の文は「。」で終わっているので、この文は文として書かれているが、閉じ括弧の後に句点がない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "根拠は、ISO の規格では決定 1、W3C、ITU、EBU の規格では決定 37 である。",
+     "rule": "Ⅲ-3-ス",
+     "basis": "読点をどこに打つかによって、文の意味が変わることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査ごとの式、指摘の欄（kind、location、value、message）、判定の値の決め方は、[checks.md](checks.md) にある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "美しさ、分かりやすさ、色の調和の規則の集合を $Q_{\\mathrm{aes}}$ と書く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "判定の値は、次の式で決める。最終成果物は、「提供の流れ」の状態が「最終」の成果物である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "「提供の流れ」の状態が「最終」の成果物",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（「提供の流れ」では状態は x = (i, D, m) で、「最終」は段階 m の値である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "LLM の評定が違反で、規則の水準が無料以上のとき、所見は不適合になり、差戻しになる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "7.4 は、構想と具体化に分ける",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "は、段階 $m$ で $Q_{\\mathrm{aes}}$ を判定した所見の集合である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathit{kind}$ は、各検査の指摘の表の、kind の列の名前である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathit{message}$ は、表の「message」の列の文に、location と value を入れた文である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（message の列には {κ}、{θ}、{ΔE} など location と value 以外の欄もある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "区分が人の確認の行は、axe-core の結果の種類 needs review に当たる",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（foreground-not-found や SVG のグラデーションなど、axe-core の結果でない人の確認の行もある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "欄を読めないときの扱いは、各検査の表にある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（spacing と target の表には、欄を読めないときの行がない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "1 と 2 のどちらにも当たらない要素は、文字で見分けるので、対を作らない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "role が img、graphics-symbol、graphics-object のどれかの要素と、子に title 要素を持つ要素から作る",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "本文を読んでいないので、規則の水準は知識である（仮説）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（直前で箇条の題名から決めたとし、process.md は同じ箇条を「無料」の水準にしている）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "次の資料は、本文が無料で公開されている。以下では、ECSS と NASA の 2 本の版の記号を省いて書く。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この表の書き手は、PCB と CAD の表の書き手と同じく、その中身をまだ読んでいない。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（直前の「表」は 15289 の箇条 8.3 の表である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SVG 2 は要旨だけを読んだので、根拠には「全体」と書き、水準を知識にした。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ラスター画像は、ベクター画像か画面から描画することが多い（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PNG を SVG か HTML から描画したときは、元のファイルを PNG の依存に入れる。",
+     "rule": "基-2-(2)-イ",
+     "basis": "まずは伝える情報を厳選するよう心掛け、副次的な情報は、別のページで対応するとよい。（成熟度を選んだ理由の欄に、依存の扱いを書いている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各レビューで終える活動は、ISO 9241-210 の箇条 7 の活動である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（AR と ORR で終える活動は「—」である）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "範囲、参照するドキュメント、変更の履歴の節を足した。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "### しきい値を書いた時期",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。checks.md の color-difference の指摘の表（too-close、too-far、threshold-changed、no-threshold、translucent）は、見出し「しきい値を書いた時期」の下にある。ψ の式は「取り出す値」の下にある。そのため、見出しを追っても指摘の表と式の場所が分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "loudness | 違反 | WAV のパス",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。loudness と true-peak の指摘の表は、見出し「### 式としきい値」の下にある。contrast の節には、指摘の表のための見出し「### 指摘」がある。そのため、見出しを追っても指摘の表の位置がつかめない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 検査が読む評価の報告書",
+     "rule": "Ⅲ-2-エ",
+     "basis": "適切な見出しは、そのまま文書の骨組みになる。この小見出しは、contrast、spacing、target が評価の報告書の欄を読む方法を書いている。ところが、大見出し「指摘の形と判定の値」の下に置かれている。見出しの階層が中身と合っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "版は、[design-standards](../survey/design-standards.md)「規格ごとの版、価格、無料の範囲」による。",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。formalization.md は、本文で design-standards、requirements.md、formalization/tree.md、translation/standard/review.md を参照している。しかし、どれも「参照するドキュメント」の表に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "[profiles/generalization.md](../profiles/generalization.md)「出典にしきい値がない量」",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。checks.md は、本文で profiles/generalization.md と process.md を参照している。しかし、どちらも「参照するドキュメント」の表に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "[29148 の目次](../../sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-contents.md)で読んだ",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、範囲、参照するドキュメント、変更の履歴の節を持つ。process.md は、本文で 29148 の目次と README.md を参照している。しかし、どちらも「参照するドキュメント」の表に載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

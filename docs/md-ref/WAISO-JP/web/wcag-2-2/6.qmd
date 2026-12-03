@@ -1,0 +1,7 @@
+---
+pagetitle: "WCAG 2.2 6 用語集"
+---
+
+<!-- id: 6 | standard: WCAG 2.2 | kind: terms | words: 2 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-2.md 行 10–10 -->
+
+## 6. 用語集

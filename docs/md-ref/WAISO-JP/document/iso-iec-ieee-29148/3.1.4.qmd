@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.4 ビジネス要件仕様"
+---
+
+<!-- id: 3.1.4 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 35 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 98–100 -->
+
+### 3.1.4
+
+**ビジネス要件仕様**
+
+ビジネス又はミッションの要件（3.1.19）（ビジネス又はミッションの問題又は機会の定義、概念、及び解決策に必要な条件）と、ビジネス又はミッションと外部環境との関係とを、構造化して集めたもの。

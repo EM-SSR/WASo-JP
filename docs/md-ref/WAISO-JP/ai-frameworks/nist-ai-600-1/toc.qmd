@@ -1,0 +1,11 @@
+---
+pagetitle: "NIST AI 600-1 目次"
+---
+
+<!-- id: toc | standard: NIST AI 600-1 | kind: toc | words: 27 | source: docs/sources/standards/neuralware/frameworks/nist-2024-ai-600-1-generative-ai-profile.md 行 12–16 -->
+
+- \1. 序文
+- \2. 生成 AI（GAI）に特有のリスクか GAI が悪化させるリスクの概要
+- \3. GAI のリスクを管理するための推奨する処置
+- 附属書 A. GAI の主要な考慮事項
+- 附属書 B. 参考文献

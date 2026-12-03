@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7731 3.4 オクターブ"
+---
+
+<!-- id: 3.4 | standard: ISO 7731 | kind: terms | words: 60 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 127–133 -->
+
+**3.4**
+
+**オクターブ**
+
+周波数の範囲が 2 倍になるフィルターの帯域幅。
+
+注記 1：つまり、IEC 61260 が規定するとおり、遮断周波数 $f_2$ は、下側の $f_1$ の 2 倍である。例えば、500 Hz を中心とするオクターブバンドでは、下側の周波数は 353 Hz（$500/\sqrt{2}$）、上側の周波数は 707 Hz（$500\sqrt{2}$）である。

@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.11 統合テスト"
+---
+
+<!-- id: 3.2.11 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 24 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 253–259 -->
+
+**3.2.11**
+
+**統合テスト**
+
+ソフトウェアコンポーネント、ハードウェアコンポーネントか、その両方を組み合わせ、その間の相互作用を評価するために行うテスト。
+
+[IEEE 610.12:1990]

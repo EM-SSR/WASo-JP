@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-125 3.20.2 二次ウィンドウ"
+---
+
+<!-- id: 3.20.2 | standard: ISO 9241-125 | kind: terms | words: 36 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 287–293 -->
+
+**3.20.2**
+
+**二次ウィンドウ**
+
+対話の過程で表示した一次ウィンドウ（3.20.1）での、ユーザーとシステムのインタラクションから生じるウィンドウ（3.20）。
+
+注記 1：二次ウィンドウは、システムが開始したウィンドウである場合もある。

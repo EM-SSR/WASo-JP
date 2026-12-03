@@ -1,0 +1,549 @@
+[
+  {
+    "en": "Statement of Scope",
+    "ja": "適用範囲の記述",
+    "unit": "1.1"
+  },
+  {
+    "en": "rigid printed boards",
+    "ja": "リジッドプリント配線板",
+    "unit": "1.1"
+  },
+  {
+    "en": "qualification",
+    "ja": "認定",
+    "unit": "1.1"
+  },
+  {
+    "en": "fabrication",
+    "ja": "製造",
+    "unit": "1.1"
+  },
+  {
+    "en": "plated-through holes (PTHs)",
+    "ja": "めっきスルーホール（PTH）",
+    "unit": "1.2"
+  },
+  {
+    "en": "single-sided",
+    "ja": "片面",
+    "unit": "1.2"
+  },
+  {
+    "en": "double-sided",
+    "ja": "両面",
+    "unit": "1.2"
+  },
+  {
+    "en": "multilayer",
+    "ja": "多層",
+    "unit": "1.2"
+  },
+  {
+    "en": "buried/blind vias/microvias",
+    "ja": "ベリードビア／ブラインドビア／マイクロビア",
+    "unit": "1.2"
+  },
+  {
+    "en": "embedded circuitry",
+    "ja": "内蔵した回路",
+    "unit": "1.2"
+  },
+  {
+    "en": "distributive capacitive planes",
+    "ja": "分布容量のプレーン",
+    "unit": "1.2"
+  },
+  {
+    "en": "active/passive",
+    "ja": "能動／受動",
+    "unit": "1.2"
+  },
+  {
+    "en": "metal core printed boards",
+    "ja": "メタルコアプリント配線板",
+    "unit": "1.2"
+  },
+  {
+    "en": "external metal heat frame",
+    "ja": "外部の金属製ヒートフレーム",
+    "unit": "1.2"
+  },
+  {
+    "en": "unless otherwise specified",
+    "ja": "特に規定がない限り",
+    "unit": "1.2"
+  },
+  {
+    "en": "finished product",
+    "ja": "完成した製品",
+    "unit": "1.2"
+  },
+  {
+    "en": "Supporting Documentation",
+    "ja": "補足のドキュメンテーション",
+    "unit": "1.2.1"
+  },
+  {
+    "en": "acceptable/nonconforming conditions",
+    "ja": "許容／不適合の状態",
+    "unit": "1.2.1"
+  },
+  {
+    "en": "recommendations",
+    "ja": "推奨事項",
+    "unit": "1.2.1"
+  },
+  {
+    "en": "Performance Classification",
+    "ja": "性能の分類",
+    "unit": "1.3"
+  },
+  {
+    "en": "acceptance criteria",
+    "ja": "受入れ基準",
+    "unit": "1.3.1"
+  },
+  {
+    "en": "end-use requirements",
+    "ja": "最終用途の要件",
+    "unit": "1.3.1"
+  },
+  {
+    "en": "Performance Classes",
+    "ja": "性能クラス",
+    "unit": "1.3.1"
+  },
+  {
+    "en": "heritage classifications",
+    "ja": "従来の分類",
+    "unit": "1.3.1.1"
+  },
+  {
+    "en": "as agreed between user and supplier (AABUS)",
+    "ja": "ユーザーと供給者の間で合意したもの（AABUS）",
+    "unit": "1.3.1.1"
+  },
+  {
+    "en": "Requirement Deviations",
+    "ja": "要件の逸脱",
+    "unit": "1.3.1.1"
+  },
+  {
+    "en": "Addendum",
+    "ja": "追補",
+    "unit": "1.3.1.2"
+  },
+  {
+    "en": "procurement documentation",
+    "ja": "調達のドキュメンテーション",
+    "unit": "1.3.1.2"
+  },
+  {
+    "en": "revision",
+    "ja": "改訂版",
+    "unit": "1.3.1.2"
+  },
+  {
+    "en": "amendments",
+    "ja": "修正",
+    "unit": "1.3.1.2"
+  },
+  {
+    "en": "Space",
+    "ja": "宇宙用途",
+    "unit": "1.3.1.2"
+  },
+  {
+    "en": "Medical",
+    "ja": "医療用途",
+    "unit": "1.3.1.3"
+  },
+  {
+    "en": "Automotive",
+    "ja": "車載用途",
+    "unit": "1.3.1.4"
+  },
+  {
+    "en": "Printed Board Type",
+    "ja": "プリント配線板のタイプ",
+    "unit": "1.3.2"
+  },
+  {
+    "en": "technology adders",
+    "ja": "技術の追加要素",
+    "unit": "1.3.2"
+  },
+  {
+    "en": "Laminate",
+    "ja": "積層板",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Bonding Material",
+    "ja": "接着材料",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Depositions",
+    "ja": "析出",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Electrodeposited",
+    "ja": "電気めっき",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Fully Additive",
+    "ja": "フルアディティブ",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Pb-Free",
+    "ja": "Pb フリー",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Immersion Tin (ISn)",
+    "ja": "置換すず（ISn）",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Electroless Palladium",
+    "ja": "無電解パラジウム",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Fusing Fluids",
+    "ja": "フュージング液",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Hole Fill",
+    "ja": "穴埋め",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Embedded Passive Materials",
+    "ja": "内蔵受動素子の材料",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Visual Examination",
+    "ja": "外観検査",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Imperfections",
+    "ja": "欠陥",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Measling",
+    "ja": "ミーズリング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Crazing",
+    "ja": "クレージング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Delamination",
+    "ja": "デラミネーション",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Blistering",
+    "ja": "ブリスター",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Weave Exposure",
+    "ja": "織り目の露出",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Bond Enhancement",
+    "ja": "密着向上処理",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Pink Ring",
+    "ja": "ピンクリング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Voids",
+    "ja": "ボイド",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Lifted Lands",
+    "ja": "ランドの浮き",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Edge Printed Board Contact",
+    "ja": "プリント配線板の端部接点",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Cavities",
+    "ja": "キャビティー",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Workmanship",
+    "ja": "出来栄え",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Breakout",
+    "ja": "ブレークアウト",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Conductor Definition",
+    "ja": "導体の形状",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Dewetting",
+    "ja": "ディウェッティング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Nonwetting",
+    "ja": "ノンウェッティング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Cap Plating",
+    "ja": "キャップめっき",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Nonfunctional Lands",
+    "ja": "非機能ランド",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Structural Integrity",
+    "ja": "構造の完全性",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Thermal Stress Testing",
+    "ja": "熱ストレス試験",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Microsection",
+    "ja": "マイクロセクション",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Coupons",
+    "ja": "クーポン",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Copper Penetration",
+    "ja": "銅の浸透",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Smear Removal",
+    "ja": "スミアの除去",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Negative Etchback",
+    "ja": "ネガティブエッチバック",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Target Land",
+    "ja": "ターゲットランド",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Wrap Plating",
+    "ja": "ラップめっき",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Piercing",
+    "ja": "貫通",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Overhang",
+    "ja": "オーバーハング",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Dielectric Spacing",
+    "ja": "誘電体間隔",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Nail Heading",
+    "ja": "ネイルヘッド",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Isolation Resistance",
+    "ja": "絶縁抵抗",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Moisture and Insulation Resistance (MIR)",
+    "ja": "耐湿性と絶縁抵抗（MIR）",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Cleanliness",
+    "ja": "清浄度",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Oxide Treatment",
+    "ja": "酸化処理",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Outgassing",
+    "ja": "アウトガス",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Fungus Resistance",
+    "ja": "耐かび性",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Destructive Physical Analysis",
+    "ja": "破壊物理解析",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Unsupported Component Hole Land",
+    "ja": "非支持の部品穴のランド",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Wire Bond Pad (WBP)",
+    "ja": "ワイヤーボンドパッド（WBP）",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Zero Acceptance Number",
+    "ja": "合格判定個数ゼロ",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Referee Tests",
+    "ja": "審判試験",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Periodic Quality Conformance Testing",
+    "ja": "定期的な品質適合性試験",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Superseded Specifications",
+    "ja": "置き換わった仕様書",
+    "unit": "toc#01"
+  },
+  {
+    "en": "National Electrical Manufacturers Association",
+    "ja": "米国電機工業会",
+    "unit": "toc#01"
+  },
+  {
+    "en": "American Society for Quality",
+    "ja": "米国品質協会",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Federal",
+    "ja": "連邦政府",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Not to Scale",
+    "ja": "尺度どおりでない",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Edge Pull Back",
+    "ja": "端部のプルバック",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Plating Folds/Inclusions",
+    "ja": "めっきの折れ込み／介在物",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Thermal Zones",
+    "ja": "サーマルゾーン",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Planarization",
+    "ja": "平たん化",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Dimple",
+    "ja": "ディンプル",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Hole Wall Interface",
+    "ja": "穴壁との界面",
+    "unit": "toc#01"
+  },
+  {
+    "en": "Laser Drilled",
+    "ja": "レーザー穴あけ",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Mechanically Drilled",
+    "ja": "機械穴あけ",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Solder Bath Contaminant",
+    "ja": "はんだ槽の汚染物質",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Buried Cores",
+    "ja": "ベリードコア",
+    "unit": "toc#02"
+  },
+  {
+    "en": "Lot Size",
+    "ja": "ロットサイズ",
+    "unit": "toc#02"
+  },
+  {
+    "en": "heat frame",
+    "ja": "ヒートフレーム",
+    "unit": "1.2"
+  },
+  {
+    "en": "interface",
+    "ja": "界面",
+    "unit": "toc#01",
+    "exception": true,
+    "reason": "目次の図 3-49 の Hole Wall Interface は、穴壁と穴埋め材料の境目を指すので、用語集の interface（物の境目）の行の訳語「界面」で訳した。用語集の interface の行の訳語「インターフェース」は使わない"
+  }
+]

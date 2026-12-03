@@ -1,0 +1,15 @@
+---
+pagetitle: 'CAx-IF Unicode String 1.0 4.2 グループ化（記号：\u）'
+---
+
+<!-- id: 4.2 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 47 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 321–327 -->
+
+### 4.2 グループ化（記号：\u）
+
+要素をまとめて、一つのエンティティーとして識別する。例えば、上下に重ねた寸法や、溶接か表面仕上げの区域の中の情報をまとめる。普通は \n と一緒に使う。各グループは、2 個の \u の区切り文字を含まなければならないとされている。グループは、入れ子が可能である。
+
+DIM\wØ1.000\u+.005\n-.002\u
+
+WLD\w\w\uG\n⌢\n10°\n5\/\u\w\u|/−\u
+
+SRFMRRN\w\w\wTURN\w\u0.8/Ra0.4\u\nX\u2.5/Rt 0.8\u

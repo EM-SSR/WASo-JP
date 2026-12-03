@@ -1,0 +1,29 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 6.2 保存ビューの検証用のプロパティー"
+---
+
+<!-- id: 6.2 | standard: CAx-IF Polyline 2.3 | kind: body | words: 234 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 689–711 -->
+
+### 6.2 保存ビューの検証用のプロパティー
+
+保存ビューに表示する要素を定めるエンティティーは、draughting_model である。詳しくは、箇条 5.4.2 を参照する。そのため、「ビューごと」の検証用のプロパティーは、このエンティティーにリンクしなければならない。表現（ここでは draughting_model）にプロパティーを定めるには、次の構成を使う。
+
+draughting_model と characterized_object の複合インスタンスを作る。この複合インスタンスには、通常の方法でプロパティーを付けることが可能である。characterized_object の name と description は、インスタンス化してはならない。
+
+**図 23：保存ビューの中のアノテーションの数を表す、PMI の検証用のプロパティー**
+
+**重要な注記** この構成は、AP203e2 でも AP214 でも、上で示したとおりに実装が可能である。ただし、この構成は EXPRESS の規則に反する。characterized_object と draughting_model は、継承の木に共通の型を持たないので、複合インスタンスにまとめることは許されないからである。それでも、AP203e2 と AP214e3 でこの機能を実現する方法は、これしかないことが分かった。CAx-IF は、ユーザーの要件に基づき、その結果のリスクを負って、これを「既知の問題」として扱うことに合意した。
+
+この問題の解決として、AP242 は、新しいエンティティーの型 characterized_representation を導入した。これによって、図 23 の構造は規則を満たすものとなった。実装の詳細は、包括的な PMI の推奨手順のバージョン 3.6 以降を参照する。
+
+**Part 21 の例**
+
+`#100=(CHARACTERIZED_OBJECT(*,*) DRAUGHTING_MODEL() REPRESENTATION('PMI_TOP',(#150,#160,#170,#180), #80));`
+
+`#110=PROPERTY_DEFINITION('pmi validation property','',#100);`
+
+`#120=PROPERTY_DEFINITION_REPRESENTATION(#110,#130);`
+
+`#130=REPRESENTATION('',(#140),#80);`
+
+`#140=VALUE_REPRESENTATION_ITEM('number of annotations',COUNT_MEASURE(4.0));`

@@ -1,0 +1,13 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.15 運用の"
+---
+
+<!-- id: 3.2.15 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 22 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 283–289 -->
+
+**3.2.15**
+
+**運用の**
+
+この規格の目的では、ソフトウェアの運用に関わること。
+
+注記 宇宙機の運用には関わらない。

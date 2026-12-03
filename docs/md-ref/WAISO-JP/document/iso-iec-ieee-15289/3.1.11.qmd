@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO/IEC/IEEE 15289 3.1.11 含む"
+---
+
+<!-- id: 3.1.11 | standard: ISO/IEC/IEEE 15289 | kind: terms | words: 13 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2019-15289-information-items-preview-2.md 行 65–67 -->
+
+### 3.1.11
+
+**含む**
+
+〈情報〉その情報、又はその情報への参照を持つこと。

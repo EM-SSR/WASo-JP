@@ -1,0 +1,11 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 I"
+---
+
+<!-- id: glossary-i | standard: NIST AI 100-2e2025 | kind: terms | words: 54 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 105–109 -->
+
+**I**
+
+間接プロンプトインジェクション（indirect prompt injection）：プロンプトインジェクションの一種で、ユーザーが与えた入力でなく、リソースの制御で行うもの。ユーザーが与えた入力で行うのは、直接プロンプトインジェクションである。（39〜41 ページ）
+
+完全性の侵害（integrity violation）：敵対的機械学習（AML）の文脈で、AI システムが、意図した目的に反して誤って動作するよう強いられ、攻撃者の目的に沿う出力か予測を出すこと。（6、40 ページ）

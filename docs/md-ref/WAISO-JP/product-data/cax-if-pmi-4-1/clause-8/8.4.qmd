@@ -1,0 +1,27 @@
+---
+pagetitle: "CAx-IF PMI 4.1 8.4 表示する PMI の型の指示"
+---
+
+<!-- id: 8.4 | standard: CAx-IF PMI 4.1 | kind: body | words: 193 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 2455–2472 -->
+
+### 8.4 表示する PMI の型の指示
+
+STEP のファイルに入れる次のエンティティーの名前は、下に示すリストから取ることが望ましい。エンティティーは、geometric_curve_set（基本のポリラインの場合）、annotation_fill_area（塗り潰したポリラインの場合）か tessellated_geometric_set（テセレーションによる表示の場合）である。これらの名前は、ANSI／ISO の規格 NF EN ISO 1101 に基づく。目的は、そろえた名前のリストをユーザーに与えることである。リストの名前は、フィーチャーツリーの中か、プロパティーとして表示する。
+
+なお、geometric_curve_set／annotation_fill_area／tessellated_geometric_set の名前は、知的な（意味を持つ）PMI の情報を運ぶことを意図していない。
+
+**公差の種類**\
+angularity、circular runout、circularity、coaxiality、concentricity、cylindricity、flatness、parallelism、perpendicularity、position、profile of line、profile of surface、roundness、straightness、symmetry、total runout、general tolerance
+
+**寸法の種類**\
+linear dimension、radial dimension、diameter dimension、angular dimension、ordinate dimension、curve dimension、general dimension
+
+**データムの種類**\
+datum、datum target
+
+**その他**\
+note、label、surface roughness、weld symbol、general note（*）
+
+**表 18：表示する PMI の型を示すのに使う名前のリスト**
+
+（*）注記：値 ‘general note’ は、CATIA の「NOA」の機能への対応を改善するために、この推奨手順のバージョン 4.0.2 でこの表に加えた。

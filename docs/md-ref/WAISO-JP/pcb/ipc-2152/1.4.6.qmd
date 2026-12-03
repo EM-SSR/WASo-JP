@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4.6 導体厚"
+---
+
+<!-- id: 1.4.6 | standard: IPC-2152 | kind: terms | words: 15 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 536–538 -->
+
+### 1.4.6 導体厚
+
+追加した金属の被膜を含み、導電性のない被膜を除いた導体の厚さ。

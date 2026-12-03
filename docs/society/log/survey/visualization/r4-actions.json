@@ -1,0 +1,93 @@
+[
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-1",
+  "quote": "異なる複合状態の内部の状態どうしは、遷移で結べない",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-1",
+  "quote": "会話の前のほうを編集した",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "エッジを (i, j) の組で並べる書き方（adjacency）：19.8 %",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "AgentOps（Dong ら 2024）は、AgentOps に関わる 17 個の製品を調べ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-5-ア-(ア)",
+  "quote": "正答率はツリーマップが一番高かった。1 問の平均時間は、ツリーマップが 106.5 秒",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "支援エージェントの透明性を3段階で比べた。透明性を上げると成績、信頼、使いやすさが上がった。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅱ-2-イ",
+  "quote": "interrupt の前の副作用はべき等にする",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-オ",
+  "quote": "密度（エッジ数/ノード数）6 で 50 ノード以上、密度 2 で 100 ノード超になると、人間の正答が試行の半数を下回る。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-シ",
+  "quote": "28 名に、最初の時点で示したノードの位置と経路を、最後の時点で答えさせた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-イ",
+  "quote": "LLM の性能はグラフの書き方で課題により 4.8〜61.8 % 変わり、最良の書式はモデルごとに違う。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-サ",
+  "quote": "同じ記事のサブエージェントへの指示の書き方は、docs/translation/survey/split-translation.md の「Anthropic の2つの記事」にある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-サ",
+  "quote": "このスキルの要素は、PROV-DM の次の要素に当たる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "society/survey/visualization",
+  "rule": "Ⅲ-3-サ",
+  "quote": "二つを比べた研究は、今回の調査では未確認。このスキルの状態で測る",
+  "action": "修正",
+  "decision": null
+ }
+]

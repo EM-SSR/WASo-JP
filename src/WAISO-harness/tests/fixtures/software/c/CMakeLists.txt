@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.21)
+project(calc C)
+enable_testing()
+add_library(calc calc.c)
+add_executable(test_calc test_calc.c)
+target_link_libraries(test_calc calc)
+add_test(NAME add COMMAND test_calc add)
+add_test(NAME div COMMAND test_calc div)

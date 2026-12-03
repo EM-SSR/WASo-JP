@@ -1,0 +1,17 @@
+---
+pagetitle: "ISO 129-1 3 用語及び定義"
+---
+
+<!-- id: 3 | standard: ISO 129-1 | kind: terms | words: 52 | source: docs/sources/standards/mechanical/drawing/iso-2018-129-1-dimensions-tolerances-preview.md 行 163–172 -->
+
+### 3 用語及び定義
+
+この規格で用いる用語及び定義は、ISO 10209 によるほか、次による。
+
+ISO 及び IEC は、標準化で使う用語のデータベースを、次のアドレスで管理している。
+
+- https://www.iso.org/obp にある ISO Online browsing platform
+
+- http://www.electropedia.org/ にある IEC Electropedia
+
+**3.1 寸法記入の要素**

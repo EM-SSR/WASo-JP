@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 8.1 基本の溶接記号のレイアウト"
+---
+
+<!-- id: 8.1 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 116 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 606–612 -->
+
+### 8.1 基本の溶接記号のレイアウト
+
+溶接記号の情報を Unicode 文字列で表すため、記号を、区域と呼ぶ個別の領域に分ける。基本の溶接記号のレイアウトを、図 2 に示す。各区域の中の情報は、この推奨手順の 8.7「溶接記号の基本記号」の表にある記号を指示しない限り、プレーンテキストとして扱う。
+
+図 2。
+
+アノテーションに区画を使う慣例に従い、溶接の指示の Unicode 文字列は、\w を使って区域の情報を分ける。次の例では、最初の \w のすぐ後に次の \w が続いている。この並びは、区域 1 が空であることを示す。
+
+WLD\w\w▭\w⌄\n3\/16\n45°\w3G
+
+区域 1 は、意図して空にしている。

@@ -1,0 +1,81 @@
+---
+title: 部品の良否判定モデルの試験の報告
+legal_owner: WASo-JP
+identification_number: PCHK-TSTR
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Test report
+document_status: レビュー中
+maturity: Baseline
+type: 試験報告、ドキュメント
+domain: NW
+---
+
+# 範囲
+
+この報告は、部品の良否判定モデル（以下、PCHK）の単体試験、結合試験、妥当性確認の試験の結果（成果物 TSTR）である。結論は、次のとおりである。単体試験と結合試験は、全て成功した。妥当性確認の試験は、VT-2 の MCE だけが不合格で、ほかは全て合格した。単体試験と結合試験の結果は、JUnit XML で ../src/verification/test.xml に書いた。この版 A は、CDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-TSTP | 部品の良否判定モデルの単体と結合の試験計画 | UT-1〜UT-21、IT-1〜IT-4 |
+| PCHK-SVS | 部品の良否判定モデルの妥当性確認の仕様 | VT-1〜VT-8 |
+| PCHK-EVLR | 部品の良否判定モデルの評価の報告書 | VT-1〜VT-5 の値 |
+| docs/waiso-auth/software/languages.md | 言語のアダプター | Python のアダプター |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/neuralware/docs/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| JUnit XML | 試験の結果の共通の形式 |
+| UT、IT、VT | 単体試験、結合試験、妥当性確認の試験の記号に付ける接頭辞 |
+| ONNX | ニューラルネットワークのモデルの交換の形式 |
+| FP16 | 16 ビットの浮動小数点数 |
+| ECE、MCE | 校正の誤差、区間ごとの校正の誤差の最大値 |
+| EOD | 均等オッズの差 |
+| SQNR | 信号対量子化雑音比 |
+| CDR | 詳細設計レビュー |
+| JSON | データを書く形式の名前（JavaScript Object Notation） |
+| PCHK と、TSTP ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# 単体試験と結合試験の結果
+
+| 環境 | 走らせ方 | 結果 |
+|---|---|---|
+| アダプターの環境 | リポジトリーのルートで `py -3.12 -m waiso_for_software.adapters python examples/waiso-auth/neuralware/src examples/waiso-auth/neuralware/src/verification` | UT-1〜UT-21 の 21 件が成功。onnx がないので、test_onnx_model.py の IT-1〜IT-4 は実行されなかった。失敗と誤りは 0 件 |
+| onnx を入れた環境 | src/ で `uv run --no-project --with pytest==9.2.0 --with coverage==7.17.5 --with onnx==1.23.2 --with numpy==2.5.5 python -m coverage run --branch -m pytest` | UT-1〜UT-21 と IT-1〜IT-4 の 25 件が全て成功 |
+
+test.xml の testsuite は、tests="22"、failures="0"、errors="0"、skipped="1" である。22 件は、21 件の単体試験と、実行されなかった test_onnx_model.py の 1 件である。
+
+onnx を入れた環境で試験したとき、ONNX の参照の実装は、警告（RuntimeWarning）を出した。警告は、FP16 の Sigmoid で、指数関数の値が桁あふれしたことを示す。参照の実装は、桁あふれした側の値を使わないので、試験の結果に影響しない。
+
+# 妥当性確認の試験の結果
+
+| 記号 | 結果 | 合否 |
+|---|---|---|
+| VT-1 | 正解率 0.941、F1 0.874、適合率 0.840、再現率 0.911、特異度 0.950、偽陽性率 0.050 | 合格 |
+| VT-2 | ECE 0.0129、MCE 0.3748 | ECE は合格、MCE は不合格 |
+| VT-3 | EOD 0.0586 | 合格 |
+| VT-4 | 比 1.0、SQNR 59.96 dB、正規化 L2 誤差 0.0010 | 合格 |
+| VT-5 | フットプリント 178 バイト、密な場合の積和 60,000、実効の積和 55,737 | 合格 |
+| VT-6 | 2 個の ONNX のファイルで、形式の誤りがない | 合格 |
+| VT-7 | 学習の時間は 2.95 秒 | 合格 |
+| VT-8 | 学習をやり直した重みの JSON が、model/weights.json と同じ | 合格 |
+
+VT-1〜VT-5 の値の出し方と、VT-2 の MCE を満たさなかった理由は、モデルの評価の報告書（PCHK-EVLR）にある。
+
+# 結論
+
+単体試験と結合試験は、全て成功した。妥当性確認の試験は、VT-2 の MCE のほかは、全て合格した。試験で見付けた欠陥（IT-2 で見付けた FP16 の桁落ち）は、直した。VT-2 の MCE の不合格は、モデルの性能の結果で、この版では直していない。MCE を満たさない結果の扱いは、CDR で決める。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。CDR に出す | 例-3 |

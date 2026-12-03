@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 7010 3.2 指示対象"
+---
+
+<!-- id: 3.2 | standard: ISO 7010 | kind: terms | words: 13 | source: docs/sources/standards/design/symbols/iso-2019-7010-registered-safety-signs-preview.md 行 75–79 -->
+
+**3.2**
+
+**指示対象**
+
+図記号が表そうとする考え又は物。

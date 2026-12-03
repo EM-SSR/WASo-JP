@@ -1,0 +1,54 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "glossary/glossary#Autistic",
+      "quote": "COGA は disorder を含む名前を避けて Autistic を選んでいる。DSM-5 の日本語の病名のうち、「障害」を含まない形を当てた。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Attention Deficit (Hyperactivity) Disorder、AD(H)D",
+      "quote": "注意欠陥・多動性障害",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#cognitive disability",
+      "quote": "COGA では、新しい情報や複雑な情報を理解する力が下がった状態を広く指す。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Mild Cognitive Impairment、MCI",
+      "quote": "正常な加齢と認知症の間の段階を指すことを示す。",
+      "rule": "基-2-(2)-カ",
+      "basis": "誇張された情報がないか、必要な情報までを省いていないか等、十分点検する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Objective",
+      "quote": "解説書の Goal に「目標」を当てている",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#control",
+      "quote": "ボタンなど、画面の部品を指す名詞である。動詞の control は「制御する」と訳す（WAIC の 1.4.2 音声の制御）。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#distraction",
+      "quote": "動詞の distract と形容詞の distracted は「気が散る」と訳す。",
+      "rule": "基-2-(1)-ウ",
+      "basis": "法令や公用文に特有の用語や表現等についてよく理解した上で、分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

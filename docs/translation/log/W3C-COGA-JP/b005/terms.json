@@ -1,0 +1,196 @@
+[
+ {
+  "en": "Problem",
+  "ja": "問題",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "Works well",
+  "ja": "うまくいく例",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "Aging User",
+  "ja": "高齢のユーザー",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "text-to-speech",
+  "ja": "テキスト読み上げ",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "autocomplete",
+  "ja": "オートコンプリート",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "edit box",
+  "ja": "入力欄",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "mature customers",
+  "ja": "年配の顧客",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "de-cluttering, clutter",
+  "ja": "余計なものを取り除く、余計なもの",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "phone menu system",
+  "ja": "電話の音声メニュー",
+  "unit": "personas/alison"
+ },
+ {
+  "en": "metaphor",
+  "ja": "比喩",
+  "unit": "personas/amy"
+ },
+ {
+  "en": "computer scientist",
+  "ja": "コンピューターサイエンティスト",
+  "unit": "personas/amy"
+ },
+ {
+  "en": "flashing",
+  "ja": "せん光",
+  "unit": "personas/amy"
+ },
+ {
+  "en": "blinking",
+  "ja": "点滅",
+  "unit": "personas/amy"
+ },
+ {
+  "en": "abstract imagery",
+  "ja": "抽象的な画像",
+  "unit": "personas/amy"
+ },
+ {
+  "en": "Down Syndrome",
+  "ja": "ダウン症候群",
+  "unit": "personas/george"
+ },
+ {
+  "en": "netiquette",
+  "ja": "ネチケット",
+  "unit": "personas/george"
+ },
+ {
+  "en": "emoji",
+  "ja": "絵文字",
+  "unit": "personas/george"
+ },
+ {
+  "en": "pop-up window, popup",
+  "ja": "ポップアップウィンドウ、ポップアップ",
+  "unit": "personas/george"
+ },
+ {
+  "en": "ad blocker",
+  "ja": "広告ブロッカー",
+  "unit": "personas/george"
+ },
+ {
+  "en": "malware",
+  "ja": "マルウェア",
+  "unit": "personas/george"
+ },
+ {
+  "en": "touch interfaces",
+  "ja": "タッチインターフェース",
+  "unit": "personas/george"
+ },
+ {
+  "en": "Dementia",
+  "ja": "認知症",
+  "unit": "personas/gopal"
+ },
+ {
+  "en": "tooltip",
+  "ja": "ツールチップ",
+  "unit": "personas/gopal"
+ },
+ {
+  "en": "care home",
+  "ja": "介護施設",
+  "unit": "personas/gopal"
+ },
+ {
+  "en": "landmark",
+  "ja": "目印",
+  "unit": "personas/gopal"
+ },
+ {
+  "en": "ICT",
+  "ja": "ICT",
+  "unit": "personas/gopal",
+  "note": "注記の案：Information and Communication Technology の略で、情報通信技術を指す。訳文では原文どおり ICT と書く。初出で「情報通信技術（ICT）」と書くかは、用語集で決める（公用文 Ⅰ-6-ク）。"
+ },
+ {
+  "en": "helper",
+  "ja": "ヘルパー",
+  "unit": "personas/gopal"
+ },
+ {
+  "en": "Dyscalculia",
+  "ja": "ディスカリキュリア",
+  "unit": "personas/jonathan",
+  "note": "注記の案：数の理解や計算に困難がある学習障害で、算数障害とも呼ぶ。DSM-5 では限局性学習症（算数の障害を伴う）に当たる。"
+ },
+ {
+  "en": "massage therapist",
+  "ja": "マッサージセラピスト",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "pin number",
+  "ja": "暗証番号",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "Card Verification Code",
+  "ja": "カード確認コード",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "autofill",
+  "ja": "自動入力",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "spreadsheet",
+  "ja": "スプレッドシート",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "chart",
+  "ja": "チャート",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "graph",
+  "ja": "グラフ",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "diagram",
+  "ja": "図",
+  "unit": "personas/jonathan"
+ },
+ {
+  "en": "alternative and augmentative communication system",
+  "ja": "拡大・代替コミュニケーションの手段",
+  "unit": "personas/george",
+  "note": "注記の案：原文はこの箇所で AAC の略語を使っていないので、訳文にも（AAC）を付けていない。用語集の注記の「話し言葉を補うか代える手段」という説明は、§7 の定義の訳で示すか、用語集で初出の扱いを決める。"
+ },
+ {
+  "en": "controls (of a microwave)",
+  "ja": "操作部",
+  "unit": "personas/gopal",
+  "note": "注記の案：用語集の control（コントロール）は画面の部品を指す。家電のボタンやダイヤルを指す controls は「操作部」と訳す。"
+ }
+]

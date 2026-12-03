@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.3 データム記号（DTM）"
+---
+
+<!-- id: 6.3 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 10 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 475–477 -->
+
+### 6.3 データム記号（DTM）
+
+データム形体を表す。
+
+DTM\wA

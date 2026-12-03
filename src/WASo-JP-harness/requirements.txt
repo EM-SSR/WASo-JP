@@ -1,0 +1,7 @@
+# 管理システムのサーバーの Python が読み込むライブラリー（言語のアダプターの試験の環境に入れる）。
+# 版は、src/WAISO-harness/requirements.txt と同じ、2026-11-28 にこの端末で確認した版である。
+# plugins.init は、同じ管理システムを使うハーネス（src/WAISO-harness など）を読み込むので、その依存も入れる。
+pyyaml==6.0.4
+ufal.kenlm==26.4.1
+sentencepiece==0.2.3
+pillow==13.0.0

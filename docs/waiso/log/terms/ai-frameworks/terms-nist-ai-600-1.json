@@ -1,0 +1,130 @@
+[
+ {
+  "en": "Generative AI (GAI)",
+  "ja": "生成 AI（GAI）",
+  "unit": "1"
+ },
+ {
+  "en": "cross-sectoral profile",
+  "ja": "部門横断的なプロファイル",
+  "unit": "1"
+ },
+ {
+  "en": "companion resource",
+  "ja": "付随するリソース",
+  "unit": "1"
+ },
+ {
+  "en": "Executive Order (EO) 14110",
+  "ja": "大統領令（EO）14110",
+  "unit": "1"
+ },
+ {
+  "en": "dual-use foundation models",
+  "ja": "デュアルユース基盤モデル",
+  "unit": "1"
+ },
+ {
+  "en": "self-supervision",
+  "ja": "自己教師あり学習",
+  "unit": "1"
+ },
+ {
+  "en": "large language models (LLMs)",
+  "ja": "大規模言語モデル（LLM）",
+  "unit": "1"
+ },
+ {
+  "en": "Generative AI Public Working Group (GAI PWG)",
+  "ja": "生成 AI 公開作業部会（GAI PWG）",
+  "unit": "1"
+ },
+ {
+  "en": "Content Provenance",
+  "ja": "コンテンツの来歴",
+  "unit": "1"
+ },
+ {
+  "en": "Pre-deployment Testing",
+  "ja": "配備前のテスト",
+  "unit": "1"
+ },
+ {
+  "en": "Incident Disclosure",
+  "ja": "インシデントの開示",
+  "unit": "1"
+ },
+ {
+  "en": "Trustworthy & Responsible AI Resource Center (AIRC)",
+  "ja": "信頼でき責任ある AI のリソースセンター（AIRC）",
+  "unit": "1"
+ },
+ {
+  "en": "Requests for Information",
+  "ja": "情報提供依頼",
+  "unit": "1"
+ },
+ {
+  "en": "suggested actions",
+  "ja": "推奨する処置",
+  "unit": "1"
+ },
+ {
+  "en": "Secretary of Commerce",
+  "ja": "商務長官",
+  "unit": "1"
+ },
+ {
+  "en": "National Institute of Standards and Technology (NIST)",
+  "ja": "国立標準技術研究所（NIST）",
+  "unit": "1"
+ },
+ {
+  "en": "decommissioning",
+  "ja": "廃止",
+  "unit": "2"
+ },
+ {
+  "en": "algorithmic monocultures",
+  "ja": "アルゴリズムのモノカルチャー",
+  "unit": "2"
+ },
+ {
+  "en": "creative economies",
+  "ja": "創造経済",
+  "unit": "2"
+ },
+ {
+  "en": "risk tolerance",
+  "ja": "リスクの許容度",
+  "unit": "1"
+ },
+ {
+  "en": "tolerance",
+  "ja": "許容度",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文は risk tolerance で、組織が受け入れるリスクの度合いを指す。寸法の公差（GPS）とは別の概念である。"
+ },
+ {
+  "en": "source",
+  "ja": "発生源",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文は Source of risk で、リスクが生じる元を指す。用語の項目の SOURCE（出典）とは別の概念である。"
+ },
+ {
+  "en": "dimension",
+  "ja": "次元",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文は GAI risks can vary along many dimensions で、リスクが変わる観点を指す。図面の寸法（dimension）とは別の概念である。"
+ },
+ {
+  "en": "scope",
+  "ja": "範囲",
+  "unit": "2",
+  "exception": true,
+  "reason": "原文の Scope は、リスクが及ぶ範囲（モデル、アプリケーション、エコシステムのレベル）を指す。規格の適用範囲（scope）とは別の概念である。"
+ }
+]

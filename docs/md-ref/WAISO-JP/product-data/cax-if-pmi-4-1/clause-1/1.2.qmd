@@ -1,0 +1,21 @@
+---
+pagetitle: "CAx-IF PMI 4.1 1.2 ドキュメントの識別"
+---
+
+<!-- id: 1.2 | standard: CAx-IF PMI 4.1 | kind: body | words: 143 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 317–332 -->
+
+### 1.2 ドキュメントの識別
+
+検証の目的で、STEP のプロセッサーは、STEP のファイルを作るときに使った推奨手順のドキュメントとそのバージョンを示さなければならない。これによって、データを利用するプログラムか受け手のシステムは、ファイルの中にどの情報があると見込めるかが分かる。さらに重要な点として、その情報がファイルの中のどこにあるかも分かる。
+
+これは、STEP のファイルのヘッダーで、file_description のエンティティーが持つ description の属性に、事前に定めた ID の文字列を加えて行わなければならない。この属性は、文字列のリストである。ID の文字列は、3 個のダッシュ（「---」）で区切った四つの値からなる。値は、次のとおりである。
+
+**ドキュメントの種類---ドキュメントの名前---ドキュメントのバージョン---発行日**
+
+このバージョンのこの推奨手順に当たる文字列は、次のとおりである。
+
+CAx-IF Rec.Pracs.---Representation and Presentation of Product Manufacturing Information (PMI)---4.1---2024-06-20
+
+STEP のファイルの中では、次のように現れる。
+
+FILE_DESCRIPTION(('...','CAx-IF Rec.Pracs.---Representation and Presentation of Product Manufacturing Information (PMI)---4.1---2024-06-20'),'2;1');

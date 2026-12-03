@@ -1,0 +1,61 @@
+{
+  "category": "基本",
+  "findings": [
+    {
+      "unit": "glossary/glossary#Support Adaptation and Personalization",
+      "quote": "適応とパーソナライズをサポートする",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Major"
+    },
+    {
+      "unit": "glossary/glossary#Related User Story",
+      "quote": "パターンの末尾に置く見出しである。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#User Need",
+      "quote": "§3 と §4 の見出しに使う。",
+      "rule": "基-2-(1)-ア",
+      "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Help Users Understand What Things are and How to Use Them",
+      "quote": "ユーザーが、物事の意味と使い方を理解できるようにする",
+      "rule": "基-2-(1)-ウ",
+      "basis": "分かりやすく言い換える際にも正確さを保つことを意識し、基となる情報の内容や意味を損なわないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#cognitive disability",
+      "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+      "rule": "基-2-(2)-エ",
+      "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#learning disability",
+      "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+      "rule": "基-2-(2)-エ",
+      "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Cognitive and Learning Disabilities",
+      "quote": "COGA は §7 でこの語を定義しているので、訳文では §7 の定義の訳で意味を示し、本文の初出に説明を足さない。",
+      "rule": "基-2-(2)-エ",
+      "basis": "必要に応じて別の言葉に言い換えたり、説明や注を付けたりするなど、読み手に分かりやすく通じるよう工夫する。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "glossary/glossary#Easy to Understand Language",
+      "quote": "別名に easy reading、easy to read、plain language がある。",
+      "rule": "基-2-(2)-ウ",
+      "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+      "severity": "Minor"
+    }
+  ]
+}

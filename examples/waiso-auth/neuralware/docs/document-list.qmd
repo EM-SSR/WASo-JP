@@ -1,0 +1,101 @@
+---
+title: 部品の良否判定モデルのドキュメントの一覧
+legal_owner: WASo-JP
+identification_number: PCHK-DOCL
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Document list
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）のドキュメントの一覧（成果物 DOCL）である。各ドキュメントのヘッダーの一覧（成果物 HDR）は、別のドキュメント PCHK-HDR にある。この版 A は、SRR、PDR、CDR に Baseline の成熟度で出す。
+
+このドキュメントのパスは、examples/waiso-auth/neuralware/ からの相対パスである。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ISO 7200:2004 | Technical product documentation — Data fields in title blocks and document headers | ヘッダーのデータフィールド |
+| ISO 29845:2011 | Technical product documentation — Document types | ドキュメントの種類 |
+| PCHK-SDP | 部品の良否判定モデルの開発の計画 | 成果物とパス |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO | 国際標準化機構 |
+| YAML、JSON | データを書く形式の名前 |
+| ONNX | ニューラルネットワークのモデルの交換の形式 |
+| FP32、FP16 | 32 ビットと 16 ビットの浮動小数点数 |
+| JUnit XML、LCOV、SARIF | 試験の結果、網羅率、静的解析の結果の共通の形式 |
+| SRR、PDR、CDR | システム要求レビュー、基本設計レビュー、詳細設計レビュー |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| npy | NumPy が配列を保存するファイルの形式 |
+| PCHK と、DOCL ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# ドキュメントの一覧
+
+記録した日は 2026-11-25 である。
+
+| 識別番号 | 題名 | 改訂の記号 | ドキュメントの種類 | ファイル |
+|---|---|---|---|---|
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | A | Requirement specification | docs/system-requirements.qmd |
+| PCHK-SDP | 部品の良否判定モデルの開発の計画 | A | Plan | docs/development-plan.qmd |
+| PCHK-REVP | 部品の良否判定モデルのレビューの計画 | A | Plan | docs/review-plan.qmd |
+| PCHK-VERP | 部品の良否判定モデルの検証の計画 | A | Plan | docs/verification-plan.qmd |
+| PCHK-IRD | 部品の良否判定モデルのインターフェース要求ドキュメント | A | Requirement specification | docs/interface-requirements.qmd |
+| PCHK-CRIT | 部品の良否判定モデルの重要度の分類の記録 | A | Report | src/criticality.qmd |
+| PCHK-VERR | 部品の良否判定モデルの検証の報告 | A | Report | docs/verification-report.qmd |
+| PCHK-DOCL | 部品の良否判定モデルのドキュメントの一覧 | A | Document list | docs/document-list.qmd |
+| PCHK-HDR | 部品の良否判定モデルの各ドキュメントのヘッダー | A | Document list | docs/document-headers.qmd |
+| PCHK-RISK | 部品の良否判定モデルのリスク管理の記述 | A | Report | docs/risk-management.qmd |
+| PCHK-IMPA | 部品の良否判定モデルの影響評価 | A | Report | docs/impact-assessment.qmd |
+| PCHK-ARCH | システムの構造（部品の良否判定モデル） | A | Structure diagram | docs/system-structure.qmd |
+| PCHK-SRS | 部品の良否判定モデルのソフトウェア要求仕様 | A | Requirement specification | docs/software-requirements.qmd |
+| PCHK-ICD | 部品の良否判定モデルのソフトウェアのインターフェース管理ドキュメント | A | Technical specification | docs/interface-control.qmd |
+| PCHK-SDD | 部品の良否判定モデルのソフトウェア設計ドキュメント | A | Technical specification | docs/software-design.qmd |
+| PCHK-SVALP | 部品の良否判定モデルの妥当性確認の計画 | A | Test plan | docs/validation-plan.qmd |
+| PCHK-TSTP | 部品の良否判定モデルの単体と結合の試験計画 | A | Test plan | docs/test-plan.qmd |
+| PCHK-TRC | 部品の良否判定モデルのトレース行列 | A | Report | docs/trace-matrix.qmd |
+| PCHK-KNOW | 部品の良否判定モデルの獲得した知識の記述 | A | Technical specification | docs/acquired-knowledge.qmd |
+| PCHK-DATR | 部品の良否判定モデルのデータの記録 | A | Technical specification | docs/data-record.qmd |
+| PCHK-SVS | 部品の良否判定モデルの妥当性確認の仕様 | A | Test specification | docs/validation-specification.qmd |
+| PCHK-TSTR | 部品の良否判定モデルの試験の報告 | A | Test report | docs/test-report.qmd |
+| PCHK-COV | 部品の良否判定モデルの網羅率の検証の報告 | A | Report | docs/coverage-report.qmd |
+| PCHK-USRD | 部品の良否判定モデルの取扱説明書 | A | Technical specification | docs/user-manual.qmd |
+| PCHK-MCRD | 部品の良否判定モデルのモデルカード | A | Technical specification | docs/model-card.qmd |
+| PCHK-EVLR | 部品の良否判定モデルの評価の報告書 | A | Test report | docs/model-evaluation.qmd |
+
+次の成果物は、qmd でないので、YAML のヘッダーを持たない。識別は、ファイルのパスで行う。
+
+| 識別番号 | 題名 | 改訂の記号 | ドキュメントの種類 | ファイル |
+|---|---|---|---|---|
+| PCHK-SRC | 部品の良否判定モデルのソースコード | A | Technical specification | src/partcheck/、src/tests/ |
+| PCHK-MODL-FP16 | 部品の良否判定モデルの FP16 の ONNX のモデル | A | Technical specification | model/part-check-fp16.onnx |
+| PCHK-MODL-FP32 | 部品の良否判定モデルの FP32 の ONNX のモデル | A | Technical specification | model/part-check-fp32.onnx |
+| PCHK-DATA | 部品の良否判定モデルの合成データ | A | Test report | data/train.csv、data/test.csv |
+| PCHK-EVLG | 部品の良否判定モデルの評価の記録（JSON） | A | Test report | eval/ の 7 個の JSON |
+| PCHK-EVLG-ARRAYS | 部品の良否判定モデルの評価の記録が参照する配列 | A | Test report | eval/arrays/ の 4 個の npy |
+| PCHK-MODL-WEIGHTS | 部品の良否判定モデルの学習した重み | A | Technical specification | model/weights.json |
+| PCHK-SAN | 部品の良否判定モデルの静的解析、型の検査、複雑度の結果（SARIF） | A | Test report | src/verification/lint.sarif、type.sarif、complexity.sarif |
+| PCHK-TSTR-XML | 部品の良否判定モデルの試験の結果（JUnit XML） | A | Test report | src/verification/test.xml |
+| PCHK-COV-LCOV | 部品の良否判定モデルの網羅率の記録（LCOV） | A | Test report | src/verification/coverage.info |
+
+ISO 29845 には、ソースコード、モデル、記録に当たる種類がない。そこで、ドキュメントの種類の列には、中身に最も近い種類を書いた。改訂の記号は、全て A である。
+
+評価の記録は、キー target に、評価した成果物の識別番号と改訂の記号（PCHK-MODL-FP16 A か PCHK-MODL-FP32 A）を持つ。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。SRR、PDR、CDR に出す | 例-3 |

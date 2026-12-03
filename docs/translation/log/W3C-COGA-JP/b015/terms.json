@@ -1,0 +1,311 @@
+[
+ {
+  "en": "add-on",
+  "ja": "アドオン",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "assistive technology",
+  "ja": "支援技術",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "widget",
+  "ja": "ウィジェット",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "Extensions and APIs (User Story)",
+  "ja": "拡張機能と API",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "acronym",
+  "ja": "略語",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "long form of acronyms",
+  "ja": "略語の元の語",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "text-to-speech",
+  "ja": "テキスト読み上げ",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "synchronized highlighting",
+  "ja": "同時に強調表示する",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "mind map",
+  "ja": "マインドマップ",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "password management",
+  "ja": "パスワードの管理",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "password management tools",
+  "ja": "パスワード管理ツール",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "spell checking, spell checker",
+  "ja": "スペルチェック、スペルチェッカー",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "digits / words (numbers)",
+  "ja": "数字 / 言葉（数の書き方）",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "white space",
+  "ja": "余白",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "speech recognition",
+  "ja": "音声認識",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "author",
+  "ja": "コンテンツの作成者",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "Web of Things, WoT",
+  "ja": "Web of Things（WoT）",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "Internet of Things, IoT",
+  "ja": "Internet of Things（IoT）",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "popup dictionary",
+  "ja": "ポップアップの辞書",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "secure sites",
+  "ja": "セキュリティーの高いサイト",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "locked out",
+  "ja": "アカウントがロックされる",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "non-sensitive information",
+  "ja": "機密でない情報",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "auto complete, autocomplete",
+  "ja": "オートコンプリート",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "option",
+  "ja": "オプション",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "transparent (operational tasks)",
+  "ja": "ユーザーができる限り意識しないで済む",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions",
+  "note": "技術用語の「透過的」も考えたが、ユーザーが操作を気にしなくてよいという意味を表す言い方にした。"
+ },
+ {
+  "en": "field",
+  "ja": "入力欄",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "right click",
+  "ja": "右クリック",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "toolbar",
+  "ja": "ツールバー",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "operating system",
+  "ja": "端末のシステム設定（preferences in the operating system の訳）",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions",
+  "note": "「オペレーティングシステム」は強いルールの珍しい語に当たったので、OS の設定を指す「端末のシステム設定」に言い換えた。"
+ },
+ {
+  "en": "user agent",
+  "ja": "ユーザーエージェント",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "format (verb)",
+  "ja": "書式を整える",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "Distraction removing extensions",
+  "ja": "注意をそらすものを取り除く拡張機能",
+  "unit": "design-guide/objective-8/enable-apis-and-extensions"
+ },
+ {
+  "en": "cognitive overload",
+  "ja": "認知負荷（too much cognitive overload は「認知負荷が大きすぎる」）",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "Adapt (User Story)",
+  "ja": "適応",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "version",
+  "ja": "版",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "simplified version",
+  "ja": "簡略版",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "email program",
+  "ja": "メールのプログラム",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "draft (an email)",
+  "ja": "下書きを書く",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "cc, bcc",
+  "ja": "CC、BCC",
+  "unit": "design-guide/objective-8/support-simplification",
+  "note": "注記の案：CC は写しを送る相手、BCC はほかの受信者に見えない形で写しを送る相手を指す（元の語は carbon copy、blind carbon copy）。r3 の Ⅰ-6-ク の指摘による。"
+ },
+ {
+  "en": "full featured version",
+  "ja": "全ての機能がある版",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "region",
+  "ja": "領域",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "personalization semantics",
+  "ja": "パーソナライズのセマンティクス",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "critical user testing paths",
+  "ja": "ユーザーテストで確かめるクリティカルパス",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "reading view",
+  "ja": "「閲覧」用の表示",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "footer",
+  "ja": "フッター",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "tagging",
+  "ja": "タグ付け",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "thread",
+  "ja": "スレッド",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "control bar",
+  "ja": "コントロールバー",
+  "unit": "design-guide/objective-8/support-simplification"
+ },
+ {
+  "en": "presentation",
+  "ja": "表示",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "font style, font size",
+  "ja": "フォントのスタイル、フォントの大きさ",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "line height",
+  "ja": "行の高さ",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "margin",
+  "ja": "マージン",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "contrast",
+  "ja": "コントラスト",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "default version",
+  "ja": "初期設定の版",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "rollback",
+  "ja": "前のインターフェースへ戻す",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "semantics",
+  "ja": "セマンティクス",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "experience",
+  "ja": "体験",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "symbol set",
+  "ja": "シンボルのセット",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "true text",
+  "ja": "画像ではない本物のテキスト",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "cartoon font",
+  "ja": "漫画風のフォント",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface"
+ },
+ {
+  "en": "gothic (font)",
+  "ja": "ブラックレター（中世の写本風の、装飾的な欧文の書体）",
+  "unit": "design-guide/objective-8/support-a-personalized-and-familiar-interface",
+  "note": "英語の gothic は欧文のブラックレターを指す。日本語の「ゴシック体」は読みやすい書体なので、そのまま訳すと意味が逆になる。"
+ }
+]

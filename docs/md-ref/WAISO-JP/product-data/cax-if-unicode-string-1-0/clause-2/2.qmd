@@ -1,0 +1,19 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 2 適用範囲"
+---
+
+<!-- id: 2 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 67 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 54–60 -->
+
+### 2 適用範囲
+
+この推奨手順の適用範囲に入るものは、次のとおりである。
+
+- GD&T、表面仕上げと溶接記号の情報を、Unicode 文字列でどう表すことが望ましいかを定める規則
+
+- GD&T、表面仕上げと溶接記号の、4 文字の Unicode の表現
+
+この推奨手順の適用範囲の外にあるものは、次のとおりである。
+
+- GD&T、表面仕上げと溶接記号の例を網羅したリスト
+
+- GD&T の図形による表現と意味を持つ表現

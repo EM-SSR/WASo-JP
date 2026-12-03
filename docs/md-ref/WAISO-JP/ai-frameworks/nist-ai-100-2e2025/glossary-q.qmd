@@ -1,0 +1,9 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 Q"
+---
+
+<!-- id: glossary-q | standard: NIST AI 100-2e2025 | kind: terms | words: 26 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-3.md 行 35–37 -->
+
+**Q**
+
+クエリーアクセス（query access）：攻撃者が、訓練した機械学習モデルにクエリーを出し、予測か生成の結果を得られる能力。（8、40、108 ページ）

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-11 3.1.15 利用状況"
+---
+
+<!-- id: 3.1.15 | standard: ISO 9241-11 | kind: terms | words: 33 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 153–159 -->
+
+**3.1.15**
+
+**利用状況**
+
+ユーザー、目標とタスク、資源及び環境の組合せ。
+
+注記 1：利用状況の「環境」は、技術的、物理的、社会的、文化的及び組織的な環境を含む。

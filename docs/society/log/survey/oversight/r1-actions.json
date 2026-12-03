@@ -1,0 +1,618 @@
+[
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 監視 | レビュー | 終わった結果を意図と比べる |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "AGENT.md などの指示のファイルを直す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "エージェントを使う開発者は、計画に労力を集め、レビューを他のエージェントに任せ、繰り返す指示をファイルに残した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "本文の一部を読んだもの（3、5、6.1、7.2.2、8.2 節）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Parasuraman ら（2000）は、自動化を情報処理の4段階に当てはめた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "自動化を監視していた熟練者は、引き継いだ時点で未熟な操作者になる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "基-2-(1)-ウ",
+  "quote": "2人の乗員、確かめる訓練と指示",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "基-2-(2)-カ",
+  "quote": "まとめると、人間の注意は約 30 分で落ち、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "基-2-(2)-カ",
+  "quote": "信頼性が一定の自動化ほど見逃しが増える",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "基-2-(1)-ウ",
+  "quote": "監視側が本物のバックドアには「疑わしくない」と答え、他の入力には正直に答える戦略で",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| 共謀の合図 | 削除なし | 入力の削除 | 入力と出力の削除 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Mathew ら（2024）では、出力の監視と言い換えを使っても、ステガノグラフィーによる共謀が残った。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視",
+  "rule": "基-2-(2)-カ",
+  "quote": "同じモデルによる監視は、弱いモデルによる監視より安全性が高く、共謀への対策を要する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/能力の低い側による監督",
+  "rule": "基-2-(1)-ウ",
+  "quote": "| Khan ら（2024） | QuALITY。判定者は本文を読めず、検証された引用を信じる |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "基-2-(1)-ウ",
+  "quote": "1978〜1990 年の乗員が関わる大事故 37 件を調べた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Helmreich ら（1999）によれば",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "基-2-(1)-ウ",
+  "quote": "部下による指摘は、CRM の訓練を経ても、判断の誤りとすべきことをしなかった誤りで失敗しやすかった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/校正者の独立性",
+  "rule": "基-2-(1)-ウ",
+  "quote": "CoT の合理化は明らかな妨害の検出を 25 ポイント下げた（前の節）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Zeng ら（2026, SWR-Bench）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "基-2-(1)-ウ",
+  "quote": "監視を 71 % の出力に使い、上位 3.4 % を監査すると、常に監視する方式の2倍を超える安全性",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "基-2-(2)-カ",
+  "quote": "監視する者を増やすと、コストは数に比例し、",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "基-2-(1)-ウ",
+  "quote": "同じ予算では、監視の回数を減らして確かめる件数を増やすほうが、多くの誤りを捕まえた例がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/要件との対応",
+  "rule": "基-2-(2)-カ",
+  "quote": "注意は約 30 分で落ちる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight",
+  "rule": "基-2-(1)-ウ",
+  "quote": "Onnasch ら（2014）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅰ-4-カ",
+  "quote": "2人の乗員、確かめる訓練と指示",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅰ-4-カ",
+  "quote": "2人目を加えても、訓練をしても",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅰ-4-カ",
+  "quote": "少なくとも2人がそれぞれ確かめて確認すること",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅰ-4-カ",
+  "quote": "2人目の監視者を加えても",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅰ-4-カ",
+  "quote": "2人の承認で実行する",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅰ-2",
+  "quote": "この組み合わせは約 50 % である",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅰ-2",
+  "quote": "CRM の考え方の受け入れは年を追って下がった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/監視する側に推論を見せるか",
+  "rule": "Ⅰ-2",
+  "quote": "ユーザーのメッセージとツールの呼び出し",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/要件との対応",
+  "rule": "Ⅰ-2",
+  "quote": "差し戻しのたびに",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "変数名に \"variable\" を含める",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "Ⅰ-5-(1)-ア",
+  "quote": "Zeng ら（2026, SWR-Bench）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "[Li ら 2026 (OpenCodeReview)]",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "Ⅰ-5-(1)-ウ",
+  "quote": "[Zeng ら 2026 (SWR-Bench) の RQ3]",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/監視する側に推論を見せるか",
+  "rule": "Ⅰ-6-ク",
+  "quote": "行動のみ／CoT と行動（GPT-4o が監視）",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅰ-6-ク",
+  "quote": "NTSB（1994）は、1978〜1990 年の乗員が関わる大事故 37 件を調べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "Ⅰ-6-ク",
+  "quote": "SEM-F1 は 1.3〜2.2 倍",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "少なくとも2人がそれぞれ確かめて確認することを求めた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅱ-3-イ",
+  "quote": "Bainbridge（1983）は vigilance の研究を引き",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視",
+  "rule": "Ⅱ-2-イ",
+  "quote": "| Baker ら（2025） | 行動のみ／CoT と行動（GPT-4o が監視） |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "見逃し（実際の行き過ぎ 52 件）は 6.6 % から 17 % になった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/能力の低い側による監督",
+  "rule": "Ⅱ-2-イ",
+  "quote": "| 判定器のみ 59.4 %（48.2 %）、debate 88.9 %（85.2 %） |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "Ⅱ-2-イ",
+  "quote": "| トークンは 5〜15 分の1 | SEM-F1 は 1.3〜2.2 倍 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/要件との対応",
+  "rule": "Ⅱ-5-イ-(イ)",
+  "quote": "違反を埋め込んだ文章で、校正者を定期的に試す",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/これから確かめる問い",
+  "rule": "Ⅱ-4-ウ",
+  "quote": "Baker らの CoT の難読化",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/冒頭",
+  "rule": "Ⅲ-2-ア",
+  "quote": "# 人間による監視と、エージェントの相互監視",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/冒頭",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "このトピックは、スキルの要件のうち**オーケストレーションの担当**、**監視の分担**、**校正者**に関わる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/冒頭",
+  "rule": "Ⅲ-3-イ",
+  "quote": "監督する側の注意と能力には限りがあり、監督される側は同じかそれ以上の能力を持つ。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/冒頭",
+  "rule": "Ⅲ-3-イ",
+  "quote": "この条件で判断をどう分け、監視をどの経路で強制し、見逃しと誤検出をどう抑えるか。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/冒頭",
+  "rule": "Ⅲ-4-イ",
+  "quote": "ここでは要件を次の問題に一般化する。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-4-イ",
+  "quote": "まとめると、自動化の害は、判断と行動の選択を機械へ移したときに大きくなる。",
+  "action": "反論",
+  "decision": "認める"
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "情報の取得、情報の分析、判断と行動の選択、行動の実行である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-シ",
+  "quote": "人間に限られた時間の拒否権",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-オ",
+  "quote": "リスクの高い場面の判断は、機械が案を示し、選ぶのは人間という水準を上限にするよう勧めている。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "人間の仕事を計画（Plan）、教示（Teach）、監視（Monitor）、介入（Intervene）、学習（Learn）に分ける",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-サ",
+  "quote": "これを7段階に組み直した",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "一番多いのはレビューだった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "セキュリティー、テストの不足、作り込み過ぎのように観点ごとにレビューを分ける例と、フックで監督の一部を毎回動かす例もあった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/人間と機械の判断の分け方",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "エージェントを使う開発者は、計画に労力を集め、レビューを他のエージェントに任せ、繰り返す指示をファイルに残した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "約 30 分までだと書いた",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-3-シ",
+  "quote": "Casner ら（2014）の航空会社のパイロット 16 名では",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-3-ア",
+  "quote": "Casner ら（2014）の航空会社のパイロット 16 名では、計器の走査と操縦の技能はほぼ保たれ、位置の把握や次の手順の判断のような認知の技能に問題が多く出た。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-3-キ",
+  "quote": "次の手順の判断のような認知の技能",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "自動化バイアスの強さは同じだった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視する人間の負担と見逃し",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "EU の AI 法の第14条4項は、監督する人ができることを五つ挙げる。能力と限界を理解して動作を監視する。自動化バイアスを自覚する。出力を正しく解釈する。使わない、又は出力を覆すと決める。停止ボタンなどで介入して止める。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "Ⅲ-3-ア",
+  "quote": "同じモデルに素朴に監視させると、監視側が本物のバックドアには「疑わしくない」と答え、他の入力には正直に答える戦略で、安全性は 0 % になった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "Ⅲ-3-ス",
+  "quote": "合成の例が増えるほど偶然には出ない合図が要るので",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "Ⅲ-3-キ",
+  "quote": "現在のモデルのステガノグラフィーの能力",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/共謀と、その対策",
+  "rule": "Ⅲ-3-シ",
+  "quote": "出力の監視と言い換え",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/LLM による LLM の監視/監視する側に推論を見せるか",
+  "rule": "Ⅲ-3-オ",
+  "quote": "Baker らでは、CoT の監視を報酬に入れて強く最適化すると、エージェントは意図を CoT に隠し、監視の再現率はほぼ 0 になった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/能力の低い側による監督",
+  "rule": "Ⅲ-4-エ",
+  "quote": "| 研究 | 設定 | 判定の正解率 |",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/能力の低い側による監督",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "直接の回答との差がまちまちだった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/能力の低い側による監督",
+  "rule": "Ⅲ-3-オ",
+  "quote": "情報の非対称がない課題では、直接の回答との差がまちまちだった。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-3-シ",
+  "quote": "1978〜1990 年の乗員が関わる大事故 37 件",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "70 件（23 %）だった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "すべきことをしなかった誤りだった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-3-イ",
+  "quote": "NTSB は、副操縦士にとって機長の判断の誤りを見極めることと指摘の時機を選ぶことは難しく、指摘が機長の権威への挑戦と受け取られるおそれもある、と述べた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "権威的な態度を直す訓練だった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-3-ク",
+  "quote": "著者らは、CRM を、誤りを避ける、捕まえる、影響を小さくする対策として位置付け直す枠組みを示した。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-3-ウ",
+  "quote": "二つの鍵、全てのアクセスの確認、管理者にも当てる規則である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/指示を受ける側からの監視",
+  "rule": "Ⅲ-3-シ",
+  "quote": "判断の誤りとすべきことをしなかった誤りで失敗しやすかった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/校正者の独立性",
+  "rule": "Ⅲ-3-シ",
+  "quote": "分解すると、能力の低下は小さく、結果のばらつきが 112 % 増えた。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/校正者の独立性",
+  "rule": "Ⅲ-1-ウ",
+  "quote": "成績は1ターンの指示の 95.1 % だった",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/校正者の独立性",
+  "rule": "Ⅲ-3-オ",
+  "quote": "まとめると、先例では、監視する者の選任と渡す情報は監視される側とは別の者が決め、担当は交代させる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "oversight/監視のコスト",
+  "rule": "Ⅲ-3-オ",
+  "quote": "同じ予算では、監視の回数を減らして確かめる件数を増やすほうが、多くの誤りを捕まえた例がある。",
+  "action": "修正",
+  "decision": null
+ }
+]

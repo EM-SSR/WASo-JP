@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.4 否定"
+---
+
+<!-- id: 3.4 | standard: ISO 22727 | kind: terms | words: 13 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 95–99 -->
+
+**3.4**
+
+**否定**
+
+実在するもの又は肯定的なものが、ないこと又は反対であることを示すこと。

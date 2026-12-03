@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF PMI 4.1 6.1 公差と形体の関連付け"
+---
+
+<!-- id: 6.1 | standard: CAx-IF PMI 4.1 | kind: body | words: 190 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 1110–1116 -->
+
+### 6.1 公差と形体の関連付け
+
+STEP では、公差のエンティティーを、公差付き形体を識別する shape_aspect に関連付ける。形体は、shape_aspect で識別する。ソリッドの境界表現のモデルでは、部品の形体を、advanced_face のエンティティーなど、一つ以上の geometric_representation_item で表す。項目が一つのときは、次の図 27 に示すとおり、geometric_item_specific_usage を使って shape aspect を定める。
+
+注記：一つの部品に複数のボディーを持たせられる CAD システムは、公差をボディーの水準で関連付けることもある。ただし、その場合は、この構造に対応しないほかの CAD システムとの交換で、この情報を失うことがある点を考えなければならない。
+
+形体は、複数の幾何要素からなることがある。例えば、ソリッドモデルの貫通穴は、二つの半円筒の面で表すことがあり、各面は advanced_face のエンティティーである。この場合は、item_identified_representation_usage のインスタンスを使って、複数の geometric_representation_item を一つの shape_aspect にまとめる。この構造の例を、上の箇条 5.1 の図 5 に示した。
+
+**図 27：shape_aspect を使った、公差付き形体の定義**
+
+**Part 21 の例** `#187=ADVANCED_FACE('feature face',(#181),#186,.T.); #252=PRODUCT_DEFINITION_SHAPE('',$,#17); #315=SHAPE_ASPECT('',$,#252,.T.); #316=GEOMETRIC_ITEM_SPECIFIC_USAGE('','flatness tolerance face', #315, #199, #187); #320=FLATNESS_TOLERANCE('#320',$,#319,#315);`

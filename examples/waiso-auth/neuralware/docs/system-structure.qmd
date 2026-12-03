@@ -1,0 +1,80 @@
+---
+title: システムの構造（部品の良否判定モデル）
+legal_owner: WASo-JP
+identification_number: PCHK-ARCH
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Structure diagram
+document_status: レビュー中
+maturity: Updated
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）のシステムの構造（成果物 ARCH）である。PCHK のシステム要素と、各要素に割り当てた要求を示す。PCHK はソフトウェアだけから成り、電気の部品を持たない。そのため、IEC 81346 の参照指定は使わず、システム要素の記号（SE-1〜SE-4）で識別する。この版 A は、CDR に Updated の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| ISO/IEC/IEEE 15288:2023 | Systems and software engineering — System life cycle processes | 6.4.4 のアーキテクチャーの定義 |
+| PCHK-SYRS | 部品の良否判定モデルの要求仕様 | 要求 |
+| PCHK-SDD | 部品の良否判定モデルのソフトウェア設計ドキュメント | 各要素の中身 |
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ISO、IEC、IEEE | 国際標準化機構、国際電気標準会議、米国電気電子学会 |
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| FP32、FP16 | 32 ビットと 16 ビットの浮動小数点数 |
+| CSV | 値をコンマで区切ったテキストの形式 |
+| JSON | データを書く形式の名前（JavaScript Object Notation） |
+| SE | システム要素（system element）の記号に付ける接頭辞 |
+| CDR | 詳細設計レビュー |
+| PDR | 基本設計レビュー |
+| REQ | システムの要求（requirement）の記号に付ける接頭辞 |
+| WD | WAISO のドキュメントの規則の ID に付ける接頭辞 |
+| PCHK、ARCH | システムと成果物の記号 |
+
+# 構造
+
+```
+測定器 ──（4 個の測定値）──▶ SE-3 ONNX のモデル ──（不良の確率）──▶ 技術者
+                                   ▲
+SE-1 データの生成 ──（CSV）──▶ SE-2 学習 ──（重みの JSON）──┘
+                                   │
+                                   ▼
+                             SE-4 評価 ──（評価の記録の JSON と配列）──▶ WAISO-Auth の検査
+```
+
+| 記号 | システム要素 | ファイル |
+|---|---|---|
+| SE-1 | データの生成 | src/partcheck/data.py |
+| SE-2 | 学習 | src/partcheck/mlp.py、src/partcheck/train.py |
+| SE-3 | ONNX のモデルと、その書き出し | model/part-check-fp16.onnx、model/part-check-fp32.onnx、src/partcheck/onnx_model.py、src/partcheck/export.py |
+| SE-4 | 評価 | src/partcheck/evaluate.py、src/partcheck/scores.py、src/partcheck/records.py |
+
+src/partcheck/__init__.py は、全ての要素が使う定数（特徴量の順、呼びの値、標準化の尺度）を持つ。パスは、examples/waiso-auth/neuralware/ からの相対パスである。
+
+# 要求の割当て
+
+| システム要素 | 割り当てた要求 |
+|---|---|
+| SE-1 | REQ-16 |
+| SE-2 | REQ-15、REQ-16 |
+| SE-3 | REQ-1、REQ-12、REQ-13、REQ-14 |
+| SE-4 | REQ-2〜REQ-11 |
+
+全ての要求（REQ-1〜REQ-16）は、少なくとも 1 個の要素に割り当てた（規則 WD-20）。
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PDR と CDR に出す | 例-3 |

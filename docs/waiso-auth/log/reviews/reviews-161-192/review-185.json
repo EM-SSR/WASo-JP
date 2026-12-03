@@ -1,0 +1,435 @@
+{
+ "review": 185,
+ "owner": "原文の取得-5",
+ "kind": "document",
+ "paths": [
+  "docs/sources/standards/design/README.md",
+  "docs/sources/standards/design/color/README.md",
+  "docs/sources/standards/design/ergonomics/README.md",
+  "docs/sources/standards/design/symbols/README.md",
+  "docs/sources/standards/software/README.md",
+  "docs/sources/standards/software/testing/README.md",
+  "docs/sources/standards/neuralware/README.md",
+  "docs/sources/standards/neuralware/concepts/README.md",
+  "docs/sources/standards/neuralware/evaluation/README.md",
+  "docs/sources/standards/neuralware/management/README.md",
+  "docs/sources/standards/neuralware/models/README.md",
+  "docs/sources/standards/neuralware/quality/README.md",
+  "docs/waiso/translation-unit-counts.md",
+  "tools/segment/profile-standards.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "4〜8 章、附属書 A〜T（購入が必要である）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "4〜10 章、附属書 A、B（購入が必要である）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "国際規格案 DIS 4213 が作成中である",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ECSS は European Cooperation for Space Standardization（欧州で宇宙分野の規格を定める団体）の略である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（ECSS は、この説明より前の箇条書で既に使われている）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.16〜3.19 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（color/README.md では OBP の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.1.15〜3.3.3 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（ergonomics/README.md では OBP の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.16 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（symbols/README.md と concepts/README.md では OBP の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.16〜3.26 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（testing/README.md では元の用語をこの後の節で初めて示し、management/README.md では示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.2.12〜3.2.18 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（evaluation/README.md では OBP の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.16〜3.28 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（models/README.md では OBP の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "用語 3.16〜3.23 は、OBP で利用規約に同意した後の表示から写した",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。（quality/README.md では OBP の元の用語を示していない）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ニューラルウェアで使う ISO と ISO/IEC の規格は、多くが第 1 版である。",
+     "rule": "Ⅱ-5-イ-(イ)",
+     "basis": "数や量に関わるものは、できる限り具体的な数字を示す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "5259-5 の規格のページの番号は、調査の記録（[neuralware-standards-evidence.md](../../../../waiso-auth/survey/neuralware-standards-evidence.md)）に「5259-5」と記録されていた。",
+     "rule": "Ⅱ-5-ウ-(ア)",
+     "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "原文の形は、次の二つである。ISO の形は、最初の 2 種類のファイルである。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Design の工程の列は、ISO 9241-210 の箇条 7 が定める四つの活動を使う（決定 39）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "CIE は、国際照明委員会（Commission Internationale de l'Éclairage）である。測色（Colorimetry）を定めた ISO/CIE 11664 の 2 本について、無料で読める範囲の原文を置く。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "周辺にある事柄や、例外的なものから説明することは避ける。主旨をできるだけ明確に示すようにし",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "「Read sample」の表示では、用語の定義の一部が番号だけになる。OBP で利用規約に同意した後の表示では、その定義も表示される。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "Design の工程の列は、ISO 9241-210 の箇条 7 が定める四つの活動を使う（決定 39）。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "原文の形は、次の二つである。ISO の形は、最初の 2 種類のファイルである。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "この扱いは、ISO の形と LAYOUTS のどちらのファイルでも同じである。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "どのような順で情報を得るのが読み手にとって都合よいのかを意識しながら文書を構成する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "4〜8 章、附属書 A〜T（購入が必要である。）",
+     "rule": "Ⅰ-5-(1)-オ",
+     "basis": "文末に括弧がある場合、それが部分的な注釈であれば閉じた括弧の後に句点を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "4〜10 章、附属書 A、B（購入が必要である。）",
+     "rule": "Ⅰ-5-(1)-オ",
+     "basis": "文末に括弧がある場合、それが部分的な注釈であれば閉じた括弧の後に句点を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "第 1 版の規格のまえがきには、前の版からの変更点がないので、この段落がない。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "用語 3.2.3 と 3.2.9 は、プレビューに番号も表示されない。4〜8 章、附属書 A〜C。購入が必要である",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PDF は 60 ページで、22989 のファイルは 4 個に分けた。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "最後の節には、同じ実行で確かめた検査項目の結果を書く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "用語と定義が 4,000 語を超える 5 本（ISO/IEC/IEEE 12207、29119-1、24765、ISO/IEC 22989、ISO/PAS 8800）では、用語と定義を 2 バッチに分けた。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# software — ソフトウェアのプロファイルが使う規格の分け方と写し方",
+     "rule": "Ⅲ-2-オ",
+     "severity": "Minor",
+     "basis": "標題が示す主題に応じた見出しとする。標題には「写し方」とあるが、見出しは「ディレクトリー」「入手先」「番号だけが表示された用語」だけで、写し方（ファイルの書き方）の節がない。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "第 1 版のまえがきには、ふつう前の版からの変更点がない。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外〔p.11参照〕を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "表の規格の番号の前の略語は、次の種類を表す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "5259-5 の規格のページの番号を「5259-5」としていた",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3.17 と 3.18 の記号の列の斜体は、3.1 と 3.12 の記号と同じく、太字だけにした。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表の数は、プレビューで番号だけが表示された用語を、OBP（ISO Online Browsing Platform）で利用規約に同意した後の表示から写した後の数である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "最後の節には、表と同じ standards.py の実行で確かめた検査項目の結果を書く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。表は 2026-11-21、2026-11-24、2026-11-25 の実行の結果で、検査は 2026-11-25 の実行の結果である。そのため、「表と同じ standards.py の実行」は事実と合わない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "有料の ISO の規格では、プレビューに表示された範囲から写した。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。根拠にする節を写したのは全文が無料の 4 本だけなので、この文で何を写したのかが読み取れない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "[WAISO-Auth の決定](../../docs/waiso-auth/decisions.md)の 48 の範囲だけを含む。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "true-peak は、標本の間も含めた、連続時間の信号の振幅の最大である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 本は、standards.tsv の publisher の列が「総務省・経済産業省」か「AISI」の行である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語との呼応が読み取れるようにする。主語の「3 本」は資料で、述語の「行である」と合わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "二つの検査項目の結果は、[WAISO の規格の和訳の手順](../../docs/waiso/translation.md)の「検査」の節にある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。この二つの検査項目の結果は translation-unit-counts.md の「切り分けの検査の結果」の節にも書いてあり、どちらに書いてあるかの説明が二つの文書で合わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "18 本の規格、機械の規格、3 分野の規格の順に並べる",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "全ての規格で、次の章のうち、規格にある章を写した。有料の ISO の規格では、そのうちプレビューに表示された部分だけを写した。",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "有料の ISO の規格では、プレビューに表示された範囲から写した。まえがき（Foreword）は、前の版から変わった点だけを写した。",
+     "rule": "Ⅲ-4-オ",
+     "basis": "書き連ねたものは、よく見直し、必要性の低い情報は分量を調整する段階で削る。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "各ファイルの範囲は、ファイルの先頭の「このファイルの範囲」の行に書いた。",
+     "rule": "Ⅲ-4-オ",
+     "basis": "書き連ねたものは、よく見直し、必要性の低い情報は分量を調整する段階で削る。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## ISO 9241-210 の箇条 7",
+     "rule": "Ⅲ-2-イ",
+     "basis": "見出しでは、回りくどい言い方や飾りの多い言葉遣いは避け、内容の中心となるところを端的に言い表すものとする。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "「Read sample」の表示では、用語の定義の一部が番号だけになる。OBP で利用規約に同意した後の表示では、その定義も表示される。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": []
+}

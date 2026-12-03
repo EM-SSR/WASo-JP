@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-2 3.16 対象者"
+---
+
+<!-- id: 3.16 | standard: ISO 3864-2 | kind: terms | words: 17 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 201–205 -->
+
+**3.16**
+
+**対象者**
+
+製品安全ラベルが安全の情報を伝えようとする相手の人。

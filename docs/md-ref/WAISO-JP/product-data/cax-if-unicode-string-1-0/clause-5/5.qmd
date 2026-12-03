@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 5 特定の文字とテキスト"
+---
+
+<!-- id: 5 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 38 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 355–356 -->
+
+### 5 特定の文字とテキスト
+
+この箇条は、円の中の文字やざぐりの記号のように、特定の構文を持つ文字をどう識別するかを定める。この箇条にない文字は、プレーンテキストとして定める。

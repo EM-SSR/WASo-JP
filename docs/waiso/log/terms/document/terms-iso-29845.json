@@ -1,0 +1,352 @@
+[
+ {
+  "en": "Foreword",
+  "ja": "まえがき",
+  "unit": "toc"
+ },
+ {
+  "en": "Introduction",
+  "ja": "序文",
+  "unit": "toc"
+ },
+ {
+  "en": "Scope",
+  "ja": "適用範囲",
+  "unit": "toc"
+ },
+ {
+  "en": "Normative references",
+  "ja": "引用規格",
+  "unit": "toc"
+ },
+ {
+  "en": "Terms and definitions",
+  "ja": "用語及び定義",
+  "unit": "toc"
+ },
+ {
+  "en": "General",
+  "ja": "一般",
+  "unit": "toc"
+ },
+ {
+  "en": "forms of presentation",
+  "ja": "表現形式",
+  "unit": "toc"
+ },
+ {
+  "en": "part drawing",
+  "ja": "部品図",
+  "unit": "toc"
+ },
+ {
+  "en": "assembly drawing",
+  "ja": "組立図",
+  "unit": "toc"
+ },
+ {
+  "en": "tabular drawing",
+  "ja": "表形式の図面",
+  "unit": "toc"
+ },
+ {
+  "en": "fabrication drawing",
+  "ja": "製作図",
+  "unit": "toc"
+ },
+ {
+  "en": "installation drawing",
+  "ja": "据付図",
+  "unit": "toc"
+ },
+ {
+  "en": "layout drawing",
+  "ja": "レイアウト図",
+  "unit": "toc"
+ },
+ {
+  "en": "interface drawing",
+  "ja": "インターフェース図",
+  "unit": "toc"
+ },
+ {
+  "en": "outline drawing",
+  "ja": "外形図",
+  "unit": "toc"
+ },
+ {
+  "en": "supplier drawing",
+  "ja": "供給者の図面",
+  "unit": "toc"
+ },
+ {
+  "en": "illustration drawing",
+  "ja": "説明図",
+  "unit": "toc"
+ },
+ {
+  "en": "space envelope drawing",
+  "ja": "占有空間図",
+  "unit": "toc"
+ },
+ {
+  "en": "block plan",
+  "ja": "位置図",
+  "unit": "toc"
+ },
+ {
+  "en": "site plan",
+  "ja": "敷地図",
+  "unit": "toc"
+ },
+ {
+  "en": "part model",
+  "ja": "部品モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "assembly model",
+  "ja": "組立モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "installation model",
+  "ja": "据付モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "interference model",
+  "ja": "干渉モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "space envelope model",
+  "ja": "占有空間モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "annotated design model",
+  "ja": "注記付き設計モデル",
+  "unit": "toc"
+ },
+ {
+  "en": "overview diagram",
+  "ja": "概要図",
+  "unit": "toc"
+ },
+ {
+  "en": "network map",
+  "ja": "ネットワークマップ",
+  "unit": "toc"
+ },
+ {
+  "en": "block diagram",
+  "ja": "ブロック線図",
+  "unit": "toc"
+ },
+ {
+  "en": "network diagram",
+  "ja": "ネットワーク図",
+  "unit": "toc"
+ },
+ {
+  "en": "circuit diagram",
+  "ja": "回路図",
+  "unit": "toc"
+ },
+ {
+  "en": "function diagram",
+  "ja": "機能図",
+  "unit": "toc"
+ },
+ {
+  "en": "process flow diagram",
+  "ja": "プロセスフロー図",
+  "unit": "toc"
+ },
+ {
+  "en": "P&I diagram (piping and instrumentation diagram)",
+  "ja": "P&I 図（配管計装図）",
+  "unit": "toc"
+ },
+ {
+  "en": "angular chart",
+  "ja": "角度チャート",
+  "unit": "toc"
+ },
+ {
+  "en": "structure diagram",
+  "ja": "構造図",
+  "unit": "toc"
+ },
+ {
+  "en": "parts list",
+  "ja": "部品リスト",
+  "unit": "toc"
+ },
+ {
+  "en": "document list",
+  "ja": "ドキュメントリスト",
+  "unit": "toc"
+ },
+ {
+  "en": "bill-of-material (BOM)",
+  "ja": "部品表（BOM）",
+  "unit": "toc"
+ },
+ {
+  "en": "signal list",
+  "ja": "信号リスト",
+  "unit": "toc"
+ },
+ {
+  "en": "coordinate data list",
+  "ja": "座標データリスト",
+  "unit": "toc"
+ },
+ {
+  "en": "apparatus list",
+  "ja": "機器リスト",
+  "unit": "toc"
+ },
+ {
+  "en": "connection table",
+  "ja": "接続表",
+  "unit": "toc"
+ },
+ {
+  "en": "specification and instruction",
+  "ja": "仕様及び指示書",
+  "unit": "toc"
+ },
+ {
+  "en": "standard",
+  "ja": "規格",
+  "unit": "toc"
+ },
+ {
+  "en": "technical specification",
+  "ja": "技術仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "requirement specification",
+  "ja": "要件仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "part definition",
+  "ja": "部品定義",
+  "unit": "toc"
+ },
+ {
+  "en": "calculation sheet",
+  "ja": "計算シート",
+  "unit": "toc"
+ },
+ {
+  "en": "process specification",
+  "ja": "プロセス仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "assembly instruction",
+  "ja": "組立指示書",
+  "unit": "toc"
+ },
+ {
+  "en": "test specification",
+  "ja": "試験仕様",
+  "unit": "toc"
+ },
+ {
+  "en": "test plan",
+  "ja": "試験計画",
+  "unit": "toc"
+ },
+ {
+  "en": "quality plan",
+  "ja": "品質計画",
+  "unit": "toc"
+ },
+ {
+  "en": "test report",
+  "ja": "試験報告",
+  "unit": "toc"
+ },
+ {
+  "en": "Bibliography",
+  "ja": "参考文献",
+  "unit": "toc"
+ },
+ {
+  "en": "plant",
+  "ja": "プラント",
+  "unit": "1"
+ },
+ {
+  "en": "product data management system",
+  "ja": "製品データ管理システム",
+  "unit": "1"
+ },
+ {
+  "en": "data modelling",
+  "ja": "データモデリング",
+  "unit": "1"
+ },
+ {
+  "en": "document type field",
+  "ja": "ドキュメントの種類のフィールド",
+  "unit": "1"
+ },
+ {
+  "en": "SOURCE",
+  "ja": "出典",
+  "unit": "3.1.1"
+ },
+ {
+  "en": "Note 1 to entry",
+  "ja": "注記 1",
+  "unit": "3.1.3"
+ },
+ {
+  "en": "entity",
+  "ja": "実体",
+  "unit": "3.1.4"
+ },
+ {
+  "en": "part number",
+  "ja": "部品番号",
+  "unit": "3.1.5"
+ },
+ {
+  "en": "type designation",
+  "ja": "型式名",
+  "unit": "3.1.5"
+ },
+ {
+  "en": "information carrier",
+  "ja": "情報媒体",
+  "unit": "3.1.6"
+ },
+ {
+  "en": "to scale",
+  "ja": "尺度に合わせて",
+  "unit": "3.1.6"
+ },
+ {
+  "en": "supplemental geometry",
+  "ja": "補足の形状",
+  "unit": "3.1.8"
+ },
+ {
+  "en": "graphical symbol",
+  "ja": "図記号",
+  "unit": "3.1.9"
+ },
+ {
+  "en": "freehand",
+  "ja": "フリーハンド",
+  "unit": "3.1.13"
+ }
+]

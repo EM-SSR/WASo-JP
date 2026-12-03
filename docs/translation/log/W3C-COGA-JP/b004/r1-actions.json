@@ -1,0 +1,353 @@
+[
+ {
+  "unit": "user-stories/objective-4/undo",
+  "rule": "基-2-(1)-ウ",
+  "quote": "アプリケーションを使いこなせるように",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-8/adapt",
+  "rule": "基-2-(1)-ウ",
+  "quote": "認知症のように、新しいことを覚えるのに影響する症状があると",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories",
+  "rule": "Ⅰ-1",
+  "quote": "たいていはサイトを使える",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts",
+  "rule": "Ⅰ-1",
+  "quote": "コンテンツの理解を助けるシンボルがほしい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "rule": "Ⅰ-1",
+  "quote": "身ぶりや表情など",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/visual-presentation",
+  "rule": "Ⅰ-1",
+  "quote": "ページのレイアウトがほしい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-4/assistance-and-support",
+  "rule": "Ⅰ-1",
+  "quote": "ミスをしないように止めてくれるインターフェースがほしい。また、フォームの入力やそれに似たタスクをうまく終えられるように、助けてくれるインターフェースがほしい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-4/assistance-and-support",
+  "rule": "Ⅰ-1",
+  "quote": "タスクにかかる時間を知らせてもらう",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-4/undo",
+  "rule": "Ⅰ-4-カ",
+  "quote": "1つの簡単なステップで元の場所へ戻る",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/task-management",
+  "rule": "Ⅰ-1",
+  "quote": "タスクを終えるのにかかる時間",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/task-management",
+  "rule": "Ⅰ-2",
+  "quote": "時間の見積もり",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-8/adapt",
+  "rule": "Ⅰ-1",
+  "quote": "長い時間がかかる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-8/adapt",
+  "rule": "Ⅰ-1",
+  "quote": "全てを覚えきれない",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-8/adapt",
+  "rule": "Ⅰ-5-(1)-エ",
+  "quote": "（私は、語を選ぶと絵を出してくれるプログラムを持っている）。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-purpose",
+  "rule": "Ⅱ-1",
+  "quote": "ウェブサイト、アプリケーション、又は複数のステップからなるプロセス",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-operation",
+  "rule": "Ⅱ-1",
+  "quote": "記憶障害、学習障害、シンボルを使うコミュニケーション障害、又は実行機能の障害",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-operation",
+  "rule": "Ⅱ-5-ウ-(ア)",
+  "quote": "自分が選べる選択肢",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts",
+  "rule": "Ⅱ-1",
+  "quote": "見て分かるシンボル、パーソナライズできるシンボル、又は広く使われているシンボル",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/symbols-pictographic-or-ideographic-that-represent-concepts",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "見て分かるシンボル、パーソナライズできるシンボル、又は広く使われているシンボル",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-2/findable",
+  "rule": "Ⅱ-1",
+  "quote": "記憶障害、実行機能の障害、又は言語処理能力の障害",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "rule": "Ⅱ-1",
+  "quote": "言語障害、情報処理の障害、又は記憶障害",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "rule": "Ⅱ-2-イ",
+  "quote": "発音区別符号",
+  "action": "修正",
+  "decision": null,
+  "note": "translator.md の指示に従い、訳文は原文の内容のままとし、説明を terms.json の注記の案に書いた"
+ },
+ {
+  "unit": "user-stories/objective-3/visual-presentation",
+  "rule": "Ⅱ-1",
+  "quote": "言語障害、コミュニケーション障害、ディスレクシア、又は記憶障害",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/visual-presentation",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "小さなまとまりや短いまとまりにしてほしい",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-4/assistance-and-support",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "ミスをしないように止めてくれるインターフェースがほしい。また、フォームの入力やそれに似たタスクをうまく終えられるように、助けてくれるインターフェースがほしい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-5/distractions",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "文脈を知る必要がある。つまり、自分がどこにいるか、何をしたばかりか、自分に何が起きたばかりかを知る必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-5/distractions",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "プロセスの中で自分がどこにいるかを知る必要がある。何を終えたかと、次のステップが何かも含めて知る必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-6/voice-menus",
+  "rule": "Ⅱ-6-エ",
+  "quote": "特別なお得情報",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/help",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "サイトも私のニーズを知ることができる",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/cognitive-stress",
+  "rule": "Ⅱ-6-エ",
+  "quote": "ごちゃごちゃしたコンテンツ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/cognitive-stress",
+  "rule": "Ⅱ-5-ウ-(イ)",
+  "quote": "ごちゃごちゃしたコンテンツ、混乱させるコンテンツ、気分を落ち込ませるコンテンツ、大きな音のあるコンテンツへの敏感さ",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-purpose",
+  "rule": "Ⅲ-3-ア",
+  "quote": "記憶障害、注意障害、実行機能（計画や時間の管理などを行う認知の働き）の障害のあるユーザー、又はシンボルを使うコミュニケーション障害のあるユーザーとして、コンテンツの目的を知る必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-purpose",
+  "rule": "Ⅲ-3-シ",
+  "quote": "シンボルを使うコミュニケーション障害のあるユーザー",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-operation",
+  "rule": "Ⅲ-3-オ",
+  "quote": "又は実行機能の障害のあるユーザーとして、新しいインターフェースのデザインパターンを覚えるのは難しい。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-1/clear-operation",
+  "rule": "Ⅲ-3-シ",
+  "quote": "シンボルを使うコミュニケーション障害",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-2/media",
+  "rule": "Ⅲ-3-シ",
+  "quote": "区切りには、その区切りを説明するテキスト又はラベルがあり、そこからナビゲートできる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "rule": "Ⅲ-3-シ",
+  "quote": "長いコンテンツには、理解しやすい短い要約か、理解しやすい言葉で書いた版を選ぶ手段が必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "rule": "Ⅲ-3-シ",
+  "quote": "アラビア語やヘブライ語などの言語の音声合成や、発音どおりに読み上げるツールでは",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-3/clear-language-written-or-audio",
+  "rule": "Ⅲ-3-サ",
+  "quote": "考えを理解するのに役立つ、（多くの言葉よりも）画像、図、動画のクリップが必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-4/assistance-and-support",
+  "rule": "Ⅲ-3-シ",
+  "quote": "作業を進めながら保存するか、作業が全て自動で保存されることを確かめられる必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-5/distractions",
+  "rule": "Ⅲ-3-ク",
+  "quote": "タスクに集中できるよう、注意の切り替えを助けるために、タスクの始まりと終わりの位置を知る必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-6/accessible-authentication",
+  "rule": "Ⅲ-3-シ",
+  "quote": "安全なウェブサイトの認証方法",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-6/voice-menus",
+  "rule": "Ⅲ-3-ア",
+  "quote": "記憶障害と言語処理能力の障害のあるユーザーとして、複雑なメニューシステム（VoiceXML [voicexml21]）や、記憶と実行機能に頼る複雑な音声認識のメニューシステムを通らずに、人によるヘルプを受ける必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-6/voice-menus",
+  "rule": "Ⅲ-3-シ",
+  "quote": "選択肢が限られていて自分にとって筋の通った、ナビゲートしやすい音声メニューのシステムが必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/help",
+  "rule": "Ⅲ-3-オ",
+  "quote": "次のようにして、フィードバックを送り、質問し、フィードバックを受ける必要がある。／状況に応じたヘルプやツールチップなどから、ヘルプや情報の得方が分かる。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/support",
+  "rule": "Ⅲ-3-オ",
+  "quote": "ヘルプとサポートのコンテンツには、シンボルが入っているか、自分のシンボルを使ってコンテンツをパーソナライズできる必要がある。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/cognitive-stress",
+  "rule": "Ⅲ-3-ア",
+  "quote": "コンテンツに影響されやすい敏感さ（例えば、ごちゃごちゃしたコンテンツ、混乱させるコンテンツ、気分を落ち込ませるコンテンツ、大きな音のあるコンテンツへの敏感さ）のあるユーザーとして、自分で対処できるコンテンツが必要である。",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-7/task-management",
+  "rule": "Ⅲ-3-オ",
+  "quote": "タスクの始め方と、次のような、タスクに含まれることを知る必要がある。／始める前に、どんな制限も自分に分かること",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-8/adapt",
+  "rule": "Ⅲ-3-シ",
+  "quote": "画面の中の自分が予想する位置",
+  "action": "修正",
+  "decision": null
+ },
+ {
+  "unit": "user-stories/objective-8/adapt",
+  "rule": "Ⅲ-3-キ",
+  "quote": "短期と中期の記憶障害と、実行機能の障害のあるユーザー",
+  "action": "修正",
+  "decision": null
+ }
+]

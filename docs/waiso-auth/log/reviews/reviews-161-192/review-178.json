@@ -1,0 +1,519 @@
+{
+ "review": 178,
+ "owner": "定式化の直し-3",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/neuralware/README.md",
+  "docs/waiso-auth/neuralware/checks.md",
+  "docs/waiso-auth/neuralware/artifact-checks.md",
+  "docs/waiso-auth/neuralware/metrics.md",
+  "docs/waiso-auth/neuralware/formalization.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "小さいほうを first にした判定だけを見る",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "最初に見つけた確信度",
+     "rule": "Ⅰ-1",
+     "basis": "漢字の使用は、「常用漢字表」に基づくものとし、具体的な運用は「公用文における漢字使用等について」に基づく（解説でも「誤りが見付かった場合」と書く）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\hat v_q(\\delta)$ としきい値の比べ方は、検査でなく、管理システムの waiso_auth/thresholds.py が判定する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "違反のとき、管理システムは検査の行を指摘にし、message を、しきい値、成果物の値、$\\hat v_q(\\delta)$ を並べた文に置き換える。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "onnx、nnef、nir、fairlearn の版は、調査が 2026-11-24 に GitHub で確認した最新の版と同じである",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "nw-quantization と nw-neurobench は、PyTorch、neurobench、snnTorch を使わない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての評価の記録は、次の 4 個のキーを持つ（仮説）。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ツールの表を runner.py の PINS に合わせ、PyTorch、neurobench、snnTorch を除き、NumPy を足した。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| 型が技術ドキュメントで、欄 ai_act の値が 3 個の値のどれでもない | 欄 ai_act がないので、技術ドキュメントの項目の集合を選べない。 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "ツールのライブラリーを読み込めないときの例外も、形式の誤りになる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個の検査は、共通の 4 個のキーか、judge、evaluated、items、judgments のどれかがないとき、情報不足になる",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査が読む記録は、成果物の YAML のヘッダーの欄 results.ID.records の最初のファイルである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査は、成果物の YAML のヘッダーの results.$q'$.records の記録から、$q'$ の検査で $\\hat v_{q'}(\\delta)$ を計算する。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "誤差 $\\varepsilon$ は、予測の記録の上位 1 の誤りの率で、label と pred が違う要素の数を、要素の数で割る。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| metric が sqnr か l2 で、pairs がないか空である | 記録にキー pairs がない。 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ImageNet-C の破損は 15 種で、baseline の値は、Hendrycks と Dietterich 2019 が公開した値を写す（仮説）。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "これらの量は、ニューロンの状態の更新を含まない。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠は、ISO の規格では決定 1、NIST の資料では決定 18、ほかの発行元の資料では決定 37 である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "全ての評価の記録は、次の 4 個のキーを持つ（仮説）。",
+     "rule": "Ⅲ-4-カ",
+     "basis": "本文中で後述の内容を指示するような場合には「次の」又は「以下の」を用いる。「次の 4 個のキー」が指す表の前に、型の決め方の段落と箇条書きが入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "しきい値は、成果物が評価の前に書く（決定 42）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。metrics.md は決定 42 を引くが、decisions.md へのリンクがどこにもなく、参照するドキュメントの表にも載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "docs/waiso-auth/neuralware/",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs、waiso-auth、neuralware の 3 階層である。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "上の表の 4 個のキー$m_{\\mathrm{j}}$ と $m_{\\mathrm{e}}$ の系統は問わない（決定 43）。",
+     "rule": "Ⅰ-4-エ",
+     "basis": "全角･半角は、文書内で使い分けを統一する。（この作業で決めた値：半角の英数字と和文の間に半角の空白を置く）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "samples：時刻 $t_k$（秒）と電力 $P_k$（W）の組 $[t_k, P_k]$ の列（仮説）",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "単位を表す符号を用いる場合は、文書内で用法を統一して使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- 上の表の 4 個のキー$m_{\\mathrm{j}}$ と $m_{\\mathrm{e}}$ の系統は問わない（決定 43）。判定するモデルが自己の出力を優遇する偏りは、この記録を作っても除けない（profiles/generalization.md「LLM で LLM を評価するときの記録」）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。箇条書の項目「上の表の 4 個のキー」に、改行がないまま別の段落の 2 文がつながっている。そのため、系統と偏りについての記述が必要なキーの組の一部として読める。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "- 上の表の 4 個のキー$m_{\\mathrm{j}}$ と $m_{\\mathrm{e}}$ の系統は問わない（決定 43）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が明らかに分かるようにする。項目の名詞句と次の文の主語が続いていて、「4 個のキー」が「問わない」の主語として読める。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "- 上の表の 4 個のキー$m_{\\mathrm{j}}$ と $m_{\\mathrm{e}}$ の系統は問わない（決定 43）。",
+     "rule": "Ⅲ-4-ア",
+     "basis": "これらを踏まえて、その都度構成の仕方を工夫する。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "checks.md の中身の説明を、実装に合わせて直した checks.md に合わせた",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "回りくどい言い方や不要な繰り返しはしない。必要のない言葉は削り、すっきりとした表現にする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "例えば、uv の環境にツールのライブラリーがなく、import が例外 ModuleNotFoundError を送るときも、形式の誤りになる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（同じ節の「uv の環境を作れないときと、formats.py が失敗したときは、判定の値が情報不足になる」と、全ての例外を形式の誤りにするという記述との区別が読み取れない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "欄 ai_act の値が 3 個の値のどれでもないときも、message は「欄 ai_act がない」と書く。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（欄があるのに「がない」と伝える message になる）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| metric が sqnr か l2 で、pairs がないか、pairs が空の列である | 記録にキー pairs がない。 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。（pairs が空の列のときも、キーがないと伝える）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\lVert x - y \\rVert_2 = 0$ のとき、SQNR は無限大で、arrays.py は sqnr の値に JSON の null を返す。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（null のときの判定の値が書かれていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ASR は $T$ で変わる。そのため、tokens と classifier は必要なキーで、どちらかがないとき、判定の値は情報不足になる",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（理由が tokens にしか当たらず、classifier を必要とする理由がない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "そのため、tokens と classifier は必要なキーで、どちらかがないとき、判定の値は情報不足になる",
+     "rule": "Ⅲ-3-イ",
+     "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$E_l$ は、層 $l$ の実効の演算の数で、重みと入力の活性がどちらも 0 でない組の数である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「どちらも 0 でない」が、両方が 0 でないとも、両方が 0 ではないとも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "違反の値の指針は、この検査の違反にしない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（値の「違反」と検査の違反が一文の中で同じ語になっている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "\\mathrm{DPD} = \\max_a s(a) - \\min_a s(a), \\qquad",
+     "rule": "基-2-(2)-ア",
+     "basis": "分かりやすい文書とは、読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。（s(a)、ΔTPR、ΔFPR の意味が書かれていない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "推論ごとのエネルギーを、台形の公式で計算する（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "記録を読む検査の判定の値は、次の場合、情報不足である。検査に必要なキーは、4 個の共通のキーと、各検査の節のキーである。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「次の場合」と表の間に別の文が入っている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "技術ドキュメントの項目の集合は、YAML の欄 ai_act の値で選ぶ。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "モデルのファイル $\\delta$ を、$\\mathit{fmt}(\\delta)$ の検査のツールで読む",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物の YAML のヘッダーに、results.$q'$.records の記録がない",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "記録にキー pairs がない。（空の列のときも同じ）",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "nw-quantization と nw-neurobench の量は、metrics.md の式を arrays.py が NumPy で計算する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "2 個の条件を満たさない JSON のファイルは、評価の記録の型を持たない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物が自ら記録した値として、L か H の規則で扱う（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "4213 の箇条 6 の多クラスの指標は、まだ読んでいない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$B_m$ は、確信度が $((m - 1)/M,\\ m/M]$ にある予測の集合である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "分類器が大規模言語モデル（LLM）のときは、nw-judge-swap と nw-judge-reference の記録も同じ記録に書く（仮説）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SQNR は無限大で、arrays.py は sqnr の値に JSON の null を返す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "モデルか npy を読めない。weight の名前の初期値がない。npy の要素の数を $n^{\\mathrm{in}}_l$ で割り切れない",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "nw-judge-swap、nw-judge-reference、nw-judge-consistency：大規模言語モデル（LLM）を判定者にした評価の記録",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。artifact-checks.md の主題は「成果物と記録の形を見る 5 個の検査」で、metrics.md の主題は「記録から量を計算する検査」だが、nw-judge-consistency は記録から量 n_inc を計算してしきい値と比べる Q∅ の検査なので、形を見る検査のファイルに置くと主題による分け方が崩れる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| DPD、DPR、EOD | 選択率の差（Demographic Parity Difference）、選択率の比（Demographic Parity Ratio）、均等オッズの差（Equalized Odds Difference） |",
+     "rule": "Ⅲ-4-ア",
+     "basis": "文書の性格に応じて構成を工夫する。checks.md の略語の表には、checks.md の本文に出てこない略語（DPD、DPR、EOD、TPR、FPR、FP32、FP16、npy、IR）がある。metrics.md は「このファイルで足す略語」として MAC、SynOps、CFR を自分の表に載せており、略語を置くファイルの決め方がそろっていない。また JSON、YAML、LLM は formalization.md の表と重複している。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "docs/waiso-auth/neuralware/",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs、waiso-auth、neuralware の 3 階層である。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-21"
+   },
+   "reason": "この依頼は、docs/waiso-auth/neuralware/ の既存のファイルの中身を実装に合わせて直すことで、ディレクトリーの構成は依頼の範囲の外である。docs/waiso-auth/ の下の software/、cad/ などのプロファイルのディレクトリーも同じ深さで、決定で決めた置き方である。ファイルを動かすと、ほかのドキュメントと実装のコメント（waiso_for_neuralware/__init__.py の PROCESS_MD など）が指すパスが切れる。今回の直しの文はディレクトリーの深さを変えていない。",
+   "decision": "認める",
+   "judge_reason": "対象のファイルは ../software/、../formalization/、../survey/ などの同じ深さの兄弟のディレクトリーを参照しており、docs/waiso-auth/ の下に分野のディレクトリーを置く既存の構成が対象と参照先から読み取れるうえ、G-3 は「基準にする」という目安で、指摘はドキュメントの文でなく今回の直しが変えていないディレクトリーの配置に向いているため、反論を認める。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "nw-judge-swap、nw-judge-reference、nw-judge-consistency：大規模言語モデル（LLM）を判定者にした評価の記録",
+    "rule": "F-3",
+    "basis": "1つのファイルには、1つの主題を書く。artifact-checks.md の主題は「成果物と記録の形を見る 5 個の検査」で、metrics.md の主題は「記録から量を計算する検査」だが、nw-judge-consistency は記録から量 n_inc を計算してしきい値と比べる Q∅ の検査なので、形を見る検査のファイルに置くと主題による分け方が崩れる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-10"
+   },
+   "reason": "ファイルの分け方は、README.md の「ファイル」の表と、artifact-checks.md の「範囲」が決めている。artifact-checks.md の主題は、成果物と記録の形を見る検査と、LLM を判定者にした評価の記録の 3 個の検査である。nw-judge-consistency は、nw-judge-swap と同じ記録の形（judge、evaluated、items、judgments と、pairs、w̄ の定義）を使う。決定 43 の記録の 3 個の検査を一つの節にまとめると、記録の形を 1 回だけ定められる。この依頼は実装に合わせて中身を直すことで、ファイルの分け方を変えることは範囲の外である。分け方を変えると、README.md、formalization.md の「定める場所」、実装の checks/README.md が指す場所も変わる。",
+   "decision": "却下",
+   "judge_reason": "artifact-checks.md の「範囲」と checks.md は、このファイルの主題を「成果物と記録の形を見る 5 個の検査」、metrics.md の主題を「評価の記録から量を計算する検査」と書いているが、同じファイルで nw-judge-consistency は記録から n_inc を計算する Q∅ の検査と定められているので、対象のファイル自身の書き方が主題のずれを示しており、記録の形が共通であることや依頼の範囲の外であることは F-3 の指摘を退ける根拠にならない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| DPD、DPR、EOD | 選択率の差（Demographic Parity Difference）、選択率の比（Demographic Parity Ratio）、均等オッズの差（Equalized Odds Difference） |",
+    "rule": "Ⅲ-4-ア",
+    "basis": "文書の性格に応じて構成を工夫する。checks.md の略語の表には、checks.md の本文に出てこない略語（DPD、DPR、EOD、TPR、FPR、FP32、FP16、npy、IR）がある。metrics.md は「このファイルで足す略語」として MAC、SynOps、CFR を自分の表に載せており、略語を置くファイルの決め方がそろっていない。また JSON、YAML、LLM は formalization.md の表と重複している。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-11"
+   },
+   "reason": "checks.md の略語の表は、checks.md、artifact-checks.md、metrics.md の 3 個のファイルに共通する略語を置く表である。artifact-checks.md と metrics.md の「略語」の節は、「略語の元の用語は、formalization.md と checks.md の『略語』の表にある」と書き、この表を参照する。DPD、TPR、npy などは metrics.md で使う。metrics.md の表は、metrics.md だけで使う略語を足す。略語を置くファイルの決め方は、この構成でそろっている。JSON、YAML、LLM の重なりは、今回の直しの前からあり、実装との違いではない。この依頼の範囲は、実装と違う箇所を直すことである。",
+   "decision": "却下",
+   "judge_reason": "checks.md の表にある DPD、DPR、EOD、TPR、FPR、FP32、FP16、npy は、MAC、SynOps、CFR と同じく metrics.md だけで使う略語であり、3 個のファイルに共通する略語を置くという反論の説明と対象のファイルが合わないため、略語を置くファイルの決め方がそろっていないという指摘は、ファイルの記述に照らして正しい。"
+  }
+ ]
+}

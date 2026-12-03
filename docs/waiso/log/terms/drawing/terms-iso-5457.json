@@ -1,0 +1,66 @@
+[
+ {
+  "en": "preprinted sheets",
+  "ja": "印刷済みのシート",
+  "unit": "1"
+ },
+ {
+  "en": "Size of series ISO-A",
+  "ja": "ISO-A 系列のサイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "Elongated sizes",
+  "ja": "延長サイズ",
+  "unit": "toc"
+ },
+ {
+  "en": "Graphical features",
+  "ja": "図形の要素",
+  "unit": "toc"
+ },
+ {
+  "en": "Borders",
+  "ja": "縁",
+  "unit": "toc"
+ },
+ {
+  "en": "frame",
+  "ja": "輪郭線",
+  "unit": "toc"
+ },
+ {
+  "en": "Centring marks",
+  "ja": "中心マーク",
+  "unit": "toc"
+ },
+ {
+  "en": "Trimming marks",
+  "ja": "裁断マーク",
+  "unit": "toc"
+ },
+ {
+  "en": "drawing sheet",
+  "ja": "図面のシート",
+  "unit": "toc"
+ },
+ {
+  "en": "for information only",
+  "ja": "参考の情報",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "drawing",
+  "ja": "製図",
+  "unit": "1",
+  "exception": true,
+  "reason": "用語集の訳語「図面」で訳さない。原文の technical drawing(s) の一部に当たった。technical drawing は、用語集の technical drawing の行の「製図」で訳した"
+ },
+ {
+  "en": "system",
+  "ja": "座標系、方式",
+  "unit": "toc",
+  "exception": true,
+  "reason": "用語集の訳語「システム」で訳さない。原文の coordinate system と grid reference system の一部に当たった。coordinate system は用語集の行の「座標系」、grid reference system は「区域表示の方式」で訳した"
+ }
+]

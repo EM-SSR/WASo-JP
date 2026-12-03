@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF PMI 4.1 3.3 STEP のエンティティーの型"
+---
+
+<!-- id: 3.3 | standard: CAx-IF PMI 4.1 | kind: body | words: 60 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 372–373 -->
+
+### 3.3 STEP のエンティティーの型
+
+geometric_tolerance のエンティティーには幾つかの下位の型があり、一つの公差に同時に当てはまることがある。例えば、データムを参照する公差は、geometric_tolerance_with_datum_reference の型である。最大実体状態などの修飾子を含む公差は、geometric_tolerance_with_modifiers の型である。典型的な工学の公差の多くは、これらを組み合わせる。この場合、Part 21 のファイルには、複合エンティティーのインスタンスが現れる。

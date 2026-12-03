@@ -1,0 +1,7 @@
+---
+pagetitle: "ISO 6433 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 6433 | kind: foreword-changes | words: 16 | source: docs/sources/standards/mechanical/drawing/iso-2012-6433-part-references-preview.md 行 37–37 -->
+
+この第 2 版は、第 1 版（ISO 6433:1981）を技術的に改訂したもので、第 1 版を取り消して置き換える。

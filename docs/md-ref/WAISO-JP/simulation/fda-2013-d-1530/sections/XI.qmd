@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2013-D-1530 XI. 結果"
+---
+
+<!-- id: XI | standard: FDA-2013-D-1530 | kind: body | words: 43 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 107–108 -->
+
+### XI. 結果
+
+CM&S の研究の定量的な結果、つまり QOI を示すことが望ましい。結果は、ラベルと凡例を含め、十分な詳細さで示すことが望ましい。結果は、複数の様式（例えば、表、グラフ）で示してもよい。

@@ -1,0 +1,9 @@
+---
+pagetitle: "CAx-IF PMI 4.1 附属書 B CAx-IF／LOTAR の PMI の用語の定義"
+---
+
+<!-- id: annex-b | standard: CAx-IF PMI 4.1 | kind: terms | words: 33 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 4192–4193 -->
+
+### 附属書 B CAx-IF／LOTAR の PMI の用語の定義
+
+次の箇条は、PMI に関係する用語について、CAx-IF と LOTAR のプロジェクトの中で理解し使っている意味をそろえた定義を示す。

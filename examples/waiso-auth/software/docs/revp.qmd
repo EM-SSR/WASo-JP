@@ -1,0 +1,124 @@
+---
+title: unitconv のレビューの計画
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-REVP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、パッケージ unitconv について、SRR から CDR までの 3 回のレビューの入力と、レビューを通る条件を定める。この計画は、PDR で Updated の成熟度を求めるレビューの計画（成果物 REVP）の版 A である。CDR では、新しい成熟度を求めない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SDP | unitconv の開発の計画 | 工程と成果物 |
+| UNITCONV-DOCL | unitconv のドキュメントの一覧 | 各成果物のファイルと成熟度 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 各レビューで求める成熟度 |
+| docs/waiso-auth/formalization/review.md | WAISO-Auth の審査の式 | レビューを通る条件 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.3.4.1〜5.3.4.3 |
+
+docs/waiso/ と docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| SRR、PDR、CDR | システム要求レビュー（System Requirements Review）、基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review） |
+| RB | ECSS の成果物のファイル。要求のベースライン（Requirements Baseline） |
+| TS | ECSS の成果物のファイル。技術仕様（Technical Specification） |
+| DDF | ECSS の成果物のファイル。設計定義のファイル（Design Definition File） |
+| DJF | ECSS の成果物のファイル。設計正当化のファイル（Design Justification File） |
+| MGT | ECSS の成果物のファイル。管理のファイル（Management File） |
+| PAF | ECSS-Q-ST-80C の品質保証のファイル（Product Assurance File） |
+| GUI | 画面で操作するユーザーインターフェース（Graphical User Interface）。管理 GUI は、WASo-JP の管理システムの画面を指す |
+| 成果物の記号 | docs/waiso-auth/software/process.md の成果物の表で定めた記号。各記号が指す成果物は、次の行のとおりである |
+| SYRS | 要求仕様 |
+| SDP | 開発の計画 |
+| VERP | 検証の計画 |
+| CRIT | 重要度の分類の記録 |
+| VERR | 検証の報告 |
+| DOCL | ドキュメントの一覧 |
+| HDR | 各ドキュメントのヘッダー |
+| SRS | ソフトウェア要求仕様 |
+| ICD | ソフトウェアのインターフェース管理ドキュメント |
+| SDD | ソフトウェア設計ドキュメント |
+| SVALP | 妥当性確認の計画 |
+| TSTP | 単体と結合の試験計画 |
+| TRC | トレース行列 |
+| SRC | ソースコード |
+| SVS | 妥当性確認の仕様 |
+| TSTR | 試験の報告 |
+| COV | 網羅率の検証の報告 |
+| SAN | 静的解析、型の検査、複雑度、証明の結果 |
+| USRD | 取扱説明書 |
+| IRD | インターフェース要求ドキュメント |
+| ARCH | システムの構造と参照指定の表 |
+| REVP | 成果物の記号。レビューの計画を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# レビューの入力
+
+| レビュー | 承認するファイル | 入力の成果物 |
+|---|---|---|
+| SRR | RB、PAF | SYRS、SDP、REVP、VERP、CRIT、VERR、DOCL、HDR |
+| PDR | TS、DDF、DJF、MGT、PAF | SRR の成果物に加えて、SRS、ICD、SDD、SVALP、TSTP、TRC |
+| CDR | DDF、DJF、PAF | PDR の成果物に加えて、SRC、SVS、TSTR、COV、SAN、USRD |
+
+成果物の記号は、docs/waiso-auth/software/process.md の成果物の表で定めた記号である。IRD と ARCH は、理由を付けて除外にした（UNITCONV-DOCL の「除外した成果物」）。
+
+# レビューを通る条件
+
+レビュー k を通る条件は、docs/waiso-auth/formalization/review.md の「レビューを通る条件」の式である。条件は、入力の各成果物について、次の三つが成り立つことである。
+
+- 人間が成果物を承認した
+- 承認したときの成熟度が、レビュー k で求める成熟度以上である
+- 最新の waiso_check の所見に、差戻しがない
+
+除外にした成果物は、条件に入らない。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | SRR、PDR、CDR の入力をそろえる |
+| 人間が決める日 | 人間が成果物を承認し、各レビューを通るかを決める |
+
+この例では、SRR と PDR の入力を、CDR の入力と同じ日にそろえた。
+
+# 資源
+
+| 資源 | 内容 |
+|---|---|
+| 管理 GUI | 成果物の状態、所見、承認を見る |
+| waso_organize_state | 工程と成果物の状態を返す |
+
+# 責任
+
+| 役割 | 担当 |
+|---|---|
+| 入力の成果物をそろえ、審査する | ライターのエージェント 例-2 |
+| 成果物を承認し、レビューを通るかを決める | 人間 |
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 三つのレビューの入力を同時にそろえたので、SRR と PDR の指摘を、後の工程の成果物を書く前に受けられない | 人間が SRR か PDR の成果物に指摘をしたら、その指摘が関わる後の工程の成果物も直し、各成果物の変更の履歴に書く |
+| 承認の後にファイルが変わり、成果物が「要更新」になる | 承認の後に変えた成果物は、新しい版で承認を受け直す |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、SRR と PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

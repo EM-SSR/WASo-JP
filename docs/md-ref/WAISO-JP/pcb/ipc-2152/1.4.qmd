@@ -1,0 +1,9 @@
+---
+pagetitle: "IPC-2152 1.4 用語の定義"
+---
+
+<!-- id: 1.4 | standard: IPC-2152 | kind: terms | words: 24 | source: docs/sources/standards/electronics/pcb/ipc-2009-ipc-2152-toc.txt 行 520–522 -->
+
+### 1.4 用語の定義
+
+この規格で使う全ての用語の定義は、IPC-T-50 と、1.4.1 から 1.4.13 までの定義に従わなければならない。

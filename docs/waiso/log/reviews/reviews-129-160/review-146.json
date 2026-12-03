@@ -1,0 +1,751 @@
+{
+ "review": 146,
+ "owner": "規則の執筆-3",
+ "kind": "document",
+ "paths": [
+  "docs/waiso/rules/cad-product-data-step.md",
+  "docs/waiso/rules/cad-product-data-gvp.md",
+  "docs/waiso/rules/cad-product-data-pmi.md",
+  "docs/waiso/rules/cad-product-data-unicode.md",
+  "docs/waiso/rules/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "アセンブリーのノードが多いと、書き方の誤りが何か所にも出る。",
+     "rule": "Ⅰ-4-ケ",
+     "basis": "「何箇所」「何箇月」なども「箇」を用いる。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| WS-8 | G-SU-TI | 面の面積 | 0.200 | $m \\le \\theta_q$ |",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "単位を表す符号を用いる場合は、文書内で用法を統一して使う。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "4.2 の決まり（部品の水準の値に、見える 3D の要素だけを入れ、アノテーションと補助形状を入れない）。",
+     "rule": "Ⅰ-5-(1)-エ",
+     "basis": "括弧の中で文が終わる場合には、句点（。）を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "PMI の表現と表示、保存したビュー、PMI の検証用のプロパティー。Polyline 2.3 の規則はない",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "GPS の基本原則、幾何公差、データム",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO 10303-21、242、59 の 3 本は、本文を購入していない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "小さい辺や併合の誤りが多いと、受け手での修正の手間が増え、形状の誤りを見落とす。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠は、ISO の販売ページの概要の訳文（docs/md-ref/WAISO-JP/iso-10303-21/ などのディレクトリー）である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PMI の検証用のプロパティーの integer_representation_item の値は、末尾に小数点を付けた数で書く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "送り手が STEP のファイルに書いた体積や重心の値を、受け手が計算し直した値と比べる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "日本語の文では、主語が省略されることがあるが、それによって誤解が生じることもある。省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "サーフェスと曲線と点の検証用のプロパティー（4.8〜4.10）、バウンディングボックス（4.11）、拡張の検証用のプロパティー（箇条 5）、点群（箇条 6）、仮想のソリッドの重心（7.2）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "PMI 4.1 の表示のプレースホルダー（7.2）、編集可能なテキスト（7.4）、テセレーションによる表示（8.2）、アノテーションの部分集合（8.3）、スタイル（8.5）、クロスハイライト（9.3）、断面ビュー（9.4.3）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| WS-26 | CAx-IF PMI 4.1 | 8.1、8.2 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（同じファイルは、テセレーションによる表示（8.2）に規則を立てていないとし、WS-26 は 8.1、9.1、9.2 から立てたとする。）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "箇条 5、6 の実体の名前と修飾子と、7.2〜9.4.3 の範囲は、この絞り込みで外した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。（WS-24〜WS-32 は 7.3、8.1、8.4、9.1、9.2、9.4.2 から立てており、7.2〜9.4.3 の範囲に入る。）",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "点が平面に平行かは、注記を描いて見る判定である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（WS-28 の規則は、点が平行な平面の上にあることを求めており、点が平面に平行かを判定するのではない。）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "データムの参照の並びの違いは、公差の基準が変わったことを示し、部品を違う基準で検査する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "送り手が書いた表 22 の型ごとの意味を持つ PMI の数は、STEP の実体から数え直した数と同じである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（一覧では、product-data の群も 4 個のファイルに、simulation の群も 2 個のファイルに分かれている。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "表面性状（箇条 7）と溶接（箇条 8）には、規則を立てていない。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ：見出しを追えば全体の内容がつかめるようにする。ほかの 3 個のファイルは「規則を立てていない範囲」の見出しを持つが、このファイルではその内容が「規格と、規則を立てた範囲」の節に入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "基-1-(1)-ア：読み手に理解され、信頼される文書を作成する。一覧では product-data の群が 4 個、simulation の群が 2 個のファイルに分かれているが、分けた群として document、pcb、gps だけを挙げている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "受け手のシステムで面のすき間が開きやすい",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「隙」は常用漢字表にあり、「隙間」と書ける。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "受け手は修正に手間がかかり",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「掛かる」は常用漢字表の訓にある。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "- PMI の表現と表示、保存したビュー、PMI の検証用のプロパティー：[cad-product-data-pmi.md](cad-product-data-pmi.md)",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。cad-product-data-gvp.md では、PMI の元の用語をどこにも示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "- PMI の表現と表示、保存したビュー、PMI の検証用のプロパティー：[cad-product-data-pmi.md](cad-product-data-pmi.md)",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。cad-product-data-unicode.md では、PMI の元の用語を、この一覧より後の段落で初めて示している。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "SFA（NIST の STEP File Analyzer and Viewer）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。cad-product-data-pmi.md では、NIST の元の用語を示していない。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "CAx-IF（CAx Implementor Forum）の推奨手順 CAx-IF GVP 4.6 から立てた規則の表である。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。GVP は、元の用語の Geometric Validation Properties を示す段落より前に使われている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "一つの規格の規則は、どちらか一つのファイルにある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "箇条 5、6 の実体の名前と修飾子と、上に挙げた 7.2、7.4、8.2、8.3、8.5、9.3、9.4.3 の節は、この絞り込みで外した。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "BSpline の辺のノットの区間の数は、2 未満である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "step-syntax は、SFA の構文の検査の行の重さ（error、warning）と、FILE_SCHEMA の判定（schema）を、指摘の種類にする",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "GVP がないと、WS-14〜WS-16 が情報不足になり、形状を同じに読めたかを審査できない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "単位がないと、GVP の値の大きさが決まらず、形状を同じに読めたかを審査できない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テセレーションした形状の PMI は PMI 4.1 の範囲の外で、受け手は PMI を形状に当てられない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AP242 でないスキーマは、意味を持つ PMI を持てず、受け手は PMI を送り手と同じに読めない。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "送り手の重心と計算し直した重心の距離は、バウンディングボックスの対角線が 20 mm 以上なら対角線の 0.1 % 以下、20 mm 未満なら 0.02 mm 以下である。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "値の計算に使った要素は、送り手の CAD のモデルを見ないと分からない。",
+     "rule": "Ⅲ-3-コ",
+     "basis": "二重否定やそれに類する表現を用いると、否定しているのか肯定しているのか分かりにくくなることがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "重大：違反が、成果物の意図した結果を損なう規則に 1 を付ける",
+     "rule": "Ⅲ-3-ス",
+     "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人が描画した図や実物を見て確かめるとき H にする。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "S、W'、N、F のどれか。S はプログラムで判定する規則である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "titleblock、doctype、requirement は src/WAISO-harness/waiso_auth/checks/README.md に、erc、drc、conductor、refdes は src/WAISO-harness/waiso_for_pcb/checks/README.md に、CAD の 18 個の検査は src/WAISO-harness/waiso_for_cad/checks/README.md にある。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "テセレーションによる表示の実体の構成（8.2）。WS-26 の draughting_callout の決まりは、8.2 からも立てた",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| document-items.md | ドキュメントと工程（ISO 29845、ISO 7200、ISO/IEC/IEEE 15289） |",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "CAD は、3D モデル、2D 図面（PDF）、2D 図面（DXF）、2D 図面（AP242）、メッシュと解析の結果、解析の報告書のどれか（[WAISO-Auth の cad/formalization.md](../../waiso-auth/cad/formalization.md)「成果物の形式」）",
+     "rule": "Ⅰ-5-(1)-オ",
+     "basis": "文末に括弧がある場合、それが部分的な注釈であれば閉じた括弧の後に句点を打つ。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（同じ表で、product-data の群は 4 個、simulation の群は 2 個のファイルに分かれているのに、分けた群を document、pcb、gps の三つとしている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "送り手と計算し直した重心の距離は、対角線 20 mm 以上で対角線の 0.1 %、20 mm 未満で 0.02 mm を超えない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「送り手と」が「計算し直した」に係って「送り手と一緒に計算し直した」とも読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "形状に結び付かない PMI は、どの形体の公差かが決まらず、部品を検査できない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語は、文の途中でできるだけ変えない。（主語の「PMI は」が、述語の「部品を検査できない」と呼応しない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "10.1.1.2 は、この名前の書き出しを推奨していないので、kinds に入れていない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。（「10.1.1.2 は」が、後半の「kinds に入れていない」の主語に読める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "BSpline の辺のノットの区間の数",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "STEP のファイルのヘッダーの FILE_SCHEMA は、AP242 のスキーマを指す。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。一覧では product-data の群が 4 個、simulation の群が 2 個のファイルに分かれているが、この説明はその二つの群を挙げておらず、一覧と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "そのため、水準はどの規則も本文である（cad/formalization.md「規格」）。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。cad-product-data-gvp.md と cad-product-data-pmi.md のこの参照にはリンクがない。cad-product-data-unicode.md の同じ参照にはリンクがある。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GPS の基本原則、幾何公差、データム",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "公差の大きい辺が多いと、受け手のシステムで面の隙間が開きやすい。",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異なる漢字でありながら同じ訓を持つもの（答える／応える、作る／造る／創る 等）の使い分けに迷うときは、「「異字同訓」の漢字の使い分け例」（平成26年 文化審議会国語分科会報告）を参考にして、書き分けるとよい。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "一つの規格の規則は、どちらか一つのファイルにある。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "検査 drawing-ap242 の 4 種類の指摘（表示がない、意味がない、型、文字列）。これらの指摘は、[cad-drawing.md](cad-drawing.md) の WM-25、WM-26、WM-33 が受け持つ。公差クラスの指摘は、[cad-gps-size.md](cad-gps-size.md) の WG-21 が受け持つ。",
+     "rule": "基-2-(1)-オ",
+     "basis": "伝えるべき内容は取捨選択し、文書の目的に照らして必要となる情報に絞って、その範囲を正確に書くよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "4.2 の決まり。部品の水準の値には、見える 3D の要素だけを入れ、アノテーションと補助形状を入れない。値の計算に使った要素は、送り手の CAD のモデルを見て初めて分かる。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "テセレーションによる表示（8.2）のうち、WS-26 の draughting_callout の決まりのほかの部分",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "送り手が書いた幾何公差のデータムの参照の並び（'datum references'）は、STEP の実体から読み直した並びと同じである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "保存したビューとアノテーションの形状の検証用のプロパティー（10.2.2、10.2.3）",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "受け手は、PMI 4.1 の範囲の外にある、テセレーションした形状の PMI を、形状に当てられない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "一つの規格の規則は、どちらか一つのファイルにある。",
+     "rule": "基-1-(1)-ア",
+     "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# WAISO の規則の表の一覧と書き方",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| document-items.md | ドキュメントと工程（ISO 29845、ISO 7200、ISO/IEC/IEEE 15289） | ドキュメントの種類、ヘッダーのデータフィールド、情報項目の内容 |",
+     "rule": "基-2-(1)-エ",
+     "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "gvp-centroid は、対角線がちょうど 20 mm のとき、比で判定する（src/WAISO-harness/waiso_for_cad/checks/shape.py）。図 13 の「20 mm を超えるとき」とは、この 1 点だけが違う。対角線が 20 mm のとき、二つの判定の上限はどちらも 0.02 mm になる。そのため、規則の文は検査の判定に合わせた。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "文書の結論は、できれば最初の段落で示しておく。最後まで読まないと何を言おうとしているか分からないような書き方は避ける。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "送り手は、体積や重心の値を STEP のファイルに書く。受け手は、自分で計算し直した値を、送り手の値と比べる。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+    "rule": "基-2-(1)-ア",
+    "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（一覧では、product-data の群も 4 個のファイルに、simulation の群も 2 個のファイルに分かれている。）",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-18"
+   },
+   "reason": "メインエージェントの指示は「docs/waiso/rules/README.md の「ファイルの一覧」の cad-product-data.md の行だけを直す」である。指摘の文は、ファイルの一覧の外の段落で、このライターが書いた文でもない。product-data と simulation の分割を段落に足すと、指示の範囲を超えて README を変える。この段落の直しは、README を管理するメインエージェントに報告で伝える。",
+   "decision": "却下",
+   "judge_reason": "同じ README の「ファイルの一覧」では、product-data の群が 4 個、simulation の群が 2 個のファイルに分かれているのに、段落は document、pcb、gps の 3 群の分割しか書いておらず、指摘は対象のファイルに根拠があって基-2-(1)-ア に照らして正しく、反論は指示の範囲と担当を挙げるだけで指摘の正しさを否定していない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+    "rule": "基-1-(1)-ア",
+    "basis": "基-1-(1)-ア：読み手に理解され、信頼される文書を作成する。一覧では product-data の群が 4 個、simulation の群が 2 個のファイルに分かれているが、分けた群として document、pcb、gps だけを挙げている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-20"
+   },
+   "reason": "1-18 と同じ文への同じ趣旨の指摘である。メインエージェントの指示は、README.md の「ファイルの一覧」の cad-product-data.md の行だけを直すことである。指摘の段落は指示の範囲の外で、このライターが書いた文でもない。段落の直しは、メインエージェントに報告で伝える。",
+   "decision": "却下",
+   "judge_reason": "対象の README.md の一覧には product-data の群が 4 個、simulation の群が 2 個のファイルで載っているが、すぐ後の段落は分けた群に document、pcb、gps しか挙げておらず、指摘の根拠は対象のファイルにそのまま書かれていて正しいので、指示の範囲の外という反論の理由では認められない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "GPS の基本原則、幾何公差、データム",
+    "rule": "Ⅰ-6-ク",
+    "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "1-5"
+   },
+   "reason": "指摘の「GPS の基本原則、幾何公差、データム」は、README.md の cad-gps.md の行で、このライターが書いた行でない。メインエージェントの指示は、ファイルの一覧の cad-product-data.md の行だけを直すことである。また、GPS は、同じ表の cad-gps.md の行の左の列「製品の幾何特性仕様（ISO 8015、1101、5459）」と、cad-gps-size.md などのファイルで元の用語を示している。",
+   "decision": "却下",
+   "judge_reason": "判定の基準はライターの担当範囲を問わず、対象の README.md には「GPS」と「製品の幾何特性仕様」が同じ略語と元の用語だと結ぶ記述（同じ表の PMI の行の「PMI（製品と製造の情報）」のような書き方）がなく、cad-gps-size.md は README.md からリンクされておらず、その中身も示されていないため、Ⅰ-6-ク に照らして指摘は正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+    "rule": "基-2-(1)-ア",
+    "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+    "severity": "Major",
+    "censor": "N",
+    "fid": "2-7"
+   },
+   "reason": "README.md のこの段落を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。ライターに許された README.md の変更は、ファイルの一覧の cad-product-data.md の行だけである。指摘の中身は正しいので、メインエージェントに報告し、README.md を管理する側で直す。このライターのファイルの直しでは、指摘を解けない。",
+   "decision": "却下",
+   "judge_reason": "README.md の同じファイルの一覧で、product-data の群は 4 個のファイルに分かれ、FDA-2013-D-1530 の規則も 2 個のファイルにあるので、document、pcb、gps だけを 2 個に分けたと書き「一つの規格の規則は、どちらか一つのファイルにある」とする段落は、基-2-(1)-ア の過不足のない正確な記述に反し、反論はこの指摘が正しいことを認めて書き込みの権限がないことだけを理由にしているので、指摘を退ける根拠にならない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "一つの規格の規則は、どちらか一つのファイルにある。",
+    "rule": "基-2-(1)-ア",
+    "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-8"
+   },
+   "reason": "指摘の文は README.md の段落にある。この段落を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。ライターに許された README.md の変更は、ファイルの一覧の cad-product-data.md の行だけである。指摘の中身は、メインエージェントに報告して、README.md を管理する側で直す。",
+   "decision": "却下",
+   "judge_reason": "反論は書き込みの権限がないことを述べるだけで指摘の誤りを示しておらず、README.md の一覧では製品データの群が 4 個のファイルに分かれ、FDA-2013-D-1530 の規則が 2 個のファイルにあるので、「どちらか一つのファイルにある」は対象のファイルに照らして不正確であり、基-2-(1)-ア の指摘は正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "重大：違反が、成果物の意図した結果を損なう規則に 1 を付ける",
+    "rule": "Ⅲ-3-ス",
+    "basis": "意図する意味で読み手に伝わるよう読点を打つ位置に留意するとともに、必要な場合には文を書き換える。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-18"
+   },
+   "reason": "指摘の文は README.md の「判定者、分野、重大、件数の決め方」の節にあり、このライターが書いた文でない。README.md のこの範囲を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。指摘は、メインエージェントに報告して、README.md を管理する側で直す。",
+   "decision": "却下",
+   "judge_reason": "反論は、書き手と書き込みの権限を理由にするだけで、指摘が誤りだとは示していない。README.md も対象のファイルであり、「違反が、」の読点のために「違反が」が文末の「付ける」の主語にも読める点は、Ⅲ-3-ス の解説にある「当課は、時間を掛けて…」の例と同じ形なので、指摘は当たっている。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "人が描画した図や実物を見て確かめるとき H にする。",
+    "rule": "Ⅲ-3-シ",
+    "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-19"
+   },
+   "reason": "指摘の文は README.md の「判定者、分野、重大、件数の決め方」の節にあり、このライターが書いた文でない。README.md のこの範囲を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。指摘は、メインエージェントに報告して、README.md を管理する側で直す。",
+   "decision": "却下",
+   "judge_reason": "指摘の文は対象の README.md にあり、「人が」が「描画した」にも「見て確かめる」にも係るので Ⅲ-3-シ に照らして指摘は正しく、書いた者や書き込みの権限は指摘の正しさを覆す根拠にならない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "S、W'、N、F のどれか。S はプログラムで判定する規則である。",
+    "rule": "基-2-(2)-ア",
+    "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、専門用語などは言い換えたり具体例を用いたりするなど、表現を工夫して伝えるものである。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-20"
+   },
+   "reason": "指摘の文は README.md の「表の形」の節にあり、このライターが書いた文でない。README.md のこの範囲を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。指摘は、メインエージェントに報告して、README.md を管理する側で直す。",
+   "decision": "却下",
+   "judge_reason": "反論は、誰が書いたかと書き込みの権限を挙げるだけで、指摘が誤りとは示しておらず、README.md の「範囲」の行は W'、N、F の意味を書かず、参照する資料も示していないので、基-2-(2)-ア に照らして指摘は正しい。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "titleblock、doctype、requirement は src/WAISO-harness/waiso_auth/checks/README.md に、erc、drc、conductor、refdes は src/WAISO-harness/waiso_for_pcb/checks/README.md に、CAD の 18 個の検査は src/WAISO-harness/waiso_for_cad/checks/README.md にある。",
+    "rule": "Ⅲ-3-ア",
+    "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "2-21"
+   },
+   "reason": "指摘の文は README.md の「表の形」の節にあり、このライターが書いた文でない。README.md のこの範囲を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。指摘は、メインエージェントに報告して、README.md を管理する側で直す。",
+   "decision": "却下",
+   "judge_reason": "指摘の文は対象の README.md にある 100 字を超える一文で、三つの検査群の所在を並べており Ⅲ-3-ア の「長い文は複数の文に区切る」に当たり、反論は書いた者と直す権限を挙げるだけで指摘の正しさを否定していない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "一つの群のファイルが、プロジェクトの構造の規則 F-1（[docs/organize/rules.md](../../organize/rules.md)）の字数の上限（14,000 字）を超えたので、document、pcb、gps の群は、それぞれ 2 個のファイルに分けた。",
+    "rule": "基-1-(1)-ア",
+    "basis": "公用文は、読み手に過不足なく理解され、また、信頼され、それによって必要な行動を起こすきっかけとされるべきである。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-22"
+   },
+   "reason": "2-7 と同じ README.md の段落への指摘である。この段落を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。指摘の中身は、メインエージェントに報告して、README.md を管理する側で直す。",
+   "decision": "却下",
+   "judge_reason": "反論は書き込みの権限を理由にしており、指摘の中身には反論していない。対象の README.md の表と照らすと指摘は正しい。表では product-data の群が 4 個、simulation の群が 2 個のファイルに分かれ、FDA-2013-D-1530 は 2 個のファイルにある。ところが段落は「document、pcb、gps の群は 2 個」「一つの規格の規則は、どちらか一つのファイルにある」とだけ書いており、読み手が過不足なく理解できない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "| document-items.md | ドキュメントと工程（ISO 29845、ISO 7200、ISO/IEC/IEEE 15289） |",
+    "rule": "基-2-(1)-エ",
+    "basis": "別のページやリンク先へ案内するよう配慮し、必要とする人が適宜情報を得られるようにしておく。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-24"
+   },
+   "reason": "指摘の行は README.md の document-items.md の行で、このライターが書いた行でない。README.md のこの範囲を直す書き込みは、権限の仕組み（Claude Code の自動モードの判定）が、このライターに拒んだ。ライターに許された変更は、cad-product-data.md の行だけである。指摘は、メインエージェントに報告して直す。",
+   "decision": "却下",
+   "judge_reason": "反論は、指摘の行を誰が書いたかと、書き込みの権限を理由にするだけで、README.md のファイルの一覧で document-items.md にリンクがないという指摘が、基-2-(1)-エ とその解説（別のページやリンク先へ案内する）に照らして誤りだとは示していないので、認めない。"
+  }
+ ]
+}

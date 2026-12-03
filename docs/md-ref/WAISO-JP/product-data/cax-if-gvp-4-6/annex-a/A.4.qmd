@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF GVP 4.6 A.4 AP242 第 2 版"
+---
+
+<!-- id: A.4 | standard: CAx-IF GVP 4.6 | kind: body | words: 20 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 786–787 -->
+
+### A.4 AP242 第 2 版
+
+AP242 の第 2 版の long form の EXPRESS スキーマは、次から入手可能である。
+
+- https://www.mbx-if.de/documents/ap242ed2_mim_lf_v1.101.zip

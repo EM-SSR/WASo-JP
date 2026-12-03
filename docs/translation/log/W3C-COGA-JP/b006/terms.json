@@ -1,0 +1,283 @@
+[
+ {
+  "en": "Traumatic Brain Injury Survivor",
+  "ja": "外傷性脳損傷から生還した人",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "navigation bar",
+  "ja": "ナビゲーションバー",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "back button",
+  "ja": "戻るボタン",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "reload",
+  "ja": "再読み込み",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "dexterity difficulties",
+  "ja": "手先を器用に動かすことが難しい",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "speech recognition",
+  "ja": "音声認識",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "speech commands",
+  "ja": "音声コマンド",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "dictation",
+  "ja": "音声入力",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "control (a computer, a web site)",
+  "ja": "操作する",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "cheat sheet",
+  "ja": "早見表",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "mouse grid",
+  "ja": "マウスグリッド",
+  "unit": "personas/kwame",
+  "note": "注記の案：音声認識ソフトの機能で、画面を番号付きの格子に分け、番号を言ってポインターを動かす仕組み（レビュー 5 の指摘 4-1）"
+ },
+ {
+  "en": "word completion",
+  "ja": "単語を補完する機能",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "search suggestions",
+  "ja": "検索候補",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "graphics",
+  "ja": "グラフィック",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "cognitive overload",
+  "ja": "認知の過負荷",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "white space",
+  "ja": "余白",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "breadcrumbs",
+  "ja": "パンくずリスト",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "mapping program",
+  "ja": "地図のプログラム",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "driver's side / passenger's side",
+  "ja": "運転席側／助手席側",
+  "unit": "personas/kwame"
+ },
+ {
+  "en": "Memory Loss",
+  "ja": "記憶の衰え",
+  "unit": "personas/maria"
+ },
+ {
+  "en": "hover",
+  "ja": "マウスを載せる",
+  "unit": "personas/maria"
+ },
+ {
+  "en": "business cards",
+  "ja": "名刺",
+  "unit": "personas/maria"
+ },
+ {
+  "en": "eye hand coordination",
+  "ja": "目と手の協調運動",
+  "unit": "personas/maria"
+ },
+ {
+  "en": "letter recognition difficulties",
+  "ja": "文字を見分けることが難しい",
+  "unit": "personas/maria"
+ },
+ {
+  "en": "back (function)",
+  "ja": "戻る",
+  "unit": "personas/maria"
+ },
+ {
+  "en": "Hemiplegia",
+  "ja": "片まひ",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "Aphasia",
+  "ja": "失語症",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "stroke",
+  "ja": "脳卒中",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "synthesized speech",
+  "ja": "合成音声",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "left justified text",
+  "ja": "左寄せのテキスト",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "line spacing",
+  "ja": "行の間隔",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "time out",
+  "ja": "タイムアウトする",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "acquired dyslexia",
+  "ja": "後天性ディスレクシア",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "pick out",
+  "ja": "見分ける",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "passive voice",
+  "ja": "受動態",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "active tense",
+  "ja": "能動態",
+  "unit": "personas/sam"
+ },
+ {
+  "en": "newsletter",
+  "ja": "ニュースレター",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "library catalogue",
+  "ja": "図書館の蔵書目録",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "laptop",
+  "ja": "ノートパソコン",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "accessible",
+  "ja": "アクセシブル",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "optical character recognition",
+  "ja": "光学文字認識",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "online journal",
+  "ja": "オンラインの学術誌",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "portfolio",
+  "ja": "ポートフォリオ",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "diploma",
+  "ja": "課程",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "sound out (words)",
+  "ja": "一音ずつ声に出して読む",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "auditory processing skills",
+  "ja": "聴覚情報を処理する力",
+  "unit": "personas/tal"
+ },
+ {
+  "en": "banner",
+  "ja": "バナー",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "carousel",
+  "ja": "カルーセル",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "template",
+  "ja": "テンプレート",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "tutor",
+  "ja": "指導教員",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "psychologist",
+  "ja": "心理士",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "instructional materials",
+  "ja": "教材",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "submit button",
+  "ja": "送信ボタン",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "instructional videos",
+  "ja": "やり方を教える動画",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "segments (of a video)",
+  "ja": "部分",
+  "unit": "personas/yuki"
+ },
+ {
+  "en": "transcript",
+  "ja": "書き起こし",
+  "unit": "personas/yuki"
+ }
+]

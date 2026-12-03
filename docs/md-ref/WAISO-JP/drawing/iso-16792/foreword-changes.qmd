@@ -1,0 +1,21 @@
+---
+pagetitle: "ISO 16792 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO 16792 | kind: foreword-changes | words: 70 | source: docs/sources/standards/mechanical/drawing/iso-2021-16792-digital-product-definition-preview-1.md 行 170–179 -->
+
+この第 3 版は、第 2 版（ISO 16792:2015）を技術的に改訂したもので、第 2 版を取り消して置き換える。
+
+前の版からの主な変更点は、次のとおりである。
+
+- アセンブリーの部品の識別についての情報を追加した。
+
+- アセンブリーの可動部品についての情報を追加した。
+
+- 現行の国際規格を反映するように、図を更新した。
+
+- ほかのドキュメントが定める内容を削除した。
+
+- 以前の慣行を附属書 A に移した。
+
+- この規格を適用した例を補う附属書 C を追加した。

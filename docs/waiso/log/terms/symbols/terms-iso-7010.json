@@ -1,0 +1,62 @@
+[
+ {
+  "en": "categorization",
+  "ja": "分類",
+  "unit": "toc"
+ },
+ {
+  "en": "registered safety signs",
+  "ja": "登録した安全標識",
+  "unit": "toc"
+ },
+ {
+  "en": "Amd",
+  "ja": "追補",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "text adjustments",
+  "ja": "文の調整",
+  "unit": "foreword-changes"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "1",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "document",
+  "ja": "この規格",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の this document に当たった。用語集の this document（規格）の行のとおり「この規格」と訳した"
+ },
+ {
+  "en": "purpose",
+  "ja": "この規格で用いる",
+  "unit": "3",
+  "exception": true,
+  "reason": "原文の for the purposes of this document（この規格で用いる）に当たった。目的の意味の purpose ではないので「目的」を使わなかった"
+ },
+ {
+  "en": "disposition",
+  "ja": "配置",
+  "unit": "3.1",
+  "exception": true,
+  "reason": "原文の relative disposition（要素の相対的な配置）に当たった。IPC の不適合品の処置（disposition）ではないので「配置」と訳した"
+ },
+ {
+  "en": "object",
+  "ja": "物",
+  "unit": "3.2",
+  "exception": true,
+  "reason": "原文の object は、図記号が描く物、標識で目立たせる物を指す。ソフトウェアのオブジェクトではないので「物」「物体」と訳した"
+ },
+ {
+  "en": "graphical representation",
+  "ja": "図形による表現",
+  "unit": "3.4"
+ }
+]

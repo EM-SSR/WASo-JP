@@ -1,0 +1,1296 @@
+(kicad_sch
+  (version 20250114)
+  (generator "skidl")
+  (generator_version "0.2.0")
+  (uuid c339df84-4fbe-48b7-8989-dccbe013d3b0)
+  (paper "A4")
+  (title_block
+    (title "LED の表示灯の回路図")
+    (date "2026-11-21")
+    (rev "B")
+    (company "WASo-JP")
+    (comment 1 "LED-IND-SCH")
+    (comment 2 "")
+    (comment 3 "")
+    (comment 4 ""))
+  (lib_symbols
+    (symbol "power:PWR_FLAG"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#FLG"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "PWR_FLAG_1_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:LED"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LED_1_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:+5V"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "+5V"
+        (at 0 3.556 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Power symbol creates a global label with name \"+5V\""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "+5V_0_1"
+        (polyline
+          (pts
+            (xy -0.762 1.27)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0.762 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 2.54))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "+5V_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:GND"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 144.78 93.98 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d289c15c-db2d-55b5-a48c-7cf01c36bfb9)
+    (property "Reference" "#FLG01"
+      (at 144.78 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "PWR_FLAG"
+      (at 144.78 96.52000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 144.78 93.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 144.78 93.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Special symbol for telling ERC where power comes from"
+      (at 144.78 93.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 75ea76c3-fb74-5ced-9465-f74fca067b4c))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#FLG01")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 137.16 104.14 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 1e77939d-4c28-532c-adbe-cf922e5022be)
+    (property "Reference" "#FLG02"
+      (at 137.16 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "PWR_FLAG"
+      (at 137.16 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 137.16 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 137.16 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Special symbol for telling ERC where power comes from"
+      (at 137.16 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0ea8988e-f400-56ef-ba4d-c6659b1732ec))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#FLG02")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:LED")
+    (at 143.51 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 22bcc11f-8dc7-5ac1-a5c1-f422eb4e6626)
+    (property "Reference" "PF1"
+      (at 143.51 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Green"
+      (at 143.51 114.30000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 143.51 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 143.51 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 143.51 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Würth Elektronik"
+      (at 143.51 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "150080VS75000"
+      (at 143.51 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9c6c49e7-cac0-5257-8cf3-63223850ec76))
+    (pin "2"
+      (uuid fde9b66a-6973-527f-833d-0af512a19e85))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "PF1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 152.4 104.14 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid fc67252a-55f6-5f5b-95a2-59a0a0581ca1)
+    (property "Reference" "RA1"
+      (at 152.4 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "300Ω"
+      (at 152.4 106.68 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 152.4 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 152.4 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 152.4 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "YAGEO"
+      (at 152.4 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "RC0603FR-07300RL"
+      (at 152.4 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b5776045-5a17-51ca-a355-d6ca91e9b62e))
+    (pin "2"
+      (uuid f0407b0f-d57b-55d3-8953-da2d108caac1))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "RA1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 147.32 101.6 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c4fce575-e039-518c-b688-f16c4f8bc422)
+    (property "Reference" "XD1"
+      (at 147.32 99.05999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Conn_01x02"
+      (at 147.32 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      (at 147.32 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 147.32 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 147.32 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Manufacturer" "Würth Elektronik"
+      (at 147.32 106.67999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "61300211121"
+      (at 147.32 107.94999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a0cfc6c0-fa61-52f4-a01a-f97fefb79143))
+    (pin "2"
+      (uuid 13e33b21-5bb7-555d-a946-43b2444360dc))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "XD1")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+5V")
+    (at 152.4 95.25 90.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 12744fa4-807e-56ec-957f-a3cba1be97f4)
+    (property "Reference" "#PWR001"
+      (at 152.4 93.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "+5V"
+      (at 152.4 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 152.4 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 152.4 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid dce02ce2-0b1b-5445-b18d-5b88d8fadd08))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#PWR001")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 133.35 113.03 180.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d2f3f628-45ef-5b25-b6fa-7cc98ec9e54d)
+    (property "Reference" "#PWR002"
+      (at 133.35 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 133.35 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 133.35 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 133.35 113.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 883391e9-b007-5b28-ba02-f75b7b7e5774))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#PWR002")
+          (unit 1)))))
+  (global_label "LED_A"
+    (shape bidirectional)
+    (at 134.62 113.03 180)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 2a74077d-e739-546f-818a-9d11242005e6))
+  (wire
+    (pts
+      (xy 144.78 95.25)
+      (xy 148.59 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 68714f18-c15b-574f-9ffb-5f74c8ab1679))
+  (wire
+    (pts
+      (xy 148.59 95.25)
+      (xy 152.4 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 62e37cbb-0cb9-5b40-810a-44137095145d))
+  (wire
+    (pts
+      (xy 142.24 97.79)
+      (xy 148.59 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid dbae0995-dfc9-5a32-8e74-6f78621463d4))
+  (wire
+    (pts
+      (xy 148.59 97.79)
+      (xy 152.4 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2c373170-5013-5b8e-9d31-6fccd8d49b51))
+  (wire
+    (pts
+      (xy 142.24 101.6)
+      (xy 142.24 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 657d38cb-9f9b-5dd8-a6d5-d8353432d96d))
+  (wire
+    (pts
+      (xy 144.78 95.25)
+      (xy 144.78 93.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 04aa0c3f-7d33-584c-808a-7bb506d2997e))
+  (wire
+    (pts
+      (xy 152.4 100.33)
+      (xy 152.4 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 369ffab0-9bc8-57f6-b4e8-0890ce9739a8))
+  (wire
+    (pts
+      (xy 148.59 97.79)
+      (xy 148.59 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 06b7820e-29e1-592f-bd4a-3b3eee061e44))
+  (wire
+    (pts
+      (xy 133.35 105.41)
+      (xy 137.16 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2e590830-988f-5500-8891-1123b8deda3d))
+  (wire
+    (pts
+      (xy 137.16 105.41)
+      (xy 138.43 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid eed84376-93cc-5bdc-bf67-f85d6a6a5b3f))
+  (wire
+    (pts
+      (xy 138.43 105.41)
+      (xy 142.24 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 53da56f0-2ffd-5df1-bcb7-c0d0786314c5))
+  (wire
+    (pts
+      (xy 138.43 111.76)
+      (xy 139.7 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f545845d-0c5c-5f9e-813b-e3b5a56fe34f))
+  (wire
+    (pts
+      (xy 133.35 113.03)
+      (xy 133.35 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0291e150-732b-5daf-9617-f62230fc761a))
+  (wire
+    (pts
+      (xy 142.24 105.41)
+      (xy 142.24 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c9d85e1e-f145-5630-93bf-3a6d12cfe16f))
+  (wire
+    (pts
+      (xy 137.16 105.41)
+      (xy 137.16 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 16302b7c-f2dd-5210-91ae-f3cbd16f2deb))
+  (wire
+    (pts
+      (xy 138.43 111.76)
+      (xy 138.43 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f882df6e-b25e-5e0f-9341-37afa4f77696))
+  (wire
+    (pts
+      (xy 147.32 111.76)
+      (xy 152.4 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 22aa3689-b274-5614-9a4d-c77c5b0593eb))
+  (wire
+    (pts
+      (xy 152.4 113.03)
+      (xy 156.21 113.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f813ac16-fc99-521a-8acd-1467b9fef64c))
+  (wire
+    (pts
+      (xy 152.4 113.03)
+      (xy 152.4 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 401bb8c1-de2b-53b5-98ac-ca1bad962a02))
+  (wire
+    (pts
+      (xy 152.4 111.76)
+      (xy 152.4 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 863b7ca5-433f-50e2-a9cc-acbaec8ef5ce))
+  (junction
+    (at 148.59 95.25)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 62de049f-c969-5698-8ae9-c02a0de555fd))
+  (junction
+    (at 148.59 97.79)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid f3744a56-5e6f-5bf7-817e-ed63f42eee36))
+  (junction
+    (at 137.16 105.41)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 7f344cbf-65db-5fce-b98a-de18d7b0c878))
+  (junction
+    (at 138.43 105.41)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid dbd7de5e-fa0a-54ad-b4ca-65f6b1d184e0))
+  (junction
+    (at 152.4 111.76)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 74aa9266-bd0c-519b-af0b-bec418a6406a))
+  (symbol
+    (lib_id "power:GND")
+    (at 139.7 111.76 270.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 85c937d0-62a5-5f6d-b54b-d748fc7e86aa)
+    (property "Reference" "#PWR003"
+      (at 139.7 110.49000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 139.7 107.95 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 139.7 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 139.7 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 3ba6ac12-f576-5a59-b543-4ccf588b8b97))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#PWR003")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+5V")
+    (at 152.4 100.33 0.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid a27266eb-3e11-5aad-b334-0c96551bfab5)
+    (property "Reference" "#PWR004"
+      (at 152.4 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "+5V"
+      (at 152.4 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 152.4 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 152.4 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ba709e4d-2650-51ac-a2af-ae860e4acd12))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#PWR004")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:+5V")
+    (at 142.24 101.6 90.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 8e9e5f36-6ad1-5209-a125-71b218bb0294)
+    (property "Reference" "#PWR005"
+      (at 142.24 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "+5V"
+      (at 142.24 97.78999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 142.24 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 142.24 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 56b3d5ff-c542-560a-9d73-fa0277be2eb4))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#PWR005")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 142.24 104.14 270.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid b28b048b-90ef-5c68-9a91-cca16ab528cf)
+    (property "Reference" "#PWR006"
+      (at 142.24 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 142.24 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 142.24 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 142.24 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9e1439d9-8a6a-5f2c-b06a-322d2c673906))
+    (instances
+      (project "led-indicator"
+        (path "/c339df84-4fbe-48b7-8989-dccbe013d3b0"
+          (reference "#PWR006")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 156.21 113.03)
+      (xy 134.62 113.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2b72f974-f434-54ca-a93c-0a72e8fa00f8)))

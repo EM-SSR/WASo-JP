@@ -1,0 +1,11 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 6.7 ねじ"
+---
+
+<!-- id: 6.7 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 16 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 492–494 -->
+
+### 6.7 ねじ
+
+ねじの情報は、テキストとして扱う。例は TXT\w0.250-20 UNC-3B である。
+
+TXT\wM6X1 - 5H6H – LH\n\↧10

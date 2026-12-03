@@ -1,0 +1,13 @@
+---
+pagetitle: "NIST AI 100-2e2025 附属書 A 用語集 L"
+---
+
+<!-- id: glossary-l | standard: NIST AI 100-2e2025 | kind: terms | words: 61 | source: docs/sources/standards/neuralware/frameworks/nist-2025-ai-100-2e2025-adversarial-ml-2.md 行 115–121 -->
+
+**L**
+
+ラベル反転（label flipping）：攻撃者が、訓練のラベルを変えることだけに制限される、データポイズニング攻撃の一種。（20 ページ）
+
+ラベルの制限（label limit）：攻撃者の能力のうち、教師あり学習で、攻撃者が訓練のサンプルのラベルを制御しないもの。（8 ページ）
+
+ロジスティック回帰（logistic regression）：観測がクラスに属する確率を予測する、線形の分類器の一種。（5 ページ）

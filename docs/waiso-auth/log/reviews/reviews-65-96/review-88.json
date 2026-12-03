@@ -1,0 +1,531 @@
+{
+ "review": 88,
+ "owner": "定式化の改訂-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/decisions.md",
+  "docs/waiso-auth/README.md",
+  "docs/waiso-auth/bootstrap.md",
+  "docs/waiso-auth/formalization/README.md",
+  "docs/waiso-auth/formalization/tree.md",
+  "docs/waiso-auth/formalization/review.md",
+  "docs/waiso-auth/formalization/gui.md",
+  "docs/waiso-auth/pcb/README.md",
+  "docs/waiso-auth/pcb/formalization.md",
+  "docs/waiso-auth/cad/README.md",
+  "docs/waiso-auth/cad/formalization.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "organize に依るファイルとして登録する",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表の字種・音訓で書き表せない語は次のように書く。（ア）訓による語は平仮名で書く。例）依る・拠る→よる",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "$\\mathrm{dep}(\\delta)$ は、organize が持つ、$\\delta$ が依るファイルの集合である。",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表の字種・音訓で書き表せない語は次のように書く。（ア）訓による語は平仮名で書く。例）依る・拠る→よる",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "添字 rep は、報告書の YAML の欄の値である。",
+     "rule": "Ⅰ-2",
+     "basis": "原則として「送り仮名の付け方」（昭和48年内閣告示第２号）の「本則」と「例外」に従って送る。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "各ツールが、NIST が配布する PMI のテストケース（STEP のファイル）を読み、誤りなく終わる",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "report-gci が、Celik ら（2008）の表 1 の 3 例で、$p$、$\\varphi_{\\text{ext}}$、$e_a$、GCI を表の桁で再現する",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "・waiso-auth：表題欄の検査、ドキュメントの種類の検査、要求の文の検査",
+     "rule": "Ⅱ-5-ウ-(イ)",
+     "basis": "必要のない言葉は削り、すっきりとした表現にする。強調したい言葉であってもむやみに繰り返さない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "PDF、DXF、AP242 の表示の PMI と保存したビューの 3 形式の全てで受け取る。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "formalization/tree.md「プロファイルが出すデータ」の三つの式を、スクリプトが全ての行で満たす",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "人間は、管理 GUI でその規則を承認する。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての規格で $\\pi(s) = \\text{可}$ である（決定 18）",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "審査は、判定の値、所見の分類と扱い、判定者、反論、レビューを通る条件からなる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\eta(q) = L$ の値は、エディターが返す。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査の証拠の tool と version には、このディレクトリーの KiCad の名前と版を書く。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "全ての規格と資料で $\\pi(s) = \\text{可}$ である（決定 1、18）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$K'_{\\text{CAD}}$ は、決定 7 の四つのツールで実装する。",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{Ann}(\\delta_{\\text{3D}})$ はその意味を持つ PMI である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "後の式は、決定 5 の帰結である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathcal{K}_{\\text{mesh}}$、各測度の式、要素の種類ごとの $\\theta^{\\mathrm{lo}}_k$ と $\\theta^{\\mathrm{hi}}_k$ は、bootstrap.md のフェーズ 2 で調査のライターが調べる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\Delta_{\\text{CAD}}$ は、PCB の表と共通の行に、次の表の行を足したものである。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "FreeCAD が、検証用のプロパティーを書き出すか。書き出さないファイルでは、gvp の規則の $z$ が情報不足になる",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "コードは SASIG PDQ のものである",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ランドパターンは KLC の値（WAISO の決定 2）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "waso の MCP サーバーを起動する uv の --with で足す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "プロファイル waiso-for-pcb の設計。PCB の規格、検査、工程の表の式",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "判定者が $L$ と $H$ の規則は、generalization.md「判定者の分け方」の表の行である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "## waiso が出すデータと、根拠の水準",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 管理 GUI",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 依存の木と、部分の間の型",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# 審査、許諾、コンテクストの組立て",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 解析の報告書の検査",
+     "rule": "Ⅲ-2-ウ",
+     "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "小さな例を、SRR から CDR まで通す。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO 128、129-1、5457、10209、7573、6433、16792、10303-21、10303-242、10303-59 と、CAx-IF の推奨手順を足す",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "waiso、waiso_auth、waiso_for_pcb、waiso_for_cad の 4 個のパッケージを入れ子で置く",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。（「入れ子で」は、パッケージが互いの中に入る意味にも取れるが、tree.md では 4 個とも src/WAISO-harness の直下に並ぶ）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "src($a$) は、src/WAISO-harness/waiso、src/WAISO-harness/waiso_auth、src/WAISO-harness/waiso_for_pcb、src/WAISO-harness/waiso_for_cad である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "MCP サーバーの設定は .mcp.json に書くので、メインエージェントか人間が書く。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。（.mcp.json に書くことが、なぜメインエージェントか人間に限る理由になるのかを、読み手が察する必要がある）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このディレクトリーのファイルは、[一般化した問題](../generalization.md)と[ユーザーの決定](../decisions.md)から、WAISO-Auth の 4 個の部分の動作を式で定める。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（同じファイルは、このディレクトリーに分野によらない式だけを置き、pcb と cad の式は分野のディレクトリーに置くとしている）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このファイルは、auth が持つ、分野によらない審査の式を定める。審査の式は、次のものからなる。記号は [README.md](README.md) の表による。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。（「次のもの」と箇条書の間に、別の論点の文が入る）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$K'_{\\text{CAD}}$ は、決定 7 の四つの検査（SFA、OCCT、FreeCAD、メッシュと解析の結果）と、2D 図面の検査（決定 16）からなる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。（直後の表は、どちらにも入らない report-* の検査を $K'_{\\text{CAD}}$ に含める）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{rd}(\\mathrm{GCI}, \\mathrm{GCI}_{\\mathrm{rep}}) \\ne \\mathrm{GCI}_{\\mathrm{rep}}$、$\\min(r_{21}, r_{32}) \\le 1.3$、$\\log_{10}(R_0/R_{\\mathrm{end}}) < 3$ のどれか",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$k_h$ は 2 か、1.1〜1.15 である。",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が内容を十分に理解できるように、伝える内容を絞り、…表現を工夫して伝えるものである。（どの場合にどの値を使うかが書かれておらず、読み手が値を決められない）",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$k \\notin [2, 3]$ である",
+     "rule": "基-2-(1)-イ",
+     "basis": "誤読されたり複数の意味に解釈されたりするおそれのない書き方をするよう努める。（同じファイルで $k$ は、レビュー（$\\nu(\\delta, k)$）、メッシュの測度（$k \\in \\mathcal{K}_{\\text{mesh}}$）、包含係数の三つの意味で使われる）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "FreeCAD は、BOP の検査を既定で切る（パラメーター RunBOPCheck）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| STEP AP209 | FEM のメッシュと結果の書き出し |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "- ISO GPS の 8 本（決定 4）",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$K'_{\\text{CAD}}$ は、決定 7 の四つの検査（SFA、OCCT、FreeCAD、メッシュと解析の結果）と、2D 図面の検査（決定 16）と、解析の報告書の検査（決定 6）からなる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SRR（System Requirements Review）、PDR（Preliminary Design Review）、CDR（Critical Design Review）は、ECSS の工程を区切るレビューである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "NAME(a) は、waiso、waiso-auth、waiso-for-pcb、waiso-for-cad である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "\\exists e : m(e) \\le \\theta_q & \\text{上限：G-CU-TI } 0.020\\ \\text{mm",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。（「上限」は、測定値が超えてはならない値とも、違反とする範囲の上端とも読める。式は θ_q 以下の値を違反とするので、前者の意味で読むと式と食い違う）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "[formalization/](formalization/README.md)",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/formalization/ は docs から 3 階層であり、この配置は決定 24（pcb/ と cad/）から来たものでもない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## フェーズ",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。6,126 字の bootstrap.md の中身は、ほぼ全てがこの 1 個の見出しの下の表にあり、見出しを追ってもフェーズごとの内容がつかめない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "フェーズ 0、1、2、5 は、並行して進められる。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "結論は早めに示し、続けて理由や詳細を説明する。作る順序の計画の結論（順序と並行できるフェーズ）が、長い詳細の表の後のファイルの末尾にある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "## 読み込みの順序",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題と見出しを呼応させる。標題と冒頭は依存の木と部分の間の型を定めるとするが、「成果物の型と、当てる規則」「読み込みの順序」の節は、標題が示す主題に入らない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# pcb：waiso-for-pcb の設計",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。このファイルは設計のファイルの一覧であるが、標題はファイルの性格（一覧）を示さない（docs/waiso-auth/README.md は「設計の一覧」としている）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# cad：waiso-for-cad の設計",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。このファイルは設計のファイルの一覧であるが、標題はファイルの性格（一覧）を示さない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "手順は docs/waiso/translation.md による",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。根拠とする手順のファイルを、リンクにせずに名前だけで示している（同じ表の survey/method.md、generalization.md「今の WAISO を分ける先」も同じ）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "$f$、$\\mathcal{F}_0$、$\\mathcal{F}$ は、generalization.md「一般化した問題」の式による。",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。review.md は式の根拠として generalization.md を何度も引くが、どこにもリンクがない（tree.md の「generalization.md の $\\mathsf{A}$」も同じ）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "- 16〜26：1〜15 の後で定式化が残した 10 の選択と、CAD の成果物の作り方への決定。",
+     "rule": "Ⅲ-2-イ",
+     "basis": "分量の多い文書では、見出しを活用し、論点を端的に示す。3,835 字で、性格の違う二つのまとまり（1〜15 と 16〜26）を持つ決定が、見出しで分けずに 1 個の表に並んでいる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": "[formalization/](formalization/README.md)",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/formalization/ は docs から 3 階層であり、この配置は決定 24（pcb/ と cad/）から来たものでもない。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-8"
+   },
+   "reason": "G-3 と organize の D-1 は、深さを「検査する範囲のルートから 2 段」で数える。docs をルートにすると、docs/waiso-auth/formalization は waiso-auth、formalization の 2 段で、基準に収まる。同じ深さのディレクトリーは既にあり（docs/waiso-auth/survey、docs/waiso-auth/log）、決定 24 の docs/waiso-auth/pcb と docs/waiso-auth/cad も同じ 2 段である。置き場所は、メインエージェントの指示が「docs/waiso-auth/formalization/ の下の、一つの主題ごとのファイルに分ける」と名指しで決めた。formalization/ を docs/waiso-auth の直下のファイルに戻すと、直下のファイルが 4 個増え、14,000 字を超えた 1 個のファイルを主題ごとに分けた構造が失われる。",
+   "decision": "認める",
+   "judge_reason": "対象の README.md と bootstrap.md が示すとおり、docs/waiso-auth の下には formalization/ と同じ深さの survey/、log/、pcb/、cad/ が既にあり、docs から数えると waiso-auth/formalization は 2 段で G-3 の基準に収まるので、指摘の「3 階層」は根拠を欠く。"
+  }
+ ]
+}

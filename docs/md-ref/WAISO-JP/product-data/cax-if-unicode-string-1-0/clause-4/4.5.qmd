@@ -1,0 +1,13 @@
+---
+pagetitle: 'CAx-IF Unicode String 1.0 4.5 分数（記号：\v）'
+---
+
+<!-- id: 4.5 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 87 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 344–348 -->
+
+### 4.5 分数（記号：\v）
+
+この区切り文字は、上の行と下の行の情報の間に水平線を加える。\u と同じく、\v は、分数の始めと終わりに付けなければならないとされている。二つの値の間の \n は、水平線の上と下にどの情報を置くかを定める。注記：2 番目の例のように、寸法は分数の様式で表さなくてもよい。分子と分母は、2 番目の例のように、/ で分けることが可能である。
+
+DIM\w11X \v360\n11\v
+
+DIM\w3X 1/4-20 UNC-2B

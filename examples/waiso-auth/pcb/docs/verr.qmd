@@ -1,0 +1,187 @@
+---
+title: LED の表示灯の検証の報告
+legal_owner: WASo-JP
+identification_number: LED-IND-VERR
+revision_index: C
+date_of_issue: 2026-11-21
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 事例-3
+document_type: Report
+document_status: レビュー中
+maturity: Preliminary
+---
+
+# 範囲
+
+このドキュメントは、LED の表示灯（以下、表示灯）の検証の結果を記録する。このドキュメントは、CDR に Preliminary の成熟度で出す検証の報告（成果物 VERR）の版 C である。版 A は SRR に Initial の成熟度で、版 B は PDR に Preliminary の成熟度で出した。版 C では、検証の計画（LED-IND-VERP の版 C）で CDR に行うと決めた検証の結果を足した。CDR の後の試験の結果は、QR の版に足す。
+
+CDR の時点の結論は、次の三つである。詳しくは「結論」の節にある。
+
+- CDR までに検証する 11 個の要求（REQ-2〜REQ-12）は、要求仕様の版 C の値と前提の下で満たされる。
+- REQ-3、REQ-9、REQ-10 は、CDR で固定する基板の設計データ（LED-IND-PCB の版 B）で確かめた。REQ-11 は、製造の指示（LED-IND-FAB）で確かめた。
+- CDR に出す成果物には、waiso_check の違反がない。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| LED-IND-SYRS | LED の表示灯の要求仕様 | 検証した要求と、解析の式（版 C） |
+| LED-IND-CR | 変更の要求の記録（LED の表示灯） | 変更の要求 CR-2、CR-12 |
+| LED-IND-VERP | LED の表示灯の検証の計画 | 検証の方法と時期（版 C） |
+| LED-IND-BOM | LED の表示灯の部品表 | データシートの値（版 B） |
+| LED-IND-ARCH | システムの構造と参照指定の表（LED の表示灯） | 参照指定（版 B） |
+| LED-IND-PCB | 基板の設計データ（LED の表示灯） | 文字の位置、外形、板厚（版 B） |
+| LED-IND-FAB | 製造の指示と書き出しの計画（LED の表示灯） | 製造の指示の板厚（版 A） |
+| LED-IND-ASM | 組立てと受入れの基準の記録（LED の表示灯） | 届いた基板の受入れの検査 |
+| LED-IND-ERC | ERC と DRC の結果の記録（LED の表示灯） | 回路図、ネットリスト、基板の検査の結果（PDR の版 A と CDR の版 B） |
+| docs/waiso/rules/document-items.md | document の規則（項目） | 検査に使った規則 |
+| docs/waiso/rules/document-requirements.md | document の規則（要求仕様） | 検査に使った規則 |
+| docs/waiso/rules/electrotechnical.md | electrotechnical の規則 | 検査に使った規則 |
+| docs/waiso/rules/pcb.md | pcb の規則 | 検査に使った規則 |
+| docs/waiso/rules/README.md | 規則の表の形 | 規則の表で「範囲」の列が示す意味 |
+
+このドキュメントのパスのうち、docs/waiso/、src/、tools/、.claude/、.work/ で始まるものは、WASo-JP のリポジトリーのルートからの相対パスである。ほかのパスは、examples/waiso-auth/pcb/ からの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| LED | 発光ダイオード（Light Emitting Diode） |
+| SRR | システム要求レビュー（System Requirements Review） |
+| PDR | 基本設計レビュー（Preliminary Design Review） |
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| QR | 適格性確認レビュー（Qualification Review） |
+| ERC | 電気的な規則の検査（Electrical Rules Check）。成果物の記号にも使う |
+| DRC | 設計規則の検査（Design Rules Check） |
+| GND | 接地（ground） |
+| WAISO | 電子回路を規格に沿って設計するハーネス（エージェントに作業の手順と道具を与える仕組み）の名前（docs/waiso/README.md） |
+| qmd | Quarto で描画する Markdown のファイル（Quarto Markdown） |
+| REQ | 要求（requirement）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| AS | 前提（assumption）の記号に付ける接頭辞。要求仕様（LED-IND-SYRS）で定めた |
+| CR | 変更の要求（change request）の記号に付ける接頭辞。変更の要求の記録（LED-IND-CR）で定めた |
+| SYRS、VERP、VERR、BOM、ARCH、SCH、PCB、FAB、ASM | 成果物の記号。docs/waiso-auth/pcb/process.md の成果物の表で定めた |
+
+# 要求の検証の結果
+
+方法の記号は、I が検査、A が解析、T が試験である。解析の値は、要求仕様の版 C の 9.5.19.2（部品の値の求め方）による。版 C の式と値は、版 B と同じである。時期の列は、検証した時期か、検証する予定の時期である。
+
+| 要求 | 方法 | 結果の値 | 合否 | 時期 |
+|---|---|---|---|---|
+| REQ-1 | T | — | 未検証 | CDR の後 |
+| REQ-2 | I | PF1 のデータシートの主波長は、標準の値が 570 nm。最小の値と最大の値は書かれていない | 合格（標準の値で） | PDR |
+| REQ-3 | I | 基板の設計データで、「+」は 1 番のランドから 0.56 mm、「−」は 2 番のランドから 0.56 mm の位置にある | 合格（基板の設計データで） | PDR、CDR、CDR の後 |
+| REQ-4 | A | 7.76 mA 以上 11.6 mA 以下 | 合格（前提 AS-1、AS-2、AS-4 の下で） | PDR |
+| REQ-4 | T | — | 未検証 | CDR の後 |
+| REQ-5 | A | 11.6 mA 以下 | 合格（前提 AS-1、AS-2、AS-4 の下で） | PDR |
+| REQ-5 | T | — | 未検証 | CDR の後 |
+| REQ-6 | I | XD1 のデータシートのピンの間隔は 2.54 mm | 合格 | PDR |
+| REQ-7 | I | 回路図とネットリスト（版 B）で、XD1 の 1 番のピンは +5V のネット、2 番のピンは GND のネットにつながる | 合格 | PDR、CDR |
+| REQ-8 | A | 40.8 mW（定格電力の 40.8 %） | 合格（前提 AS-1〜AS-4 の下で） | PDR |
+| REQ-9 | I | 基板の設計データで、参照指定の文字は、各部品の本体（F.Fab の外形）から XD1 が 0.43 mm、RA1 が 0.69 mm、PF1 が 0.50 mm の位置にある | 合格（基板の設計データで） | PDR、CDR、CDR の後 |
+| REQ-10 | I | 基板の設計データの外形は、縦 13.0 mm、横 19.0 mm | 合格 | PDR、CDR |
+| REQ-11 | I | 製造の指示（LED-IND-FAB）の板厚は 1.6 mm。基板の設計データの設定の板厚も 1.6 mm | 合格（製造の指示で） | CDR |
+| REQ-12 | A | 7.59 mA 以上 11.7 mA 以下 | 合格（前提 AS-1〜AS-4 の下で） | PDR |
+| REQ-12 | T | — | 未検証 | CDR の後 |
+
+REQ-2 の結果は、データシートの標準の値によるものである。一つ一つの部品の主波長が 575 nm 以下であることは、データシートでは確かめられない。
+
+REQ-3 と REQ-9 の距離は、二つの長方形の間の距離である。一つは、シルク印刷の文字を囲む長方形である。もう一つは、REQ-3 ではランドを囲む長方形、REQ-9 では部品の本体を囲む長方形である。CDR の基板の設計データ（版 B）で、KiCad 9 の pcbnew を使って測った。部品と文字の位置は版 A から変えていないので、値は PDR と同じである。
+
+REQ-11 の合否は、製造の指示に書いた値によるものである。届いた基板の厚さは、CDR の後に、基板の受入れの検査（LED-IND-ASM）で測る。
+
+## PDR からの変更
+
+| 要求 | PDR の結果 | CDR の結果 | 変わった理由 |
+|---|---|---|---|
+| REQ-3、REQ-9、REQ-10 | 基板の案（版 A）で合格 | 基板の設計データ（版 B）で合格 | CDR で、基板の設計データを固定した。部品と文字の位置は変えていない |
+| REQ-7 | 回路図とネットリストの版 A で合格 | 回路図とネットリストの版 B で合格 | CDR で、回路図を版 B にした。接続は変えていない |
+| REQ-11 | 未検証 | 製造の指示で合格 | CDR で、製造の指示（LED-IND-FAB）を書いた |
+
+CDR では、部品と部品の値を変えていないので、解析をやり直していない。
+
+## SRR からの変更
+
+SRR の時点の解析の結果は、次の表の「SRR の結果の値」の列のとおりであった。PDR で、選んだ部品のデータシートの値で解析をやり直し、結果を「PDR の結果の値」の列の値に置き換えた。
+
+| 要求 | SRR の結果の値 | PDR の結果の値 | 変わった理由 |
+|---|---|---|---|
+| REQ-4 | 8.42 mA 以上 11.6 mA 以下 | 7.76 mA 以上 11.6 mA 以下 | AS-2 の順電圧の上限を、2.2 V から 2.4 V に変えた |
+| REQ-5 | 11.6 mA 以下 | 11.6 mA 以下 | — |
+| REQ-8 | 40.8 mW | 40.8 mW | — |
+| REQ-12 | 8.25 mA 以上 11.7 mA 以下 | 7.59 mA 以上 11.7 mA 以下 | AS-2 の順電圧の上限を、2.2 V から 2.4 V に変えた |
+
+## 前提の確かめ
+
+| 前提 | 結果 |
+|---|---|
+| AS-1 | ユーザーが電源を選ぶときに確かめる |
+| AS-2 | 上限の 2.4 V は、PF1 のデータシートの 20 mA での最大の値で確かめた。下限の 1.8 V に当たる値は、データシートに書かれていない。CDR の後の REQ-4 の試験で確かめる |
+| AS-3 | PF1 のデータシートに、順電圧の温度係数がない。CDR の後の REQ-12 の試験で確かめる |
+| AS-4 | RA1 のデータシートで確かめた。許容差は ±1 %、70 °C での定格電力は 1/10 W である |
+
+# 成果物の検査の結果
+
+## waiso_check
+
+検査した日は 2026-11-21 である。管理システムの状態（.work/society/state.db）では、109 個の規則が承認されている。waiso_check が使うのは、そのうち、規則の表で「範囲」の列が S の規則である。S は規則の範囲を表す 1 字の記号で、プログラムで合否を決める規則に付ける（docs/waiso/rules/README.md）。対象ごとに使った規則は、次のとおりである。
+
+| 対象（target） | 使った規則 | 規則の数 | 検査 |
+|---|---|---:|---|
+| 回路図 | WE-1 | 1 | erc |
+| ネットリスト | WE-18、WE-22 | 2 | refdes |
+| 基板 | WP-1〜WP-6、WP-14、WP-17、WP-18 | 9 | drc、conductor |
+| 要求仕様 | WD-23、WD-24 | 2 | requirement |
+| ドキュメント | WD-1、WD-5、WD-6、WD-7 | 4 | doctype、titleblock |
+| 部品表 | なし | 0 | — |
+| 製造データ | なし | 0 | — |
+
+| ファイル | target | 結果 |
+|---|---|---|
+| kicad/led-indicator.kicad_sch | 回路図 | 違反はない |
+| kicad/led-indicator.net | ネットリスト | 違反はない |
+| kicad/led-indicator.kicad_pcb | 基板 | 違反はない |
+| docs/syrs.qmd | 要求仕様 | 違反はない。弱い語（規則 WD-24 の weak_words にある、範囲の決まらない語）を含む要求の文もない |
+| docs/ の全ての qmd（docs/records/ を含む） | ドキュメント | 違反はない |
+
+回路図、ネットリスト、基板の設計データを検査した詳しい結果は、docs/erc-cdr.qmd（ERC と DRC の結果の記録、版 B）にある。部品表と製造データには、範囲が S の承認した規則がない。そのため、部品表と製造のデータ（LED-IND-FAB）は、waso_review のレビューで確かめた。製造のデータのファイルは、CDR ではまだ書き出していない。
+
+ライターのセッションには、waiso_check のツールが出ていなかった。そこで、管理システムの状態を読み取りだけで開いた。そのうえで、waiso_check と同じ関数を呼んだ。この関数は、src/WAISO-harness/waiso/verify.py の text である。規則の承認の状態と、検査の中身は、waiso_check と同じである。
+
+## lint
+
+2026-11-21 に、次のファイルに python tools/check/lint.py をかけた。
+
+- README.md、circuit/README.md、kicad/README.md
+- docs/README.md、docs/records/README.md
+- docs/ の全ての qmd（docs/records/ の qmd を除く）
+
+指摘を直した後に lint をかけ直すと、指摘は 0 件であった。
+
+# 結論
+
+CDR の時点で、次の要求は、要求仕様の版 C の値と前提の下で、検証に合格した。
+
+- 解析：REQ-4、REQ-5、REQ-8、REQ-12
+- データシートでの検査：REQ-2、REQ-6
+- 回路図とネットリストの検査：REQ-7
+- 基板の設計データでの検査：REQ-3、REQ-9、REQ-10
+- 製造の指示での検査：REQ-11
+
+REQ-4 の下限は、要求仕様の版 B で 8.0 mA から 7.5 mA に変えた。この変更は、変更の要求の記録（LED-IND-CR）の CR-2 で、メインエージェントが承認した。
+
+CDR に出す成果物は、waiso_check で使った 18 個の規則に違反しない。lint の指摘もない。
+
+この後、検証の計画（LED-IND-VERP）の日程に沿って、CDR の後に次のことを検証する。
+
+- 書き出した製造のデータの検査（LED-IND-FAB の「書き出しの後に確かめること」）
+- REQ-1、REQ-4、REQ-5、REQ-12 の試験
+- 試作した基板での REQ-3、REQ-9 の検査
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-21 | 最初の版。SRR に出す | 事例-1 |
+| B | 2026-11-21 | PDR に出す。PDR の時期の検証の結果と、成果物の検査の結果を足した。LED の参照指定を PG1 から PF1 に変えた（メインエージェントの決定） | 事例-2 |
+| C | 2026-11-21 | CDR に出す。CDR の時期の検証の結果（REQ-3、REQ-7、REQ-9〜REQ-11）と、成果物の検査の結果を足した。変更の要求は、変更の要求の記録（LED-IND-CR）の CR-12 である | 事例-3 |

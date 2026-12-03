@@ -1,0 +1,9 @@
+---
+pagetitle: "NASA-STD-7009B 附属書 E：M&S の能力の評価と M&S の結果の評価"
+---
+
+<!-- id: appendix-e | standard: NASA-STD-7009B | kind: body | words: 8 | source: docs/sources/standards/mechanical/simulation/nasa-2024-nasa-std-7009b-models-simulations.txt 行 1302–1302 -->
+
+### 附属書 E：M&S の能力の評価と M&S の結果の評価
+
+

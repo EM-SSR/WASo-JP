@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.4 外部照明式安全標識"
+---
+
+<!-- id: 3.4 | standard: ISO 3864-4 | kind: terms | words: 16 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 107–111 -->
+
+**3.4**
+
+**外部照明式安全標識**
+
+必要なときに、外部の光源で照らす安全標識。

@@ -1,0 +1,20 @@
+---
+pagetitle: "ISO 9241-125 3.21.2 重ね表示形式"
+---
+
+<!-- id: 3.21.2 | standard: ISO 9241-125 | kind: terms | words: 44 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 321–334 -->
+
+**3.21.2**
+
+**重ね表示形式**
+
+ウィンドウ（3.20）が互いに部分的又は完全に重なる形式。
+
+**図 3　重ね表示形式の図解**
+
+**記号の説明**
+
+| 1 | ウィンドウ 1 |
+|---|---|
+| 2 | ウィンドウ 2 |
+| 3 | ウィンドウ 3 |

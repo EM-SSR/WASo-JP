@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 128-2 3.1 図形の基本要素"
+---
+
+<!-- id: 3.1 | standard: ISO 128-2 | kind: terms | words: 36 | source: docs/sources/standards/mechanical/drawing/iso-2022-128-2-lines-preview.md 行 152–158 -->
+
+### 3.1
+
+**図形の基本要素**
+
+連続した図形のオブジェクトで、端の形が丸又は角であり、長さと幅を持つもの。このオブジェクトは、任意の形（例えば、直線、曲線）で表す。
+
+注記 1：図 A.1 を参照。

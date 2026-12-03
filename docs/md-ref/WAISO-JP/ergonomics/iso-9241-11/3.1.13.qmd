@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 9241-11 3.1.13 効率"
+---
+
+<!-- id: 3.1.13 | standard: ISO 9241-11 | kind: terms | words: 23 | source: docs/sources/standards/design/ergonomics/iso-2018-9241-11-usability-preview-2.md 行 135–141 -->
+
+**3.1.13**
+
+**効率**
+
+達成した結果に対して使った資源。
+
+注記 1：典型的な資源は、時間、人の労力、費用及び材料を含む。

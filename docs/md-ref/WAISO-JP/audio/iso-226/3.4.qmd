@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 226 3.4 等ラウドネス関係"
+---
+
+<!-- id: 3.4 | standard: ISO 226 | kind: terms | words: 27 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 84–88 -->
+
+**3.4**
+
+**等ラウドネス関係**
+
+ある周波数の純音について、その純音のラウドネスレベル（3.3）と音圧レベルの関係を表す曲線か関数。

@@ -1,0 +1,108 @@
+---
+title: 静的解析、型の検査、複雑度の結果の記録（unitconv、CDR）
+type: ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-SAN
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Report
+document_status: レビュー中
+maturity: Baseline
+---
+
+# 範囲
+
+この記録は、パッケージ unitconv のソースコードに、次の検査を掛けた結果を書く。
+
+- 静的解析
+- 型の検査
+- 循環的複雑度の測定
+
+この記録は、成果物 SAN（静的解析、型の検査、複雑度、証明の結果）の版 A で、CDR に Baseline の成熟度で出す。結果は、次の SARIF のファイルにある。
+
+- out/lint.sarif
+- out/type.sarif
+- out/complexity.sarif
+
+結論として、両方のコンポーネントで、静的解析と型の検査の指摘は 0 件である。全ての関数の循環的複雑度は、しきい値 10 以下である。証明の結果は、Python のアダプターでは作れない。
+
+この記録は、作った後に内容を変えない（規則 WD-17）。次のレビューでは、新しい版の記録を別のファイルとして作る。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-CRIT | 重要度の分類の記録（unitconv、CDR） | コンポーネントのソースファイルとしきい値 |
+| UNITCONV-VERP | unitconv の検証の計画 | 合格の基準（ソースコードの検証） |
+| docs/waiso-auth/software/languages.md | 言語のアダプターの中身 | Python のアダプターのツールと版 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso/ と docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。次の文字列で始まるパスは、examples/waiso-auth/software/ からの相対パスである。
+
+- out/
+- unitconv/
+- tests/
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| CDR | 詳細設計レビュー（Critical Design Review） |
+| SARIF | 静的解析の結果を交換するための形式（Static Analysis Results Interchange Format）。版は 2.1.0 |
+| SAN | 成果物の記号。静的解析、型の検査、複雑度、証明の結果を指す（docs/waiso-auth/software/process.md の成果物の表） |
+| CONVERSION、VALIDATION | コンポーネントの識別子。CONVERSION は長さの値を換算するコンポーネント、VALIDATION は換算の入力を検証するコンポーネントを指す（UNITCONV-CRIT） |
+
+# 記録の内容
+
+| 項目 | 値 |
+|---|---|
+| 記録した日 | 2026-11-25 |
+| 対象の成果物 | ソースコード UNITCONV-SRC の版 A（unitconv/ の 4 個のファイル） |
+| 実行したコマンド | リポジトリーのルートで `py -3.12 -m waiso_for_software.adapters python examples/waiso-auth/software examples/waiso-auth/software/out` |
+| 環境 | Windows 11、Python 3.14.6（uv 0.11.25 の一時的な環境） |
+
+| 量 | ツールと版 | 記録のファイル |
+|---|---|---|
+| lint | ruff 0.17.6 | out/lint.sarif |
+| type | mypy 2.4.1 | out/type.sarif |
+| complexity | radon 6.0.1 | out/complexity.sarif |
+| proof | なし | 書けない。量の種類 proof（証明の検査の結果）を作るツールが、Python のアダプターにない |
+
+# 結果
+
+## 静的解析と型の検査
+
+| コンポーネント | lint の error と warning | type の error と warning | しきい値 |
+|---|---|---|---|
+| CONVERSION | 0 | 0 | lint 0、type 0 |
+| VALIDATION | 0 | 0 | lint 0、type 0 |
+
+out/type.sarif は、tests/test_convert.py と tests/test_validate.py に、error を 1 件ずつ持つ。2 件とも、mypy が pytest の型の情報を見付けられないという指摘（import-not-found）である。アダプターは、pytest を入れない環境で mypy を動かすからである。UNITCONV-CRIT の sources は、tests/ を含まない。そのため、この 2 件は、どのコンポーネントの数にも入らない。
+
+## 循環的複雑度
+
+| 関数 | ファイル | 循環的複雑度 | しきい値 |
+|---|---|---|---|
+| convert | unitconv/convert.py | 1 | 10 |
+| check_value | unitconv/validate.py | 5 | 10 |
+| check_unit | unitconv/validate.py | 3 | 10 |
+
+out/complexity.sarif は、tests/ の試験の関数の値も持つ。最大は 3 で、どれもしきい値 10 以下である。
+
+## 証明
+
+Python のアダプターには、証明を検査するツールがない。証明の規則の判定の値は、情報不足になる。
+
+# 結論
+
+両方のコンポーネントで、静的解析と型の検査の指摘は 0 件で、しきい値 0 以下である。全ての関数の循環的複雑度は 10 以下である。ただし、重要度の分類の記録 UNITCONV-CRIT が書いた分類は、まだ案である。そのため、人間が分類を承認するまで、lint と type を判定する規則の値は情報不足になる。
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版 | 例-2 |

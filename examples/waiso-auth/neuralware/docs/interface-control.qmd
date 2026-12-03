@@ -1,0 +1,81 @@
+---
+title: 部品の良否判定モデルのソフトウェアのインターフェース管理ドキュメント
+legal_owner: WASo-JP
+identification_number: PCHK-ICD
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO ケーススタディー
+creator: 例-3
+document_type: Technical specification
+document_status: レビュー中
+maturity: Baseline
+type: ドキュメント
+domain: NW
+---
+
+# 範囲
+
+このドキュメントは、部品の良否判定モデル（以下、PCHK）のソフトウェアのインターフェース（成果物 ICD）である。このドキュメントは、次のものを定める。
+
+- ONNX のモデルの入力と出力
+- コマンドの引数
+- ファイルの形
+
+この版 A は、PDR に Baseline の成熟度で出す。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| PCHK-IRD | 部品の良否判定モデルのインターフェース要求ドキュメント | IFR-1〜IFR-5 |
+| PCHK-SRS | 部品の良否判定モデルのソフトウェア要求仕様 | SR-1〜SR-7 |
+| docs/waiso-auth/neuralware/metrics.md | 記録から量を計算する検査の定め | 評価の記録のキー |
+
+docs/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ONNX | ニューラルネットワークのモデルの交換の形式（Open Neural Network Exchange） |
+| JSON、CSV | データを書く形式の名前、値をコンマで区切ったテキストの形式 |
+| npy | NumPy が配列を保存するファイルの形式 |
+| PDR | 基本設計レビュー |
+| FP16 | 16 ビットの浮動小数点数 |
+| IFR | インターフェースの要求（interface requirement）の記号に付ける接頭辞 |
+| SR | ソフトウェアの要求（software requirement）の記号に付ける接頭辞 |
+| PCHK と、IRD ほかの英大文字の記号 | システムの記号と、成果物の記号 |
+
+# モデルの入力と出力
+
+| 名前 | 向き | 型 | 形 | 中身 |
+|---|---|---|---|---|
+| measurements | 入力 | float32 | N × 4 | 直径（mm）、厚さ（mm）、反り（mm）、質量（g） |
+| p_defect | 出力 | float32 | N × 1 | 不良の確率 |
+
+評価は、モデルの 2 個の中間の値（1 層目の Gemm の入力と、隠れ層の活性 hidden）も、名前で指定して読む。
+
+# コマンド
+
+| コマンド | 引数 | 書くファイル |
+|---|---|---|
+| python -m partcheck.data | 出力のディレクトリー | train.csv、test.csv |
+| python -m partcheck.train | 訓練データの CSV、重みの JSON | 重みの JSON |
+| python -m partcheck.export | 重みの JSON、出力のディレクトリー | part-check-fp32.onnx、part-check-fp16.onnx |
+| python -m partcheck.evaluate | 試験データの CSV、モデルのディレクトリー、記録のディレクトリー | 7 個の評価の記録と、arrays/ の 4 個の npy |
+
+# ファイルの形
+
+| ファイル | 形 |
+|---|---|
+| データの CSV | 見出しの行 line、diameter、thickness、warp、mass、label（IFR-4） |
+| 重みの JSON | キー features、mean、scale、settings、train_loss、model。model は w1（12 × 4）、b1（12）、w2（12）、b2 |
+| 評価の記録 | 共通のキー recorded、target、tool、tool_version と、検査ごとのキー（docs/waiso-auth/neuralware/metrics.md） |
+| 配列 | probability-fp32.npy と probability-fp16.npy（1,000 × 1、float32）。FP16 のモデルの 2 個の Gemm の入力 inputs-layer1.npy（1,000 × 4）と inputs-layer2.npy（1,000 × 12）。どちらも float16 |
+
+# 変更の履歴
+
+| 改訂の記号 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。PDR に出す | 例-3 |

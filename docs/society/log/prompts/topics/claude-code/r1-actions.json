@@ -1,0 +1,296 @@
+[
+  {
+    "unit": "topics/claude-code/担当する要件",
+    "rule": "基-2-(1)-ア",
+    "quote": "各項目の設計の考え方は、ほかのトピックが扱う。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/フック",
+    "rule": "基-2-(1)-ウ",
+    "quote": "docs/translation に書かれた校正の手順は、フックを使って実行する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/検閲の対象",
+    "rule": "基-2-(1)-ウ",
+    "quote": "止めた文章を、フックから校正者に渡して結果を待てるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/校正者",
+    "rule": "基-2-(1)-ウ",
+    "quote": "差し戻しのたびに新しい校正者を起動し、ルールとコンテクストの二つを渡す方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/担当する要件",
+    "rule": "基-2-(1)-ウ",
+    "quote": "可視化は、オーケストレーションに使うチャットのセッションにとっても、オペレーターの人間にとっても、分かりやすく、何より操作しやすいものにする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/通信",
+    "rule": "基-2-(1)-ウ",
+    "quote": "サブエージェントが、管理 GUI を通してメインエージェントやほかのサブエージェントとやり取りする方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/通信",
+    "rule": "基-2-(1)-ウ",
+    "quote": "サブエージェントは基本的にメインエージェントや他のエージェントとは直接おしゃべりせず、管理UI越しに「通信」を送り合ってコミュニケーションする。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/コンテクストの連結",
+    "rule": "基-2-(1)-ウ",
+    "quote": "依頼のキーワードは非可換性である。連結の順序で結果が変わることを前提にし、順序を考えて連結する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/担当する要件",
+    "rule": "基-2-(1)-ウ",
+    "quote": "管理 GUI は、どのエージェントがどのコンテクストを持っているかを階層で表示する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/一次資料",
+    "rule": "基-2-(1)-ウ",
+    "quote": "このトピックの一次資料は、次の三つの公式ドキュメントである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/担当する要件",
+    "rule": "基-2-(1)-ウ",
+    "quote": "文章の執筆と校正は、原則としてサブエージェントが行う。ファイルの編集も同じである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/コンテクストの連結",
+    "rule": "基-2-(1)-ウ",
+    "quote": "メインエージェントが連結した markdown ファイルを、メインエージェントの会話を経ずにサブエージェントへ渡せるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/コンテクストの表示と編集",
+    "rule": "基-2-(1)-ウ",
+    "quote": "起動を止め、人間の確認を待つ方法（`permissionDecision` の `ask`）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/検閲の対象",
+    "rule": "基-2-(1)-ウ",
+    "quote": "メインエージェントがユーザーのチャットに返す文を、表示の前か後に検閲できるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/検閲の対象",
+    "rule": "基-2-(1)-ウ",
+    "quote": "Stop のフックで、トランスクリプトから最後の文を読み、`decision: \"block\"` と `reason` で差し戻す方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/既存の調査で扱ったもの",
+    "rule": "基-2-(1)-ア",
+    "quote": "2026-11 時点の公式ドキュメントで、次の二つを確かめている。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/既存の調査で扱ったもの",
+    "rule": "基-2-(1)-ウ",
+    "quote": "サブエージェントは自分の空のコンテクストで作業し、成果をファイルに書いて、親にはファイルの場所を返す。Anthropic の記事から引いた構成である。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/作業の分担",
+    "rule": "Ⅰ-1",
+    "quote": "サブエージェントは、さらにサブエージェントを起動できるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅰ-1",
+    "quote": "エージェントどうしがメッセージを送り合う仕組み（`SendMessage` のツールと、…）（調べる問い/通信） ／ エージェントどうしがメッセージを送り合う仕組みと、チームのフック（手掛かり）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+    "rule": "Ⅰ-4-ア",
+    "quote": "二つの方法の限界は何か。次の二点を確かめる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅰ-2",
+    "quote": "入力の書き換え（`updatedInput`）（調べる問い/Claude Code の仕組み） ／ PreToolUse のフックでの Agent ツールの入力の書き換え（調べる問い/コンテクストの連結） ／ フックの設定の書き換えを防ぐ方法（手掛かり）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅰ-2",
+    "quote": "差し戻しのたびに新しい校正者を起動し、ルールとコンテクストの二つを渡す方法（担当する要件） ／ Stop のフックが差し戻しを繰り返すとき（調べる問い/検閲の対象） ／ 差し戻しのたびに新しい校正者を起動したとき（調べる問い/校正者）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い",
+    "rule": "Ⅰ-2",
+    "quote": "PreToolUse のフックでその呼び出しを止め（検閲の対象） ／ Agent ツールの呼び出しを検知する方法（状態の可視化）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅰ-6-ク",
+    "quote": "**管理 GUI** | 管理システムと大規模言語モデル（LLM）が tool calling でやり取りする方法。…管理 GUI から LLM のセッションへ指示を送る方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+    "rule": "Ⅰ-5-(1)-キ",
+    "quote": "Stop のフックで、トランスクリプトから最後の文を読み… ／ `MessageDisplay` のフックで、画面に出す文を置き換える方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/通信",
+    "rule": "Ⅰ-5-(1)-キ",
+    "quote": "`SendMessage` のツールと、複数のセッションをチームとして動かす agent teams ／ Agent ツールの呼び出しを検知する方法（状態の可視化）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/状態の可視化",
+    "rule": "Ⅱ-3-ア",
+    "quote": "フックの入力から、どのエージェントの出来事かを区別できるか。 ／ フックが検知した出来事を、管理システムへ送る方法は何か。 ／ サブエージェントの起動と終了のほかに、状態機械の状態として記録できる出来事は何か。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code",
+    "rule": "Ⅱ-3-ア",
+    "quote": "Claude Code と MCP の版が上がるたびに変わる（一次資料） ／ 機能を使える版がドキュメントに書かれていれば、その版を（一次資料） ／ 機能を使える版（手掛かり） ／ フィールドの名前と動きは版で変わるので、今の版で確かめ直す（既存の調査で扱ったもの）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/手掛かり",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "トランスポート、ツール、サーバーとクライアントの間の要求",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/手掛かり",
+    "rule": "Ⅱ-5-イ-(イ)",
+    "quote": "MCP サーバーから動いているセッションへメッセージを送る仕組み（調査の時点ではリサーチプレビュー） ／ エージェントどうしがメッセージを送り合う仕組みと、チームのフック（調査の時点では試験的な機能）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/担当する要件",
+    "rule": "Ⅱ-5-ア-(イ)",
+    "quote": "サブエージェントを呼ぶ流れと状態機械の状態を、表示の元になる記録として管理システムに送る方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "topics/claude-code/調べる問い/校正者",
+    "rule": "Ⅱ-4-ウ",
+    "quote": "校正者が受け取るものを、ルールとコンテクストの二つにする設定はあるか。（担当する要件の「ルールとコンテクストの二つを渡す方法」も同じ）",
+    "action": "反論",
+    "decision": "認める"
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅲ-2-ア",
+    "quote": "# Claude Code の機能でスキルを実装できる範囲の調査",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/一次資料",
+    "rule": "Ⅲ-3-イ",
+    "quote": "調査エージェントは、調査する時点のドキュメントで確かめ、版と日付を次のように記録する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅲ-4-イ",
+    "quote": "このトピックは、スキルのうち Claude Code の機能で実装する部分を扱う。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/検閲の対象",
+    "rule": "Ⅲ-3-シ",
+    "quote": "通信と管理システムへの記載を MCP のツールで送るとき",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/通信",
+    "rule": "Ⅲ-3-ア",
+    "quote": "Claude Code には、エージェントどうしがメッセージを送り合う仕組み（`SendMessage` のツールと、複数のセッションをチームとして動かす agent teams）がある。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/通信",
+    "rule": "Ⅲ-3-シ",
+    "quote": "そのメッセージを、フックで止めるか、管理システムへ回せるか。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/コンテクストの連結",
+    "rule": "Ⅲ-3-キ",
+    "quote": "SubagentStart のフックでのコンテクストの追加",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/コンテクストの連結",
+    "rule": "Ⅲ-3-キ",
+    "quote": "PreToolUse のフックでの Agent ツールの入力の書き換え",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+    "rule": "Ⅲ-3-キ",
+    "quote": "Official-ASIC-jp の調査の docs/survey/04_verifiers_and_context.md の「6 Claude Code のフックの仕組み」",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+    "rule": "Ⅲ-4-エ",
+    "quote": "フィールドの名前と動きは版で変わるので、今の版で確かめ直す。",
+    "action": "修正",
+    "decision": null
+  }
+]

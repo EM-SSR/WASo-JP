@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 226 3.1 耳科学的に正常な人"
+---
+
+<!-- id: 3.1 | standard: ISO 226 | kind: terms | words: 49 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 66–70 -->
+
+**3.1**
+
+**耳科学的に正常な人**
+
+健康な状態にある人のうち、次の条件を全て満たす人。耳の病気の兆候と症状がない。外耳道に、詰まった耳あかがない。騒音に過度にさらされた経歴、耳毒性のおそれがある薬剤にさらされた経歴、家族性の難聴の経歴のどれもない。

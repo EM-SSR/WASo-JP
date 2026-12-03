@@ -1,0 +1,7 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 6.2.2 ソフトウェアのディペンダビリティーと安全性"
+---
+
+<!-- id: 6.2.2 | standard: ECSS-Q-ST-80C Rev.2 | kind: body | words: 5 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-2.md 行 180–180 -->
+
+### 6.2.2 ソフトウェアのディペンダビリティーと安全性

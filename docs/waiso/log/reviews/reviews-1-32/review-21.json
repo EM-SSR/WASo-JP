@@ -1,0 +1,718 @@
+{
+ "review": 21,
+ "owner": "整理-2",
+ "kind": "document",
+ "paths": [
+  "docs/sources/README.md",
+  "docs/sources/standards/README.md",
+  "docs/sources/standards/purchase.md",
+  "docs/sources/standards/electronics/README.md",
+  "docs/sources/standards/electronics/documentation/README.md",
+  "docs/sources/standards/electronics/documentation/c-0617/README.md",
+  "docs/sources/standards/electronics/documentation/c-1082/README.md",
+  "docs/sources/standards/electronics/documentation/c-0452/README.md",
+  "docs/sources/standards/electronics/pcb/README.md",
+  "docs/sources/standards/process/README.md",
+  "docs/sources/standards/process/iso-iec-ieee/README.md",
+  "docs/sources/standards/document-structure/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "鹿児島県の Satsumasendai 市の行政経営課",
+     "rule": "Ⅰ-1",
+     "basis": "固有名詞は、常用漢字表の適用対象ではない。したがって、地名は通用している書き方を用いる。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "和文は 2 部とも、英訳は英訳を販売している 2 部だけである。",
+     "rule": "Ⅱ-5-ア-(ア)",
+     "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+     "severity": "Major",
+     "censor": "W'"
+    },
+    {
+     "quote": "英訳は英訳を販売している 1 部、2 部、8 部だけである",
+     "rule": "Ⅱ-5-ア-(ア)",
+     "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "『分かりやすい公文書を目指して』（改訂版）",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "和文は 2 部とも、英訳は英訳を販売している 2 部だけである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "2 部の英訳のプレビューは紙面の画像だけの PDF で、.txt に文字はない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS C 1082 は、この規格の前の版と、この規格に統合された IEC 61082-2、-3、-4 に対応する",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 本とも、2006-04-11 付けで IEC 61082-1:2006 と置き換えられた",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC の 4 本（IEC 60617 DB は最初の 12 か月の購読、見え消し版を除く）",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "鹿児島県の Satsumasendai 市の行政経営課",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "プリント基板の設計、ランドパターン、電子製品のドキュメント、品質、はんだ付けと組立てを定めた IPC の規格の原文を置く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "W3C COGA.pdf",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "「公用文作成の考え方（文化審議会建議）」.pdf",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "『行政文書の管理に関するガイドライン』（内閣総理大臣決定）に従う",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "〔公式〕『行政文書の管理に関するガイドライン』、内閣総理大臣決定",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "〔公式〕『分かりやすい公文書を目指して』改訂版",
+     "rule": "Ⅰ-5-(1)-キ",
+     "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JIS が対応する国際規格の版と最新版の違いは、JIS C は electronics/documentation/README.md の「JIS と IEC の対応」の節に、JIS X は process/iso-iec-ieee/README.md の「JIS と国際規格の版」の節にある。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JSA のカタログのページは次のとおりである。JSA のカタログでの ISO の最新版は、ISO 29845:2011 と ISO 7200:2004 である。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IPC-7352 は 2023 年に初版が出た。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "一覧によると、対応国際規格の改訂が予定されていて、JSA はその動向を見て改正するかを検討する。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "原文の写しは、3 段階の分類（大分類・中分類・小分類）に合わせて分けている。",
+     "rule": "D-6",
+     "basis": "D-6 は「ディレクトリーは、中身を主題で分類して分ける。」とする。ディレクトリーツリーでは、docs/sources/ の直下に「W3C COGA.pdf」と「「公用文作成の考え方（文化審議会建議）」.pdf」があり、どの大分類・中分類にも入っていない。後者は document-structure/bunkacho-2022-koyobun-kangaekata.pdf と同じ資料とみられる。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+     "rule": "G-3",
+     "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする。」とする。standards/electronics/documentation/c-0617/ は docs/sources/ から 4 階層あり、sources/README.md が示す 3 段階の分類（小分類は一つの資料）よりも深い。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "システムとソフトウェアのライフサイクルを定めた ISO/IEC/IEEE の 3 本と、それらに一致する JIS X の 3 本は、主題が一つにまとまるので、iso-iec-ieee/ に分けて置いた。",
+     "rule": "G-3",
+     "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする。」とする。standards/process/iso-iec-ieee/ は docs/sources/ から 3 階層で、中分類の下にさらに階層を作っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "一覧の写しは ../../electronics/documentation/jsa-2026-jis-kakuninan-list にある。",
+     "rule": "D-6",
+     "basis": "D-6 は「ディレクトリーは、中身を主題で分類して分ける。」とする。JSA の確認案の一覧は JIS 全体を扱う資料で、documentation/README.md によるとこのディレクトリーの JIS は 1 本も載っていない。載っているのは process の JIS X 0166 だけなのに、写しは electronics/documentation/ に置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 購入が要る範囲",
+     "rule": "Ⅲ-2-エ",
+     "basis": "Ⅲ-2-エ は「見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにするとよい。」とする。同じ README の中で、同じ種類の内容（購入が要る規格と価格）に、IEC では「購入が要る範囲」、JIS では「購入が要る原文」と別の見出しを付けている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 本は、電子機器に限らず全ての工学の分野を対象にする。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "JIS X 0166 は、JSA の確認案の一覧（2026-01-08 時点）の 29 ページ目に、区分を確認として載っている。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/sources/standards/electronics/documentation/c-0617/ のように、sources/ から 4 階層の深さになっている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "2026-11-21 に、JSA の Webdesk のカタログで、版、価格、対応国際規格を確かめた。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "1999-03-20 制定。最後の確認は 2025-10-20",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "日常では別の意味で使われる語は、混同を避けるようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "2020-06-22 改正。最後の確認は 2025-06-20",
+     "rule": "Ⅱ-4-ウ",
+     "basis": "このような誤解の危険性のある言葉の場合は、その混同を避けるために、必ず専門用語としての意味を添えるようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "この分類は、『行政文書の管理に関するガイドライン』（内閣総理大臣決定）に従う。",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "『公用文作成の考え方』と、それと比べる資料がここにある。",
+     "rule": "Ⅰ-5-(1)-ウ",
+     "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JSA の Webdesk のカタログ（表の販売ページの列の URL）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC の第 3 専門委員会（TC 3）の規格 4 本の販売ページと",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "IEC の第 3 専門委員会（TC 3、Technical Committee 3）の規格 4 本の販売ページと",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "システムとソフトウェアの工程を定めた ISO/IEC/IEEE の規格 3 本と、それらに一致する JIS 3 本について",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "応答は CloudFront の「Request blocked.」で、自動の取得を止めているとみられる。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。c-0617/、c-1082/、c-0452/ は sources/ の下で standards/electronics/documentation/c-0617/ の 4 階層目にあり、基準の 2 階層を大きく超える。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "standards/electronics/ では、中分類の下を、規格が扱う対象で次の二つに分けている。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。documentation/ と pcb/ は、大分類と中分類の 2 階層の下に、もう 1 階層を足している。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "それらに一致する JIS X の 3 本を、iso-iec-ieee/ にまとめている。",
+     "rule": "G-3",
+     "basis": "ディレクトリーの深さは 2 階層を基準にする。process/iso-iec-ieee/ は、中分類の下に 3 階層目を作っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "そのため、写しは JIS X 0166 と同じ ../../process/iso-iec-ieee/ に置いた",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。JIS 全般の作成状況の一覧が、主題（ライフサイクルの規格）ではなく、載っている JIS が 1 本あることを理由に iso-iec-ieee/ に置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "価格は、IEC Webstore に出ている 1 ユーザーの価格である。見え消し版を除き、どの規格も英語とフランス語の 2 か国語版である。",
+     "rule": "F-3",
+     "basis": "1つのファイルには、1つの主題を書く。購入の価格は purchase.md の主題で、同じ内容の説明と価格の表が documentation/README.md の「購入が要る範囲」にも重ねて書かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "### 購入が要る範囲",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。documentation/README.md には同じ文言の見出しが二つ（IEC の節と JIS の節）あり、見出しだけでは区別できない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "IEC：electronics/documentation/README.md の「購入が要る範囲」の節",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しを追えば全体の内容がつかめるようにする。参照先のファイルに「購入が要る範囲」の節が二つあるため、どちらの節を指すのかが見出しの名前からは決まらない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# document-structure — ドキュメントの構造と書き方を定めた規則の一覧と入手範囲",
+     "rule": "Ⅲ-2-オ",
+     "basis": "標題が示す主題に応じた見出しとする。標題は一覧の資料全体の入手範囲を示すが、本文の入手範囲の節は ISO 29845 と ISO 7200 の 2 本だけを扱う。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 1,
+   "finding": {
+    "quote": "鹿児島県の Satsumasendai 市の行政経営課",
+    "rule": "Ⅰ-1",
+    "basis": "固有名詞は、常用漢字表の適用対象ではない。したがって、地名は通用している書き方を用いる。",
+    "severity": "Major",
+    "censor": "W'",
+    "fid": "1-1"
+   },
+   "reason": "指摘のとおり、市の名前は漢字の「薩摩川内市」と書くのが望ましい。しかし同じレビューの強いルール Ⅰ-1 の検査が「薩」を常用漢字ではないとして差し戻し、その指摘には反論ができなかった。漢字で書くと強いルールで止まるので、表記をローマ字の Satsumasendai に替え、鹿児島県の市であることと、ファイル名（satsumasendai-）を添えて資料を特定できるようにした。漢字の表記は資料の表紙にある。強いルールの検査が『』の外の固有名詞を除くようになるまで、この形で残す。",
+   "decision": "却下",
+   "judge_reason": "解説Ⅰ-1-(1)-ウ(ア)は固有名詞を常用漢字表の適用対象外とし地名は通用している書き方を用いるとしており、反論自体も資料の表紙に「薩摩川内市」とあることを認めているので、強いルールの検査で止まるという事情はルール上の根拠にならず、ローマ字の Satsumasendai を残す理由にはならない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "鹿児島県の Satsumasendai 市の行政経営課",
+    "rule": "基-2-(1)-ア",
+    "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+    "severity": "Minor",
+    "censor": "N",
+    "fid": "1-10"
+   },
+   "reason": "「Satsumasendai」は市の名前の読みをローマ字で書いたもので、内容は誤っていない。表紙の発行元は「薩摩川内市行政経営課」で、鹿児島県の市であることも正しい。漢字の「薩」は強いルール Ⅰ-1 の検査が差し戻し、反論もできなかったので、ローマ字で書いた。ファイル名 satsumasendai-wakariyasui-koubunsho と表紙で資料を特定できる。",
+   "decision": "認める",
+   "judge_reason": "「Satsumasendai」は鹿児島県の薩摩川内市の読みを正しくローマ字にしたもので、参照先のファイル名 satsumasendai-wakariyasui-koubunsho とも合っており、基-2-(1)-アの言う誤りや不正確な情報には当たらない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "W3C COGA.pdf",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-12"
+   },
+   "reason": "「W3C COGA.pdf」は、docs/sources/ の直下に前からあるファイルで、今回の作業では作っても動かしてもいない。今回の作業の範囲は、メインエージェントが決めた electronics/ と process/iso-iec-ieee/ の分け直しと、README.md と purchase.md の書き換えである。このファイルをどこに置くかは構成の判断で、メインエージェントに報告して決めてもらう。",
+   "decision": "認める",
+   "judge_reason": "指摘が引いた「W3C COGA.pdf」は、対象のファイルにも、そこで参照された資料にも書かれていないので、D-6 に反する根拠が対象の中になく、置き場所はメインエージェントが構成として決めることだという反論は正しい。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "「公用文作成の考え方（文化審議会建議）」.pdf",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-13"
+   },
+   "reason": "「「公用文作成の考え方（文化審議会建議）」.pdf」は、docs/sources/ の直下に前からあるファイルで、今回の作業では作っても動かしてもいない。同じ資料の写しは standards/document-structure/bunkacho-2022-koyobun-kangaekata にすでにある。今回の作業の範囲は、メインエージェントが決めた electronics/ と process/iso-iec-ieee/ の分け直しと、README.md と purchase.md の書き換えである。このファイルを消すか動かすかは、メインエージェントに報告して決めてもらう。",
+   "decision": "認める",
+   "judge_reason": "指摘が引いた「「公用文作成の考え方（文化審議会建議）」.pdf」は、対象のファイルにも、そこで参照された資料にも書かれておらず、今回の作業で作っても動かしてもいない前からあるファイルなので、対象への D-6 の違反とする根拠がない。"
+  },
+  {
+   "round": 1,
+   "finding": {
+    "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "1-14"
+   },
+   "reason": "docs/organize/rules.md の D-1 は、深さを 2 段の「基準」にするとしていて、上限ではない。documentation/ の下を c-0617/、c-1082/、c-0452/ に分けたのは、メインエージェントが決めた構成である。分けないと documentation/ の直下に 64 個を超える要素が並び、D-2 の上限の 32 個を大きく超える。JIS の系列で分けると、1 つのディレクトリーに同じ規格の部が集まり、主題（D-6）にも合う。",
+   "decision": "認める",
+   "judge_reason": "G-3 は深さ 2 階層を「基準」とするだけで上限とはしていない。また、documentation/ の直下には 23 本分の .pdf と .txt の組などが並ぶので、系列で分けなければ直下の要素が 32 個を超える。process/README.md でも同じ上限を理由に iso-iec-ieee/ を分けているので、系列ごとに分けたことは G-3 に反するとは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "rule": "Ⅰ-1",
+    "quote": "薩",
+    "line": 12,
+    "check": "joyo-kanji",
+    "message": "「薩」は常用漢字ではありません。固有名詞なら、keep に入れるかジャッジに反論する",
+    "rebuttable": true,
+    "path": "docs/sources/standards/document-structure/README.md",
+    "censor": "S",
+    "fid": "S2-1"
+   },
+   "reason": "「薩」は、市の名前「薩摩川内市」の 1 字である。市の名前は固有名詞で、公用文作成の考え方の Ⅰ-1 の解説は、固有名詞を常用漢字表の適用の外に置く。資料の表紙にある市の名前を、そのまま書いた。",
+   "decision": "認める",
+   "judge_reason": "「薩」は対象の 12 行目にある資料の発行元「鹿児島県薩摩川内市」の 1 字で、ファイル名 satsumasendai-wakariyasui-koubunsho とも合う地名（固有名詞）であり、Ⅰ-1 の解説（1）ウ（ア）は固有名詞を常用漢字表の適用対象外とし、地名は通用している書き方を用いるとしているので、指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "『行政文書の管理に関するガイドライン』（内閣総理大臣決定）に従う",
+    "rule": "Ⅰ-5-(1)-キ",
+    "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-1"
+   },
+   "reason": "Ⅰ-5-(1)-キ は、括弧を使う場合は用法を統一するよう求める。このドキュメント群では、『』を書名に、（）を補足に使い、用法を統一している。『行政文書の管理に関するガイドライン』は書名なので『』で囲み、決定した主体は補足なので（）に入れた。document-structure/README.md の『公用文作成の考え方』も『』にそろえた。むやみに使った括弧ではない。",
+   "decision": "認める",
+   "judge_reason": "Ⅰ-5-(1)-キ の解説は『』を（）「」【】と並べ、「そのほかの括弧」から除いているうえ、対象のファイルでは『』を和文の書名だけに使い（docs/sources/README.md と document-structure/README.md の『行政文書の管理に関するガイドライン』『公用文作成の考え方』）、用法がそろっているので、キ に反するとは言えない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "〔公式〕『行政文書の管理に関するガイドライン』、内閣総理大臣決定",
+    "rule": "Ⅰ-5-(1)-キ",
+    "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-2"
+   },
+   "reason": "Ⅰ-5-(1)-キ は、括弧を使う場合は用法を統一するよう求める。〔〕は資料の出どころ（公式、本人）を示す印で、表の全ての行の先頭に同じ用法で付けている。『』は書名だけに使い、同じ表の『分かりやすい公文書を目指して』と『公用文作成の考え方』も同じ用法にそろえた。用法は統一されており、指摘は当たらない。",
+   "decision": "認める",
+   "judge_reason": "解説によると『』はⅠ-5-(1)-キの「そのほかの括弧」に含まれず、キが対象とする〔〕は、各ファイルの資料の表で出どころ（公式、本人）を示す印として同じ意味で使われているので、用法は統一されており指摘は当たらない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "〔公式〕『分かりやすい公文書を目指して』改訂版",
+    "rule": "Ⅰ-5-(1)-キ",
+    "basis": "そのほかの括弧等はむやみに用いず、必要な場合は用法を統一して使用する。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "2-3"
+   },
+   "reason": "Ⅰ-5-(1)-キ は、括弧を使う場合は用法を統一するよう求める。〔〕は資料の出どころを示す印として表の全ての行に、『』は書名だけに使っている。『分かりやすい公文書を目指して』は薩摩川内市が出した書名なので『』で囲んだ。同じ表の書名は全て『』にそろえてあり、用法は統一されている。",
+   "decision": "認める",
+   "judge_reason": "Ⅰ-5-(1)-キ が「そのほかの括弧」とするのは〔〕であり、対象の全ての表で〔〕は資料の出どころを示す〔公式〕〔本人〕の印にだけ一貫して使われていて用法が統一されているので、この箇所に違反はない。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "原文の写しは、3 段階の分類（大分類・中分類・小分類）に合わせて分けている。",
+    "rule": "D-6",
+    "basis": "D-6 は「ディレクトリーは、中身を主題で分類して分ける。」とする。ディレクトリーツリーでは、docs/sources/ の直下に「W3C COGA.pdf」と「「公用文作成の考え方（文化審議会建議）」.pdf」があり、どの大分類・中分類にも入っていない。後者は document-structure/bunkacho-2022-koyobun-kangaekata.pdf と同じ資料とみられる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-8"
+   },
+   "reason": "docs/sources/ の直下の「W3C COGA.pdf」と「「公用文作成の考え方（文化審議会建議）」.pdf」は、ユーザーが置いたファイルである。メインエージェントは、この作業ではこの 2 本を動かさないと決めた。ライターが分類して置いたファイルではないので、sources/README.md の分類と D-6 の対象から外れる。",
+   "decision": "却下",
+   "judge_reason": "反論の根拠である「ユーザーが置いたファイルで、この作業では動かさない」という事情は対象のファイルにも参照された資料にも書かれておらず、sources/README.md は原文の写しを 3 段階の分類に合わせて分けているとだけ述べているので、直下の 2 本が分類の外にあるという指摘は D-6 に照らして成り立つ。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+    "rule": "G-3",
+    "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする。」とする。standards/electronics/documentation/c-0617/ は docs/sources/ から 4 階層あり、sources/README.md が示す 3 段階の分類（小分類は一つの資料）よりも深い。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-9"
+   },
+   "reason": "深さの規則（rules.md の D-1）は、2 段を「基準」にするもので、上限ではない。documentation/ には、JIS のプレビューだけで 19 本の .pdf と .txt の組（38 ファイル）があり、直下に置くと D-2（直下の要素は 32 個まで）を超える。c-0617/ などの階層は、D-2 を守るために作った。分け方は規格の系列で、主題で分けている（D-6）。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで上限ではないうえ、対象の各 README の表によると documentation/ には JIS のプレビューの .pdf と .txt の組が 23 組（46 ファイル。反論の 38 ファイルより多い）と IEC の .md 5 ファイルがあり、直下に置けば process/README.md が示す「直下の要素は 32 個まで」を超えるので、系列ごとに 1 段深くしたのは根拠のある分け方である。"
+  },
+  {
+   "round": 2,
+   "finding": {
+    "quote": "システムとソフトウェアのライフサイクルを定めた ISO/IEC/IEEE の 3 本と、それらに一致する JIS X の 3 本は、主題が一つにまとまるので、iso-iec-ieee/ に分けて置いた。",
+    "rule": "G-3",
+    "basis": "G-3 は「ディレクトリーの深さは 2 階層を基準にする。」とする。standards/process/iso-iec-ieee/ は docs/sources/ から 3 階層で、中分類の下にさらに階層を作っている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "2-10"
+   },
+   "reason": "深さの規則（rules.md の D-1）は、2 段を「基準」にするもので、上限ではない。iso-iec-ieee/ には ISO/IEC/IEEE の 3 本の .md と JIS X の 3 本の .pdf と .txt など 20 個のファイルがある。process/ の直下に置くと、ほかの標準と合わせて D-2（直下の要素は 32 個まで）を超える。この階層は D-2 を守るために作り、ライフサイクルの規格という一つの主題でまとめている。",
+   "decision": "認める",
+   "judge_reason": "G-3 は 2 階層を「基準」とするだけで上限ではなく、process/README.md にも分けた理由（一つの主題でまとめ、直下の要素を 32 個までに収める）が書かれており、表の行から数えても iso-iec-ieee/ の約 20 個を戻すと直下は 32 個を超えるので、この 3 階層目には根拠がある。"
+  },
+  {
+   "round": 3,
+   "finding": {
+    "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。docs/sources/standards/electronics/documentation/c-0617/ のように、sources/ から 4 階層の深さになっている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-3"
+   },
+   "reason": "2 回目の 2-9 と同じ指摘で、その反論は認められた（判定 115）。深さの規則は 2 段を「基準」にするもので、上限ではない。documentation/ の JIS のプレビューは .pdf と .txt の組が 23 組（46 ファイル）あり、IEC の .md 5 本と合わせて直下に置くと、直下の要素を 32 個までとする規則（process/README.md にも書いてある）を超える。c-0617/ などの階層は、その上限を守るために、規格の系列という主題で分けたものである。",
+   "decision": "認める",
+   "judge_reason": "対象の c-0617、c-1082、c-0452 の README.md の表から JIS のプレビューは 23 組 46 ファイルで、IEC の 5 本の .md と合わせると直下が 32 個の上限（process/README.md）を超えると確かめられ、2 段は基準であって上限ではないので、規格の系列という主題で一段深く分けた構成は G-3 に照らして妥当である。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "この分類は、『行政文書の管理に関するガイドライン』（内閣総理大臣決定）に従う。",
+    "rule": "Ⅰ-5-(1)-ウ",
+    "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "4-4"
+   },
+   "reason": "Ⅰ-5-(1)-ウ は（）と「」を「基本」とするもので、ほかの括弧を禁じてはいない。キ は、ほかの括弧も用法を統一すれば使えるとする。このプロジェクトは、docs/society/formalization.md で「書名は『』で囲んでそのまま書く」と決めており、メインエージェントもこの作業でそう指示した。対象のファイルでは『』を和文の書名だけに使い、用法は統一している（判定 111 も、この用法がそろっていると認めた）。",
+   "decision": "認める",
+   "judge_reason": "Ⅰ-5-(1)-ウ は（）と「」を「基本」とするだけでほかの括弧を禁じておらず、解説の キ も『』を括弧の一つとして挙げ、文書内で用法を統一すれば使えるとしているところ、対象のファイルは『』を和文の書名だけにそろえて使っているので、指摘はルールの本文と解説に照らして当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "『公用文作成の考え方』と、それと比べる資料がここにある。",
+    "rule": "Ⅰ-5-(1)-ウ",
+    "basis": "括弧は、（）（丸括弧）と「」（かぎ括弧）を用いることを基本とする。",
+    "severity": "Minor",
+    "censor": "W'",
+    "fid": "4-5"
+   },
+   "reason": "Ⅰ-5-(1)-ウ は（）と「」を「基本」とするもので、ほかの括弧を禁じてはいない。キ は、ほかの括弧も用法を統一すれば使えるとする。このプロジェクトは、docs/society/formalization.md で「書名は『』で囲んでそのまま書く」と決めている。『公用文作成の考え方』は文化審議会の建議の書名で、同じファイルのほかの書名と同じく『』で囲み、用法を統一した（判定 111 も、この用法がそろっていると認めた）。",
+   "decision": "認める",
+   "judge_reason": "Ⅰ-5-(1)-ウ は（）と「」を「基本」とするだけでほかの括弧を禁じておらず、解説のキは用法を統一すれば使ってよいとしており、対象のファイルでは『公用文作成の考え方』『行政文書の管理に関するガイドライン』『分かりやすい公文書を目指して』のように書名をどれも『』で囲んで用法をそろえているので、指摘は当たらない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "JIS のプレビューは、規格の系列ごとのディレクトリーに分けた。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。c-0617/、c-1082/、c-0452/ は sources/ の下で standards/electronics/documentation/c-0617/ の 4 階層目にあり、基準の 2 階層を大きく超える。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-11"
+   },
+   "reason": "2-9 と 3-3 と同じ指摘で、その反論は判定 115 と 117 で認められた。深さの規則は 2 段を「基準」にするもので、上限ではない。documentation/ の JIS のプレビューは .pdf と .txt の組が 23 組（46 ファイル）あり、IEC の .md 5 本と合わせて直下に置くと、直下の要素を 32 個までとする規則（process/README.md にも書いてある）を超える。c-0617/ などは、その上限を守るために規格の系列という主題で分けた階層である。",
+   "decision": "認める",
+   "judge_reason": "深さの 2 段は上限ではなく基準であり、JIS のプレビュー 23 組（46 ファイル）と IEC の .md 5 本を documentation/ の直下に置くと、process/README.md に書かれた直下 32 個までの上限を超えるので、c-0617/ などを規格の系列という主題で分けた階層は正当であり、同じ指摘への反論を認めた判定 115、117 とも一致する。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "standards/electronics/ では、中分類の下を、規格が扱う対象で次の二つに分けている。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。documentation/ と pcb/ は、大分類と中分類の 2 階層の下に、もう 1 階層を足している。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-12"
+   },
+   "reason": "深さの規則は 2 段を「基準」にするもので、上限ではない（判定 115、116、117 も同じ理由で認めた）。electronics/ には、documentation/ の 51 ファイル（IEC の .md 5 本と JIS のプレビュー 46 ファイル）と、pcb/ の 30 ファイルほどがある。全てを electronics/ の直下に置くと、直下の要素を 32 個までとする規則を大きく超える。そのため、図面と電気技術のドキュメントの規格と、プリント基板の規格という二つの主題で分けた。",
+   "decision": "認める",
+   "judge_reason": "G-3 の深さの規則は 2 段を基準にするもので上限ではなく、electronics/ の約 80 ファイルを直下に置けば process/README.md も示す直下 32 個までの規則を超えるので、主題ごとに documentation/ と pcb/ に分けたことには対象のファイルに根拠がある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "それらに一致する JIS X の 3 本を、iso-iec-ieee/ にまとめている。",
+    "rule": "G-3",
+    "basis": "ディレクトリーの深さは 2 階層を基準にする。process/iso-iec-ieee/ は、中分類の下に 3 階層目を作っている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-13"
+   },
+   "reason": "2-10 と同じ指摘で、その反論は判定 116 で認められた。深さの規則は 2 段を「基準」にするもので、上限ではない。process/ の直下には 22 個の要素があり、iso-iec-ieee/ の 20 個のファイルを直下に置くと、直下の要素を 32 個までとする規則を超える。この階層は、その上限を守るために、ライフサイクルの規格という一つの主題でまとめたものである。",
+   "decision": "認める",
+   "judge_reason": "指摘の根拠にも書かれているとおり G-3 は 2 階層を「基準」とするもので上限ではなく、process/README.md は iso-iec-ieee/ を分けた理由として、主題が一つにまとまることと直下の要素を 32 個までに収めることを書いており、同じ指摘 2-10 への反論も判定 116 で認められているため、3 階層目は根拠のある例外である。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "そのため、写しは JIS X 0166 と同じ ../../process/iso-iec-ieee/ に置いた",
+    "rule": "D-6",
+    "basis": "ディレクトリーは、中身を主題で分類して分ける。JIS 全般の作成状況の一覧が、主題（ライフサイクルの規格）ではなく、載っている JIS が 1 本あることを理由に iso-iec-ieee/ に置かれている。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-14"
+   },
+   "reason": "この写しの置き場所は、メインエージェントが 2-11 への対応として決めた。このリポジトリーでは、一覧は JIS 全般の資料として使っているのではなく、JIS X 0166 の見直しの状態（区分が「確認」で、対応国際規格の改訂を待つこと）の根拠として使っている。調達の対象の JIS のうち一覧に載っているのは JIS X 0166 だけで、iso-iec-ieee/README.md の「JIS と国際規格の版」の節が一覧を引いている。根拠として引く資料を、引く側の規格と同じディレクトリーに置くのは、主題による分け方に合う。",
+   "decision": "認める",
+   "judge_reason": "iso-iec-ieee/README.md の「JIS と国際規格の版」の節がこの一覧を JIS X 0166 の見直しの状態の根拠としてだけ引いており、同じディレクトリーに ieee-get-program-index.md のような入手の根拠の資料も置かれているので、引く側の規格と同じ主題のディレクトリーに置くことは D-6 の主題による分け方に反するとは言えない。"
+  }
+ ]
+}

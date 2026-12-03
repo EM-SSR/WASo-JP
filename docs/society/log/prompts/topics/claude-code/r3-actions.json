@@ -1,0 +1,93 @@
+[
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "基-2-(1)-ア",
+    "quote": "手を加える操作は、次の四つである。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/校正者",
+    "rule": "基-2-(1)-ウ",
+    "quote": "ここでの「コンテクスト」が何を指すかは、surveyor.md で決まっていない。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/状態の可視化",
+    "rule": "基-2-(1)-ウ",
+    "quote": "状態機械の状態は、全て可視化する。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/フック",
+    "rule": "基-2-(1)-ウ",
+    "quote": "指摘ごとの対応は、docs/translation/log/{doc}/{batch}/r{k}-actions.json に次の形で並べてください。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/フック",
+    "rule": "基-2-(1)-ウ",
+    "quote": "最後の訳文と、全ての回の指摘、反論、判定をメインエージェントに渡す。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/校正者",
+    "rule": "基-2-(1)-ウ",
+    "quote": "校正者が使えるツールを読み取りのツールに限り、文章を直す役を書き手に残す方法も確かめる。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code",
+    "rule": "Ⅱ-8-ウ",
+    "quote": "エージェントのコンテクストと動作に外からどこまで手を加えられるかである。手を加える操作は、次の四つである。（同じ語：「エージェントの実行中に外から手を加える仕組みを扱った研究」「外から手を加える仕組みの研究では」「外から手を加える仕組みの研究と比べて」）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅱ-8-ウ",
+    "quote": "メインエージェントが行うファイルの編集を、権限の設定かフックで扱う方法（同じ語：調べる問い/作業の分担「メインエージェントが行うファイルの編集を、権限の設定かフックで扱えるか。」）",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+    "rule": "Ⅱ-5-イ-(イ)",
+    "quote": "1行目の中身は、Claude Code の前のバージョンについての記述である。",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅲ-3-シ",
+    "quote": "サブエージェントを呼ぶ流れと状態機械の状態を、表示の基になる記録として管理システムに送る方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/担当する要件",
+    "rule": "Ⅲ-3-ス",
+    "quote": "差し戻した文章を新しく起動した校正者に校正させ、ルールとコンテクストの二つを渡す方法",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/調べる問い/コンテクストの表示と編集",
+    "rule": "Ⅲ-3-キ",
+    "quote": "PreToolUse のフックの `permissionDecision` の `ask`",
+    "action": "修正",
+    "decision": null
+  },
+  {
+    "unit": "prompts/topics/claude-code/一次資料",
+    "rule": "Ⅲ-4-イ",
+    "quote": "## 一次資料",
+    "action": "反論",
+    "decision": "却下"
+  }
+]

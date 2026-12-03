@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-125 3.2.4 メッセージ領域"
+---
+
+<!-- id: 3.2.4 | standard: ISO 9241-125 | kind: terms | words: 48 | source: docs/sources/standards/design/ergonomics/iso-2017-9241-125-visual-presentation-preview-2.md 行 89–97 -->
+
+**3.2.4**
+
+**メッセージ領域**
+
+状態の更新などの情報、ほかの情報又はその両方を提供する領域（3.2）。
+
+注記 1：情報は、エラーメッセージ、進捗の表示及びフィードバックを含むことがある。
+
+注記 2：メッセージは、ディスプレイのほかの部分（例えば、入出力領域）に置くこともある。

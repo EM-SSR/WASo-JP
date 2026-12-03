@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.2 案内用図記号"
+---
+
+<!-- id: 3.2 | standard: ISO 22727 | kind: terms | words: 25 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 81–85 -->
+
+**3.2**
+
+**案内用図記号**
+
+一般の人々に情報を与えることを意図した図記号で、その理解が、専門の教育訓練又は職業上の教育訓練によらないもの。

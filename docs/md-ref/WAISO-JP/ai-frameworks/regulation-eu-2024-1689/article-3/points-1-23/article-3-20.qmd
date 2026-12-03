@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (20) 適合性評価"
+---
+
+<!-- id: article-3-20 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 27 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 34–34 -->
+
+- (20) 「適合性評価」とは、第 III 章第 2 節が定める、高リスク AI システムに関する要件が満たされたかを実証するプロセスをいう。

@@ -1,0 +1,121 @@
+{
+ "review": 186,
+ "owner": "和訳-1",
+ "kind": "translation",
+ "paths": [
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-contrast-ratio.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-css-pixel.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-essential.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-human-language.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-image-of-text.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-large-scale-text.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-minimum-bounding-box.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-pointer-input.qmd",
+  "docs/md-ref/WAISO-JP/web/wcag-2-2/glossary-presentation.qmd"
+ ],
+ "state": "完了",
+ "round": 3,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "明るいほうの色の相対輝度",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。「方」は常用漢字表にあり、解説も「後者の方が」と漢字で書く。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "暗いほうの色の相対輝度",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "背景色が指定されていない場合は、白とみなす。",
+     "rule": "Ⅲ-1-エ",
+     "basis": "「～しつつも」「～とみなし」などは、それぞれ「～しながらも」「～とみて」のように、日常的な口語を用いて書き表せる場合が多い。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "大活字の最小のサイズ（14pt）と、より大きな標準のフォントサイズ（18pt）",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "単位を表す符号を用いる場合は、文書内で用法を統一して使う。同じ文書の注記 4 は「14 ポイント」と書き、注記 5 は「14pt」と書いている。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "多くの主流の本文用フォントでは、14 ポイントと 18 ポイントは、おおよそ 1.2 em と 1.5 em に当たり、本文の既定のサイズの 120% と 150% に当たる（本文のフォントを 100% とした場合）。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "適当な長さは一概に決められないが、50～60字ほどになってきたら読みにくくなっていないか意識するとよい。（この一文は約 85 字で、中止法と括弧の補足を含む。）",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  }
+ ],
+ "rebuttals": []
+}

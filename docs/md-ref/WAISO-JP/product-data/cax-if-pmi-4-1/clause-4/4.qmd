@@ -1,0 +1,19 @@
+---
+pagetitle: "CAx-IF PMI 4.1 4 寸法記入の規格の指定"
+---
+
+<!-- id: 4 | standard: CAx-IF PMI 4.1 | kind: body | words: 260 | source: docs/sources/standards/mechanical/product-data/caxif-2024-pmi-v41-ap242.txt 行 443–459 -->
+
+### 4 寸法記入の規格の指定
+
+寸法記入の規格は、それぞれが、公差の記号体系の見た目の表現と解釈を定める。この内容は、規格によって異なる。受け手のシステムが公差の正しい見た目の表現を作るには、寸法記入の規格が分かっていなければならないとされている。この情報は、applied_document_reference として格納する。applied_document_reference は、参照するドキュメント（つまり寸法記入の規格）を、部品の product_definition に適用する。また、物理ファイルに幾何寸法公差の情報があるときは、application_context を置かなければならない。これらの概念を、図 1 と図 2 に示す。
+
+`#8640=APPLIED_DOCUMENT_REFERENCE(#8632,'',(#8629)); #8632=DOCUMENT(' ',' ',' ',#8631); #8631=DOCUMENT_TYPE('configuration controlled document version'); #8629=PRODUCT_DEFINITION_CONTEXT('',#8627,'design'); #8627=APPLICATION_CONTEXT('geometrical dimensioning and tolerancing representation');`
+
+注記：ASME の規格を指定したときは、特に指定がない限り、公差の原則は包絡の条件とみなす。同様に、ISO の規格を指定したときは、独立の原則を公差の原則とみなす。詳細は、箇条 5.2.1 の表 5 を参照する。
+
+**図 1：寸法記入の規格の選択（表現）**
+
+**図 2：モデル化の規格の選択（表示）**
+
+なお、二つの図の緑と青の文字列は、それぞれ ASME と ISO で許容できる値を表す。また、product_definition_shape.name の属性は、製造することを意図した設計を表すときだけ、文字列 ‘nominal model’ を持つことが望ましい。そうでないときは、この文字列を ‘’（空）にすることが望ましい。そうでないときの例は、モデルを単純化したとき、モデルが下書きを表すとき、許される公差を超えて、ある側面を最大化か最小化したときなどである。また、ISO の場合には、product_definition_formation のエンティティーを置く必要はない。二つの図で related_product の属性の青い線が示すとおり、このエンティティーを使わないことが望ましい。

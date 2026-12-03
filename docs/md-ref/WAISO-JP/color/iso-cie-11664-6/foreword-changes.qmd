@@ -1,0 +1,12 @@
+---
+pagetitle: "ISO/CIE 11664-6 まえがきの変更点"
+---
+
+<!-- id: foreword-changes | standard: ISO/CIE 11664-6 | kind: foreword-changes | words: 47 | source: docs/sources/standards/design/color/iso-cie-2022-11664-6-ciede2000-preview.md 行 24–29 -->
+
+この第 2 版は、第 1 版（ISO/CIE 11664-6:2014）の小規模な改訂版で、第 1 版を取り消して置き換える。変更点は、次のとおりである。
+
+- 引用規格を更新した。
+- 以前の箇条 3 を、箇条 3 と箇条 4 に分けた。
+- 箇条 6：以前の注記 1 を本文にした。
+- 編集上の小さな変更をした。

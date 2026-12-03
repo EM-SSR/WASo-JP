@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (13) 合理的に予見可能な誤使用"
+---
+
+<!-- id: article-3-13 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 41 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-3.md 行 27–27 -->
+
+- (13) 「合理的に予見可能な誤使用」とは、AI システムを、その意図した目的に沿わない方法で使うことをいう。ただし、合理的に予見可能な人の振る舞い、又はほかのシステム（ほかの AI システムを含む。）とのインタラクションから生じ得る使い方に限る。

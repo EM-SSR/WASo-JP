@@ -1,0 +1,602 @@
+{
+ "review": 165,
+ "owner": "定式化-4",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/neuralware/README.md",
+  "docs/waiso-auth/neuralware/formalization.md",
+  "docs/waiso-auth/neuralware/checks.md",
+  "docs/waiso-auth/neuralware/metrics.md",
+  "docs/waiso-auth/neuralware/process.md",
+  "docs/waiso-auth/README.md"
+ ],
+ "state": "確認待ち",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "LLM で LLM を評価するときの記録：決定 43",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "規格のドキュメントを審査するときの、LLM の判定者の偏り",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "## LLM を判定者にした評価の記録",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "IR の版、opset_import、metadata_props の重複のキー、形状の推論",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "分類器が LLM のときは、nw-judge-swap と nw-judge-ref の記録も同じ記録に書く（仮説）。",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ORR が承認するファイルは OP だけである",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "Software が定めた言語のアダプター、重要度の分類、ECSS のレビューの列は、[software/](../software/README.md) を参照する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Software が定めた次のものは、[software/](../software/README.md) のファイルを参照し、このファイルには書かない。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "量は Rasch ら 2023 の式 1 で、hours を値と共に記録する。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一つの文で扱う論点は、できるだけ一つとする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "9 個の検査は、nw-cls、nw-ece、nw-asr、nw-fair、nw-quant、nw-ratio、nw-robust、nw-neurobench、nw-energy である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "評価の記録から量を計算する 9 個の検査。分類の性能、校正の誤差、攻撃の成功率、公平性、量子化、参照モデルに対する比、破損への頑健性、NeuroBench の量、推論ごとのエネルギーである",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "検査ごとの入力、式、しきい値の扱い、指摘の形（kind、location、value、message）は、「定める場所」の列のファイルにある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "共通する事項は、ツール、指摘の形と判定の値、規則のパラメーター、評価の記録の形である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ツール、指摘の形と判定の値、規則のパラメーター（metric、of）、記録の共通の指摘は、[checks.md](checks.md) にある。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "アナログのインメモリー計算のモデルでは、キー analog が、classes（クラスの数 $K$）、fp（FP32 の予測の記録）、drift（書き込みの後の予測の記録）、hours（書き込みから評価までの時間）を持つ。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "評価の記録のキーは、model（モデルのパス）、data（評価のデータの名前と分割）、results（NeuroBench が書いた結果）である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "指針の番号と群の対応は、G1〜G2 が最初、G3〜G6 が操作中、G7〜G11 が誤ったとき、G12〜G18 が時間がたったときである（仮説）。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "列、レビュー、成熟度の値、根拠の水準は、Software の表の「表の読み方」と同じである。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "評価の記録のキー pairs の各要素は、FP32 の出力 $x$ の npy のパス reference と、量子化した出力 $y$ の npy のパス quantized を持つ。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "clean は、破損のない入力の予測の記録のパスである。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ISO/IEC 5338 で変わった 15288 の工程と、42001 の附属書 A の管理策の全文",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この表で足す略語は、次のとおりである。",
+     "rule": "Ⅲ-3-サ",
+     "basis": "指示語を用いるときにも、指示される内容の近くに置く。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "Software の形式に、モデルのファイル、評価の記録（JSON）、Neuralware の qmd を足す",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。formalization.md と checks.md の「略語」の表は、HDF5 や JSON を挙げているが、qmd を挙げていない。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "人と対話するシステムのモデルの評価の報告書は、YAML の欄 interactive を true にする。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "拡張子が json で、Neuralware の qmd の欄 results の records に挙がっている（仮説）",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "フットプリント $\\mathrm{FP}$（バイト）",
+     "rule": "Ⅱ-5-ア-(ア)",
+     "basis": "同音の語の存在を常に意識し、それと混同されないように言葉を選ぶようにする。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "$\\mathrm{items}(\\delta)$ は欄 items の ID の集合、$h_i$ は項目 $i$ の見出し、$\\mathrm{body}(\\delta, h)$ は見出し $h$ の節の本文である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "真陽性 $T_{\\mathrm{P}}$、真陰性 $T_{\\mathrm{N}}$、偽陽性 $F_{\\mathrm{P}}$、偽陰性 $F_{\\mathrm{N}}$ を数え、ISO/IEC TS 4213 の 3.2 の式で量を計算する",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ONNX のファイルは、場所の文字列で与える。check_model は、2 GiB を超えるモデルを、場所の文字列で受け取る。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "記録から量を計算する 9 個の検査は、[metrics.md](metrics.md) にある。検査ごとに、次のことを書く。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": []
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "\\mathrm{SynOps}_{\\mathrm{eff}} = \\mathbf{1}^{\\top} \\bigl( \\mathbb{1}[W \\ne 0] \\, \\mathbb{1}[x \\ne 0] \\bigr), \\qquad\n\\mathrm{SynOps}_{\\mathrm{dense}}",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "| HAI | 人とエージェントの相互作用（Human-Agent Interaction） |",
+     "rule": "Ⅰ-6-ク",
+     "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。checks.md の欄 hai は Amershi ら 2019 の指針を指すが、元の用語に別の語を示している。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "・検査の一覧",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathcal{S}'_{\\text{NW}}$ は、決定 35 の規格と資料からなる。",
+     "rule": "基-2-(1)-ア",
+     "basis": "正確に書くとは、必要な内容を誤りなくかつ過不足なく伝えることである。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物が書いた値 $v_q(\\delta)$ と、記録から計算した値 $\\hat v_q(\\delta)$ を比べ、$\\hat v_q(\\delta)$ をしきい値 $\\theta_q(\\delta)$ と比べる（決定 42）。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "nw-format、nw-items、nw-judge-swap、nw-judge-ref は、しきい値を持たない。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Neuralware の審査で使う検査、型、規則は、Software との和である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\psi_q$ が真のとき違反である。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物の YAML のヘッダーの欄 items は、項目の ID ごとに、その項目を書いた節の見出しを持つ（仮説）。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "AI 法の附属書 VI の内部管理の手順では、提供者が技術ドキュメントを調べる。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "bins は区間の数 $M$ で、ないときは Guo ら 2017 の $M = 15$ にする（仮説）。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ASR は $T$ で変わるので、tokens がないときは missing-key の行を返す。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "また、主語は、文の途中でできるだけ変えない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "WAISO-Auth は、認証官に成果物を出す前の審査を大規模言語モデル（LLM）にさせるハーネスである。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| KNOW | 知識獲得の記録 | 記録 | 知識獲得 | — | Baseline | — | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。15289 の型が記録の行が、Baseline の後のレビューで Updated と Final の値を持ち、作った後に内容を変える前提になっている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| EVLG | 評価の記録（JSON） | 記録 | 検証 | — | — | Baseline | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の評価の記録が、CDR の Baseline の後に Updated、Final になっている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| RISK | リスクの記録 | 記録 | リスク管理 | Preliminary | Baseline | Updated | Updated | Updated | Updated |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型のリスクの記録を全てのレビューで Updated にし、理由の表でも「運用の後もリスクの記録を更新する」としている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| TRC | トレース行列 | 記録 | 検証 | — | Preliminary | Baseline | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。Software の表から引き継いだ記録の型の行も、Baseline の後に Updated、Final を持つ（SAN、CRIT、DOCL、HDR の行も同じ）。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| SAN | 静的解析、型の検査、複雑度、証明の結果（SARIF） | 記録 | 検証 | — | — | Baseline | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| CRIT | 重要度の分類の記録 | 記録 | 品質保証 | Preliminary | Baseline | Updated | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| DOCL | ドキュメントの一覧 | 記録 | 情報管理 | Baseline | Updated | Updated | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| HDR | 各ドキュメントのヘッダー | 記録 | 情報管理 | Baseline | Updated | Updated | Updated | Final | — |",
+     "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+     "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "評価の記録の値は、その記録を欄 records に挙げた qmd の成果物で判定する",
+     "rule": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）",
+     "basis": "記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。process.md で記録の型とした評価の記録（EVLG）のキー（checks.md の judge、evaluated、items、judgments や、metrics.md の各検査のキー）に、記録した日、対象の成果物の識別番号と改訂の記号、ツールとその版のキーがない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| judgments | 判定の列。各要素は item、first、second、winner、reference を持つ |",
+     "rule": "WD-16（ISO/IEC/IEEE 15289 9.2、知識）",
+     "basis": "記録の型の成果物は、記録した日、対象の成果物の識別番号と改訂の記号、使ったツールとその版、結果を持つ。LLM を判定者にした評価の記録のキーの表は、記録した日と、対象の成果物の識別番号と改訂の記号を持たない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "このファイルは、$K'_{\\text{NW}}$ の 14 個の検査に共通する、次の事項を定める。",
+     "rule": "G-1、F-3",
+     "basis": "1 ファイルに一つの主題を書く。checks.md は、14 個の検査に共通する事項と、5 個の個別の検査という二つの主題を持ち、個別の検査は metrics.md と分かれて置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# プロファイル Neuralware の検査",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。標題が主題（検査）だけを示し、同じディレクトリーの「定式化」「設計の一覧」「表」のように文書の性格を示す言葉がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# プロファイル Neuralware の、記録から量を計算する検査",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題（タイトル）では、主題と文書の性格を示す。標題が主題だけを示し、文書の性格を示す言葉がない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "CDR では評価が終わっていないので、Preliminary にした。QR で評価を終えた版を Baseline にした",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。同じ表で、モデルの評価の報告書（EVLR）と評価の記録（EVLG）を CDR で Baseline にしているのに、モデルカードの理由では CDR で評価が終わっていないとしており、読み手がどちらに従えばよいか分からない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "ISO/IEC/IEEE 15289 9.2（無料）",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。根拠の水準が、規格から取った規則の水準と食い違う（WD-16 は 15289 9.2 を知識とする。WD-4 の ISO 29845 4.7.2、WD-14 の 15289 7.3、WD-15 の 15289 7.6、WD-19〜21 の 15288 6.4.3、6.4.4、6.4.9 も、規則では知識、表では無料）。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| TRC | トレース行列 | 記録 | 検証 | — | Preliminary | Baseline | Updated | Final | — |",
+    "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+    "basis": "記録の型の成果物は、作った後に内容を変えない。Software の表から引き継いだ記録の型の行も、Baseline の後に Updated、Final を持つ（SAN、CRIT、DOCL、HDR の行も同じ）。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-17"
+   },
+   "reason": "TRC の行は、Software の表（software/process.md）から引き継いだ行である。決定 38 で Π_NW は Π_SW の上に作り、メインエージェントの指示は「Software の表の行は、全て引き継ぐ」である。process.md の範囲の節も「値と根拠も、Software の表と同じにした」と書く。この行の値を Neuralware の表だけで変えると、同じ成果物の成熟度が 2 個の表で食い違う。記録の型の行の値を直すときは、ソースの software/process.md（とそのソースの CAD と PCB の表）で直すべきで、このレビューの対象のファイルの外にある。Neuralware が足した記録の型の行（EVLG、CVAL）は、Baseline の後に値を持たないように直した。",
+   "decision": "認める",
+   "judge_reason": "process.md の範囲の節は、決定 38 により Software の表の 25 行を値と根拠ごと引き継ぐと書いており、TRC、SAN、CRIT、DOCL、HDR の値は参照先の software/process.md で決まるので、直す場所はこのファイルではなく参照先の software/process.md であり、Neuralware が足した記録の型の行（EVLG、CVAL）は Baseline の後に値を持たないので、反論の根拠は対象のファイルと参照先の資料にある。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| SAN | 静的解析、型の検査、複雑度、証明の結果（SARIF） | 記録 | 検証 | — | — | Baseline | Updated | Final | — |",
+    "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+    "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-18"
+   },
+   "reason": "SAN の行は、Software の表（software/process.md）から引き継いだ行である。決定 38 で Π_NW は Π_SW の上に作り、メインエージェントの指示は「Software の表の行は、全て引き継ぐ」である。process.md の範囲の節も「値と根拠も、Software の表と同じにした」と書く。この行の値を Neuralware の表だけで変えると、同じ成果物の成熟度が 2 個の表で食い違う。記録の型の行の値を直すときは、ソースの software/process.md で直すべきで、このレビューの対象のファイルの外にある。Neuralware が足した記録の型の行（EVLG、CVAL）は、Baseline の後に値を持たないように直した。",
+   "decision": "認める",
+   "judge_reason": "process.md の範囲の節は、決定 38 に従って Software の表の 25 行を値と根拠ごと引き継ぐと書いており、SAN の行もその 1 行なので、記録の型の値は参照先の software/process.md で直すべきであり、このファイルだけを直すと 2 個の表が食い違う。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| CRIT | 重要度の分類の記録 | 記録 | 品質保証 | Preliminary | Baseline | Updated | Updated | Final | — |",
+    "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+    "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-19"
+   },
+   "reason": "CRIT の行は、Software の表（software/process.md）から引き継いだ行である。決定 38 で Π_NW は Π_SW の上に作り、メインエージェントの指示は「Software の表の行は、全て引き継ぐ」である。process.md の範囲の節も「値と根拠も、Software の表と同じにした」と書く。この行の値を Neuralware の表だけで変えると、同じ成果物の成熟度が 2 個の表で食い違う。記録の型の行の値を直すときは、ソースの software/process.md で直すべきで、このレビューの対象のファイルの外にある。Neuralware が足した記録の型の行（EVLG、CVAL）は、Baseline の後に値を持たないように直した。",
+   "decision": "認める",
+   "judge_reason": "formalization.md の Δ_NW = Δ_SW ∪ Δ'_NW と、process.md の「値と根拠も、Software の表と同じにした」から、CRIT の行の値は対象のファイルの中で software/process.md の値に従うと決まっており、Neuralware が足した記録の型の行（EVLG、CVAL）も直したので、引き継いだ行の値はソースの Software の表で直すという反論は対象のファイルの記述で裏付けられる。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| DOCL | ドキュメントの一覧 | 記録 | 情報管理 | Baseline | Updated | Updated | Updated | Final | — |",
+    "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+    "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-20"
+   },
+   "reason": "DOCL の行は、PCB と CAD と Software の表に共通する行で、Software の表（software/process.md）から引き継いだ。決定 38 で Π_NW は Π_SW の上に作り、メインエージェントの指示は「Software の表の行は、全て引き継ぐ」である。process.md の範囲の節も「値と根拠も、Software の表と同じにした」と書く。この行の値を Neuralware の表だけで変えると、同じ成果物の成熟度が表ごとに食い違う。直すときは、ソースの pcb/process.md、cad/process.md、software/process.md で直すべきで、このレビューの対象のファイルの外にある。",
+   "decision": "却下",
+   "judge_reason": "対象のファイルが自らこの原則を書いている（checks.md「記録の型の成果物は、作った後に内容を変えない」、process.md の EVLG の理由「記録の型なので、作った後に内容を変えない」）ので、記録の型の DOCL の行が Baseline の後に Updated と Final を持つことは、対象のファイルの中で矛盾しており、行を Software の表から引き継いだことは、この矛盾を対象のファイルで解かなくてよい理由にならない。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "| HDR | 各ドキュメントのヘッダー | 記録 | 情報管理 | Baseline | Updated | Updated | Updated | Final | — |",
+    "rule": "WD-17（ISO/IEC/IEEE 15289 6.2、知識）",
+    "basis": "記録の型の成果物は、作った後に内容を変えない。記録の型の行が Baseline の後に Updated、Final を持つ。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-21"
+   },
+   "reason": "HDR の行は、PCB と CAD と Software の表に共通する行で、Software の表（software/process.md）から引き継いだ。決定 38 で Π_NW は Π_SW の上に作り、メインエージェントの指示は「Software の表の行は、全て引き継ぐ」である。process.md の範囲の節も「値と根拠も、Software の表と同じにした」と書く。この行の値を Neuralware の表だけで変えると、同じ成果物の成熟度が表ごとに食い違う。直すときは、ソースの pcb/process.md、cad/process.md、software/process.md で直すべきで、このレビューの対象のファイルの外にある。",
+   "decision": "却下",
+   "judge_reason": "対象の checks.md と process.md の EVLG の理由が「記録の型の成果物は、作った後に内容を変えない」と書くのに、同じ表で記録の型の HDR が Baseline の後に Updated と Final を持つ矛盾は、対象のファイルの中にある根拠で成り立ち、Software の表から引き継いだことは指摘が誤りである理由にならないため、却下する。"
+  },
+  {
+   "round": 4,
+   "finding": {
+    "quote": "ISO/IEC/IEEE 15289 9.2（無料）",
+    "rule": "基-1-(1)-ア",
+    "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。根拠の水準が、規格から取った規則の水準と食い違う（WD-16 は 15289 9.2 を知識とする。WD-4 の ISO 29845 4.7.2、WD-14 の 15289 7.3、WD-15 の 15289 7.6、WD-19〜21 の 15288 6.4.3、6.4.4、6.4.9 も、規則では知識、表では無料）。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "4-28"
+   },
+   "reason": "指摘が挙げる根拠（ISO/IEC/IEEE 15289 9.2、ISO 29845 4.7.2、15289 7.3、7.6、15288 6.4.3、6.4.4、6.4.9）は、どれも Software の表から引き継いだ 25 行の根拠の列にある。決定 38 とメインエージェントの指示「Software の表の行は、全て引き継ぐ」に従い、process.md は値と根拠を Software の表と同じにした（範囲の節）。根拠の水準をこの表だけで変えると、同じ行の根拠が表ごとに食い違う。水準を直すときは、ソースの software/process.md と、CAD と PCB の表で直すべきで、このレビューの対象のファイルの外にある。Neuralware が足した 11 行は、これらの箇条を根拠に使っていない。",
+   "decision": "認める",
+   "judge_reason": "process.md の範囲の節に「25 行は…値と根拠も、Software の表と同じにした」とあり、決定 38 に従って引き継いだ行の根拠をこの表だけで変えると表ごとに食い違うので、水準の食い違いは参照先の software/process.md で直すべきであり、この対象の誤りとは言えない。"
+  }
+ ]
+}

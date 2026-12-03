@@ -1,0 +1,15 @@
+---
+pagetitle: "ISO 9241-112 3.6 利用状況"
+---
+
+<!-- id: 3.6 | standard: ISO 9241-112 | kind: terms | words: 38 | source: docs/sources/standards/design/ergonomics/iso-2025-9241-112-presentation-of-information-preview.md 行 145–153 -->
+
+**3.6**
+
+**利用状況**
+
+ユーザー（3.1）、目標とタスク、資源及び環境の組合せ。
+
+注記 1：利用状況の「環境」は、技術的、物理的、社会的、文化的及び組織的な環境を含む。
+
+（出典：ISO 9241-11:2018 の 3.1.15）

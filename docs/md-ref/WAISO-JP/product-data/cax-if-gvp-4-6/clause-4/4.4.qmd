@@ -1,0 +1,17 @@
+---
+pagetitle: "CAx-IF GVP 4.6 4.4 部品／製品の水準の検証用のプロパティー"
+---
+
+<!-- id: 4.4 | standard: CAx-IF GVP 4.6 | kind: body | words: 186 | source: docs/sources/standards/mechanical/product-data/caxif-2023-gvp-v46-validation-properties.txt 行 199–205 -->
+
+### 4.4 部品／製品の水準の検証用のプロパティー
+
+形状の検証用のプロパティーは、STEP のファイルの中の形状に、異なる細かさの水準で付けることが可能である。つまり、単一のソリッド、面、曲線、又は部品の全体である。ある CAx（コンピューター支援技術）システムは、部品の中の個々の形状について、検証の情報を求めることが可能である。一方、「部品ごとに一つのソリッド」のシステムとして設計され、部品の水準でだけ検証用のプロパティーを求めることが可能なシステムもある。次の図は、製品の全体を定める形状に、検証用のプロパティーを付ける方法を示す。
+
+**図 1：部品／製品の水準の検証用のプロパティー**
+
+**Part 21 の例**
+
+`#15=PRODUCT_DEFINITION('design',$,#14,#9); #907=PRODUCT_DEFINITION_SHAPE('',$,#15); #960=SHAPE_DEFINITION_REPRESENTATION(#907,#896); #896=SHAPE_REPRESENTATION('#896',(#895,#442,#447,#452,#889),#891); #910=PROPERTY_DEFINITION('geometric validation property', 'volume of shape rep #896 – part44_lbrackass',#907); #914=PROPERTY_DEFINITION('geometric validation property', 'area of shape rep #896 – part44_lbrackass',#907); #918=PROPERTY_DEFINITION('geometric validation property', 'centroid of shape rep #896 - part44_lbrackass',#907);`
+
+なお、部品／製品の水準で付ける形状の検証用のプロパティーは、（製造する）部品の形だけに基づいて計算しなければならない。補助形状は考慮してはならない。全ての受け側のアプリケーションが補助形状に対応するわけではないからである。また、補助形状は、境界のない要素を含むことがある。補助形状の検証用のプロパティーは、形状の水準で定めてもよい。

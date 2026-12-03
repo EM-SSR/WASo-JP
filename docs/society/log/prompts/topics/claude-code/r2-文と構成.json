@@ -1,0 +1,68 @@
+{
+  "category": "文と構成",
+  "findings": [
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "管理用のグラフィカルユーザーインターフェース（管理 GUI）と、大規模言語モデル（LLM）のやり取り",
+      "rule": "Ⅲ-3-ス",
+      "basis": "読点をどこに打つかによって、文の意味が変わることがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code",
+      "quote": "LLM エージェントの実行時の監視と介入の問題に一般化する",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/一次資料",
+      "quote": "確かめたバージョンと日付は、次のように記録する。 … ドキュメントで答えが決まらない点は、調査のドキュメントの「これから確かめる問い」に入れる。",
+      "rule": "Ⅲ-3-イ",
+      "basis": "論点が変わるときには、文を区切った方が読み取りやすい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/担当する要件",
+      "quote": "スキルがフックを用意し、サブエージェントにはフックを使う権限を与え、フックの作成と変更を防ぐ方法",
+      "rule": "Ⅲ-3-イ",
+      "basis": "また、一文の中に主語述語の関係を幾つも作らないようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/担当する要件",
+      "quote": "フックの作成と変更を防ぐ方法",
+      "rule": "Ⅲ-3-オ",
+      "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い",
+      "quote": "## 調べる問い … - Claude Code の仕組み（全ての項目に共通する問い） … - **検閲の対象** … - **フック**",
+      "rule": "Ⅲ-2-ウ",
+      "basis": "見出しを階層化することで全体の構造をつかむことができ、文書全体が読みやすくなる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/作業の分担",
+      "quote": "メインエージェントのファイルの編集を、権限の設定かフックで扱えるか。",
+      "rule": "Ⅲ-3-シ",
+      "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/調べる問い/フック",
+      "quote": "この起動の仕方を、フックとサブエージェントの定義ファイルで決められるか。",
+      "rule": "Ⅲ-3-サ",
+      "basis": "同様に、指示語を用いるときにも、指示される内容の近くに置く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "prompts/topics/claude-code/既存の調査で扱ったもの",
+      "quote": "公式ドキュメントの hooks のページの内容を、二次資料で確かめている",
+      "rule": "Ⅲ-3-キ",
+      "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+      "severity": "Minor"
+    }
+  ]
+}

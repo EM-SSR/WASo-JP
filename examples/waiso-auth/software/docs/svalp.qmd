@@ -1,0 +1,85 @@
+---
+title: unitconv の妥当性確認の計画
+type: 試験計画、ドキュメント
+domain: SW
+legal_owner: WASo-JP
+identification_number: UNITCONV-SVALP
+revision_index: A
+date_of_issue: 2026-11-25
+language_code: ja
+responsible_department: WAISO-Auth の例
+creator: 例-2
+document_type: Plan
+document_status: レビュー中
+maturity: Updated
+---
+
+# 範囲
+
+この計画は、パッケージ unitconv が要求仕様 UNITCONV-SYRS の要求を満たすことを確認する、妥当性確認の進め方を定める。この計画は、CDR に Updated の成熟度で出す妥当性確認の計画（成果物 SVALP）の版 A である。
+
+試験ケースは、妥当性確認の仕様 UNITCONV-SVS にある。
+
+# 参照するドキュメント
+
+| 識別 | 題名 | 使った箇所 |
+|---|---|---|
+| UNITCONV-SYRS | unitconv の要求仕様 | 妥当性確認の対象の要求 |
+| UNITCONV-SVS | unitconv の妥当性確認の仕様 | 試験ケース VT-1〜VT-4 |
+| UNITCONV-TSTR | unitconv の試験の報告 | 試験の結果 |
+| ECSS-E-ST-40C Rev.1 | Space engineering — Software | 5.3.4.2（PDR で見る妥当性確認の計画）、5.3.4.3 |
+| docs/waiso-auth/software/process.md | Software の工程と成果物の表 | 成果物の記号 |
+
+docs/waiso-auth/ で始まるパスは、WASo-JP のリポジトリーのルートからの相対パスである。
+
+# 略語
+
+| 略語 | 元の用語 |
+|---|---|
+| ECSS | 欧州宇宙標準化協力機構（European Cooperation for Space Standardization） |
+| PDR、CDR、QR | 基本設計レビュー（Preliminary Design Review）、詳細設計レビュー（Critical Design Review）、適格性確認レビュー（Qualification Review） |
+| T、I | 検証の方法を表す記号。T は試験（Test）、I は人がファイルを読んで確認する検査（Inspection）を指す |
+| REQ | 要求（Requirement）の ID の接頭辞 |
+| UT、VT | 試験ケースの ID の接頭辞。単体と結合の試験（Unit Test）と、妥当性確認の試験（Validation Test）を指す |
+| SVALP | 成果物の記号。妥当性確認の計画を指す（docs/waiso-auth/software/process.md の成果物の表） |
+
+# 進め方
+
+妥当性確認では、呼出し側と同じく関数 unitconv.convert を呼んで、UNITCONV-SYRS の要求 REQ-1〜REQ-6 を確認する。試験ケースは、UNITCONV-SVS の VT-1〜VT-4 である。試験ケースは、単体試験と同じく、WAISO-Auth が Python 用に持つ言語のアダプターで実行する。
+
+合格の基準は、次の二つである。
+
+- VT-1〜VT-4 が、期待する結果のとおりに終わる
+- UNITCONV-SYRS の 9.5.18 で T を持つ全ての要求に、合格した試験ケースが 1 個以上ある
+
+この例では、CDR までの妥当性確認だけを行う。QR で行う、要求のベースラインに対する妥当性確認は、範囲の外である。
+
+# 日程
+
+| 日付 | 作業 |
+|---|---|
+| 2026-11-25 | VT-1〜VT-4 を実行し、結果を UNITCONV-TSTR に書く |
+
+# 資源
+
+資源は、単体と結合の試験計画 UNITCONV-TSTP の「資源」と同じである。
+
+# 責任
+
+| 役割 | 担当 |
+|---|---|
+| 試験ケースを書き、実行する | ライターのエージェント 例-2 |
+| 妥当性確認の結果を承認する | 人間 |
+
+# リスク
+
+| リスク | 対策 |
+|---|---|
+| 呼出し側の実際の使い方が、試験ケースの入力と違う | 呼出し側のツールの寸法の範囲を、QR の前に確認する |
+| 妥当性確認の試験と単体試験が、同じ誤りを見逃す | VT-2 は、往復の換算で値が戻ることを確認する。単体試験とは違う性質を見る。VT-2 は、表の値が誤っていても合格する。そのため、表の値は、検証の方法 I で確認する |
+
+# 変更の履歴
+
+| 版 | 日付 | 変更 | 作成者 |
+|---|---|---|---|
+| A | 2026-11-25 | 最初の版。この例は、PDR の版を作らず、CDR に出す版を最初の版として作った | 例-2 |

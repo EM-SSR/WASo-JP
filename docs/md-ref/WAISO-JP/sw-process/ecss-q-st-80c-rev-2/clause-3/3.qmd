@@ -1,0 +1,7 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3 用語、定義及び略語"
+---
+
+<!-- id: 3 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 6 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 171–171 -->
+
+## 3 用語、定義及び略語

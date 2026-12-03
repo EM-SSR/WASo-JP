@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.7 制約"
+---
+
+<!-- id: 3.1.7 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 49 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 114–117 -->
+
+### 3.1.7
+
+**制約**
+
+システム、その設計若しくは実装、又はシステムの開発若しくは変更に使うプロセスに対して、外部から課す制限。
+
+注記 1：制約は、解決策に対して強制的に課す要因である。制約は、設計を制限し、又は変更することがある。

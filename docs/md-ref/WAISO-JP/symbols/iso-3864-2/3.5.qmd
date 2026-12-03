@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 3864-2 3.5 危害"
+---
+
+<!-- id: 3.5 | standard: ISO 3864-2 | kind: terms | words: 16 | source: docs/sources/standards/design/symbols/iso-2016-3864-2-product-safety-labels-preview.md 行 119–125 -->
+
+**3.5**
+
+**危害**
+
+身体の傷害、又は健康若しくは財産への損害。
+
+（出典：ISO/IEC Guide 51:2014 の 3.1 を変更した。）

@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO/IEC/IEEE 29148 3.1.13 ヒューマンシステムインテグレーション"
+---
+
+<!-- id: 3.1.13 | standard: ISO/IEC/IEEE 29148 | kind: terms | words: 23 | source: docs/sources/standards/process/iso-iec-ieee/iso-iec-ieee-2018-29148-requirements-engineering-preview.md 行 152–155 -->
+
+### 3.1.13
+
+**ヒューマンシステムインテグレーション**
+
+全てのシステム要素の中で、及びシステム要素をまたいで、人に関する考慮事項を統合するための、学際的な技術のプロセスと管理のプロセス。
+
+（出典：INCOSE SEHbk 4:2015）

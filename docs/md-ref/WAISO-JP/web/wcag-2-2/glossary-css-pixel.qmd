@@ -1,0 +1,11 @@
+---
+pagetitle: "WCAG 2.2 用語集 CSS ピクセル"
+---
+
+<!-- id: glossary-css-pixel | standard: WCAG 2.2 | kind: terms | words: 90 | source: docs/sources/standards/design/web/w3c-2024-wcag-22-contrast-spacing-target-2.md 行 37–41 -->
+
+**CSS ピクセル**
+
+約 0.0213 度の視角。
+
+CSS ピクセルは、CSS の全ての長さと測定の、標準の単位である。この単位は密度に依存せず、表示装置にある実際のハードウェアのピクセルとは別のものである。ユーザーエージェントとオペレーティングシステムは、CSS ピクセルを、CSS Values and Units Module Level 3 の参照ピクセル [css3-values] にできるだけ近く設定することが望ましい。参照ピクセルは、表示装置の物理的な寸法と、想定する視距離を考慮する。この二つは、コンテンツ制作者が決めることは不可能な要因である。

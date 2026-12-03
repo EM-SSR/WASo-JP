@@ -1,0 +1,13 @@
+---
+pagetitle: "ISO 7731 3.2.2 聴覚の緊急避難信号"
+---
+
+<!-- id: 3.2.2 | standard: ISO 7731 | kind: terms | words: 50 | source: docs/sources/standards/design/audio/iso-2003-7731-auditory-danger-signals-preview.md 行 105–111 -->
+
+**3.2.2**
+
+**聴覚の緊急避難信号**
+
+負傷の可能性を伴う緊急事態の始まりか実際の発生を示し、決められた方法で直ちに危険区域を離れるよう人に指示する信号。
+
+注記 1：聴覚の緊急避難信号は、ISO 8201 の対象である。

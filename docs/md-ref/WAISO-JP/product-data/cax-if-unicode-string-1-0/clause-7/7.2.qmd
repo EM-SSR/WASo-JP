@@ -1,0 +1,15 @@
+---
+pagetitle: "CAx-IF Unicode String 1.0 7.2 表面性状の記号（SRF）"
+---
+
+<!-- id: 7.2 | standard: CAx-IF Unicode String 1.0 | kind: body | words: 48 | source: docs/sources/standards/mechanical/product-data/caxif-2023-unicode-v10-pmi-strings.txt 行 521–525 -->
+
+### 7.2 表面性状の記号（SRF）
+
+表面仕上げのアノテーションを表す。表面性状の記号は、記号の区域 3 と 4 が空の場合を除き、普通は拡張した形にする。拡張した形では、基本の表面性状の記号にある 2 本の斜めの線のうち、長い線の右に水平線を引く。
+
+SRF
+
+SRF
+
+SRF\w1.6\n0.8\w\w\w0.8

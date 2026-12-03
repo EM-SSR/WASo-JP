@@ -1,0 +1,117 @@
+---
+pagetitle: "CAx-IF Polyline 2.3 附属書 D 保存ビューのマッピング"
+---
+
+<!-- id: annex-d | standard: CAx-IF Polyline 2.3 | kind: body | words: 949 | source: docs/sources/standards/mechanical/product-data/caxif-2014-polyline-v23-ap203-ap214.txt 行 973–1065 -->
+
+### 附属書 D 保存ビューのマッピング
+
+次の箇条は、ユーザーインターフェースの水準での概観を示す。その対象は、それぞれのネイティブの CAD の構成と STEP の保存ビュー（箇条 5.4.2 を参照）を、相互にどうマッピングするかである。この概観は、標準化した定義を考慮している。
+
+現在の記述は、Dassault Systèmes の CATIA V5/V6、Siemens の NX と、PTC の Creo（以前の Pro/Engineer）を含む。必要があれば、将来、記述を広げてほかのシステムも含めることが可能である。
+
+**データ形式**
+
+**ビューの呼び方**
+
+**関連するデータ**
+
+**STEP AP 203e2、214e3 と 242 カメラモデルを含む製図モデル**
+
+**ビューの参照系 カメラモデル ビューのウィンドウ 視体積**
+
+**CATIA V5/V6（Dassault Systèmes）**
+
+**View Annotation Plane Capture**
+
+**カメラの名前**
+
+**視点**
+
+**3D の形状の向き**
+
+**ビューの平面の距離**
+
+**製図モデル**
+
+**カメラモデルの名前**
+
+**ズームの倍率**
+
+**アクティブなビューの状態 ビューの名前の文字列**
+
+**NX（Siemens）**
+
+**Pro/Engineer、Creo（PTC）**
+
+**Model View Camera**
+
+**Combined States Views + Layers**
+
+**図面の参照 x,y,z のベクトル**
+
+**透視の距離**
+
+**カメラ：- カメラの名前 - カメラの点 - 目標の点 - 目標の行列 - 倍率**
+
+**表示の縮尺**
+
+**位置（水平／垂直） x,y,z の回転**
+
+**ズームの倍率**
+
+**ビューの名前の文字列 ビューの名前の文字列**
+
+**データ形式**
+
+**違い**
+
+**STEP AP 203e2、214e3 と 242**
+
+**ビューは、製図モデル（Draughting Model、DM）とカメラモデル（Camera Model、CM）の組合せで作る。DM は要素（PMI と形状）の表示と非表示を制御し、CM はモデルの向きとズームの倍率を制御する。**
+
+**CATIA V5/V6（Dassault Systèmes）**
+
+**ビューは、「Annotation View」としても「Capture View」としても格納が可能である。特定の PMI は、どちらの種類にも関連付けが可能である。Capture はカメラとの関連付けが可能だが、Annotation View は不可能である。**
+
+**NX（Siemens）**
+
+**Model View と Camera があり、どちらも自動で作られる。全てのカメラの位置で、全ての PMI が見える。ユーザーは、ほかのカメラを作ることが可能である。**
+
+**Pro/Engineer、Creo（PTC）**
+
+**作ることが可能なのは View だけである。ほかのシステムと違い、View はモデルツリーに表示されない。PMI は View と直接は関連付けず、関連付けは Layer を使って行う。Combined State を使って、View と Layer、したがって PMI を組み合わせる。**
+
+**表 6：JT と主な CAD システムのビューの一般的な概要**
+
+**CATIA V5/V6 についての補足**
+
+CATIA V5/V6 から STEP にデータを変換するときに考えるべき主な点は、CATIA には保存ビューにマッピングが可能なソースの構成が二つあることである。その二つは、Capture と、View/Annotation Plane である。
+
+CATIA で PMI（又はアノテーション一般）を作るとき、各 PMI は、ちょうど一つの View（PMI を作るときにアクティブであった View）に属する。View/Annotation Plane は、（2D の図面を念頭に置いて）ビュー、断面と断面図を自動で作るために、形状の周りに指定する。つまり、各アノテーションは、関連付けたアノテーション平面の上にあるか、それに平行である。
+
+各 PMI は、0 個、1 個か N 個の Capture に属することがある。公差の Capture を表示することは、特定の文脈に応じて、アノテーションとアノテーション平面（したがって、そのアノテーション平面に関連付けた全てのアノテーション）の両方か一方を示すことを意味する。ユーザーは、Capture で何を表示し、何を表示しないかの記録が可能である。また、カメラを関連付けて視点を定めることも、ユーザーには可能である。
+
+View/Annotation Plane と Capture は、どちらも、クリッピングの平面を関連付けて、断面ビューを定めることが可能である。
+
+Capture と、完全に定めた保存ビューは、相互にマッピングが可能である。この保存ビューは、ISO 16792 の定義も満たす。これが、推奨する方法である。
+
+View/Annotation Plane も、保存ビューへのマッピングが可能である。ただし、カメラの定義がないので、部分的な仕様しか与えない。つまり、draughting_model は完全に埋めることが可能でも、camera_model_d3 がない。アノテーション平面の定義は、「ビューの軸」（平面の法線ベクトル）を与える。この軸を使うと、ビューの軸の上にある視点の「推測」は可能である。しかし、その結果、STEP のズームの倍率は、ネイティブの CATIA のモデルとほとんど常に違う。モデルを裏側から見ることさえある。
+
+CATIA へのインポートでは、一般に、アノテーションごとに一つのアノテーション平面を自動で作る。つまり、CATIA – STEP – CATIA の往復では、結果のモデルの View/Annotation Plane の数と設定は、元のモデルと違う。しかし、Capture（見える要素、向き、名前）は保たれることが望ましい。
+
+**NX についての補足**
+
+NX で部品を作ると、標準の Model View の集合（「Back」、「Front」、「Bottom」、「Isometric」、「Trimetric」、「Left」、「Right」、「Top」）が自動で作られる。これらの名前は変更が不可能である。ただし、追加の Model View を、ユーザーが定めた名前で対話的に作ることは可能である。
+
+カメラは、モデルをズームし回転させて望む位置にし、Model View を保存することで定める。NX は、カメラを自動で Model View に加える。カメラのハンドルは、選択して空間の中で動かし、視線の方向の設定に使うことが可能である。
+
+PMI を作ると、PMI は、既定ではそのときにアクティブに設定した Model View に関連付き、このビューでだけ見える。
+
+**Creo と Pro/Engineer についての補足**
+
+Creo と Pro/Engineer では、保存ビューを作るのに、二つのデータ構造を組み合わせなければならない。その二つは、View と Layer である。
+
+- View は、モデルの表示の仕方、つまりモデルの向きとズームの倍率を制御する。Layer は、モデルのどの要素（形状、アノテーション…）が見えるかを制御する。Creo と Pro/Engineer の View Manager では、Combined State を定めることが可能である。Combined State は、Model orientation、Model style、Cross section、Layer state などの、二つ以上の表示状態の要素からなる。
+
+つまり、形状と PMI（アノテーション一般）を Layer に割り当て、Layer の状態が、そのどれを見えるようにするかを定める。これを Combined State に格納する。Combined State は、向きとズームの倍率のためのビューも含み、ユーザーが定めた名前を付けることが可能である。Layer による方法と、STEP で使う draughting_model とのマッピングは、箇条 5.4.2 の「表示する形状の定義」で定める。

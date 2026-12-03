@@ -1,0 +1,264 @@
+---
+title: フェーズ 4 で書くコードの、重要度の分類の記録
+type: 重要度の分類の記録、記録
+legal_owner: WASo-JP
+identification_number: src/WASo-JP-harness/criticality.qmd
+revision_index: 2
+date_of_issue: 2026-11-28
+language_code: ja
+responsible_department: WAISO-Auth
+creator: フェーズ 4 の設計-1-1
+document_type: 記録
+document_status: Baseline
+root: "."
+sources:
+  - society
+  - hooks
+  - gui
+components:
+  - id: state
+    language: python
+    units: [society/store.py, society/history.py]
+    functions:
+      - {name: 状態 Σ の読み書きと、遷移の記録 H と書き込みの回数 ν, severity: III, compensation: 人間が管理 GUI で状態と遷移の履歴を読む}
+    c0: C
+    reason: 記録が誤ると、人間は誤った状態で承認と停止を決める。遷移の履歴と events が、誤りを見付ける手がかりになる（仮説）。
+    interferes: [server, guard, society, trials]
+    separations: []
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+  - id: server
+    language: python
+    units: [society/server.py, society/push.py, society/plugins.py, society/launch.py, society/__init__.py, society/__main__.py]
+    functions:
+      - {name: HTTP の API、SSE、ハーネスの読み込み、サーバーの起動, severity: III, compensation: 人間が接続の表示と起動の回数を読み、管理システムを再起動する}
+    c0: C
+    reason: サーバーが誤ると、管理 GUI の表示が古くなるか、API が誤った状態の遷移を起こす。接続の切断と起動の回数は、上の帯に出る（仮説）。
+    interferes: [state, guard, society, trials]
+    separations: []
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+  - id: guard
+    language: python
+    units: [society/guard.py, society/human_api.py]
+    functions:
+      - {name: 形 A（停止したエージェントのツールの呼出しの拒否と、管理システムへの経路の拒否）, severity: III, compensation: events の guard_deny と、人間による遷移の履歴の確認}
+      - {name: 形 B（人間だけが実行できる操作の API の認可）, severity: III, compensation: events の human_api_refused と pair_refused と、上の帯の起動の回数}
+    c0: C
+    reason: 判定が誤ると、エージェントが人間の承認と終了の許可を経ずに作業を進められる。その結果は、成果物の差戻しとやり直しの工数になる。この結果は、人命や任務の喪失に至らない。拒否と起動の記録を、人間が読める（仮説）。
+    interferes: [state, server, society, trials]
+    separations: []
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+  - id: society
+    language: python
+    units: [society/hooks.py, society/tools.py, society/censor.py, society/compose.py, society/operations.py, society/rules.py, society/strong.py, society/rarity.py, society/chat.py, society/flow.py, society/media.py]
+    functions:
+      - {name: 検閲、レビュー、コンテクストの組立て、フックの処理, severity: III, compensation: 確認待ちの一覧と、人間の承認}
+      - {name: エージェントの停止、根拠の説明の要求、変更の取消し, severity: III, compensation: 停止の確認のダイアログと、遷移の履歴}
+    c0: C
+    reason: 検閲が誤ると、違反を含む文が送られる。操作が誤ると、止めるべきでないエージェントを止めるか、コンテクストを誤った版にする。確認待ちの一覧と確認のダイアログで、人間が誤りを補償する（仮説）。
+    interferes: [state, server, guard, trials]
+    separations: []
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+  - id: trials
+    language: python
+    units: [society/trials.py]
+    functions:
+      - {name: 管理 GUI の試験の記録、SUS と TLX の得点、合否と前の版との比較, severity: IV, compensation: 人間が回答と区間の値を結果の表で読む}
+    c0: D
+    reason: 計算が誤ると、管理 GUI の合否が誤る。人間は、結果の表の値を読んで合否を確認できる。trials の誤りは、成果物とエージェントの作業に及ばない（仮説）。
+    interferes: [state, server, guard, society]
+    separations: []
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+  - id: relay
+    language: python
+    units: [hooks]
+    functions:
+      - {name: フックのイベントの中継、セッションのポートの選択、サーバーの起動（ensure.py）, severity: III, compensation: 中継が失敗すると、登録したセッションのツールの呼出しを終了コード 2 で止める}
+    c0: C
+    reason: ポートの選択が誤ると、hook.py は、セッションを登録していないサーバーにフックのイベントを送る。そのサーバーでは、形 A が働かない。サーバーに接続できないときは、hook.py がツールの呼出しを止める（仮説）。
+    interferes: [guard, society]
+    separations: []
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+  - id: gui
+    language: javascript
+    units: [gui]
+    functions:
+      - {name: 状態の表示、3 個の操作の画面、試験の画面, severity: III, compensation: 停止の前に確認のダイアログで示す Eff と、サーバーによる事前条件の検査}
+    c0: C
+    reason: 表示が誤ると、人間は誤った状態で決める。サーバーは全ての操作の事前条件を検査し、誤った要求に 400 を返す（仮説）。
+    interferes: []
+    separations:
+      - {pair: [gui, server], means: プロセスの隔離, evidence: 管理 GUI はブラウザーのプロセスで動き、サーバーとは HTTP の要求でつながる}
+    c: C
+    proposer: フェーズ 4 の設計-1-1
+    status: 承認
+    approver: ユーザー
+    date: 2026-11-29
+    thresholds:
+      stmt: 0.90
+      dec: 0.80
+      lint: 0
+      type: 0
+      cwe-reliability: 0
+      cwe-security: 0
+      cwe-performance-efficiency: 0
+      cwe-maintainability: 0
+      written: 2026-11-28T23:17:00
+    justified: {}
+---
+
+## 範囲
+
+この記録は、フェーズ 4 の管理システムと管理 GUI のコンポーネントの重要度の分類である（決定 45）。ユーザーが 2026-11-29 に承認した（決定 71）。設計は [docs/society/design.md](../../docs/society/design.md) にある。欄は [criticality-record.md](../../docs/waiso-auth/software/criticality-record.md) の欄である。欄 root、sources、units のパスは、src/WASo-JP-harness からの相対パスである。
+
+## 参照するドキュメント
+
+| ドキュメント | 内容 |
+|---|---|
+| [criticality-record.md](../../docs/waiso-auth/software/criticality-record.md) | 記録の欄と、記録の探し方 |
+| [software/formalization.md](../../docs/waiso-auth/software/formalization.md) | 分類の式 $c(x)$ と、出典にしきい値がない量 |
+| [software/languages.md](../../docs/waiso-auth/software/languages.md) | 言語のアダプター |
+| [src/WAISO-harness/criticality.qmd](../../src/WAISO-harness/criticality.qmd) | フェーズ 3 の承認済みの記録 |
+
+## 記録を置くディレクトリーと、コンポーネントの分け方
+
+記録は、src/WASo-JP-harness の直下に置く。アダプターの出力のディレクトリーは、src/WASo-JP-harness/build/sw/ にする。components.find は、出力のディレクトリーから親へたどり、src/WASo-JP-harness で、この記録を見付ける。src/WASo-JP-harness の直下の要素は、今の 7 個に criticality.qmd と build を加えて 9 個になる。
+
+sources の society と hooks の下の全ての py のファイルは、ちょうど 1 個のコンポーネントに属する。society の 22 個のモジュールは、state、server、guard、society、trials の 5 個のコンポーネントの units に分けた。tests は、成果物の試験なので、sources に入れない。
+
+## 干渉の組
+
+$(x, y) \in I$ は、$x$ が $y$ の故障を起こせることを表す。
+
+| 組 | 故障の伝搬か共有の資源 |
+|---|---|
+| state、server、guard、society、trials の間の全ての組 | 5 個のコンポーネントは、管理システムの 1 個のプロセスで動き、メモリーと Σ のデータベースを共有する。例えば、society の誤った UPDATE は、guard が読む agents の state を誤らせる |
+| (relay, guard)、(relay, society) | hooks/hook.py が誤ったポートを選ぶと、フックのイベントが別のサーバーに送られ、形 A とフックの処理が働かない |
+
+## 分離の手段
+
+ECSS（欧州宇宙標準化協力機構。European Cooperation for Space Standardization）の規格 ECSS-Q-ST-80C の 6.2.2.10 の注記は、分離の手段として、次の 3 個を挙げる。
+
+- 別のハードウェア
+- プロセスの隔離
+- 共有メモリーの禁止
+
+管理 GUI は、ブラウザーのプロセスで動き、サーバーとは HTTP の要求でつながる。そこで、(gui, server) の組に、プロセスの隔離を書いた。サーバーは、全ての操作の事前条件を検査するので、gui の誤りは、サーバーのコンポーネントの故障の原因にならない（仮説）。
+
+## 分類の理由
+
+7 個のコンポーネントの $c_0$ は、trials が D で、ほかが C である。機能の重大度は、ECSS-Q-ST-80C の附属書 D.1 の I〜IV で書いた。管理システムの誤りの結果は、成果物の差戻しとやり直しの工数で、人命や任務の喪失に至らない。そこで、重大度を III にした（仮説）。trials の誤りが変えるのは、管理 GUI の合否の値なので、重大度を IV にした。
+
+guard を B にする案もある。その場合、guard は state、server、society、trials と同じプロセスで動くので、$I^{*}$ により、5 個のコンポーネントの $c$ が全て B になる。B のしきい値は $\theta_{\text{stmt}} = \theta_{\text{dec}} = 1$ である（software/formalization.md）。
+
+$c(\text{trials})$ は、$I^{*}$ でたどれる state などの $c_0$ が C なので、C である。
+
+## しきい値の理由
+
+分類 C のしきい値は、出典に値がない（software/formalization.md「しきい値と、当てる要求」）。そこで、評価の前に、フェーズ 3 の承認済みの値と同じ値を書いた。
+
+| しきい値 | 値 | 理由 |
+|---|---|---|
+| stmt、dec | 0.90、0.80 | フェーズ 3 と同じ値にした。既にある society のモジュールの試験は、test_chat.py と test_profiles.py の 2 本である。そのため、既にあるモジュールの網羅率は、フェーズ 4 の試験を加えても、この値を満たさない（仮説）。満たさないモジュールの試験は、メインエージェントがフェーズ 4 で追加する |
+| lint、type | 0 | 既にあるモジュールの診断の数は、まだ測定していない。評価の前に値を書く（決定 42）ので、0 にした |
+| cwe-reliability など 4 個 | 0 | 同上 |
+
+MC/DC（修正条件判定網羅。Modified Condition/Decision Coverage）の網羅率は、Python のアダプターが測定できる網羅の種類の集合 $\mathrm{cap}_{\text{python}}$ に入らない。そのため、mcdc のしきい値は書かない。complexity_reason を書かないので、$\theta_{\mathrm{cx}} = 10$ である。
+
+決定 74 で、JavaScript のアダプターを追加する。アダプターを追加するまで、gui に適用する規則のうち、試験、網羅率、診断の 3 種類の規則の $z_q$ は情報不足である。
+
+## 変更の履歴
+
+| 日付 | 変更 |
+|---|---|
+| 2026-11-28 | 最初の版（案） |
+| 2026-11-29 | ユーザーが承認した（決定 71）。status、approver、date を書き、src/WASo-JP-harness/criticality.qmd に置いた。JavaScript のアダプターの段落を決定 74 に合わせた |

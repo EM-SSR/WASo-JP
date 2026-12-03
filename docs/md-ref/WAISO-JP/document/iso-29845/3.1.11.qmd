@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 29845 3.1.11 グラフ"
+---
+
+<!-- id: 3.1.11 | standard: ISO 29845 | kind: terms | words: 23 | source: docs/sources/standards/document-structure/iso-2011-29845-document-types-preview.md 行 97–99 -->
+
+### 3.1.11
+
+**グラフ**
+
+変化する量の間の関係を示す線図で、典型的には 2 変数の関係を、直交する一対の線に沿ってそれぞれの変数を測って示すもの。

@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-1 3.12 安全標識"
+---
+
+<!-- id: 3.12 | standard: ISO 3864-1 | kind: terms | words: 34 | source: docs/sources/standards/design/symbols/iso-2011-3864-1-safety-signs-design-preview.md 行 139–143 -->
+
+**3.12**
+
+**安全標識**
+
+色と幾何学的形状の組合せによって一般的な安全メッセージを伝え、図記号を加えることによって特定の安全メッセージを伝える標識。

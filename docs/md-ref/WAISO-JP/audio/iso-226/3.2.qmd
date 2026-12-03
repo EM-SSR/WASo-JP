@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 226 3.2 自由音場"
+---
+
+<!-- id: 3.2 | standard: ISO 226 | kind: terms | words: 19 | source: docs/sources/standards/design/audio/iso-2023-226-equal-loudness-contours-preview.md 行 72–76 -->
+
+**3.2**
+
+**自由音場**
+
+部屋の境界が音波に与える影響を無視できる音場。

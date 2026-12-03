@@ -1,0 +1,7 @@
+---
+pagetitle: "Regulation (EU) 2024/1689 第 3 条 (52) プロファイリング"
+---
+
+<!-- id: article-3-52 | standard: Regulation (EU) 2024/1689 | kind: terms | words: 15 | source: docs/sources/standards/neuralware/frameworks/eu-2024-ai-act-regulation-2024-1689-4.md 行 36–36 -->
+
+- (52) 「プロファイリング」とは、規則 (EU) 2016/679 の第 4 条 (4) 号で定義するプロファイリングをいう。

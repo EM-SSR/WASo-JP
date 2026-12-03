@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.11 一般材料"
+---
+
+<!-- id: 3.11 | standard: ISO 3864-4 | kind: terms | words: 24 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 161–165 -->
+
+**3.11**
+
+**一般材料**
+
+再帰反射性、蛍光性、りん光性のどれでもなく、電力によって発光することも、放射性の線源で発光させることもない材料。

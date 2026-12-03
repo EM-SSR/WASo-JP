@@ -1,0 +1,9 @@
+---
+pagetitle: "FDA-2013-D-1530 XII. 考察"
+---
+
+<!-- id: XII | standard: FDA-2013-D-1530 | kind: body | words: 31 | source: docs/sources/standards/mechanical/simulation/fda-2016-fda-2013-d-1530-reporting-cms.txt 行 109–110 -->
+
+### XII. 考察
+
+CM&S の研究の結果が使用の文脈とどう関係するかを論じることが望ましい。適切な場合は、結果の規制上及び／又は臨床上の関連性を論じる。

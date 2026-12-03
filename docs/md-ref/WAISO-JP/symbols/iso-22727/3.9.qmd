@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 22727 3.9 図形の内容"
+---
+
+<!-- id: 3.9 | standard: ISO 22727 | kind: terms | words: 12 | source: docs/sources/standards/design/symbols/iso-2007-22727-public-information-symbols-preview.md 行 125–129 -->
+
+**3.9**
+
+**図形の内容**
+
+図記号の要素の、文章による記述。

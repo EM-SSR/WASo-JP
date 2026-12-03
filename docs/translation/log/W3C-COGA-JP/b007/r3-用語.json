@@ -1,0 +1,54 @@
+{
+  "category": "用語",
+  "findings": [
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "このページにどんな機能やコンテンツがあるのか、又はこのページを離れるべきかを知る必要がある。",
+      "rule": "Ⅱ-1",
+      "basis": "ただし、専門的な知識を持たない人に向けた解説・広報等の文書においては、より分かりやすく言い換える工夫が必要となる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/clearly-identify-controls-and-their-use",
+      "quote": "標準の青と紫のリンクの色。又は、下線があり、ほかと区別できる文字の色のリンク。",
+      "rule": "Ⅱ-1",
+      "basis": "ただし、専門的な知識を持たない人に向けた解説・広報等の文書においては、より分かりやすく言い換える工夫が必要となる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-the-relationship-clear-between-controls-and-the-content-they-affect",
+      "quote": "アプリケーションが壊れている、又は自分には複雑すぎると思い込むこともある。",
+      "rule": "Ⅱ-1",
+      "basis": "ただし、専門的な知識を持たない人に向けた解説・広報等の文書においては、より分かりやすく言い換える工夫が必要となる。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-a-consistent-visual-design",
+      "quote": "テーマには、見出しのスタイルとフォントの選び方を含む。アイコンと色も含む。コントロールの見た目も含む。ボタンやリンクの見た目も含む。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/use-icons-that-help-the-user",
+      "quote": "重要なテキストと見出しの隣に、一般的なアイコンを置く。メディアのセクションの隣にも置く。「お問合せ」ボタンと「ヘルプ」ボタンの隣にも置く。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "また、物事を並べて書くような場合には、意味を明確にする必要があるときを除いて、省略できる部分を削る。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/introduction",
+      "quote": "ほかの方法でも対処されない可能性があるバリアーに対処することを意図している。",
+      "rule": "Ⅱ-5-ウ-(イ)",
+      "basis": "必要のない言葉は削り、すっきりとした表現にする。強調したい言葉であってもむやみに繰り返さない。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "design-guide/objective-1/make-each-step-clear",
+      "quote": "タスクを最後まで終えられるかどうか",
+      "rule": "Ⅱ-5-ウ-(ア)",
+      "basis": "意味が重複する表現（「重言」「重ね言葉」などとも。）は、むやみに用いないようにする。",
+      "severity": "Minor"
+    }
+  ]
+}

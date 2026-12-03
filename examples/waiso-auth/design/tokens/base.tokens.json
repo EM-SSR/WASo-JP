@@ -1,0 +1,136 @@
+{
+  "$description": "スマートフォンのアプリで通知を設定する画面のデザイントークン（識別番号 NTF-SET-TOK、版 A）",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "$description": "画面とヘッダーの地の色。ほかに使う部品は、README.md の表にある",
+      "$value": {"colorSpace": "srgb", "components": [0.9529, 0.9569, 0.9647], "alpha": 1, "hex": "#f3f4f6"}
+    },
+    "background": {
+      "$description": "カードの地の色。ほかに使う部品は、README.md の表にある",
+      "$value": {"colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff"}
+    },
+    "text": {
+      "default": {
+        "$description": "主な文字の色。使う部品は、README.md の表にある",
+        "$value": {"colorSpace": "srgb", "components": [0.102, 0.1098, 0.1255], "alpha": 1, "hex": "#1a1c20"},
+        "$extensions": {"org.waiso": {
+          "contrast": [
+            {"against": "{color.background}", "use": "text"},
+            {"against": "{color.surface}", "use": "text"}
+          ],
+          "distinct": [{"from": "{color.text.muted}"}]
+        }}
+      },
+      "muted": {
+        "$description": "項目を説明する文字の色",
+        "$value": {"colorSpace": "srgb", "components": [0.2706, 0.2902, 0.3255], "alpha": 1, "hex": "#454a53"},
+        "$extensions": {"org.waiso": {
+          "contrast": [
+            {"against": "{color.background}", "use": "text"},
+            {"against": "{color.surface}", "use": "text"}
+          ]
+        }}
+      },
+      "on-primary": {
+        "$description": "保存するボタンの文字の色",
+        "$value": {"colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff"},
+        "$extensions": {"org.waiso": {
+          "contrast": [{"against": "{color.primary}", "use": "text"}]
+        }}
+      }
+    },
+    "primary": {
+      "$description": "主な操作の色。使う部品は、README.md の表にある",
+      "$value": {"colorSpace": "srgb", "components": [0.1137, 0.3059, 0.6196], "alpha": 1, "hex": "#1d4e9e"},
+      "$extensions": {"org.waiso": {
+        "contrast": [
+          {"against": "{color.background}", "use": "non-text"},
+          {"against": "{color.surface}", "use": "non-text"}
+        ],
+        "distinct": [{"from": "{color.border}"}]
+      }}
+    },
+    "border": {
+      "$description": "枠線の色。使う部品は、README.md の表にある",
+      "$value": {"colorSpace": "srgb", "components": [0.4627, 0.4824, 0.5216], "alpha": 1, "hex": "#767b85"},
+      "$extensions": {"org.waiso": {
+        "contrast": [{"against": "{color.background}", "use": "non-text"}]
+      }}
+    },
+    "icon": {
+      "$description": "アイコンと山形の記号を描く線の色。項目を説明する文字と同じ色にする",
+      "$value": {"colorSpace": "srgb", "components": [0.2706, 0.2902, 0.3255], "alpha": 1, "hex": "#454a53"},
+      "$extensions": {"org.waiso": {
+        "contrast": [
+          {"against": "{color.background}", "use": "non-text"},
+          {"against": "{color.surface}", "use": "non-text"}
+        ],
+        "match": [{"to": "{color.text.muted}"}]
+      }}
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "small": {"$value": {"value": 8, "unit": "px"}},
+    "medium": {"$value": {"value": 16, "unit": "px"}},
+    "large": {"$value": {"value": 24, "unit": "px"}}
+  },
+  "size": {
+    "$type": "dimension",
+    "target": {
+      "$description": "押して操作する 3 個の部品が使う、最小の大きさ。使う部品と箇所は、README.md の表にある",
+      "$value": {"value": 44, "unit": "px"}
+    },
+    "switch-width": {"$value": {"value": 52, "unit": "px"}},
+    "switch-height": {"$value": {"value": 32, "unit": "px"}},
+    "border-width": {"$value": {"value": 2, "unit": "px"}},
+    "radius": {"$value": {"value": 12, "unit": "px"}}
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "$value": ["Noto Sans JP", "Yu Gothic UI", "Hiragino Sans", "sans-serif"]
+    },
+    "weight-regular": {"$type": "fontWeight", "$value": 400},
+    "weight-bold": {"$type": "fontWeight", "$value": 700},
+    "size-body": {"$type": "dimension", "$value": {"value": 16, "unit": "px"}},
+    "size-note": {"$type": "dimension", "$value": {"value": 14, "unit": "px"}},
+    "size-title": {"$type": "dimension", "$value": {"value": 24, "unit": "px"}}
+  },
+  "motion": {
+    "duration": {"$type": "duration", "$value": {"value": 150, "unit": "ms"}},
+    "easing": {"$type": "cubicBezier", "$value": [0.2, 0, 0, 1]}
+  },
+  "typography": {
+    "$type": "typography",
+    "title": {
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontSize": "{font.size-title}",
+        "fontWeight": "{font.weight-bold}",
+        "letterSpacing": {"value": 0, "unit": "px"},
+        "lineHeight": 1.4
+      }
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontSize": "{font.size-body}",
+        "fontWeight": "{font.weight-regular}",
+        "letterSpacing": {"value": 0, "unit": "px"},
+        "lineHeight": 1.5
+      }
+    },
+    "note": {
+      "$value": {
+        "fontFamily": "{font.family}",
+        "fontSize": "{font.size-note}",
+        "fontWeight": "{font.weight-regular}",
+        "letterSpacing": {"value": 0, "unit": "px"},
+        "lineHeight": 1.5
+      }
+    }
+  },
+  "$extensions": {"org.waiso": {"thresholds": {"deltaE00-distinct": 10, "deltaE00-match": 2}}}
+}

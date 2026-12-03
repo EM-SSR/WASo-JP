@@ -1,0 +1,570 @@
+{
+ "review": 291,
+ "owner": "一般化と質問-1",
+ "kind": "document",
+ "paths": [
+  "docs/waiso-auth/profiles/generalization-docs-management-math.md",
+  "docs/waiso-auth/profiles/judgment-docs-management-math.md",
+  "docs/waiso-auth/profiles/questions-docs-management-math.md",
+  "docs/waiso-auth/profiles/operator-gui.md",
+  "docs/waiso-auth/profiles/README.md",
+  "docs/waiso-auth/README.md"
+ ],
+ "state": "対応中",
+ "round": 4,
+ "jobs": [
+  {
+   "round": 1,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "ISO/IEC 10967-1〜3",
+     "rule": "Ⅰ-5-(2)-イ",
+     "basis": "これらの用い方について特に定めはないが慣用に倣い、文書内での用法を統一するとともに、むやみに多用しない。（同じ文書では「ISO 3534-1〜-4」「5725-1〜-6」と、部の番号の範囲を「〜-」で書いている。）",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "ISA-101 は USD 180 である",
+     "rule": "Ⅰ-5-(2)-エ",
+     "basis": "「度」「パーセント」「円」「ドル」などと書く代わりに用いる場合には、慣用に従うとともに文書内での用法を統一する。（同じ文書の質問 39 では「2.5 億ドル」と書いている。）",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "水準で変わるのは、作業の単位と h である。",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。直後の表では d の単位と ρ、b の単位も水準ごとに変わるので、変わるのが作業の単位と h だけという記述は表と合わない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根の waiso に向かう木では、根のほかの部分は、親をちょうど一つ持つ（仮説）。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「根のほかの部分」は「根以外の部分」とも「根が持つほかの部分」とも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この条件のため、一つのプロファイルに 2 本の辺は足せない。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。出る辺が 2 本なのか入る辺が 2 本なのかが分からない。SW は NW と Math からの 2 本の辺を受けるので、入る辺と読むと後の式と食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "出典は、docs-standards「プロファイルの要素への対応」、management-standards「プロファイルの要素への対応」、math-standards「プロファイルの要素への対応」である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "式 $\\mathrm{miss}$、$\\psi_{\\mathrm{num}}$、$\\mathrm{cons}$、$\\psi_{\\mathrm{LC}}$ は docs-standards に、CPM と EVM の式は management-standards「プログラムで判定できる計画の量」に、$n_{\\mathrm{undef}}$ と $n_{\\mathrm{dup}}$ は math-standards「数式の書き方の規則」にある。",
+     "rule": "Ⅲ-3-ア",
+     "basis": "長い文は、句点や接続詞を使い、また長い修飾語・修飾節を別文に移すなどして複数の文に区切る。この文は、三つの式の組とその場所を一文で並べている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "Blocksworld で直した計画の平均の回数は、3.68 回であった。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味にとれる表現を避ける。「平均の回数」が、直した計画 1 件あたりの繰り返しの回数なのか、直した計画の件数なのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "この状態は、決定 37 の選択肢 B が挙げた ITU の規約と同じ扱いになる。",
+     "rule": "基-2-(2)-ウ",
+     "basis": "主旨をできるだけ明確に示すようにし、読み手に察してもらわないと伝わらないような書き方はしない。この文からは、BIPM の資料を使ってよいのか、許可が要るのかが分からない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "根拠の問合せは、管理システムを通るメッセージになり、エージェントの返事は検閲を通る（仮説）。",
+     "rule": "Ⅲ-3-イ",
+     "basis": "一文の中に主語述語の関係を幾つも作らないようにする。この文には、問合せの主語と返事の主語の二つの論点がある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個目の依頼の 3 個のプロファイルと管理 GUI の 4 個のファイルを足した。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。この文は「の」が 4 回続き、「4 個」がどこまでに掛かるのかも分かりにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 個の分野のプロファイルも、PCB、CAD、Design、SW、NW と同じ組 $\\Pi_d$ で書く。このドキュメントは、次の事項を書く。\n\n- $\\Pi_d$ の候補\n- 型の分離\n- プロファイルの間の依存\n- 工程の列",
+     "rule": "Ⅲ-2-オ",
+     "severity": "Minor",
+     "basis": "標題が示す主題に応じた見出しとする。範囲が挙げる事項に、本文の節「変数、目的、制約」が入っていない。範囲と見出しが対応していない。",
+     "censor": "F"
+    },
+    {
+     "quote": "| パス | 中身 |",
+     "rule": "WD-4",
+     "severity": "Minor",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、WAISO の全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。profiles のファイルの一覧には、題名、改訂の記号、種類の列がない。上位の一覧もディレクトリーを README.md の 1 行で示すだけなので、profiles の各ファイルの改訂と種類が、どこにも載っていない。",
+     "censor": "F"
+    },
+    {
+     "quote": "各節の表は、質問ごとに、選択肢、選択肢を支える結果、選んだときの帰結を並べる。推奨とその理由は、表の後に書く。",
+     "rule": "Ⅲ-4-イ",
+     "severity": "Minor",
+     "basis": "結論は早めに示し、続けて理由や詳細を説明する。各節では、結論である推奨が、選択肢と根拠の長い表の後にある。",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GUM も $\\pi(s) = \text{可}$ で、許可を求めずに使う。",
+     "rule": "Ⅰ-6-カ",
+     "basis": "電子的な情報交換では、内容が意図するとおりに伝わるよう留意する。（\\text の「\\t」がタブ文字に変わり、数式が意図どおりに表示されない。）",
+     "severity": "Major",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "GUM も $\\pi(s) = \text{可}$ で、許可を求めずに使う。",
+     "rule": "基-2-(1)-ア",
+     "basis": "公用文の内容に誤りや不正確な情報があってはならない。「\\text」の「\\t」がタブ文字に化け、式が正しく表示されない。",
+     "severity": "Major",
+     "censor": "N"
+    },
+    {
+     "quote": "| $E(\\delta)$ | 成果物 $\\delta$ にある英単語のうち、英語の辞書にあり、小文字で始まり、$G$ にない語の集合 |",
+     "rule": "基-2-(1)-ア",
+     "basis": "必要な内容を誤りなくかつ過不足なく伝える。generalization-docs-management-math.md の定義（用語集にない小文字の英単語）と条件が違い、記号と略語の表は generalization にあるとしながら、このドキュメントで別の定義を足している。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "表 2.4 は、ユーザーの操作ごとの応答時間の表である（同上）",
+     "rule": "基-2-(1)-ア",
+     "basis": "読み手に届けるべき情報を、意図するとおりに、誤解なく伝えるよう努める。直前の行の出典は「（仮説）」で調査の節ではないため、「同上」が指す出典が定まらない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "doctype は ISO 29845 で、titleblock は ISO 7200 で、ドキュメントを検査する",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。「で」が続き、手段の「で」か断定の「で」か取りにくい。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "# 管理 GUI の操作しやすさ：合否の条件、足す操作、状態の表示の遅れ",
+     "rule": "Ⅲ-2-ア",
+     "basis": "その主題についてどのようなメッセージを送るのか、報告、提案、回答、確認、開催、許可などの言葉を使って文書の性格を示す。一覧で種類を「定式化」とするドキュメントの標題が、文書の性格を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "# profiles のファイルの一覧：6 個のプロファイルの一般化、判定の式、質問、計画と、管理 GUI の合否の条件",
+     "rule": "Ⅲ-2-ア",
+     "basis": "標題の文字数は、読み手の負担にならないよう、１行に収めるのが適当である。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "GUM も $\\pi(s) = \text{可}$ で、許可を求めずに使う。",
+     "rule": "基-1-(1)-ア",
+     "basis": "読み手に理解され、信頼され、行動の指針とされる文書を作成する。\\text の \\t がタブ文字に変わり、式が正しく表示されない。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "1 件あたりの直しの回数の平均が 3.68 回であった",
+     "rule": "Ⅰ-1",
+     "basis": "常用漢字表に使える漢字がある語は、例外を除き、その漢字を使って書き表す（解説の例も「１日当たり」と書き、同じ文書は「これに当たる」と漢字で書く）。",
+     "severity": "Minor",
+     "censor": "W'"
+    },
+    {
+     "quote": "21502 などに対応する JIS",
+     "rule": "Ⅱ-5-イ-(ウ)",
+     "basis": "これらの語を用いるときには、具体的に挙げるべき内容を想定しておき、「等」「など」の前には、代表的・典型的なものを挙げる。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "SPI の 0.90 と 1.10",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。他のしきい値は不等号で書かれているのに、SPI の 2 個の値が上限か下限か範囲かが示されていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "7 回のレビューの名前は、ECSS-M-ST-10C の 4.4 による（仮説。調査は名前を挙げていない。）。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。本文では 7 回の名前を仮説とするのに、略語の表は同じ名前を ECSS-M-ST-10C のレビューとして仮説の印なしで示していて、記述が食い違う。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{split}(w)$ は、ECSS-M-ST-10C の附属書 H の 11 個の質問のうち、大半に「はい」と答えた作業を分解する。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語と述語の関係が分かるようにする。「答えた」の主語が書かれておらず、作業そのものが質問に答えるように読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "ECSS-M-ST-10C の附属書 H の 11 個の質問のうち",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が 3 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "3 個目の依頼のプロファイルのファイルは、名前の末尾に -docs-management-math を付けて分ける。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が 3 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "改訂の記号は、ドキュメントの変更の履歴の行の数である。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "同じ助詞を連続して使わない。「の」が 4 回続いている。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "費用は 0 で、9 本の全ての規則を本文の水準で作れる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "言葉の係り方によって複数の意味に取れることがないようにする。「9 本」は規格を数える語なのに「規則」に係っていて、規則が 9 本あるようにも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$t_{\\mathrm{disp}}$ は $t_{\\mathrm{resp}}$ に近づき、望ましい値の 0.25 秒に近くなる（仮説）",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。「望ましい値の 0.25 秒」が何の値で出典が何かを、どのドキュメントも示していない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "止める操作と根拠を問う操作を足すかは、質問 43 で決める。",
+     "rule": "基-2-(1)-オ",
+     "basis": "文書の目的に照らして必要となる情報の範囲を正確に示す。表は ISO 9241-110 の 5.6.4 の「変更を戻す」操作も欠けているとするのに、その扱いが書かれていない。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "次の節を足した。<br>・範囲<br>・参照するドキュメント<br>・変更の履歴<br>profiles/ の行を足した",
+     "rule": "基-2-(2)-ア",
+     "basis": "読み手が十分に理解できるように工夫する。箇条書の直後に句点のない「profiles/ の行を足した」が続き、足した節の項目の一つとも読める。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "| [profiles/README.md](profiles/README.md) | profiles のファイルの一覧：6 個のプロファイルと管理 GUI | 4 | 一般化と質問 | 6 個のプロファイルを足すときの一般化と質問。",
+     "rule": "基-2-(1)-ア",
+     "basis": "誤りのない正確な文書を作成する。ディレクトリーには計画、判定の式、管理 GUI の合否の条件も置くのに、種類と中身の要約は「一般化と質問」だけになっている。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| [generalization.md](generalization.md) | デザイン、ソフトウェア、ニューラルウェアのプロファイルを足すときの一般化 | 2 | 一般化 |",
+     "rule": "WD-12",
+     "basis": "WD-12（ISO/IEC/IEEE 15289 3.1.10、無料）：WAISO の二つのドキュメントが、同じ identification_number を持たない。識別番号を各ディレクトリーを起点にしたパスにしているので、profiles/ の generalization.md、questions.md、bootstrap.md、README.md が、docs/waiso-auth/README.md の generalization.md、questions.md、bootstrap.md、README.md と同じ識別番号になる。",
+     "severity": "Major",
+     "censor": "F"
+    },
+    {
+     "quote": "| [profiles/README.md](profiles/README.md) | profiles のファイルの一覧：6 個のプロファイルと管理 GUI | 4 | 一般化と質問 |",
+     "rule": "WD-4",
+     "basis": "WD-4（ISO 29845 4.7.2、知識）：ドキュメントの一覧は、全てのドキュメントを、識別番号、題名、改訂の記号、ドキュメントの種類と共に載せる。profiles/README.md は自身の種類を「一覧」と載せているのに、上位の一覧では「一般化と質問」となっていて、種類が一致しない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "6 個のプロファイルを足すときの一般化と質問。次のファイルを置く。",
+     "rule": "Ⅲ-2-エ",
+     "basis": "見出しだけを読んでいけば、文書の内容と流れがおおよそつかめるようにする。profiles/ には計画、判定の式、管理 GUI の合否の条件もあるのに、要約が「一般化と質問」だけになっていて、中身の全体を示していない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "log/reviews/review-{ID}.json",
+     "rule": "G-3",
+     "basis": "G-3：ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/log/reviews/ は 4 階層になる。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "W'",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "測った最大の応答時間 0.170 秒を足しても、1.17 秒で $\\theta_r = 2.0$ 秒に収まる",
+     "rule": "Ⅱ-5-ア-(イ)",
+     "basis": "異字同訓の漢字を使い分ける。使い分けに迷うときは、「「異字同訓」の漢字の使い分け例」を参考にして、書き分けるとよい（同例では、時間は「計る」、長さや程度は「測る」とする）。",
+     "severity": "Minor",
+     "censor": "W'"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "N",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "3 個の分野のプロファイルも、PCB、CAD、Design、SW、NW と同じ組 $\\Pi_d$ で書く。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "調査は、docs-standards、management-standards、math-standards である。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "各節の表は、質問ごとに、選択肢、選択肢を支える結果、選んだときの帰結を並べる。",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "A：タスクに、作業の間の辺、所要時間の見積り、資源の量、予算を記録し、$K'_{\\text{MG}}$ を全て当てる",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "成果物 $\\delta$ の英単語のうち、英語の辞書にあり、小文字で始まり、用語集 $G$ にない語である",
+     "rule": "Ⅲ-3-ウ",
+     "basis": "一文の中で、並立する情報を三つ以上列挙するときには、箇条書を利用するなどして分かりやすく示す。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$\\mathrm{anc}^{*}(d) \\ni \\text{Docs}$ なので、$Y^{*}_d \\supseteq Y_{\\text{Docs}}$ になり、tree.md の $\\mathrm{ok}(d, \\delta)$ も成り立つ。",
+     "rule": "Ⅲ-3-カ",
+     "basis": "接続助詞の「が」や中止法（述語の用言を連用形にして、文を切らずに続ける方法）を多用する書き方は避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "C では、tree.md の $\\mathrm{anc}$ と $Q(\\delta)$ の式が、そのまま Docs の規則を $O$ の型の成果物に当てる。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "SPI が $[0.90,\\ 1.10]$ の外の作業の間で資源を移す",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15289 の型は、SW の型の個別の項目を含む",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15289 の 7 個の一般の型と記録（$Y^{15289}$）",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このドキュメントでは、計画の辺を $E_{\\mathcal{P}}$ と書いて分ける。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "$R$ は、ほかのプロファイルを親に持たない分野の集合である。",
+     "rule": "Ⅲ-3-シ",
+     "basis": "取り違えや誤解を防ぐためにも、言葉の係り方によって複数の意味にとれる表現を避ける。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "B：$(\\text{Math},\\ \\text{Docs})$。質問 35 で A を選ぶときは auth",
+     "rule": "Ⅲ-3-オ",
+     "basis": "省略されているかどうかにかかわらず、主語と述語の関係が明らかに分かるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "9.3-1 は一部、9.3-6 は欠けるままである",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "決定 42 は、Design、SW、NW の $\\Theta^{\\varnothing}_d$ の値を、成果物が評価の前に書くと決めた。",
+     "rule": "Ⅲ-3-オ",
+     "basis": "主語（「何が（は）」）と述語（「どうする」「どんなだ」「何だ」）との呼応が読み取れるようにする。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "15289 の 7.2〜7.8 の一般の内容と、ISO 7200 の Document status の値",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    },
+    {
+     "quote": "このドキュメントは、管理 GUI の操作しやすさの合否の条件を書く。",
+     "rule": "Ⅲ-3-キ",
+     "basis": "「の」「に」「も」「て」などの助詞を連続して使うと、文が長くなるだけでなく稚拙な印象を与えてしまうおそれがある。",
+     "severity": "Minor",
+     "censor": "N"
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "censor": "F",
+   "state": "done",
+   "valid": 1,
+   "findings": [
+    {
+     "quote": "| [profiles/operator-gui.md](operator-gui.md) | 管理 GUI の操作しやすさの定式化 | 1 | 定式化 | 管理 GUI の操作しやすさの合否の条件、足す操作、状態の表示の遅れ |",
+     "rule": "D-6",
+     "basis": "ディレクトリーは、中身を主題で分類して分ける。管理 GUI の定式化はプロファイルの主題ではない。それなのに profiles/ に置かれ、ディレクトリーの題名にも「6 個のプロファイルと管理 GUI」と二つの主題が並んでいる。管理 GUI の式を置く formalization/ も、別にある。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| 管理 GUI の操作 | 止める操作、根拠を問う操作、変更を戻す操作 | 43 |",
+     "rule": "G-1",
+     "basis": "1 ファイルに一つの主題を書く。この文書の標題は 3 個のプロファイルの一般化である。それなのに、変数の表（質問 43〜45）と制約（「管理 GUI：operator-gui.md の pass(G)」）に、管理 GUI という別の主題が入っている。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "検査 doctype と titleblock は、ドキュメントを検査する。根拠は、それぞれ ISO 29845 と ISO 7200 である（docs-standards「プロファイルの要素への対応」） | 決定 13 が auth に置いた表題欄、ドキュメントの種類、要求の文の検査が、docs に移る |",
+     "rule": "基-2-(1)-エ",
+     "basis": "関係法令等を適宜参照できるように、別のページやリンク先に別途示す。questions-docs-management-math.md は、本文で tree.md（「成果物の型と、当てる規則」「読み込みの順序」「プロファイルが出すデータ」）を引いている。同じく society/formalization.md「状態機械」と ../generalization.md「判定者の分け方」も引いている。しかし、この 3 本は参照するドキュメントの表になく、リンクもない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [../requirements.md](../requirements.md) | 要件 |\n| [../decisions.md](../decisions.md) | ユーザーの決定 1〜48。「決定 N」と書く |",
+     "rule": "WD-13",
+     "basis": "ISO/IEC/IEEE 15289 7（知識）：各ドキュメントは、参照するドキュメントの節を持つ。questions-docs-management-math.md の参照の節には、本文が引く tree.md、../generalization.md、society/formalization.md が載っていない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "| [survey/README.md](survey/README.md) | survey：WAISO-Auth の先行研究の調査に使うファイルの一覧 | 1 | 調査 |",
+     "rule": "WD-4",
+     "basis": "ISO 29845 4.7.2（知識）：ドキュメントの一覧は、各ドキュメントをドキュメントの種類と共に載せる。題名は「ファイルの一覧」で、同じ形の profiles/README.md の種類は「一覧」である。ところが、この行の種類は「調査」で、ドキュメントの種類と合わない。",
+     "severity": "Minor",
+     "censor": "F"
+    },
+    {
+     "quote": "3 個目の依頼で足したプロファイルについては、ファイル名の末尾に -docs-management-math を付けて分ける。このファイルは、このディレクトリーのファイルの一覧である。",
+     "rule": "Ⅲ-4-イ",
+     "basis": "結論は早めに示し、続けて理由や詳細を説明する。この文書が一覧であるという主旨が、範囲の節の最後に置かれている。",
+     "severity": "Minor",
+     "censor": "F"
+    }
+   ]
+  }
+ ],
+ "rebuttals": [
+  {
+   "round": 3,
+   "finding": {
+    "quote": "log/reviews/review-{ID}.json",
+    "rule": "G-3",
+    "basis": "G-3：ディレクトリーの深さは 2 階層を基準にする。docs/waiso-auth/log/reviews/ は 4 階層になる。",
+    "severity": "Minor",
+    "censor": "F",
+    "fid": "3-17"
+   },
+   "reason": "log/reviews/ は、管理システムがレビューの記録を書く置き場である。置き場は waso_review の log の引数で決まり、このレビューも log=\"docs/waiso-auth/log/reviews\" で動いている。指摘の行は、その記録の置き場を一覧に示す既にある行で、この版では変えていない。置き場を動かすと、既にあるレビューの記録の参照が切れる。G-3 は深さの基準を示す規定で、docs/waiso-auth のほかのディレクトリーも同じ深さにある。",
+   "decision": "認める",
+   "judge_reason": "対象の README.md の行にあるとおり、log/reviews/ は管理システムがレビューの回ごとに記録を書く既存の置き場で、指摘の行はそれを一覧に載せているだけであり、深さの「基準」を示す G-3 を理由にこのドキュメントの行を直すべきとは言えない。"
+  }
+ ]
+}

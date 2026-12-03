@@ -1,0 +1,12 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "society/survey/visualization",
+      "quote": "gpt-oss-120B は、PyG 以外の書式で同じ程度だった（88 %）。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}

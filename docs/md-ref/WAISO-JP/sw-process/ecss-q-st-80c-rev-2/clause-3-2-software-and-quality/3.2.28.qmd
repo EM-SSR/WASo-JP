@@ -1,0 +1,9 @@
+---
+pagetitle: "ECSS-Q-ST-80C Rev.2 3.2.28 ソフトウェアプロダクトアシュアランス"
+---
+
+<!-- id: 3.2.28 | standard: ECSS-Q-ST-80C Rev.2 | kind: terms | words: 4 | source: docs/sources/standards/software/process/ecss-2025-q-st-80c-rev2-software-product-assurance-1.md 行 387–389 -->
+
+**3.2.28**
+
+**ソフトウェアプロダクトアシュアランス**

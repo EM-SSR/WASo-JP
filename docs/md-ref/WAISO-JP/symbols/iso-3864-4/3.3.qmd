@@ -1,0 +1,11 @@
+---
+pagetitle: "ISO 3864-4 3.3 対比色"
+---
+
+<!-- id: 3.3 | standard: ISO 3864-4 | kind: terms | words: 19 | source: docs/sources/standards/design/symbols/iso-2011-3864-4-colorimetric-photometric-preview.md 行 101–105 -->
+
+**3.3**
+
+**対比色**
+
+安全色をより目立たせるために、安全色と対比させる色。

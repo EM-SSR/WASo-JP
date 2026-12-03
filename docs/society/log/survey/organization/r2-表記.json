@@ -1,0 +1,61 @@
+{
+  "category": "表記",
+  "findings": [
+    {
+      "unit": "organization#スウォームとエージェント・ソサエティ",
+      "quote": "エージェント・ソサエティ",
+      "rule": "Ⅰ-3",
+      "basis": "そのほか、-ty、-ryなど、yで終わる語も長音符号を用いて書く。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#役割を分けた構成と単一のエージェント",
+      "quote": "実行できる度合い（4 が満点）1.0 → 4.0、人の修正 10 → 2.5 | 0.915 → 1.385 ドル",
+      "rule": "Ⅰ-5-(2)-ウ",
+      "basis": "矢印の類（→、⇒、⇔ 等）の用い方、また、箇条書や見出しの冒頭に置く様々な符号（・、○、●、◎、◇、◆、□、■ 等）の用い方についても特に定めはないが、文書内での用法を統一し、読み手に意図が伝わるようにする。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#ログと検査の段階",
+      "quote": "KQML のルーター（Finin ら 1994）は、内容の欄を読まない。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#ログと検査の段階",
+      "quote": "FIPA の仲介（brokering）では",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#メッセージに持たせる項目",
+      "quote": "| 項目 | KQML | FIPA ACL | A2A 1.0.0 | MCP の tools/call |",
+      "rule": "Ⅰ-6-ク",
+      "basis": "また、外国語に基づく場合にも、文書中に繰り返し出てくる場合は、初出箇所で正式名称を示した上で括弧内に略語を示し、２回目以降は略語を用いるようにしてもよい。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#LLM のマルチエージェントシステムでの比較",
+      "quote": "Han・Zhang 2025（LbMAS、MATH）",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#構成の形と誤りの広がり",
+      "quote": "NLSOM（Zhuge ら 2023）は、画像についての質問応答（VQA）で二つの構成を比べた。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    },
+    {
+      "unit": "organization#失敗の分類",
+      "quote": "MAST（Cemri ら 2025）は、七つのフレームワークで集めた 1,642 件の実行記録を、14 の失敗に分類した。",
+      "rule": "Ⅰ-6-ク",
+      "basis": "略語は、元になった用語を示してから用い、必要に応じて説明を添える。",
+      "severity": "Minor"
+    }
+  ]
+}
